@@ -1,0 +1,60 @@
+{
+  "name": "OvercastSky_Mat_Above",
+  "target": "/Game/dc/Above/OvercastSky_Mat_Above",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/OvercastSky.OvercastSky"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "OvercastSky_Mat_Above",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OvercastSky_Mat_Above:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/dc/Above/OvercastSky_Mat_Above.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'OvercastSky_Mat_Above:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/dc/Above/OvercastSky_Mat_Above.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'OvercastSky_Mat_Above:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/dc/Above/OvercastSky_Mat_Above.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'OvercastSky_Mat_Above:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/dc/Above/OvercastSky_Mat_Above.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "112C28AE-4A598BB5-CD356690-66E0C1E7"
+    }
+  }
+}

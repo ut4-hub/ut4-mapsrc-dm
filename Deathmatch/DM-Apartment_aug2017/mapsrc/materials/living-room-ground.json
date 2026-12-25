@@ -1,0 +1,113 @@
+{
+  "name": "living-room-ground",
+  "target": "/Game/Maps/DM-Apartment/Materials/grounds/living-room-ground",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Apartment/Textures/wood_planks_03_1.wood_planks_03_1",
+    "/Game/Maps/DM-Apartment/Textures/wood_planks_03_1NM.wood_planks_03_1NM",
+    "/Game/Maps/DM-Apartment/Textures/wood_planks_03_1SP.wood_planks_03_1SP"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "living-room-ground",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'living-room-ground:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/grounds/living-room-ground.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'living-room-ground:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/grounds/living-room-ground.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'living-room-ground:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/grounds/living-room-ground.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A9CB6B56-466D0D58-CDE5F292-2E396FF1"
+    }
+  }
+}

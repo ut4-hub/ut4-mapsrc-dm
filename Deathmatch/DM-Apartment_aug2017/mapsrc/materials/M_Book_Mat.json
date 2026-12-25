@@ -1,0 +1,171 @@
+{
+  "name": "M_Book_Mat",
+  "target": "/Game/Maps/DM-Apartment/Materials/M_Book_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Apartment/Textures/book_normals.book_normals",
+    "/Game/Maps/DM-Apartment/Textures/book_occlusion.book_occlusion",
+    "/Game/Maps/DM-Apartment/Textures/T_DustParticles_M.T_DustParticles_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Book_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Book_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Book_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Book_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Book_Mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Book_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Book_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Book_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Book_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Book_Mat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/M_Book_Mat.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D8F9AA73-469E4E5D-12D49E94-2B695835"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "Albatross_architecture_Wall_advbrickflat2_Mat",
+  "target": "/Game/Maps/DM-Achilles-UT2004/Albatross_architecture_Wall_advbrickflat2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Achilles-UT2004/Albatross_architecture_Wall_advbrickflat2.Albatross_architecture_Wall_advbrickflat2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Albatross_architecture_Wall_advbrickflat2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_21",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_21",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Albatross_architecture_Wall_advbrickflat2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/Albatross_architecture_Wall_advbrickflat2_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Albatross_architecture_Wall_advbrickflat2_Mat:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/Albatross_architecture_Wall_advbrickflat2_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EC51BC57-414080DC-43DD20A2-5877D741"
+    }
+  }
+}

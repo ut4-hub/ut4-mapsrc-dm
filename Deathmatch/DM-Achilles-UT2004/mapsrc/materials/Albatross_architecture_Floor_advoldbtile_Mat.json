@@ -1,0 +1,76 @@
+{
+  "name": "Albatross_architecture_Floor_advoldbtile_Mat",
+  "target": "/Game/Maps/DM-Achilles-UT2004/Albatross_architecture_Floor_advoldbtile_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Achilles-UT2004/Albatross_architecture_Floor_advoldbtile.Albatross_architecture_Floor_advoldbtile"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Albatross_architecture_Floor_advoldbtile_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Albatross_architecture_Floor_advoldbtile_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/Albatross_architecture_Floor_advoldbtile_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Albatross_architecture_Floor_advoldbtile_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/Albatross_architecture_Floor_advoldbtile_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "96E1942A-48A8FF8C-07EDCC8B-ABEDA77D"
+    }
+  }
+}

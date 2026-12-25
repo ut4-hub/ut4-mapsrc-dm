@@ -1,0 +1,110 @@
+{
+  "name": "M_WallPainExterior_MAT2",
+  "target": "/Game/Maps/DM-Apartment/Materials/walls/M_WallPainExterior_MAT2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Apartment/Textures/T_PaintedWall_N2.T_PaintedWall_N2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WallPainExterior_MAT2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WallPainExterior_MAT2:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/walls/M_WallPainExterior_MAT2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallPainExterior_MAT2:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/walls/M_WallPainExterior_MAT2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallPainExterior_MAT2:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/walls/M_WallPainExterior_MAT2.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallPainExterior_MAT2:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/walls/M_WallPainExterior_MAT2.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallPainExterior_MAT2:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Apartment/Materials/walls/M_WallPainExterior_MAT2.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6F228391-4B3E98EB-C0ACF4A6-74CAF8A9"
+    }
+  }
+}

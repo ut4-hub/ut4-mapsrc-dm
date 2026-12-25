@@ -1,0 +1,76 @@
+{
+  "name": "AbaddonArchitecture_Base_bas28go_Mat",
+  "target": "/Game/Maps/DM-Achilles-UT2004/AbaddonArchitecture_Base_bas28go_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Achilles-UT2004/AbaddonArchitecture_Base_bas28go.AbaddonArchitecture_Base_bas28go"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Base_bas28go_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Base_bas28go_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/AbaddonArchitecture_Base_bas28go_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Base_bas28go_Mat:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/AbaddonArchitecture_Base_bas28go_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "837FBD5F-4622C624-ABE9A2AC-6D58377F"
+    }
+  }
+}

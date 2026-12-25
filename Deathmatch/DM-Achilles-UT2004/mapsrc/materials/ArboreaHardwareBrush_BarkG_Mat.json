@@ -1,0 +1,77 @@
+{
+  "name": "ArboreaHardwareBrush_BarkG_Mat",
+  "target": "/Game/Maps/DM-Achilles-UT2004/ArboreaHardwareBrush_BarkG_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Achilles-UT2004/ArboreaHardwareBrush_BarkG.ArboreaHardwareBrush_BarkG"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArboreaHardwareBrush_BarkG_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_29",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_29",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaHardwareBrush_BarkG_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/ArboreaHardwareBrush_BarkG_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaHardwareBrush_BarkG_Mat:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/ArboreaHardwareBrush_BarkG_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "831B13E5-4AC7F870-0484099B-A92606E7"
+    }
+  }
+}

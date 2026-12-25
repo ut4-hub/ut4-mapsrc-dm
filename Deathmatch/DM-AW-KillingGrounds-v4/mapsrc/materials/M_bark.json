@@ -1,0 +1,173 @@
+{
+  "name": "M_bark",
+  "target": "/Game/Material/Master_Material/M_bark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Textures/Placeholder/tex_diffuse.tex_diffuse",
+    "/Game/Textures/Placeholder/tex_normal.tex_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_bark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_21",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 528,
+      "EditorY": 480,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_bark:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_bark:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_bark:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_bark:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_bark:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_bark:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_bark:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_bark:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_bark:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_bark:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Material/Master_Material/M_bark.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        }
+      ],
+      "StateId": "81D08EF0-496328F9-C67C8182-591714D8"
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "name": "DM-CBP2-Achilles_Hardware_advwood_bridge_Mat",
+  "target": "/Game/Maps/DM-Achilles-UT2004/DM-CBP2-Achilles_Hardware_advwood_bridge_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Achilles-UT2004/DM-CBP2-Achilles_Hardware_advwood_bridge.DM-CBP2-Achilles_Hardware_advwood_bridge"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DM-CBP2-Achilles_Hardware_advwood_bridge_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_35",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_35",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-CBP2-Achilles_Hardware_advwood_bridge_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/DM-CBP2-Achilles_Hardware_advwood_bridge_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-CBP2-Achilles_Hardware_advwood_bridge_Mat:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Achilles-UT2004/DM-CBP2-Achilles_Hardware_advwood_bridge_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1FD60F68-45213E7A-6988128E-BA469F7D"
+    }
+  }
+}

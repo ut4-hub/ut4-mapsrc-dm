@@ -1,0 +1,163 @@
+{
+  "name": "M_Tut_Environment_Master-emissive",
+  "target": "/Game/the_hack/M_Tut_Environment_Master-emissive",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tut_Environment_Master-emissive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "ShadingModel": "MSM_Unlit",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2"
+      },
+      "bUseEmissiveForDynamicAreaLighting": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1520,
+      "EditorY": -288,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tut_Environment_Master-emissive:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tut_Environment_Master-emissive:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tut_Environment_Master-emissive:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Environment_Master-emissive:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_Environment_Master-emissive:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_Environment_Master-emissive:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Environment_Master-emissive:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_Environment_Master-emissive:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.15"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Environment_Master-emissive:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Environment_Master-emissive:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tut_Environment_Master-emissive:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tut_Environment_Master-emissive:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Tut_Environment_Master-emissive:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Tut_Environment_Master-emissive:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Environment_Master-emissive:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_Tut_Environment_Master-emissive.8"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EF09C30F-4374C14D-350F35B4-FEF91ED4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LightmassReplace'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_LightmassReplace"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "8E83C314-41E30C82-4B3EC0A5-73F94C44"
+    }
+  }
+}

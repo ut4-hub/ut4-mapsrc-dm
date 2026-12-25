@@ -1,0 +1,91 @@
+{
+  "name": "Decal_Stripe2",
+  "target": "/Game/RestrictedAssets/Environments/LevelDesignTut/Decal_Stripe2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/LevelDesignTut/T_LightDec_01.T_LightDec_01",
+    "/Game/RestrictedAssets/Environments/LevelDesignTut/T_LightDec_02.T_LightDec_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_Stripe2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_Stripe2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/LevelDesignTut/Decal_Stripe2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Decal_Stripe2:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/LevelDesignTut/Decal_Stripe2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_Stripe2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/LevelDesignTut/Decal_Stripe2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_Stripe2:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/LevelDesignTut/Decal_Stripe2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_Stripe2:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/LevelDesignTut/Decal_Stripe2.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2C66A940-4561E2B6-340E11B9-4FEA5998"
+    }
+  }
+}
