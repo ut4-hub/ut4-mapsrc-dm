@@ -1,0 +1,160 @@
+{
+  "name": "M_heatSmoke",
+  "target": "/Game/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/Materials/M_heatSmoke",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/ParticleSystems/T_Effect_Goo_BG.T_Effect_Goo_BG",
+    "/Game/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/ParticleSystems/T_Fire_SmokeWisps_Tile_Dup.T_Fire_SmokeWisps_Tile_Dup",
+    "/Game/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/ParticleSystems/T_Smooth_tile_Dup.T_Smooth_tile_Dup",
+    "/Game/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/ParticleSystems/T_Soft_Smoke2_Dup.T_Soft_Smoke2_Dup"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_heatSmoke",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_48",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_48",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_48",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_heatSmoke:MaterialExpressionMaterialFunctionCall_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/Materials/M_heatSmoke.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_heatSmoke:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/Materials/M_heatSmoke.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_heatSmoke:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/Materials/M_heatSmoke.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_heatSmoke:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/Materials/M_heatSmoke.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_heatSmoke:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/Materials/M_heatSmoke.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_heatSmoke:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/Materials/M_heatSmoke.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_heatSmoke:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/FX_Distortion/Materials/M_heatSmoke.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "68B0E9D7-49FBCC63-6E6374AB-673664FD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ConvertFromDiffSpec'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec"
+          }
+        }
+      ],
+      "StateId": "E93E4804-48AC35D8-75F8C3AD-4C1A7FAB"
+    }
+  }
+}

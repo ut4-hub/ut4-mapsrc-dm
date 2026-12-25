@@ -1,0 +1,189 @@
+{
+  "name": "Warspoils_Master",
+  "target": "/Game/Maps/DM-Bishop/Elemental/Warspoils_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/Elemental/Environment/Throne_Warspoils/Texture/T_blend01_N.T_blend01_N",
+    "/Game/Maps/DM-Bishop/Elemental/Environment/Throne_Warspoils/Texture/T_damagetile01.T_damagetile01",
+    "/Game/Maps/DM-Bishop/Elemental/T_shieldbreastplate_AO.T_shieldbreastplate_AO",
+    "/Game/Maps/DM-Bishop/Elemental/T_shieldbreastplate_N.T_shieldbreastplate_N",
+    "/Game/Maps/DM-Bishop/Elemental/T_shieldbreastplate_S.T_shieldbreastplate_S"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Warspoils_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_24",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_24",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 928,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Warspoils_Master:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Warspoils_Master:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Warspoils_Master:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Warspoils_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Warspoils_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Warspoils_Master:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Warspoils_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Warspoils_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Warspoils_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Warspoils_Master:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Warspoils_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Warspoils_Master:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Warspoils_Master:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Warspoils_Master.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4C40E696-4CCBD891-FDBF07A5-B6C4DFFB"
+    }
+  }
+}

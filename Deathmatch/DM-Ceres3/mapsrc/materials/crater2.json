@@ -1,0 +1,104 @@
+{
+  "name": "crater2",
+  "target": "/Game/ZMESHES/ZMATERIALS/crater2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AL2/Meshes/Rock/DryRock/Textures/T_DryRock_03_N.T_DryRock_03_N",
+    "/Game/ZMESHES/ZMATERIALS/craterlow_craters_BaseColor.craterlow_craters_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/craterlow_craters_Height.craterlow_craters_Height",
+    "/Game/ZMESHES/ZMATERIALS/craterlow_craters_Roughness.craterlow_craters_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "crater2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crater2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/crater2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crater2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/crater2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crater2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/crater2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crater2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/crater2.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B41B66CA-417201D3-738BFD92-9C47A8AC"
+    }
+  }
+}

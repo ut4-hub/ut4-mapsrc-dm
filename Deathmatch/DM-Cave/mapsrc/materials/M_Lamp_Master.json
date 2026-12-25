@@ -1,0 +1,177 @@
+{
+  "name": "M_Lamp_Master",
+  "target": "/Game/LuosCaves/Materials/Extra_Masters/M_Lamp_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/LuosCaves/Textures/LGodRay_01.LGodRay_01",
+    "/Game/LuosCaves/Textures/Prop_WoodLamp_01_Albedo.Prop_WoodLamp_01_Albedo",
+    "/Game/LuosCaves/Textures/Prop_WoodLamp_01_Normal.Prop_WoodLamp_01_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Lamp_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFloor_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lamp_Master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_Lamp_Master.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lamp_Master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_Lamp_Master.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Lamp_Master:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_Lamp_Master.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lamp_Master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_Lamp_Master.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lamp_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_Lamp_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lamp_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_Lamp_Master.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lamp_Master:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_Lamp_Master.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Lamp_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_Lamp_Master.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        }
+      ],
+      "StateId": "90BB6E7D-49E2CD61-3823E9B6-749A93E5"
+    }
+  }
+}

@@ -1,0 +1,1004 @@
+{
+  "name": "M_LCave_Master",
+  "target": "/Game/LuosCaves/Materials/M_LCave_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/LuosCaves/Textures/checkermap_32x32.checkermap_32x32",
+    "/Game/LuosCaves/Textures/Grunge_01.Grunge_01",
+    "/Game/LuosCaves/Textures/Rock_Dark_Brown1_Albedo.Rock_Dark_Brown1_Albedo",
+    "/Game/LuosCaves/Textures/Rock_Dark_Brown1_Normal.Rock_Dark_Brown1_Normal",
+    "/Game/LuosCaves/Textures/Rock_Dark_Brown1_Roughness.Rock_Dark_Brown1_Roughness",
+    "/Game/LuosCaves/Textures/Rock_DetailNorm01.Rock_DetailNorm01",
+    "/Game/LuosCaves/Textures/Rock_Green_Moss2_Albedo.Rock_Green_Moss2_Albedo",
+    "/Game/LuosCaves/Textures/Rock_Green_Moss2_Roughness.Rock_Green_Moss2_Roughness",
+    "/Game/LuosCaves/Textures/Rock_Light_Brown3_Albedo.Rock_Light_Brown3_Albedo",
+    "/Game/LuosCaves/Textures/Rock_Light_Brown3_Normal.Rock_Light_Brown3_Normal",
+    "/Game/LuosCaves/Textures/Rock_Light_Brown3_Roughness.Rock_Light_Brown3_Roughness",
+    "/Game/LuosCaves/Textures/SeamHiderHider.SeamHiderHider"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LCave_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_80",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_24",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_46",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMaskClipValue": 0.5,
+      "bUsedWithStaticLighting": true,
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 176,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.70"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.66"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_46'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.60"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_LCave_Master:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.93"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_LCave_Master:MaterialExpressionTextureObjectParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.94"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_LCave_Master:MaterialExpressionTextureObjectParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.95"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_LCave_Master:MaterialExpressionTextureObjectParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.90"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.40"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_LCave_Master:MaterialExpressionTextureObjectParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.91"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.41"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_29'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.112"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.113"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.100"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.101"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.102"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.47"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.104"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.105"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.50"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_34'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.51"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_35'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.99"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_28'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.106"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.36"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_35'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.107"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_36'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.108"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_37'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.109"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_72'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_73'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.53"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_42'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.110"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_43'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.111"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_78'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_40'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_41'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_79'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.55"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.63"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.85"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.72"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_84'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.56"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_85'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.57"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.76"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.77"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.78"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.69"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.71"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.73"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_88'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.82"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.74"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.75"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.79"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.80"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.81"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LCave_Master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.96"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.84"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_66'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.86"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LCave_Master:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.97"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_67'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.87"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LCave_Master:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.98"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.59"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.64"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_36'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LCave_Master:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.115"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.67"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.68"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.45"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.48"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_LCave_Master:MaterialExpressionTextureObjectParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.89"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_LCave_Master:MaterialExpressionTextureObjectParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.92"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.83"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LCave_Master:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.88"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LCave_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.114"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LCave_Master:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LCave_Master:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LCave_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/M_LCave_Master.103"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "CDD76651-49E68267-97AD49AB-B3B604EE",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Aligned_Cave_Texture'",
+            "ObjectPath": "UnrealTournament/Content/LuosCaves/Mat_functions/MF_Aligned_Cave_Texture.0"
+          }
+        },
+        {
+          "StateId": "CDD76651-49E68267-97AD49AB-B3B604EE",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Aligned_Cave_Texture'",
+            "ObjectPath": "UnrealTournament/Content/LuosCaves/Mat_functions/MF_Aligned_Cave_Texture.0"
+          }
+        },
+        {
+          "StateId": "CDD76651-49E68267-97AD49AB-B3B604EE",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Aligned_Cave_Texture'",
+            "ObjectPath": "UnrealTournament/Content/LuosCaves/Mat_functions/MF_Aligned_Cave_Texture.0"
+          }
+        },
+        {
+          "StateId": "CDD76651-49E68267-97AD49AB-B3B604EE",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Aligned_Cave_Texture'",
+            "ObjectPath": "UnrealTournament/Content/LuosCaves/Mat_functions/MF_Aligned_Cave_Texture.0"
+          }
+        },
+        {
+          "StateId": "CDD76651-49E68267-97AD49AB-B3B604EE",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Aligned_Cave_Texture'",
+            "ObjectPath": "UnrealTournament/Content/LuosCaves/Mat_functions/MF_Aligned_Cave_Texture.0"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "StateId": "B0FBC23C-4E3F2C03-4949E6A0-1E460C3F"
+    }
+  }
+}

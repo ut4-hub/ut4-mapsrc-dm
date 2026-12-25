@@ -1,0 +1,109 @@
+{
+  "name": "MI_CMP_Decal_Drips",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/MI_CMP_Decal_Drips",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Drip_Decal_01.T_Drip_Decal_01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N.T_CliffRock_03_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_Cliffs01.T_Cliffs01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_CMP_Decal_Drips",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_RGB_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_RGB_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MultiplyStrength",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "E8F70BC7-40BF75AC-E26557BF-E7C79131"
+        },
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "3EBFECA2-46BDBE27-772DF991-65F7B4AE"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "DB024320-48397E5D-CEDA549C-D5E8AA8D"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 1.169463,
+          "ExpressionGUID": "19C2D927-4F7D94C7-42DD5DAF-2C0EB449"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cliffs01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_Cliffs01.0"
+          },
+          "ExpressionGUID": "1C54839F-4DBAB553-DBE506B8-BFFC605E"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Drip_Decal_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Drip_Decal_01"
+          },
+          "ExpressionGUID": "B1A5D90B-42BA3ADF-6DD34499-CB32DDEF"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N"
+          },
+          "ExpressionGUID": "B0AB5E75-4E48097D-ACF84E9A-1F4075DE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.477332,
+            "G": 0.354092,
+            "B": 0.082569,
+            "A": 0.74031,
+            "Hex": "BDB8A151"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAlbedo",
+        "value": true,
+        "overridden": true,
+        "guid": "D1F34EB04B29378F3E773BB5590E0041"
+      },
+      {
+        "name": "UseNormal",
+        "value": true,
+        "overridden": true,
+        "guid": "605439654CE313C4AC900191DC548D19"
+      }
+    ],
+    "componentMasks": []
+  }
+}

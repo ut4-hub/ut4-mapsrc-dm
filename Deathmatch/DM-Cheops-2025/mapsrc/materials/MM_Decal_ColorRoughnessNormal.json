@@ -1,0 +1,166 @@
+{
+  "name": "MM_Decal_ColorRoughnessNormal",
+  "target": "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineResources/Gray.Gray",
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Mask_ORM_01a.T_Mask_ORM_01a",
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_RainFlipbook_N_01a.T_RainFlipbook_N_01a"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MM_Decal_ColorRoughnessNormal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Decal_ColorRoughnessNormal:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_Decal_ColorRoughnessNormal:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Decal_ColorRoughnessNormal:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Decal_ColorRoughnessNormal:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Decal_ColorRoughnessNormal:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Decal_ColorRoughnessNormal:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Decal_ColorRoughnessNormal:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Decal_ColorRoughnessNormal:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/MM_Decal_ColorRoughnessNormal.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3DDE55C9-440AAE08-A29823B7-EF3F65A3"
+    }
+  }
+}

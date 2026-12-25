@@ -1,0 +1,99 @@
+{
+  "name": "MyBeamMat",
+  "target": "/Game/ChatoPractice1/MyBeamMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/Overlord/T_BeamGradient.T_BeamGradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MyBeamMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bGenerateSphericalParticleNormals": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 304,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MyBeamMat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ChatoPractice1/MyBeamMat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MyBeamMat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ChatoPractice1/MyBeamMat.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MyBeamMat:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/ChatoPractice1/MyBeamMat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MyBeamMat:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/ChatoPractice1/MyBeamMat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MyBeamMat:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/ChatoPractice1/MyBeamMat.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C7A294D1-432F90F6-2DD7208D-1C034151",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BD1BECA3-4322E2B6-95B96FBF-B5C1F1BF"
+    }
+  }
+}

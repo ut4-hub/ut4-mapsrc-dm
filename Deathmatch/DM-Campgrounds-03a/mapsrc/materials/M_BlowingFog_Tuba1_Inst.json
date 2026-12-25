@@ -1,0 +1,137 @@
+{
+  "name": "M_BlowingFog_Tuba1_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_BlowingFog_Tuba1_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Stinger/Textures/T_EFX_SPMASmoke.T_EFX_SPMASmoke"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_BlowingFog_Tuba1_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_BlowingFog_01'",
+        "ObjectPath": "/Game/RestrictedAssets/Effects/Windblown/Materials/M_BlowingFog_01"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Edge Max",
+          "ParameterValue": 0.790341,
+          "ExpressionGUID": "8B794064-41DCBAD7-262D4B87-27710FDB"
+        },
+        {
+          "ParameterName": "Edge Min",
+          "ParameterValue": 0.446789,
+          "ExpressionGUID": "410C7E11-40AB9DEE-0F531884-CC58CFD3"
+        },
+        {
+          "ParameterName": "Fade Max",
+          "ParameterValue": 35569.434,
+          "ExpressionGUID": "91ABEA75-4C527A21-6B06E685-71E588AE"
+        },
+        {
+          "ParameterName": "Fade Min",
+          "ParameterValue": 36.062904,
+          "ExpressionGUID": "00E892FB-40AEC03B-FB43D48F-CB8BB574"
+        },
+        {
+          "ParameterName": "HeightRatio",
+          "ParameterValue": 0.122645,
+          "ExpressionGUID": "19021F07-4F84C79A-B49F55AA-A217C0F9"
+        },
+        {
+          "ParameterName": "Master Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C7A25DF8-4BFF981B-66C9D6B8-99D7D329"
+        },
+        {
+          "ParameterName": "Primary Speed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "452D61CC-4B6816EA-6C6468A6-D821B3B2"
+        },
+        {
+          "ParameterName": "Smoke Density",
+          "ParameterValue": 1.656197,
+          "ExpressionGUID": "48FD19EC-4BCFA25C-DDA63482-8678D14C"
+        },
+        {
+          "ParameterName": "Smoke X",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "2E167316-41731ACB-10348F99-4CEF613A"
+        },
+        {
+          "ParameterName": "Smoke Y",
+          "ParameterValue": 0.653816,
+          "ExpressionGUID": "A8E3DD68-47CCF539-C446F4AE-77C13A16"
+        },
+        {
+          "ParameterName": "Wind Speed X",
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "3F413385-4BAA9BB4-35343BAE-630EC436"
+        },
+        {
+          "ParameterName": "Wind Speed Y",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "81E3034C-4527532F-AC16DBB3-ADCB82BF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Smoke1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_EFX_SPMASmoke'",
+            "ObjectPath": "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Stinger/Textures/T_EFX_SPMASmoke"
+          },
+          "ExpressionGUID": "F628DFB7-426D2857-7C6A709F-69BCFECE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FogColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "02F887ED-4CD37D58-EC4EBD9D-58F6580E"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_ShadingModel": true,
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Procedural Edging",
+        "value": false,
+        "overridden": true,
+        "guid": "CA0301D14B6382D38E42FAAF4249451B"
+      },
+      {
+        "name": "Fresnel Fade",
+        "value": true,
+        "overridden": true,
+        "guid": "077016E04979FAA39ABDDB9843636552"
+      },
+      {
+        "name": "use World Height Mask",
+        "value": true,
+        "overridden": true,
+        "guid": "5DC797464C90F52CCBCAF2AB7A89304E"
+      }
+    ],
+    "componentMasks": []
+  }
+}

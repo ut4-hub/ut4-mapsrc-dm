@@ -1,0 +1,143 @@
+{
+  "name": "DEBonusTextures_Shaders_GreenTechPulse",
+  "target": "/Game/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Egypt_Stone_D_01a.T_Egypt_Stone_D_01a",
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Egypt_Stone_N_01a.T_Egypt_Stone_N_01a",
+    "/Game/Maps/DM-Cheops-UT2004/Textures/barrentechpulsegreen.barrentechpulsegreen",
+    "/Game/Maps/DM-Cheops-UT2004/Textures/techmask2.techmask2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DEBonusTextures_Shaders_GreenTechPulse",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DEBonusTextures_Shaders_GreenTechPulse:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DEBonusTextures_Shaders_GreenTechPulse:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DEBonusTextures_Shaders_GreenTechPulse:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DEBonusTextures_Shaders_GreenTechPulse:MaterialExpressionScalarParameter_199'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DEBonusTextures_Shaders_GreenTechPulse:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DEBonusTextures_Shaders_GreenTechPulse:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DEBonusTextures_Shaders_GreenTechPulse:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DEBonusTextures_Shaders_GreenTechPulse:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/DEBonusTextures_Shaders_GreenTechPulse.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "46B3CB88-45DDC472-FB8910A8-80B99170"
+    }
+  }
+}

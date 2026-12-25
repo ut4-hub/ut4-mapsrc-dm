@@ -1,0 +1,169 @@
+{
+  "name": "MM_Decals_NoRough",
+  "target": "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Normal_Flat_N.T_Normal_Flat_N",
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Text_Decal_D_01a.T_Text_Decal_D_01a",
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Text_Decal_N_01a.T_Text_Decal_N_01a",
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_White_Pure_D_01a.T_White_Pure_D_01a"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MM_Decals_NoRough",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSaturate_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormal",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Decals_NoRough:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Decals_NoRough:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Decals_NoRough:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Decals_NoRough:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Decals_NoRough:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Decals_NoRough:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Decals_NoRough:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Decals_NoRough:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Decals_NoRough:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Decals_NoRough:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Decals_NoRough:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Decals_NoRough:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Decals_NoRough:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/Decals/MM_Decals_NoRough.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "82544831-44513B06-410961A7-870860F1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ColorCorrection'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/MasterMaterials/Structure/Function/MF_ColorCorrection.15"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AA082C43-47EBFCDB-BF64698B-64870508"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "FX_TorchFire",
+  "target": "/Game/Maps/DM-Bishop/Elemental/Effects/Fx_Fire/Materials/FX_TorchFire",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/Elemental/Effects/Fx_Fire/Textures/T_TorchFire.T_TorchFire"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "FX_TorchFire",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FX_TorchFire:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/Fx_Fire/Materials/FX_TorchFire.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FX_TorchFire:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/Fx_Fire/Materials/FX_TorchFire.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FX_TorchFire:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/Fx_Fire/Materials/FX_TorchFire.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "172FACF2-44CD40D3-7505E180-554001D0"
+    }
+  }
+}

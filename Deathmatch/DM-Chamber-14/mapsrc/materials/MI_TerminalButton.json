@@ -1,0 +1,69 @@
+{
+  "name": "MI_TerminalButton",
+  "target": "/Game/Maps/DM-Chamber/Art/Props/MI_TerminalButton",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Blueprints/Button/T_Button_M.T_Button_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_TerminalButton",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Generic_Button_Both_Inst'",
+        "ObjectPath": "/Game/RestrictedAssets/Blueprints/Button/M_Generic_Button_Both_Inst"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "GlowMultiply",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "521DB3D0-48EBD8DB-6C625E88-5E16337B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Button_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Blueprints/Button/T_Button_M"
+          },
+          "ExpressionGUID": "5DF999D4-46F621AC-1B4049BF-F61E34C7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 0.083333,
+            "G": 0.091667,
+            "B": 0.1,
+            "A": 0.0,
+            "Hex": "515559"
+          },
+          "ExpressionGUID": "B4ECF4EA-48AFE779-AECCB497-5B596764"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "IconMask",
+        "r": false,
+        "g": true,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "9EE3E4BB4A9AEC4C66E87D94CD83A4FA"
+      }
+    ]
+  }
+}

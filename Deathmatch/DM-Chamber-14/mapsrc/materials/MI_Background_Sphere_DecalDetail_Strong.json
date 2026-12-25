@@ -1,0 +1,60 @@
+{
+  "name": "MI_Background_Sphere_DecalDetail_Strong",
+  "target": "/Game/Maps/DM-Chamber/Art/Background/MI_Background_Sphere_DecalDetail_Strong",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Chamber/Art/Background/Background_decals_alpha.Background_decals_alpha",
+    "/Game/Maps/DM-Chamber/Art/Background/Background_decals_normal.Background_decals_normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Background_Sphere_DecalDetail_Strong",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_DetailDecal'",
+        "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/MI_DetailDecal.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B5E9B5E5-498FA09F-B8A564A2-BC28E379"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "38708866-41960E4B-B86E8C80-10CD16D1"
+        },
+        {
+          "ParameterName": "OpacityPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "24B36A0C-45EFB8A6-F95DAE82-2E9EC7CB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Background_decals_normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Chamber/Art/Background/Background_decals_normal.0"
+          },
+          "ExpressionGUID": "0DD1DB1E-4BFEEBF3-9B8F4B87-516F0C6E"
+        },
+        {
+          "ParameterName": "OpacityMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Background_decals_alpha'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Chamber/Art/Background/Background_decals_alpha.0"
+          },
+          "ExpressionGUID": "9703642B-44BA3AB1-867313BD-0E0E9198"
+        }
+      ]
+    }
+  }
+}

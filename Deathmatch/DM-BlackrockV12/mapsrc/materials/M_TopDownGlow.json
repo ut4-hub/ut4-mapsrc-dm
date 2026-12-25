@@ -1,0 +1,51 @@
+{
+  "name": "M_TopDownGlow",
+  "target": "/Game/TopDownSciFi/Shared/Materials/M_TopDownGlow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/TopDownSciFi/Shared/Textures/Glows.Glows",
+    "/Game/TopDownSciFi/Shared/Textures/ScanLines.ScanLines"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TopDownGlow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TopDownGlow:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Materials/M_TopDownGlow.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TopDownGlow:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Materials/M_TopDownGlow.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "D2C4BC2E-41D597AE-D382B180-E6EA088A"
+    }
+  }
+}

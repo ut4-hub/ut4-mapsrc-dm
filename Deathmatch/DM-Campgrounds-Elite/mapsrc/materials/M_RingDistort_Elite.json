@@ -1,0 +1,71 @@
+{
+  "name": "M_RingDistort_Elite",
+  "target": "/Game/UNGEliteMasterV1/Elite-Maps/Campgrounds/M_RingDistort_Elite",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/MapTemplates/TilingNoise05.TilingNoise05"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_RingDistort_Elite",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_RingDistort_Elite:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Elite-Maps/Campgrounds/M_RingDistort_Elite.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "C304675C-42DA232F-FF9AA5BE-1150F343"
+    }
+  }
+}

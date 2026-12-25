@@ -1,0 +1,91 @@
+{
+  "name": "Hot_Air_Master",
+  "target": "/Game/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_02_TEX.Hot_Air_02_TEX"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Hot_Air_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionSceneTexture_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_PostProcess",
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Hot_Air_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hot_Air_Master:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hot_Air_Master:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hot_Air_Master:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hot_Air_Master:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Hot_Air_Master:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'Hot_Air_Master:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7C7A9788-432F48BF-ECE58E81-5DB52D5F",
+          "Function": {
+            "ObjectName": "MaterialFunction'Hot_Air_Function'",
+            "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Function.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "28718B4F-48522B62-92D3DDAD-5458E8DD"
+    }
+  }
+}

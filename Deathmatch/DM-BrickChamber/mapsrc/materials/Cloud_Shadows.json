@@ -1,0 +1,190 @@
+{
+  "name": "Cloud_Shadows",
+  "target": "/Game/UltraDynamicSky/Materials/Cloud_Shadows",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UltraDynamicSky/Textures/RGB_Clouds.RGB_Clouds"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Cloud_Shadows",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "EditorX": 1152,
+      "EditorY": 160,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Cloud_Shadows:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Cloud_Shadows:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cloud_Shadows:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloud_Shadows:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cloud_Shadows:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloud_Shadows:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Cloud_Shadows:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Cloud_Shadows:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cloud_Shadows:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cloud_Shadows:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloud_Shadows:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloud_Shadows:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cloud_Shadows:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloud_Shadows:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Cloud_Shadows:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Cloud_Shadows:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Cloud_Shadows.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "EE22BEC1-4302C703-23F629AE-1907AD6F",
+          "Function": {
+            "ObjectName": "MaterialFunction'Filter_Clouds'",
+            "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Filter_Clouds.0"
+          }
+        },
+        {
+          "StateId": "EE22BEC1-4302C703-23F629AE-1907AD6F",
+          "Function": {
+            "ObjectName": "MaterialFunction'Filter_Clouds'",
+            "ObjectPath": "UnrealTournament/Content/UltraDynamicSky/Materials/Filter_Clouds.0"
+          }
+        },
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F6522BA9-46A1590D-23F3E79D-E59A40AB"
+    }
+  }
+}

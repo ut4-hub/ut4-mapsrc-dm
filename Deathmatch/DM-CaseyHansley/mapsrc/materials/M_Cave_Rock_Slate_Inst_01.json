@@ -1,0 +1,57 @@
+{
+  "name": "M_Cave_Rock_Slate_Inst_01",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock_Slate_Inst_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Slate_M.T_Cave_Rock_Slate_M",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Slate_N.T_Cave_Rock_Slate_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Rock_Slate_Inst_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_Rock'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SnowBlendFactor",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "54933E08-4B9C9BFB-246B40A0-2572C97D"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Rock_Slate_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Slate_M.0"
+          },
+          "ExpressionGUID": "F5180552-44EB6577-E824048A-A0247163"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Rock_Slate_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Slate_N.0"
+          },
+          "ExpressionGUID": "1E78B7FC-49757731-16B08C81-83A93DC6"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "SnowBlend",
+        "value": false,
+        "overridden": true,
+        "guid": "1773D66B4478B7EB5EF140BFA14DB41A"
+      }
+    ],
+    "componentMasks": []
+  }
+}

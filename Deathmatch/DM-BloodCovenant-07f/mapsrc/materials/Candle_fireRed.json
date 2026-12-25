@@ -1,0 +1,81 @@
+{
+  "name": "Candle_fireRed",
+  "target": "/Game/FantasyDungeon/Materials/Chandelier/Candle_fireRed",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Chandelier/candle_D.candle_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Candle_fireRed",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Candle_Fire_Base'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/Candle_Fire_Base.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emmisive Str",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "FEC90B31-4A725122-8B223384-D9ED2520"
+        },
+        {
+          "ParameterName": "wind intensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "4C57456A-4132FFF5-90ED9F82-15DD1562"
+        },
+        {
+          "ParameterName": "wind speed",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "0C1318EE-497150D5-6ADF2089-D1583786"
+        },
+        {
+          "ParameterName": "wind weight",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "0837924B-42C66FC6-C9D77AA3-F822D014"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'candle_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Chandelier/candle_D.0"
+          },
+          "ExpressionGUID": "8CCB4968-4C18BF30-F9929299-41F04394"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "color",
+          "ParameterValue": {
+            "R": 0.21,
+            "G": 0.00105,
+            "B": 0.00105,
+            "A": 0.0,
+            "Hex": "7E0303"
+          },
+          "ExpressionGUID": "A03AEED1-48B65FF7-52D85580-62D4176C"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "z offset",
+        "value": false,
+        "overridden": true,
+        "guid": "2B833C154F301A04411CEF94B5512676"
+      }
+    ],
+    "componentMasks": []
+  }
+}

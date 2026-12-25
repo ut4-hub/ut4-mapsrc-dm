@@ -1,0 +1,174 @@
+{
+  "name": "Blackrock_Red",
+  "target": "/Game/TopDownSciFi/Shared/Materials/Blackrock_Red",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_N.T_Metal_03_N",
+    "/Game/TopDownSciFi/Shared/Materials/Concrete-texture2.Concrete-texture2",
+    "/Game/TopDownSciFi/Shared/Textures/TopDownSciFi_M.TopDownSciFi_M",
+    "/Game/TopDownSciFi/Shared/Textures/TopDownSciFi_N.TopDownSciFi_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Blackrock_Red",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DiffuseBoost",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FCC5684D-4077DF22-473EFFB1-662BBD19"
+        },
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "56C76CE4-4BD4545C-AA0FF9A2-2368399E"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Brightness",
+          "ParameterValue": 1.669412,
+          "ExpressionGUID": "CE2ED416-4EE60FD1-182AFBA7-97B3846D"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "851CF543-45992692-878F7F83-DF2B8FB8"
+        },
+        {
+          "ParameterName": "Grime01 NormalMap Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BF6CC4C3-4F229254-29306BA6-ACC3F2D1"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TopDownSciFi_N'",
+            "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Textures/TopDownSciFi_N.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TopDownSciFi_M'",
+            "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Textures/TopDownSciFi_M.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Paint01Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_N"
+          },
+          "ExpressionGUID": "20BB45B1-45E1FFF2-A86DF2B0-FAFFB2F0"
+        },
+        {
+          "ParameterName": "Paint01Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete-texture2'",
+            "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Materials/Concrete-texture2.0"
+          },
+          "ExpressionGUID": "8875A2AF-41286F5C-CF77FC86-9DCF01C2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.624613,
+            "G": 0.678498,
+            "B": 0.735,
+            "A": 1.0,
+            "Hex": "CFD7DF"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.164,
+            "G": 0.442885,
+            "B": 0.8,
+            "A": 1.0,
+            "Hex": "71B2E8"
+          },
+          "ExpressionGUID": "13D3BB18-4FCA1090-467DD68A-1ACA6C42"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.07,
+            "G": 0.07,
+            "B": 0.07,
+            "A": 1.0,
+            "Hex": "4B4B4B"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.74,
+            "G": 0.74,
+            "B": 0.74,
+            "A": 0.0,
+            "Hex": "E0E0E0"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "EmissiveON-OFF",
+        "value": false,
+        "overridden": true,
+        "guid": "F0F7383943C6D09BB9DA74948FF27B78"
+      },
+      {
+        "name": "Shinyfloor",
+        "value": false,
+        "overridden": true,
+        "guid": "F4AFC38F4612E2448D0080AB4184784B"
+      },
+      {
+        "name": "Use AO_Only If Grime2 Isnt Used",
+        "value": false,
+        "overridden": true,
+        "guid": "C05961CD4196C07CB4D8129E3C5EA62C"
+      },
+      {
+        "name": "Use Decal Blue Channel",
+        "value": false,
+        "overridden": true,
+        "guid": "CCE582384043BEE0C2FA8E8306364837"
+      },
+      {
+        "name": "Use Metal/Paint/Grime02",
+        "value": false,
+        "overridden": true,
+        "guid": "BF24B8ED440106F058FA64B1347922C0"
+      }
+    ],
+    "componentMasks": []
+  }
+}

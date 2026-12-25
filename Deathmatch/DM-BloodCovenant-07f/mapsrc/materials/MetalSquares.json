@@ -1,0 +1,171 @@
+{
+  "name": "MetalSquares",
+  "target": "/Game/MetalSquares/MetalSquares",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalSquares/MetalSquares_AmbientOcclusion.MetalSquares_AmbientOcclusion",
+    "/Game/MetalSquares/MetalSquares_BaseColor.MetalSquares_BaseColor",
+    "/Game/MetalSquares/MetalSquares_Emissive.MetalSquares_Emissive",
+    "/Game/MetalSquares/MetalSquares_Height.MetalSquares_Height",
+    "/Game/MetalSquares/MetalSquares_Metallic.MetalSquares_Metallic",
+    "/Game/MetalSquares/MetalSquares_Normal.MetalSquares_Normal",
+    "/Game/MetalSquares/MetalSquares_Roughness.MetalSquares_Roughness",
+    "/Game/MetalSquares/MetalSquares_Specular.MetalSquares_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MetalSquares",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": 448,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalSquares:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalSquares/MetalSquares.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalSquares:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalSquares/MetalSquares.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalSquares:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalSquares/MetalSquares.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalSquares:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/MetalSquares/MetalSquares.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalSquares:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/MetalSquares/MetalSquares.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalSquares:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/MetalSquares/MetalSquares.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalSquares:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/MetalSquares/MetalSquares.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalSquares:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/MetalSquares/MetalSquares.8"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A7661A2E-4F41AB15-347EFCAC-331874C3"
+    }
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "name": "M_Industrial_Proxy_MasterNormals",
+  "target": "/Game/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Fence_Mesh_N.T_Liandri_Fence_Mesh_N",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_rock_mask.shell_rock_mask",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Industrial_Proxy_MasterNormals",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 496,
+      "EditorY": 304,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Proxy_MasterNormals:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Proxy_MasterNormals:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Proxy_MasterNormals:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Industrial_Proxy_MasterNormals:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Industrial_Proxy_MasterNormals:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Industrial_Proxy_MasterNormals:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_Industrial_Proxy_MasterNormals.16"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C0469747-44DB72F0-432CE29C-B4269ABA",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "C0469747-44DB72F0-432CE29C-B4269ABA",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "C0469747-44DB72F0-432CE29C-B4269ABA",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FF01F5D0-44EB3E1B-0C879088-9704F91F"
+    }
+  }
+}

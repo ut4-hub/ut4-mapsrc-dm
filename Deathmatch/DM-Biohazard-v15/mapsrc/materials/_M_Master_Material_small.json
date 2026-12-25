@@ -1,0 +1,282 @@
+{
+  "name": "_M_Master_Material_small",
+  "target": "/Game/Polar/Materials/_M_Master_Material_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Polar/Textures/T_Generator_CLR_small.T_Generator_CLR_small",
+    "/Game/Polar/Textures/T_Generator_Masks.T_Generator_Masks",
+    "/Game/Polar/Textures/T_Generator_NRM_small.T_Generator_NRM_small",
+    "/Game/Polar/Textures/T_Generator_SPEC_small.T_Generator_SPEC_small",
+    "/Game/Polar/Textures/T_Masks_01.T_Masks_01",
+    "/Game/Polar/Textures/Vista_Textures/T_Mountain_Tile_CLR.T_Mountain_Tile_CLR",
+    "/Game/Polar/Textures/CubeMaps/T_Indoor_MainHall_Blurry_CubeMap.T_Indoor_MainHall_Blurry_CubeMap"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "_M_Master_Material_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 3328,
+      "EditorY": 112,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'_M_Master_Material_small:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'_M_Master_Material_small:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'_M_Master_Material_small:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'_M_Master_Material_small:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'_M_Master_Material_small:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'_M_Master_Material_small:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'_M_Master_Material_small:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'_M_Master_Material_small:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'_M_Master_Material_small:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'_M_Master_Material_small:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Material_small:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'_M_Master_Material_small:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Material_small:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'_M_Master_Material_small:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Material_small:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'_M_Master_Material_small:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Material_small:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Material_small:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Material_small:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'_M_Master_Material_small:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.22"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'_M_Master_Material_small:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Material_small:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Material_small:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'_M_Master_Material_small:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Material_small:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Material_small:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.6"
+        }
+      ],
+      "StateId": "64755EE2-466C0A71-FC5064B2-8542B07B"
+    }
+  }
+}

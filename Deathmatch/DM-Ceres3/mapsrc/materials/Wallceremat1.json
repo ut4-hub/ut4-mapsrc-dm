@@ -1,0 +1,102 @@
+{
+  "name": "Wallceremat1",
+  "target": "/Game/ZMESHES/ZMATERIALS/Wallceremat1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/WALLCERESLOW2_W2_BaseColor.WALLCERESLOW2_W2_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/WALLCERESLOW2_W2_Metallic.WALLCERESLOW2_W2_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/WALLCERESLOW2_W2_Normal.WALLCERESLOW2_W2_Normal",
+    "/Game/ZMESHES/ZMATERIALS/WALLCERESLOW2_W2_Roughness.WALLCERESLOW2_W2_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Wallceremat1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallceremat1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Wallceremat1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallceremat1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Wallceremat1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallceremat1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Wallceremat1.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Wallceremat1:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Wallceremat1.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5787D6FB-45D5DA74-CC390EAF-B885A297"
+    }
+  }
+}

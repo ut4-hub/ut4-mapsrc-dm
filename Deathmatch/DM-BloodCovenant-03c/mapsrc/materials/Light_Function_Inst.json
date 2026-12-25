@@ -1,0 +1,80 @@
+{
+  "name": "Light_Function_Inst",
+  "target": "/Game/DT_VENUS/DT_Lightning/Instance_Materials/Light_Function_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/DT_VENUS/DT_Lightning/Textures/flicker_01_TEX.flicker_01_TEX"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Light_Function_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Light_Function'",
+        "ObjectPath": "UnrealTournament/Content/DT_VENUS/DT_Lightning/Master_Material/Light_Function.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Flicker Speed_01",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "2035F510-4C141656-D8D74FB8-B38E5CC2"
+        },
+        {
+          "ParameterName": "Flicker Speed_02",
+          "ParameterValue": 0.006,
+          "ExpressionGUID": "BCD20C66-420F5B72-6C9C3785-35A013F2"
+        },
+        {
+          "ParameterName": "Light_OFF_Strength",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "E15415A3-4F785890-E2B046B1-4060F9BB"
+        },
+        {
+          "ParameterName": "Light_ON_Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "2591B80A-4F0529AA-2CD15BB3-FC0D6725"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Flicker Texture (Horizontal)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'flicker_01_TEX'",
+            "ObjectPath": "UnrealTournament/Content/DT_VENUS/DT_Lightning/Textures/flicker_01_TEX.0"
+          },
+          "ExpressionGUID": "A52302BB-4A741979-9F018EB8-6EE8CF90"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Light OFF_Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.884717,
+            "B": 0.737095,
+            "A": 0.0,
+            "Hex": "FFF2DF"
+          },
+          "ExpressionGUID": "14250D84-4A4B49C2-677BD1AD-1BDBD93F"
+        },
+        {
+          "ParameterName": "Light ON_Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.968464,
+            "B": 0.93,
+            "A": 0.0,
+            "Hex": "FFFCF7"
+          },
+          "ExpressionGUID": "6903D23A-46B425F5-9AA2AF94-D80D681C"
+        }
+      ]
+    }
+  }
+}

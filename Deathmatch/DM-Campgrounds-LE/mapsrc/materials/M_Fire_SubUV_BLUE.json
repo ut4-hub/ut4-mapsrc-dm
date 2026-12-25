@@ -1,0 +1,144 @@
+{
+  "name": "M_Fire_SubUV_BLUE",
+  "target": "/Game/DuelingKeeps/M_Fire_SubUV_BLUE",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Fire/Textures/T_Fire_SmokeWisps_Tile.T_Fire_SmokeWisps_Tile",
+    "/Game/RestrictedAssets/Effects/Fire/Textures/T_Fire_subUV_01.T_Fire_subUV_01",
+    "/Game/RestrictedAssets/Effects/Pickups/UDamage/Materials/T_GreyNoise.T_GreyNoise",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_ceiling_fire_tile.T_ceiling_fire_tile",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_tilling_flames_01.T_tilling_flames_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fire_SubUV_BLUE",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_48",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_SubUV_BLUE:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_SubUV_BLUE:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Fire_SubUV_BLUE:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_SubUV_BLUE:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_SubUV_BLUE:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_SubUV_BLUE:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_SubUV_BLUE:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Fire_SubUV_BLUE:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fire_SubUV_BLUE:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fire_SubUV_BLUE:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/DuelingKeeps/M_Fire_SubUV_BLUE.2"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FEED1D49-4CB4D6F4-3DEC5B85-F35482A6"
+    }
+  }
+}

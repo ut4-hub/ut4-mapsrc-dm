@@ -1,0 +1,91 @@
+{
+  "name": "Master_Emissive_Panner",
+  "target": "/Game/ScifiHallway/Materials/Master_Emissive_Panner",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ScifiHallway/Textures/LEDSign_f.LEDSign_f"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Master_Emissive_Panner",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Emissive_Panner:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Emissive_Panner.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Emissive_Panner:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Emissive_Panner.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Emissive_Panner:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Emissive_Panner.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Master_Emissive_Panner:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Emissive_Panner.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E35FEF3A-42B08D99-E3493FB5-00F8D7BC"
+    }
+  }
+}

@@ -1,0 +1,423 @@
+{
+  "name": "M_BS_Vector",
+  "target": "/Game/Basic_Ships/Vector/Materials/M_BS_Vector",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Basic_Ships/Vector/Textures/T_BS_Vector_Mask01.T_BS_Vector_Mask01",
+    "/Game/Basic_Ships/Vector/Textures/T_BS_Vector_Mask02.T_BS_Vector_Mask02",
+    "/Game/Basic_Ships/Vector/Textures/T_BS_Vector_Mask03.T_BS_Vector_Mask03",
+    "/Game/Basic_Ships/Vector/Textures/T_BS_Vector_N.T_BS_Vector_N",
+    "/Game/Basic_Ships/Vector/Textures/T_BS_Vector_R_MT_AO.T_BS_Vector_R_MT_AO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BS_Vector",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "EditorX": 176,
+      "EditorY": 80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BS_Vector:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BS_Vector:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_37'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BS_Vector:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BS_Vector:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_40'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BS_Vector:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_46'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BS_Vector:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BS_Vector:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BS_Vector:MaterialExpressionVectorParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BS_Vector:MaterialExpressionMaterialFunctionCall_32'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_55'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BS_Vector:MaterialExpressionMaterialFunctionCall_35'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BS_Vector:MaterialExpressionTextureSample_58'",
+          "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Materials/M_BS_Vector.35"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "25CAFECD-42EC8B78-CA7410AC-C7A249ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RGB_Masks01'",
+            "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Blueprints/MF_RGB_Masks01.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "25CAFECD-42EC8B78-CA7410AC-C7A249ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RGB_Masks01'",
+            "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Blueprints/MF_RGB_Masks01.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "25CAFECD-42EC8B78-CA7410AC-C7A249ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RGB_Masks01'",
+            "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Blueprints/MF_RGB_Masks01.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "25CAFECD-42EC8B78-CA7410AC-C7A249ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RGB_Masks01'",
+            "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Blueprints/MF_RGB_Masks01.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "25CAFECD-42EC8B78-CA7410AC-C7A249ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RGB_Masks01'",
+            "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Blueprints/MF_RGB_Masks01.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "25CAFECD-42EC8B78-CA7410AC-C7A249ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RGB_Masks01'",
+            "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Blueprints/MF_RGB_Masks01.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "104CFB93-45F2F2F7-4C5C9087-E49437FF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Height_To_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Basic_Ships/Vector/Blueprints/MF_Height_To_Normal.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1153124C-4D496D1B-DBC00FB0-8C619DDE"
+    }
+  }
+}

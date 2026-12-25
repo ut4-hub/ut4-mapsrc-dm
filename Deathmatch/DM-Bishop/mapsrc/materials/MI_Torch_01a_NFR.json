@@ -1,0 +1,71 @@
+{
+  "name": "MI_Torch_01a_NFR",
+  "target": "/Game/Maps/DM-Bishop/AncientTreasures/Materials/Instances/MI_Torch_01a_NFR",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/AncientTreasures/Textures/TX_Torch_01_RMA.TX_Torch_01_RMA",
+    "/Game/Maps/DM-Bishop/AncientTreasures/Textures/TX_Torch_01a_ALB.TX_Torch_01a_ALB",
+    "/Game/Maps/DM-Bishop/AncientTreasures/Textures/TX_Torch_01a_NRM.TX_Torch_01a_NRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Torch_01a_NFR",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_MasterMaterial_NoRefl'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/AncientTreasures/Materials/Masters/MM_MasterMaterial_NoRefl.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness Power",
+          "ParameterValue": 0.67619,
+          "ExpressionGUID": "3B7823E7-4B21F853-0EDD06A7-4CE4B525"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Torch_01a_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/AncientTreasures/Textures/TX_Torch_01a_ALB.0"
+          },
+          "ExpressionGUID": "F27AC1DF-43165E91-D13E82BE-A545554A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Torch_01a_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/AncientTreasures/Textures/TX_Torch_01a_NRM.0"
+          },
+          "ExpressionGUID": "55F57634-48281E7D-39858C82-191EFF03"
+        },
+        {
+          "ParameterName": "RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Torch_01_RMA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/AncientTreasures/Textures/TX_Torch_01_RMA.0"
+          },
+          "ExpressionGUID": "4A803260-436F1E61-2B83B1BC-CE9CDB72"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Additional Roughness Controls?",
+        "value": true,
+        "overridden": true,
+        "guid": "8F09F3474068A181FE5F1EB696B3045D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

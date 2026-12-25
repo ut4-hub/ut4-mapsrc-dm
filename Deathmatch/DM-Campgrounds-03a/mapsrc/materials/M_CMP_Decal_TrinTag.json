@@ -1,0 +1,68 @@
+{
+  "name": "M_CMP_Decal_TrinTag",
+  "target": "/Game/Maps/DM-Campgrounds/Mats/secret/M_CMP_Decal_TrinTag",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Campgrounds/Mats/secret/trinatek_tag.trinatek_tag"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CMP_Decal_TrinTag",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CMP_Decal_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Campgrounds/Mats/secret/M_CMP_Decal_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'trinatek_tag'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Campgrounds/Mats/secret/trinatek_tag.0"
+          },
+          "ExpressionGUID": "6F3D5E9E-4ADC8453-1F8D0E88-0B2F89D0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "53C40927-4B55CABA-2B44D985-D68AEE38"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_ShadingModel": true,
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Mask",
+        "r": false,
+        "g": false,
+        "b": false,
+        "a": true,
+        "overridden": true,
+        "guid": "A2E3B09F4E937170470F0B9BDBA1A677"
+      }
+    ]
+  }
+}

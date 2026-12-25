@@ -1,0 +1,155 @@
+{
+  "name": "M_Landscape",
+  "target": "/Game/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/M_Landscape",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Blueprints/CharLineup/stripes.stripes",
+    "/Game/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/T_Landscape4k_v1_NRM.T_Landscape4k_v1_NRM",
+    "/Game/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/T_Landscape_v1.T_Landscape_v1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Landscape",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EditorX": 208,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/M_Landscape.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/M_Landscape.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/M_Landscape.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/M_Landscape.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/M_Landscape.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/M_Landscape.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Tutorials/Lunar/Corentin/L2M/M_Landscape.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "71FDB618-4F76931E-A36C7488-1AEEEF2B"
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "name": "M_Decal_Cracks_CampGrnds",
+  "target": "/Game/Maps/DM-Campgrounds/Mats/M_Decal_Cracks_CampGrnds",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_Color.Rock_Decal_rk_Color",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_N.Rock_Decal_rk_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Decal_Cracks_CampGrnds",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Cracks_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_Cracks_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MultiplyStrength",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "E8F70BC7-40BF75AC-E26557BF-E7C79131"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock_Decal_rk_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_Color"
+          },
+          "ExpressionGUID": "6C64AB54-48BB9D70-66E3C9B9-6B30DAD2"
+        },
+        {
+          "ParameterName": "Normal_Main",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock_Decal_rk_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_N"
+          },
+          "ExpressionGUID": "E232A4A1-4F4F74B9-D709CBA8-2FD6DA88"
+        },
+        {
+          "ParameterName": "Texture Sample",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock_Decal_rk_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_Color"
+          },
+          "ExpressionGUID": "DEA7E7DC-481B195C-1FE98D85-6EFD7B80"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.925,
+            "G": 0.662714,
+            "B": 0.321035,
+            "A": 1.0,
+            "Hex": "F7D59A"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_ShadingModel": true,
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

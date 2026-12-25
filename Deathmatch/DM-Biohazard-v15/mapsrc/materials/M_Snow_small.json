@@ -1,0 +1,413 @@
+{
+  "name": "M_Snow_small",
+  "target": "/Game/Landscape_Pack_01/Materials/Landscape/M_Snow_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Landscape_Pack_01/Textures/Bakes/T_SnowyMountains_N_small.T_SnowyMountains_N_small",
+    "/Game/Landscape_Pack_01/Textures/Masks/T_Blend_Mask_small.T_Blend_Mask_small",
+    "/Game/Landscape_Pack_01/Textures/SplatMaps/T_SnowyMountains_Splat.T_SnowyMountains_Splat",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Rock_01_A_small.T_Rock_01_A_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Rock_01_N_small.T_Rock_01_N_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_05_MRA.T_Sand_05_MRA",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_10_N_small.T_Sand_10_N_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Snow_01_A_small.T_Snow_01_A_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Snow_01_N.T_Snow_01_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Snow_02_N.T_Snow_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Snow_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_55",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_36",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -2608,
+      "EditorY": -1904,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Snow_small:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.29"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Snow_small:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_small:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Snow_small:MaterialExpressionLandscapeLayerCoords_36'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_small:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Snow_small:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_small:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_small:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_small:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Snow_small:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Snow_small:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Snow_small:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Snow_small:MaterialExpressionVectorParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Snow_small:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Snow_small:MaterialExpressionLandscapeLayerCoords_14'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_81'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Snow_small:MaterialExpressionTextureSampleParameter2D_24'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Snow_small:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Snow_small:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Snow_small:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Snow_small:MaterialExpressionVectorParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.47"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Snow_small:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_79'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_83'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Snow_small:MaterialExpressionLandscapeLayerCoords_20'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_84'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Snow_small:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_small:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Snow_small:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Snow_small:MaterialExpressionVectorParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.48"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_94'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_93'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Snow_small:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Snow_small:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Snow_small:MaterialExpressionVectorParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.50"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Snow_small:MaterialExpressionVectorParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.52"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Snow_small:MaterialExpressionVectorParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.51"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_small:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_small:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_114'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_113'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_112'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Snow_small:MaterialExpressionScalarParameter_111'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Snow_small:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Snow_small:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Snow_small:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_Snow_small.30"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "08F5E1E9-4398BCE8-B27A34A2-C3F273A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Dust_small'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Dust_small.15"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "E3BD38ED-42691C1D-4DC753A4-184EC906",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Panner_Dust'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Panner_Dust.4"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D0F7038E-41FE32CA-EFFD969F-64670C8E"
+    }
+  }
+}

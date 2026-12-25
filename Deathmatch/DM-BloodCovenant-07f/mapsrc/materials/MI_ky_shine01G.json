@@ -1,0 +1,60 @@
+{
+  "name": "MI_ky_shine01G",
+  "target": "/Game/BeamAndLaserFX01/Materials/MI_ky_shine01G",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/BeamAndLaserFX01/Textures/T_ky_shine01_4x4.T_ky_shine01_4x4"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ky_shine01G",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_ky_flare01_primitive'",
+        "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Materials/M_ky_flare01_primitive.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "alphaDensity",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "9F8ACDAE-A6435483-3234A6B6-10B0A18B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "baseTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ky_shine01_4x4'",
+            "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Textures/T_ky_shine01_4x4.0"
+          },
+          "ExpressionGUID": "720B99D6-214D446C-C12F9396-90BFED2E"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "BlendMode": "BLEND_Translucent",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "selectCh",
+        "r": false,
+        "g": true,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "D2D10B4765447E68700FD08C08EA8615"
+      }
+    ]
+  }
+}

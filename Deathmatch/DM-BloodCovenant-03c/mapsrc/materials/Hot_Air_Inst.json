@@ -1,0 +1,61 @@
+{
+  "name": "Hot_Air_Inst",
+  "target": "/Game/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_01_TEX.Hot_Air_01_TEX"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Hot_Air_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Hot_Air_Master'",
+        "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Hot_Depth",
+          "ParameterValue": 5000.0,
+          "ExpressionGUID": "9B69C68D-4AE65B7D-1B18FE99-1DDB6B67"
+        },
+        {
+          "ParameterName": "Hot_Distance",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "15139490-4AEBBC6F-477201BA-4FF552A4"
+        },
+        {
+          "ParameterName": "Hot_Intensity",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FC9F6531-45C34004-095F4EB1-966EDFA5"
+        },
+        {
+          "ParameterName": "Hot_Scale",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "46B456BB-404BE7FF-F5CEFC87-9913F9D5"
+        },
+        {
+          "ParameterName": "Hot_Speed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "894CCBF5-4AADD09A-D45E1D91-7DA4E4BE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Alpha",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Hot_Air_01_TEX'",
+            "ObjectPath": "UnrealTournament/Content/DT_VENUS/_POST_PROCESS/DT_HOT_AIR/Hot_Air_01_TEX.0"
+          },
+          "ExpressionGUID": "C960F88B-410C6E91-26FB8DA1-584BCA13"
+        }
+      ]
+    }
+  }
+}

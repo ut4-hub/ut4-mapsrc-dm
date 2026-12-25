@@ -1,0 +1,111 @@
+{
+  "name": "SimpleMaster",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Terrain2/Textures/T_Cooled_Lava_D.T_Cooled_Lava_D",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Terrain2/Textures/T_Cooled_Lava_N.T_Cooled_Lava_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SimpleMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'SimpleMaster:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'SimpleMaster:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SimpleMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SimpleMaster:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SimpleMaster:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SimpleMaster:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9036CD8E-482C7272-568C82A3-A693329B"
+    }
+  }
+}

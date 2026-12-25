@@ -1,0 +1,122 @@
+{
+  "name": "ceres1mat3",
+  "target": "/Game/ZMESHES/ZMATERIALS/ceres1mat3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/cerestoplow_UPPER_BaseColor.cerestoplow_UPPER_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/cerestoplow_UPPER_Height.cerestoplow_UPPER_Height",
+    "/Game/ZMESHES/ZMATERIALS/cerestoplow_UPPER_Metallic.cerestoplow_UPPER_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/cerestoplow_UPPER_Normal.cerestoplow_UPPER_Normal",
+    "/Game/ZMESHES/ZMATERIALS/cerestoplow_UPPER_Roughness.cerestoplow_UPPER_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ceres1mat3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 240,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ceres1mat3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ceres1mat3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ceres1mat3:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ceres1mat3.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ceres1mat3:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ceres1mat3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ceres1mat3:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ceres1mat3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ceres1mat3:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ceres1mat3.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CD75BA20-4EF2E16A-A721E992-F63A4161"
+    }
+  }
+}

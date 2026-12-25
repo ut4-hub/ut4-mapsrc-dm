@@ -1,0 +1,148 @@
+{
+  "name": "M_StoneBrickWall",
+  "target": "/Game/Maps/DM-Bishop/SunTemple/M_StoneBrickWall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/SunTemple/T_Marble_D.T_Marble_D",
+    "/Game/Maps/DM-Bishop/SunTemple/T_Marble_N.T_Marble_N",
+    "/Game/Maps/DM-Bishop/SunTemple/T_StoneBrickWall_AO.T_StoneBrickWall_AO",
+    "/Game/Maps/DM-Bishop/SunTemple/T_StoneBrickWall_N.T_StoneBrickWall_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_StoneBrickWall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StoneBrickWall:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_StoneBrickWall.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StoneBrickWall:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_StoneBrickWall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBrickWall:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_StoneBrickWall.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBrickWall:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_StoneBrickWall.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StoneBrickWall:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_StoneBrickWall.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StoneBrickWall:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_StoneBrickWall.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBrickWall:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_StoneBrickWall.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "21A49E5F-48BFACB8-9F85128A-B620EFAA"
+    }
+  }
+}

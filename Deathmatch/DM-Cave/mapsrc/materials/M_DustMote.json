@@ -1,0 +1,123 @@
+{
+  "name": "M_DustMote",
+  "target": "/Game/LuosCaves/Materials/Extra_Masters/M_DustMote",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/LuosCaves/Textures/T_Dust.T_Dust"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DustMote",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 256,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DustMote:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_DustMote.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DustMote:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_DustMote.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_DustMote:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_DustMote.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DustMote:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_DustMote.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DustMote:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_DustMote.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9EE4BD6-4065C442-7A521F95-79D6C328",
+          "Function": {
+            "ObjectName": "MaterialFunction'Distance_Blend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Particles/Distance_Blend"
+          }
+        }
+      ],
+      "StateId": "7C9EC55F-4E0AC76D-D9D8D1BC-49DA437C"
+    }
+  }
+}

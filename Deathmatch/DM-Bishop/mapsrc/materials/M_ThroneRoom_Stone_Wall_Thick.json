@@ -1,0 +1,77 @@
+{
+  "name": "M_ThroneRoom_Stone_Wall_Thick",
+  "target": "/Game/Maps/DM-Bishop/Elemental/M_ThroneRoom_Stone_Wall_Thick",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/Elemental/T_StoneWall_Bottom_D.T_StoneWall_Bottom_D",
+    "/Game/Maps/DM-Bishop/Elemental/T_StoneWall_Bottom_N.T_StoneWall_Bottom_N",
+    "/Game/Maps/DM-Bishop/Elemental/T_StoneWall_Top_S.T_StoneWall_Top_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_ThroneRoom_Stone_Wall_Thick",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_ThroneRoom_Stone_Wall'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/M_ThroneRoom_Stone_Wall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SpecularIntensity",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "3AF0E73D-4D440F21-76ED3EB7-7E31759F"
+        },
+        {
+          "ParameterName": "DamageTile",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "7654F7BD-45B69A9B-C05BD882-AEA7AE87"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_StoneWall_Bottom_D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/T_StoneWall_Bottom_D.0"
+          },
+          "ExpressionGUID": "B34DF13D-40105BC4-6FB8E190-2604C807"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_StoneWall_Bottom_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/T_StoneWall_Bottom_N.0"
+          },
+          "ExpressionGUID": "FE82E350-4DC34ADA-0AF06583-1F77AD86"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_StoneWall_Top_S'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/T_StoneWall_Top_S.0"
+          },
+          "ExpressionGUID": "0270511E-45B94E4A-D9FAF7B2-8636B372"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "2170916B-47BC1DD2-B0969D9E-2BF1E925"
+        }
+      ]
+    }
+  }
+}

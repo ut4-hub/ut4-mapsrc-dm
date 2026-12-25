@@ -1,0 +1,144 @@
+{
+  "name": "ConcreteOld3",
+  "target": "/Game/ConcreteOld/ConcreteOld3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ConcreteOld/ConcreteOld_Ambient_Occlusion.ConcreteOld_Ambient_Occlusion",
+    "/Game/ConcreteOld/ConcreteOld_Base_Color.ConcreteOld_Base_Color",
+    "/Game/ConcreteOld/ConcreteOld_Height.ConcreteOld_Height",
+    "/Game/ConcreteOld/ConcreteOld_Metallic.ConcreteOld_Metallic",
+    "/Game/ConcreteOld/ConcreteOld_Normal.ConcreteOld_Normal",
+    "/Game/ConcreteOld/ConcreteOld_Roughness.ConcreteOld_Roughness",
+    "/Game/ConcreteOld/ConcreteOld_Specular.ConcreteOld_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ConcreteOld3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteOld3:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteOld/ConcreteOld3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteOld3:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteOld/ConcreteOld3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteOld3:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteOld/ConcreteOld3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteOld3:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteOld/ConcreteOld3.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteOld3:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteOld/ConcreteOld3.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteOld3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteOld/ConcreteOld3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteOld3:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteOld/ConcreteOld3.7"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "41F90F58-41BE6E57-61326D90-F0B75E6F"
+    }
+  }
+}

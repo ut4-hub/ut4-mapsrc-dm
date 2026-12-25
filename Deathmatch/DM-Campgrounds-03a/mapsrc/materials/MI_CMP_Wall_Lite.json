@@ -1,0 +1,123 @@
+{
+  "name": "MI_CMP_Wall_Lite",
+  "target": "/Game/Maps/DM-Campgrounds/Mats/MI_CMP_Wall_Lite",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M.T_DirtLeakAO_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_CMP_Wall_Lite",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_CastleWall04'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Bridge/MI_CastleWall04"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "Plaster Heightmap Strength",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "CD1A7B74-48E09269-543BFC83-7E36FA85"
+        },
+        {
+          "ParameterName": "PlasterRoughnessMAX",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "E92DE762-400CC959-7958B9B1-2B0BE176"
+        },
+        {
+          "ParameterName": "PlasterRoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "3FFED265-4AD01C01-2D85A4B2-363D5622"
+        },
+        {
+          "ParameterName": "Stone01_Roughness_MIN",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "DC2164E2-4CCDBE03-CAC912A1-9CB8977A"
+        },
+        {
+          "ParameterName": "Stone01_RoughnessMax",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "F4226F9D-4F7CD136-8617C0B9-54D1C133"
+        },
+        {
+          "ParameterName": "Stone01_RoughnessMin",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "6A65CE8D-4007CD49-8ACECFB1-26CD673B"
+        },
+        {
+          "ParameterName": "Stone02_RoughnessMax",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "5A52CC59-49A6BCB7-0243C2BB-F5C0CCA8"
+        },
+        {
+          "ParameterName": "Stone02_RoughnessMin",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "99A0106F-402D068C-67BEB28E-4C24B669"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "35D65A2B-48154040-09349AB8-01562BCA"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Stone01_Tint",
+          "ParameterValue": {
+            "R": 0.811765,
+            "G": 0.676193,
+            "B": 0.458647,
+            "A": 1.0,
+            "Hex": "E9D7B5"
+          },
+          "ExpressionGUID": "72236FD5-448FFEFF-6BEE9D89-D43FFF95"
+        },
+        {
+          "ParameterName": "Stone02_Tint",
+          "ParameterValue": {
+            "R": 0.575,
+            "G": 0.493319,
+            "B": 0.36225,
+            "A": 1.0,
+            "Hex": "C8BBA2"
+          },
+          "ExpressionGUID": "22AB102E-42445E35-1CD351B4-BD79F260"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Simple Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "D312EEB24CD8FE585E055FB4CF5A7BF6"
+      },
+      {
+        "name": "Use Contact Dirt",
+        "value": false,
+        "overridden": true,
+        "guid": "4926195E4F4ABE2DCC64AC946C261C8B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "name": "M_ky_primitive_dyn2",
+  "target": "/Game/BeamAndLaserFX01/Materials/M_ky_primitive_dyn2",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ky_primitive_dyn2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSubtract_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ky_primitive_dyn2:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Materials/M_ky_primitive_dyn2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ky_primitive_dyn2:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Materials/M_ky_primitive_dyn2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ky_primitive_dyn2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Materials/M_ky_primitive_dyn2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ky_primitive_dyn2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Materials/M_ky_primitive_dyn2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ky_primitive_dyn2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Materials/M_ky_primitive_dyn2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ky_primitive_dyn2:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Materials/M_ky_primitive_dyn2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_ky_primitive_dyn2:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/BeamAndLaserFX01/Materials/M_ky_primitive_dyn2.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        }
+      ],
+      "StateId": "70D16736-DE4DB8D6-AE91B6B9-5ECA4E4E"
+    }
+  }
+}

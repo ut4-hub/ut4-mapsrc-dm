@@ -1,0 +1,231 @@
+{
+  "name": "MAT_BloodPool",
+  "target": "/Game/FXVillesBloodVFXPack/Materials/MAT_BloodPool",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FXVillesBloodVFXPack/Textures/T_BloodPool_Mask.T_BloodPool_Mask",
+    "/Game/FXVillesBloodVFXPack/Textures/T_BloodPool_N.T_BloodPool_N",
+    "/Game/FXVillesBloodVFXPack/Textures/T_Noise_02.T_Noise_02",
+    "/Game/FXVillesBloodVFXPack/Textures/T_Noise_N.T_Noise_N",
+    "/Game/FXVillesBloodVFXPack/Textures/T_Noise_N_02.T_Noise_N_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_BloodPool",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_27",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_BloodPool:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_BloodPool:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_BloodPool:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_BloodPool:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_BloodPool:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_BloodPool:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_BloodPool:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_BloodPool:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_BloodPool:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_BloodPool:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_BloodPool:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_BloodPool:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_BloodPool:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_BloodPool:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_BloodPool:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_BloodPool:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/FXVillesBloodVFXPack/Materials/MAT_BloodPool.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "374E0BD4-4C049008-F878BEB5-D8F0AE83"
+    }
+  }
+}

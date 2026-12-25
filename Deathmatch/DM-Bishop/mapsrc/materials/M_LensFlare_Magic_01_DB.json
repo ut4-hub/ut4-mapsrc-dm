@@ -1,0 +1,73 @@
+{
+  "name": "M_LensFlare_Magic_01_DB",
+  "target": "/Game/Maps/DM-Bishop/Elemental/Effects/Fx_Magic/Materials/M_LensFlare_Magic_01_DB",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/Elemental/Effects/Fx_Magic/Materials/T_LensFlare_Magic_01.T_LensFlare_Magic_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LensFlare_Magic_01_DB",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LensFlare_Magic_01_DB:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Elemental/Effects/Fx_Magic/Materials/M_LensFlare_Magic_01_DB.1"
+        },
+        null
+      ],
+      "StateId": "968424C4-46688494-3541D6A1-0FE3500B"
+    }
+  }
+}

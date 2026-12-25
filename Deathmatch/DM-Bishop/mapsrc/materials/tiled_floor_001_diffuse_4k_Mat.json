@@ -1,0 +1,107 @@
+{
+  "name": "tiled_floor_001_diffuse_4k_Mat",
+  "target": "/Game/Maps/DM-Bishop/tiled_floor_001_diffuse_4k_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/tiled_floor_001_AO_4k.tiled_floor_001_AO_4k",
+    "/Game/Maps/DM-Bishop/tiled_floor_001_diffuse_4k.tiled_floor_001_diffuse_4k",
+    "/Game/Maps/DM-Bishop/tiled_floor_001_nor_4k.tiled_floor_001_nor_4k",
+    "/Game/Maps/DM-Bishop/tiled_floor_001_rough_4k.tiled_floor_001_rough_4k"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "tiled_floor_001_diffuse_4k_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_27",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_26",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tiled_floor_001_diffuse_4k_Mat:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/tiled_floor_001_diffuse_4k_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tiled_floor_001_diffuse_4k_Mat:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/tiled_floor_001_diffuse_4k_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tiled_floor_001_diffuse_4k_Mat:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/tiled_floor_001_diffuse_4k_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tiled_floor_001_diffuse_4k_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/tiled_floor_001_diffuse_4k_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'tiled_floor_001_diffuse_4k_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/tiled_floor_001_diffuse_4k_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "627DA2D0-4FB7A858-B487209B-FD1F69F4"
+    }
+  }
+}

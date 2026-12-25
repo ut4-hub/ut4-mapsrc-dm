@@ -1,0 +1,87 @@
+{
+  "name": "M_Statue_Test_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Castle_Misc/M_Statue_Test_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_normals.T_Statue_Male_normals",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_occlusion.T_Statue_Male_occlusion"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Statue_Test_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Statue_Test'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Castle_Misc/M_Statue_Test"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "A2DFC557-404BBAA5-1193B0BD-EFC7B373"
+        },
+        {
+          "ParameterName": "CavitySpec",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "26F842A9-451B00AD-7B8EE585-AD410DAE"
+        },
+        {
+          "ParameterName": "Diffuse tile",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "FAE8A18D-4F84FDAE-1F178381-F114E197"
+        },
+        {
+          "ParameterName": "Rough Max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "50DEC610-46FCB2F1-ACAEF291-AD7F939D"
+        },
+        {
+          "ParameterName": "Rough Min",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "B664DFF3-4F42394C-2D25B985-3D110367"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_Male_occlusion'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_occlusion.0"
+          },
+          "ExpressionGUID": "A6B06FDB-4E31E404-98808EAD-F3C4EE37"
+        },
+        {
+          "ParameterName": "Normal (Main)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_Male_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Statues/T_Statue_Male_normals.0"
+          },
+          "ExpressionGUID": "7ACBEFFA-4C7FCB5E-D7FBB9AA-407962CB"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.18,
+            "G": 0.12652,
+            "B": 0.102016,
+            "A": 1.0,
+            "Hex": "76645A"
+          },
+          "ExpressionGUID": "C3636105-431CC41D-BE9BE99F-856108BC"
+        }
+      ]
+    }
+  }
+}

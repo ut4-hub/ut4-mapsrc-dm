@@ -1,0 +1,94 @@
+{
+  "name": "MI_Wall_small",
+  "target": "/Game/Polar/Materials/MI_Resized/MI_Wall_small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Polar/Textures/T_Wall_CLR_small.T_Wall_CLR_small",
+    "/Game/Polar/Textures/T_Wall_Masks.T_Wall_Masks",
+    "/Game/Polar/Textures/T_Wall_SPEC_small.T_Wall_SPEC_small",
+    "/Game/Polar/Textures/T_Walls_NRM.T_Walls_NRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Wall_small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'_M_Master_Material_small'",
+        "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material_small.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Wall_CLR_small'",
+            "ObjectPath": "UnrealTournament/Content/Polar/Textures/T_Wall_CLR_small.0"
+          },
+          "ExpressionGUID": "A69CD0D3-41F92807-11D9FA97-731A9B67"
+        },
+        {
+          "ParameterName": "Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Wall_Masks'",
+            "ObjectPath": "UnrealTournament/Content/Polar/Textures/T_Wall_Masks.0"
+          },
+          "ExpressionGUID": "97CDBF6A-421665C1-753EC2B1-83C62B60"
+        },
+        {
+          "ParameterName": "Normals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Walls_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Polar/Textures/T_Walls_NRM.0"
+          },
+          "ExpressionGUID": "6B1FAA03-422339F2-28D63498-AA15555E"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Wall_SPEC_small'",
+            "ObjectPath": "UnrealTournament/Content/Polar/Textures/T_Wall_SPEC_small.0"
+          },
+          "ExpressionGUID": "1EB3AE04-48333934-866AB98C-7BA215AA"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Albedo_Tint",
+          "ParameterValue": {
+            "R": 0.238817,
+            "G": 0.385,
+            "B": 0.209914,
+            "A": 1.0,
+            "Hex": "86A77E"
+          },
+          "ExpressionGUID": "0426BDA2-49D017F9-666AE185-8DC396A2"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Albedo_Tint",
+        "value": true,
+        "overridden": true,
+        "guid": "55853E8848014CBFE424978599933ABE"
+      },
+      {
+        "name": "Emissive",
+        "value": true,
+        "overridden": true,
+        "guid": "6B08717B45DF89FFAEE95D96A7D940C9"
+      }
+    ],
+    "componentMasks": []
+  }
+}

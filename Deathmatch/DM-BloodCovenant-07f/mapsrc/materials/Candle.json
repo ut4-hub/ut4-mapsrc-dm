@@ -1,0 +1,79 @@
+{
+  "name": "Candle",
+  "target": "/Game/FantasyDungeon/Materials/Chandelier/Candle",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FantasyDungeon/Textures/Chandelier/candle_D.candle_D",
+    "/Game/FantasyDungeon/Textures/Chandelier/candle_N.candle_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Candle",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'CandleMaterial'",
+        "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Materials/BaseMaterials/CandleMaterial.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.790367,
+          "ExpressionGUID": "2CA1F286-4E6AC261-C3243AA6-67056D0E"
+        },
+        {
+          "ParameterName": "spec",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "67CF9457-4C55E63D-88D81195-C109B2A5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'candle_D'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Chandelier/candle_D.0"
+          },
+          "ExpressionGUID": "A4C1A3D5-473D190E-C1295B93-638A12EB"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'candle_N'",
+            "ObjectPath": "UnrealTournament/Content/FantasyDungeon/Textures/Chandelier/candle_N.0"
+          },
+          "ExpressionGUID": "A692DD9C-4E5E0F29-C360D193-EB21FF0C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "diffuse color",
+          "ParameterValue": {
+            "R": 0.02,
+            "G": 0.02,
+            "B": 0.02,
+            "A": 0.0,
+            "Hex": "262626"
+          },
+          "ExpressionGUID": "A7CEBB79-43D6461F-766BAD8B-7B956E8D"
+        },
+        {
+          "ParameterName": "SubColor",
+          "ParameterValue": {
+            "R": 0.02,
+            "G": 0.02,
+            "B": 0.02,
+            "A": 0.0,
+            "Hex": "262626"
+          },
+          "ExpressionGUID": "90201D24-4B72E4F4-773C33A7-FBA7199F"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "name": "M_emissive_Mushrooms_01",
+  "target": "/Game/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/LuosCaves/Textures/T_LCave_EmissiveMushroom_01.T_LCave_EmissiveMushroom_01",
+    "/Game/LuosCaves/Textures/T_LCave_EmissiveMushroom_01_Normal.T_LCave_EmissiveMushroom_01_Normal",
+    "/Game/LuosCaves/Textures/T_LCave_EmissiveMushroom_02.T_LCave_EmissiveMushroom_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_emissive_Mushrooms_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_emissive_Mushrooms_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_emissive_Mushrooms_01:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_emissive_Mushrooms_01:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_emissive_Mushrooms_01:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_emissive_Mushrooms_01:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_emissive_Mushrooms_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_emissive_Mushrooms_01:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_emissive_Mushrooms_01:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_emissive_Mushrooms_01:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_emissive_Mushrooms_01:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_emissive_Mushrooms_01:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/LuosCaves/Materials/Extra_Masters/M_emissive_Mushrooms_01.11"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "98187B51-4BFDED2B-93E8EB92-EB71F3A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sine_Remapped'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sine_Remapped"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "98187B51-4BFDED2B-93E8EB92-EB71F3A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sine_Remapped'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sine_Remapped"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "226A24F6-450D70B0-FA302889-9D00945A"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "M_Smoke_02_Trans_6X6_INST",
+  "target": "/Game/InfinityBladeEffects/Effects/FX_Materials/Smoke/M_Smoke_02_Trans_6X6_INST",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/InfinityBladeEffects/Effects/FX_Textures/Smoke/T_Smoke_subUV_01.T_Smoke_subUV_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Smoke_02_Trans_6X6_INST",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Trans_Sprite_SubUV_Master_DepthFade'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Trans_Sprite_SubUV_Master_DepthFade.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DIFF",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Smoke_subUV_01'",
+            "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/FX_Textures/Smoke/T_Smoke_subUV_01.0"
+          },
+          "ExpressionGUID": "BA2FC103-45BD7B58-02482AA6-8F2AD0F6"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  }
+}

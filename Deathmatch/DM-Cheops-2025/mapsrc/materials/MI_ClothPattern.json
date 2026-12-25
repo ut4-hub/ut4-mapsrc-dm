@@ -1,0 +1,114 @@
+{
+  "name": "MI_ClothPattern",
+  "target": "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/MaterialInstance/MI_ClothPattern",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Cloth_Pattern_D_01a.T_Cloth_Pattern_D_01a",
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Cloth_Pattern_N_01a.T_Cloth_Pattern_N_01a",
+    "/Game/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Cloth_Pattern_ORM_01a.T_Cloth_Pattern_ORM_01a"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ClothPattern",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_MainCloth_01'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Material/MaterialInstance/MI_MainCloth_01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseColorPower",
+          "ParameterValue": 1.201136,
+          "ExpressionGUID": "7B3FDB78-4F80F906-7587348D-F77496C0"
+        },
+        {
+          "ParameterName": "BaseColorSaturation",
+          "ParameterValue": 0.872,
+          "ExpressionGUID": "CD351D26-4EE3C65B-59DE79BA-BA9BF721"
+        },
+        {
+          "ParameterName": "BaseColorVarMin",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "25165817-4798D0F3-7463A2A9-7FB0617C"
+        },
+        {
+          "ParameterName": "Roughness Baked Intensity",
+          "ParameterValue": 1.080303,
+          "ExpressionGUID": "0C10EDEB-4B49736E-8B433F88-667A8C14"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": 1.020128,
+          "ExpressionGUID": "C245BB26-4C2428D0-7E6C3881-D55CEB73"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base_Color_Baked",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cloth_Pattern_D_01a'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Cloth_Pattern_D_01a.0"
+          },
+          "ExpressionGUID": "E5B37FBC-455FAC75-E4DCDBA1-75174A1A"
+        },
+        {
+          "ParameterName": "Normal_Detail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cloth_Pattern_N_01a'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Cloth_Pattern_N_01a.0"
+          },
+          "ExpressionGUID": "17ED22AC-4044C824-FA001BBF-9313FCC3"
+        },
+        {
+          "ParameterName": "ORM_Baked",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cloth_Pattern_ORM_01a'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/EgyptCity_Meshingun/Environment/Asset/Textures/Everything/T_Cloth_Pattern_ORM_01a.0"
+          },
+          "ExpressionGUID": "5BD756C9-4F325C8C-E8BD669D-CB7DACC2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColorCorrection",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "35C61810-4F817ABE-9A0336BA-DA5B9087"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseColorCorrection",
+        "value": true,
+        "overridden": true,
+        "guid": "CD237098429E5B71A015529D5B9E10B0"
+      },
+      {
+        "name": "RGB Mask Pipeline?",
+        "value": false,
+        "overridden": true,
+        "guid": "C4150365436D65BA2777D2995D432989"
+      }
+    ],
+    "componentMasks": []
+  }
+}

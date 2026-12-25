@@ -1,0 +1,105 @@
+{
+  "name": "Lightning_02_Inst",
+  "target": "/Game/DT_VENUS/DT_Lightning/Instance_Materials/Lightning_02_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/DT_VENUS/DT_Lightning/Textures/flicker_01_TEX.flicker_01_TEX",
+    "/Game/DT_VENUS/DT_Lightning/Textures/Lightning_01_TEX.Lightning_01_TEX",
+    "/Game/DT_VENUS/DT_Lightning/Textures/Lightning_02_TEX.Lightning_02_TEX"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Lightning_02_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Lightning_Master'",
+        "ObjectPath": "UnrealTournament/Content/DT_VENUS/DT_Lightning/Master_Material/Lightning_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EMI_PWR",
+          "ParameterValue": 2000.0,
+          "ExpressionGUID": "CC1DD387-48AFFAF3-062674B3-FEEA4B74"
+        },
+        {
+          "ParameterName": "Flicker Speed_01",
+          "ParameterValue": 0.004,
+          "ExpressionGUID": "B13062C2-469B28B1-F1544187-40F65B73"
+        },
+        {
+          "ParameterName": "Flicker Speed_02",
+          "ParameterValue": 0.0025,
+          "ExpressionGUID": "6A689D8B-4E85E0D8-9403A9AE-2B830BC1"
+        },
+        {
+          "ParameterName": "MAIN_TILLING",
+          "ParameterValue": 2000000.0,
+          "ExpressionGUID": "903C8503-48799161-D72DDDBC-10EDDD6D"
+        },
+        {
+          "ParameterName": "VAR_01_SIZE",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "DF705C4A-4CD2CF63-E989E68B-FDC92F9E"
+        },
+        {
+          "ParameterName": "VAR_02_SIZE",
+          "ParameterValue": 0.06,
+          "ExpressionGUID": "AF198083-47581D61-D8261484-CCB93C90"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Flicker Texture (Horizontal)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'flicker_01_TEX'",
+            "ObjectPath": "UnrealTournament/Content/DT_VENUS/DT_Lightning/Textures/flicker_01_TEX.0"
+          },
+          "ExpressionGUID": "B8687DA7-4BDE64B2-77A9A0A8-4E41644B"
+        },
+        {
+          "ParameterName": "MAIN_ALPHA_TEX",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Lightning_02_TEX'",
+            "ObjectPath": "UnrealTournament/Content/DT_VENUS/DT_Lightning/Textures/Lightning_02_TEX.0"
+          },
+          "ExpressionGUID": "2BF93054-4F2580D6-2519B89B-F2310507"
+        },
+        {
+          "ParameterName": "VAR_ALPHA_01",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Lightning_02_TEX'",
+            "ObjectPath": "UnrealTournament/Content/DT_VENUS/DT_Lightning/Textures/Lightning_02_TEX.0"
+          },
+          "ExpressionGUID": "6FDA6084-4A77D19D-E72F5182-B3B5E202"
+        },
+        {
+          "ParameterName": "VAR_ALPHA_02",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Lightning_01_TEX'",
+            "ObjectPath": "UnrealTournament/Content/DT_VENUS/DT_Lightning/Textures/Lightning_01_TEX.0"
+          },
+          "ExpressionGUID": "D597DD6D-4FCBD06C-1EAF9BA4-78B0394F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EMI_COLOR",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.820942,
+            "B": 0.566486,
+            "A": 0.0,
+            "Hex": "FFEAC7"
+          },
+          "ExpressionGUID": "3AF378A1-4D93E8E8-89BB0D97-DE851996"
+        }
+      ]
+    }
+  }
+}

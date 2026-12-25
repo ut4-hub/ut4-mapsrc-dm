@@ -1,0 +1,97 @@
+{
+  "name": "CheopsFloor",
+  "target": "/Game/Converted/DM-OSR-Cheops-UT2004/CheopsFloor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Engine/ArtTools/RenderToTexture/Textures/127grey.127grey",
+    "/Game/Converted/DM-OSR-Cheops-UT2004/Textures/BarrensArchitecture-epic_Base_bas-lp-floortil2_normal.BarrensArchitecture-epic_Base_bas-lp-floortil2_normal",
+    "/Game/Converted/DM-OSR-Cheops-UT2004/Textures/BarrensArchitecture-epic_Base_bas-lp-floortil2_occlusion.BarrensArchitecture-epic_Base_bas-lp-floortil2_occlusion",
+    "/Game/Converted/DM-OSR-Cheops-UT2004/Textures/BarrensArchitecture-epic_Base_bas-lp-floortiles3.BarrensArchitecture-epic_Base_bas-lp-floortiles3",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone_Irregular01_N.T_Stone_Irregular01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CheopsFloor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'CheopsMaster'",
+        "ObjectPath": "UnrealTournament/Content/Converted/DM-OSR-Cheops-UT2004/CheopsMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "EDBB0DEB-45508908-3DE5E38A-003D0BF0"
+        },
+        {
+          "ParameterName": "NormalPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4A5B012B-4A4D2320-90555E84-162EFFA7"
+        },
+        {
+          "ParameterName": "RoughnessMax",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "70234B16-42B3BC8D-49B45B9A-270AA17D"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "634A1FC6-440E787E-B8B14FAF-F9BF63F2"
+        },
+        {
+          "ParameterName": "RoughnessPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FCD1B458-4C37771E-8E4DA6B8-DFD02B18"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AOMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BarrensArchitecture-epic_Base_bas-lp-floortil2_occlusion'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-OSR-Cheops-UT2004/Textures/BarrensArchitecture-epic_Base_bas-lp-floortil2_occlusion.0"
+          },
+          "ExpressionGUID": "B99120DF-47159248-CD47C1B0-42D97383"
+        },
+        {
+          "ParameterName": "DiffuseMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BarrensArchitecture-epic_Base_bas-lp-floortiles3'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-OSR-Cheops-UT2004/Textures/BarrensArchitecture-epic_Base_bas-lp-floortiles3.0"
+          },
+          "ExpressionGUID": "D62C88D6-476E2F3A-1BF91BAF-74BEB9F6"
+        },
+        {
+          "ParameterName": "NormalDetail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone_Irregular01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone_Irregular01_N"
+          },
+          "ExpressionGUID": "C49EB979-4DEC0D21-9E20E0A1-D04697AE"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BarrensArchitecture-epic_Base_bas-lp-floortil2_normal'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-OSR-Cheops-UT2004/Textures/BarrensArchitecture-epic_Base_bas-lp-floortil2_normal.0"
+          },
+          "ExpressionGUID": "CFA5FCF6-4296CE1A-7ED4A689-9FD4D4E0"
+        },
+        {
+          "ParameterName": "RoughnessMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'127grey'",
+            "ObjectPath": "Engine/Content/ArtTools/RenderToTexture/Textures/127grey.0"
+          },
+          "ExpressionGUID": "8A568B0A-458AD1F4-ACAB76BA-9D3A9EC1"
+        }
+      ]
+    }
+  }
+}

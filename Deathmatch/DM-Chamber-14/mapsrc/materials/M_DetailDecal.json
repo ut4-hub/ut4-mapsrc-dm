@@ -1,0 +1,125 @@
+{
+  "name": "M_DetailDecal",
+  "target": "/Game/Maps/MaterialLibrary/M_DetailDecal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/MaterialLibrary/Textures/T_DetailsAtlas_02.T_DetailsAtlas_02",
+    "/Game/Maps/MaterialLibrary/Textures/T_DetailsAtlas_02_Opacity.T_DetailsAtlas_02_Opacity"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DetailDecal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSaturate_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_Normal",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 432,
+      "EditorY": 48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DetailDecal:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_DetailDecal.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DetailDecal:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_DetailDecal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DetailDecal:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_DetailDecal.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DetailDecal:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_DetailDecal.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DetailDecal:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_DetailDecal.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DetailDecal:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_DetailDecal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DetailDecal:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_DetailDecal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DetailDecal:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_DetailDecal.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3CA25C90-40D0FCAD-F83335AB-2E4F1ABD",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NormalMapBoost'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_NormalMapBoost"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3626E41D-476F8846-EAC67EBE-30EF3508"
+    }
+  }
+}

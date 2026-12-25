@@ -1,0 +1,124 @@
+{
+  "name": "M_FinalHealthCore",
+  "target": "/Game/Maps/DM-Bishop/2k4/M_FinalHealthCore",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/2k4/Grad_panner2.Grad_panner2",
+    "/Game/Maps/DM-Bishop/2k4/HealthTexture1.HealthTexture1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FinalHealthCore",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FinalHealthCore:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/2k4/M_FinalHealthCore.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FinalHealthCore:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/2k4/M_FinalHealthCore.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FinalHealthCore:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/2k4/M_FinalHealthCore.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FinalHealthCore:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/2k4/M_FinalHealthCore.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FinalHealthCore:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/2k4/M_FinalHealthCore.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FinalHealthCore:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/2k4/M_FinalHealthCore.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_FinalHealthCore:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/2k4/M_FinalHealthCore.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FinalHealthCore:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/2k4/M_FinalHealthCore.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9C800E85-4E4B4934-328D3C94-E0F3AC27"
+    }
+  }
+}

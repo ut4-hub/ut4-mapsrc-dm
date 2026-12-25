@@ -1,0 +1,146 @@
+{
+  "name": "M_Wall2",
+  "target": "/Game/Maps/DM-Bishop/SunTemple/M_Wall2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/SunTemple/T_FloorMarble_D.T_FloorMarble_D",
+    "/Game/Maps/DM-Bishop/SunTemple/T_Marble_N.T_Marble_N",
+    "/Game/Maps/DM-Bishop/SunTemple/T_StoneBrickWall_AO.T_StoneBrickWall_AO",
+    "/Game/Maps/DM-Bishop/SunTemple/T_StoneBrickWall_N.T_StoneBrickWall_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Wall2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "NumCustomizedUVs": 2,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wall2:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wall2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wall2:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wall2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall2:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wall2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wall2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wall2:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wall2:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_Wall2.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "25D21CC3-40868475-733325B1-40E33FF3"
+    }
+  }
+}

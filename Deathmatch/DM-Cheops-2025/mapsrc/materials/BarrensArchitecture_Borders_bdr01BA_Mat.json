@@ -1,0 +1,102 @@
+{
+  "name": "BarrensArchitecture_Borders_bdr01BA_Mat",
+  "target": "/Game/Maps/DM-Cheops-UT2004/BarrensArchitecture_Borders_bdr01BA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Cheops-UT2004/Textures/BarrensArchitecture_Borders_bdr01BA.BarrensArchitecture_Borders_bdr01BA",
+    "/Game/Maps/DM-Cheops-UT2004/Textures/BarrensArchitecture_Borders_bdr01BA_N.BarrensArchitecture_Borders_bdr01BA_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BarrensArchitecture_Borders_bdr01BA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_189",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_20",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_82",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BarrensArchitecture_Borders_bdr01BA_Mat:MaterialExpressionMaterialFunctionCall_82'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Borders_bdr01BA_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Borders_bdr01BA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Borders_bdr01BA_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Borders_bdr01BA_Mat:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Borders_bdr01BA_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BarrensArchitecture_Borders_bdr01BA_Mat:MaterialExpressionScalarParameter_191'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Borders_bdr01BA_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BarrensArchitecture_Borders_bdr01BA_Mat:MaterialExpressionScalarParameter_89'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Borders_bdr01BA_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "316881CF-474B6B7B-AA08D380-6C807192"
+    }
+  }
+}

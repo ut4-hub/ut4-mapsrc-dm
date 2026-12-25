@@ -1,0 +1,146 @@
+{
+  "name": "Tile_BrunswickConcreteTileTile3",
+  "target": "/Game/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Ambient_Occlusion.Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Ambient_Occlusion",
+    "/Game/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Base_Color.Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Base_Color",
+    "/Game/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Height.Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Height",
+    "/Game/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Metallic.Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Metallic",
+    "/Game/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Normal.Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Normal",
+    "/Game/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Roughness.Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Roughness",
+    "/Game/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Specular.Tile_BrunswickConcreteTileTile_BrunswickConcreteTile_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tile_BrunswickConcreteTileTile3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_35",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_38",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_33",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_BrunswickConcreteTileTile3:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile3.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_BrunswickConcreteTileTile3:MaterialExpressionTextureSample_38'",
+          "ObjectPath": "UnrealTournament/Content/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile3.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_BrunswickConcreteTileTile3:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_BrunswickConcreteTileTile3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_BrunswickConcreteTileTile3:MaterialExpressionTextureSample_37'",
+          "ObjectPath": "UnrealTournament/Content/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile3.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_BrunswickConcreteTileTile3:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile3.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tile_BrunswickConcreteTileTile3:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/Tile_BrunswickConcreteTile/Tile_BrunswickConcreteTileTile3.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "13A708DD-45E1948C-46FDD38D-E47A7A99"
+    }
+  }
+}

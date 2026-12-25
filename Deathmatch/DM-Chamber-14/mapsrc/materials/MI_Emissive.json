@@ -1,0 +1,101 @@
+{
+  "name": "MI_Emissive",
+  "target": "/Game/Maps/MaterialLibrary/MI_Emissive",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Emissive",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_EmissiveDecal'",
+        "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_EmissiveDecal.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NoiseDesaturation",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5CE45191-4E51E837-A9DEE0BE-9709C7A8"
+        },
+        {
+          "ParameterName": "NoiseTile",
+          "ParameterValue": 12.844036,
+          "ExpressionGUID": "C5654879-4DD3460E-62736185-D611E6A6"
+        },
+        {
+          "ParameterName": "NoiseWhiteLerp",
+          "ParameterValue": 0.504587,
+          "ExpressionGUID": "36B38A34-4B1A4E11-58BE46A8-CE7C5809"
+        },
+        {
+          "ParameterName": "Divide",
+          "ParameterValue": 10000.0,
+          "ExpressionGUID": "ECD1CE8B-47B1250F-5C2807A9-60A2A3AD"
+        },
+        {
+          "ParameterName": "EmissiveBoost",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "38708866-41960E4B-B86E8C80-10CD16D1"
+        },
+        {
+          "ParameterName": "OpacityPowerMax",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "C2BEA729-46E68EA3-04D464B0-F0862650"
+        },
+        {
+          "ParameterName": "OpacityPowerMin",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "24B36A0C-45EFB8A6-F95DAE82-2E9EC7CB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "NoiseTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "80BEB037-4B68A873-73587082-24744F26"
+        },
+        {
+          "ParameterName": "EmissiveColorActive",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.115583,
+            "B": 0.075,
+            "A": 1.0,
+            "Hex": "FF5F4D"
+          },
+          "ExpressionGUID": "3DB0DBDA-4279917C-D2F4A89F-948F35CF"
+        },
+        {
+          "ParameterName": "EmissiveColorIdle",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.11598,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "005FFF"
+          },
+          "ExpressionGUID": "E2F9484E-4E53F0F5-541B73AB-849821D0"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.0
+      },
+      "LightmassSettings": {
+        "EmissiveBoost": 50.0,
+        "bOverrideEmissiveBoost": true
+      }
+    }
+  }
+}

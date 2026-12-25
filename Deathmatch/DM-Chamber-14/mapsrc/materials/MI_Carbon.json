@@ -1,0 +1,106 @@
+{
+  "name": "MI_Carbon",
+  "target": "/Game/Maps/MaterialLibrary/MI_Carbon",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/CarbonFiber/T_CarbonFiber_Twill_N.T_CarbonFiber_Twill_N",
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/CarbonFiber/T_CarbonFiber_Twill_R.T_CarbonFiber_Twill_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Carbon",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Plastic'",
+        "ObjectPath": "UnrealTournament/Content/Maps/MaterialLibrary/M_Plastic.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailNormalBoost",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7E4ECE54-41310AAC-FD1776AA-E5923DD1"
+        },
+        {
+          "ParameterName": "DetailNormalScale",
+          "ParameterValue": 640.0,
+          "ExpressionGUID": "514A3CF4-42120175-866CE981-E838EF74"
+        },
+        {
+          "ParameterName": "NormalStrength",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0DED0126-46911380-C374BA95-DCD38111"
+        },
+        {
+          "ParameterName": "RoughnessPower",
+          "ParameterValue": 0.458716,
+          "ExpressionGUID": "FCB7FE9A-46DF12C5-E69860B8-D3C38D32"
+        },
+        {
+          "ParameterName": "Spec",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D89E4BA3-4FF5A1A5-D6F073A2-45860D89"
+        },
+        {
+          "ParameterName": "UVTile",
+          "ParameterValue": 7.605507,
+          "ExpressionGUID": "E3C10A55-4A17DC8D-624D5598-84BB74CF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CarbonFiber_Twill_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Textures/CarbonFiber/T_CarbonFiber_Twill_N.0"
+          },
+          "ExpressionGUID": "9D922C8E-4507FF26-A179D889-58D3FB7D"
+        },
+        {
+          "ParameterName": "RoghnessMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CarbonFiber_Twill_R'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Textures/CarbonFiber/T_CarbonFiber_Twill_R.0"
+          },
+          "ExpressionGUID": "9B6867C5-416AC0B1-BE64498C-EE3D3ABB"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorTint",
+          "ParameterValue": {
+            "R": 0.04,
+            "G": 0.04,
+            "B": 0.04,
+            "A": 1.0,
+            "Hex": "383838"
+          },
+          "ExpressionGUID": "D80B8A85-4E9F956B-63E8E2B6-4097081B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "AdjustSpecular?",
+        "value": true,
+        "overridden": true,
+        "guid": "67532CC141E227A18FF7698860025FF5"
+      },
+      {
+        "name": "UseRughnessMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "E7C725454106C13FFA64B38FA60DEB9B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

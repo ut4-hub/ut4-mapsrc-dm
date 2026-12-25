@@ -1,0 +1,86 @@
+{
+  "name": "M_FloorTiles2_Inst",
+  "target": "/Game/Maps/DM-Bishop/SunTemple/M_FloorTiles2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/SunTemple/T_FloorTiles2_M.T_FloorTiles2_M",
+    "/Game/Maps/DM-Bishop/SunTemple/T_FloorTiles2_N.T_FloorTiles2_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_FloorTiles2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_FloorTiles1_Inst'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/M_FloorTiles1_Inst.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MaskScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "555EC9A1-495136FC-DCC7F48D-D11EEEBD"
+        },
+        {
+          "ParameterName": "TilesScale",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "BB8FD354-4ED9C105-88DD8B9D-17837784"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FloorTiles2_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/T_FloorTiles2_N.0"
+          },
+          "ExpressionGUID": "E5033AE1-45E5E93F-425FA0A3-569D0EC9"
+        },
+        {
+          "ParameterName": "TileMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FloorTiles2_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/SunTemple/T_FloorTiles2_M.0"
+          },
+          "ExpressionGUID": "7133CF8B-4A5E604E-9D90AF8E-8A1F6B76"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "OffsetMask",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "BCBC00"
+          },
+          "ExpressionGUID": "0C7C06EE-404FEBF1-16AC9982-476C6206"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Add2ndMask",
+        "value": false,
+        "overridden": true,
+        "guid": "1215FC364A67DF45BB1FE09DA032578E"
+      },
+      {
+        "name": "MaskSwitch",
+        "value": true,
+        "overridden": true,
+        "guid": "85FD051149CEC9212D5C85B72AF704A6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

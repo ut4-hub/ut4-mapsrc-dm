@@ -1,0 +1,90 @@
+{
+  "name": "MI_HardwoodBrownPlanks_MRA",
+  "target": "/Game/Maps/DM-Bishop/MI_HardwoodBrownPlanks_MRA",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/Textures/hardwood-brown-planks-albedo.hardwood-brown-planks-albedo",
+    "/Game/Maps/DM-Bishop/Textures/hardwood-brown-planks-height.hardwood-brown-planks-height",
+    "/Game/Maps/DM-Bishop/Textures/hardwood-brown-planks-MRA.hardwood-brown-planks-MRA",
+    "/Game/Maps/DM-Bishop/Textures/hardwood-brown-planks-normal-dx.hardwood-brown-planks-normal-dx"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_HardwoodBrownPlanks_MRA",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_POM_Master_MRA'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/M_POM_Master_MRA.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "UV Tile U",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B0E06634-4B22AEAD-1025EF98-781FCD52"
+        },
+        {
+          "ParameterName": "UV Tile V",
+          "ParameterValue": 1.333333,
+          "ExpressionGUID": "BC96CDD2-4E9B26F8-CBD8FE87-F80E2DAB"
+        },
+        {
+          "ParameterName": "POM Height",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BDB52F48-40B41C7C-B9C88B81-40E97882"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'hardwood-brown-planks-height'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Textures/hardwood-brown-planks-height.0"
+          },
+          "ExpressionGUID": "83CAEB84-455B14F3-543D6AA8-8A63852D"
+        },
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'hardwood-brown-planks-albedo'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Textures/hardwood-brown-planks-albedo.0"
+          },
+          "ExpressionGUID": "27B1F88A-42F6E4CC-FE6784B0-55F0687D"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'hardwood-brown-planks-normal-dx'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Textures/hardwood-brown-planks-normal-dx.0"
+          },
+          "ExpressionGUID": "0A0C78CC-470C6C12-51191495-799495F3"
+        },
+        {
+          "ParameterName": "RMA Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'hardwood-brown-planks-MRA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/Textures/hardwood-brown-planks-MRA.0"
+          },
+          "ExpressionGUID": "047468AF-4ECB4141-169E1897-72A66B56"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use POM",
+        "value": true,
+        "overridden": true,
+        "guid": "99F08ED1473A1438B313D8B56483D11D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

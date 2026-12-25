@@ -1,0 +1,79 @@
+{
+  "name": "INST_Door_B4",
+  "target": "/Game/IndustrialCity/Materials/INST_Door_B4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/IndustrialCity/Textures/Door_B_A.Door_B_A",
+    "/Game/IndustrialCity/Textures/Door_B_C.Door_B_C",
+    "/Game/IndustrialCity/Textures/Door_B_N.Door_B_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "INST_Door_B4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader'",
+        "ObjectPath": "UnrealTournament/Content/IndustrialCity/Materials/-StandardShader.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Door_B_A'",
+            "ObjectPath": "UnrealTournament/Content/IndustrialCity/Textures/Door_B_A.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Door_B_C'",
+            "ObjectPath": "UnrealTournament/Content/IndustrialCity/Textures/Door_B_C.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Door_B_N'",
+            "ObjectPath": "UnrealTournament/Content/IndustrialCity/Textures/Door_B_N.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.085,
+            "G": 0.085,
+            "B": 0.085,
+            "A": 1.0,
+            "Hex": "525252"
+          },
+          "ExpressionGUID": "BF897DF3-42D8E4FB-D12DD2A3-54A15048"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Alpha as Tint Mask?",
+        "value": true,
+        "overridden": true,
+        "guid": "E5D2413A4874020F5F7BC188C8C50DD1"
+      }
+    ],
+    "componentMasks": []
+  }
+}

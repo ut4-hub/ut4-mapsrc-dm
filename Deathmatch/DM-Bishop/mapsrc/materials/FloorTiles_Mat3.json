@@ -1,0 +1,129 @@
+{
+  "name": "FloorTiles_Mat3",
+  "target": "/Game/Maps/DM-Bishop/FloorTiles_Mat3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Bishop/Textures/FloorTiles_AO.FloorTiles_AO",
+    "/Game/Maps/DM-Bishop/Textures/FloorTiles_COLOR.FloorTiles_COLOR",
+    "/Game/Maps/DM-Bishop/Textures/FloorTiles_n.FloorTiles_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "FloorTiles_Mat3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'FloorTiles_Mat3:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/FloorTiles_Mat3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FloorTiles_Mat3:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/FloorTiles_Mat3.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FloorTiles_Mat3:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/FloorTiles_Mat3.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FloorTiles_Mat3:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/FloorTiles_Mat3.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FloorTiles_Mat3:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/FloorTiles_Mat3.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FloorTiles_Mat3:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/FloorTiles_Mat3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FloorTiles_Mat3:MaterialExpressionScalarParameter_99'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Bishop/FloorTiles_Mat3.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C4AC1008-4A8A3AA5-16F44087-74BF4330"
+    }
+  }
+}

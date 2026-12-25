@@ -1,0 +1,275 @@
+{
+  "name": "Master_Masked_CHEAP_noborder2",
+  "target": "/Game/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Textures/Base_M.Base_M",
+    "/Game/TopDownSciFi/Shared/Textures/Atlas1_illum.Atlas1_illum",
+    "/Game/TopDownSciFi/Shared/Textures/TopDownSciFi_D.TopDownSciFi_D",
+    "/Game/TopDownSciFi/Shared/Textures/TopDownSciFi_N.TopDownSciFi_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Master_Masked_CHEAP_noborder2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP_noborder2:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP_noborder2:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP_noborder2:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP_noborder2:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP_noborder2:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP_noborder2:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.25"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Master_Masked_CHEAP_noborder2:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Masked_CHEAP_noborder2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Masked_CHEAP_noborder2:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/ScifiHallway/Materials/Master_Masked_CHEAP_noborder2.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D73CB09B-45F50C87-1880C1AE-7E7E50DF"
+    }
+  }
+}
