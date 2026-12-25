@@ -1,0 +1,83 @@
+{
+  "name": "Starship_Deco_PPanel4_Mat",
+  "target": "/Game/UT99/Materials/Starship_Deco_PPanel4_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/Textures/Starship_Deco_PPanel4.Starship_Deco_PPanel4",
+    "/Game/UT99/Textures/Starship_Deco_PPanel4_N.Starship_Deco_PPanel4_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Starship_Deco_PPanel4_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Starship_Deco_PPanel4_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/Starship_Deco_PPanel4_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Starship_Deco_PPanel4_Mat:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/Starship_Deco_PPanel4_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Starship_Deco_PPanel4_Mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/Starship_Deco_PPanel4_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B35168A7-49E5026F-F4EE0499-1A524CF5"
+    }
+  }
+}

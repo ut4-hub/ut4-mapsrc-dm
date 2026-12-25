@@ -1,0 +1,139 @@
+{
+  "name": "AbaddonArchitecture_Borders_bdr09go_Mat",
+  "target": "/Game/Maps/DM-ForWhomTheBellTolls/AbaddonArchitecture_Borders_bdr09go_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-ForWhomTheBellTolls/Textures/AbaddonArchitecture_Borders_bdr09go.AbaddonArchitecture_Borders_bdr09go",
+    "/Game/Maps/DM-ForWhomTheBellTolls/Textures/AbaddonArchitecture_Borders_bdr09go_N.AbaddonArchitecture_Borders_bdr09go_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Borders_bdr09go_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_75",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_48",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_181",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_61",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonArchitecture_Borders_bdr09go_Mat:MaterialExpressionMaterialFunctionCall_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/AbaddonArchitecture_Borders_bdr09go_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonArchitecture_Borders_bdr09go_Mat:MaterialExpressionMaterialFunctionCall_61'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/AbaddonArchitecture_Borders_bdr09go_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Borders_bdr09go_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/AbaddonArchitecture_Borders_bdr09go_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Borders_bdr09go_Mat:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/AbaddonArchitecture_Borders_bdr09go_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Borders_bdr09go_Mat:MaterialExpressionScalarParameter_77'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/AbaddonArchitecture_Borders_bdr09go_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Borders_bdr09go_Mat:MaterialExpressionScalarParameter_87'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/AbaddonArchitecture_Borders_bdr09go_Mat.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "BBCA7B6E-44FBF697-21E1AAA0-9C954C09",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AE4E58E0-48A612E5-F52B70AB-C61B3919"
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "name": "M_TunnelFloodLight",
+  "target": "/Game/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/Light_MM_DefaultMaterial_BaseColor.Light_MM_DefaultMaterial_BaseColor",
+    "/Game/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/Light_MM_DefaultMaterial_Emissive.Light_MM_DefaultMaterial_Emissive",
+    "/Game/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/Light_MM_DefaultMaterial_Normal.Light_MM_DefaultMaterial_Normal",
+    "/Game/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/Light_MM_DefaultMaterial_OcclusionRoughnessMetallic.Light_MM_DefaultMaterial_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TunnelFloodLight",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TunnelFloodLight:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TunnelFloodLight:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TunnelFloodLight:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TunnelFloodLight:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TunnelFloodLight:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TunnelFloodLight:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TunnelFloodLight:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TunnelFloodLight:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/SM_TunnelFloodLight/M_TunnelFloodLight.4"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "00911207-45228778-A50187A4-6492D6AB"
+    }
+  }
+}

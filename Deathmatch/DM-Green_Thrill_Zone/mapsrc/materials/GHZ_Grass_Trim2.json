@@ -1,0 +1,92 @@
+{
+  "name": "GHZ_Grass_Trim2",
+  "target": "/Game/DM_Green-Thrills-zone/Sonic_Content/Materials/GHZ_Grass_Trim2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DM_Green-Thrills-zone/Sonic_Content/Textures/ghz_ground_sk1_grass01_dif.ghz_ground_sk1_grass01_dif",
+    "/Game/DM_Green-Thrills-zone/Sonic_Content/Textures/ghz_ground_sk1_grass01_Norrmal.ghz_ground_sk1_grass01_Norrmal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GHZ_Grass_Trim2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GHZ_Grass_Trim2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/DM_Green-Thrills-zone/Sonic_Content/Materials/GHZ_Grass_Trim2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GHZ_Grass_Trim2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/DM_Green-Thrills-zone/Sonic_Content/Materials/GHZ_Grass_Trim2.2"
+        }
+      ],
+      "StateId": "0852914C-41D97936-C4C940BE-56D3370C"
+    }
+  }
+}

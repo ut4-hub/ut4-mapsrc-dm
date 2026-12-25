@@ -1,0 +1,161 @@
+{
+  "name": "MI_CastleStoneA4",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Stone/MI_CastleStoneA4",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_CastleStoneA_M.T_CastleStoneA_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_CastleStoneA_N.T_CastleStoneA_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone01_A.T_Stone01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone06_A.T_Stone06_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone06_N.T_Stone06_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_CastleStoneA4",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Stone_Master_TEST'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Stone/M_Stone_Master_TEST"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo1 RoughnessMax",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "B12E080D-49F91813-0E20D09D-28165FD0"
+        },
+        {
+          "ParameterName": "Albedo1 RoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "C3BABD56-466E8641-4422A9A2-EAEEB0EA"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "3C77D5A9-4D3FDBFC-967DEFB1-C000FFBA"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMax",
+          "ParameterValue": 0.161062,
+          "ExpressionGUID": "64073C7F-4A330E7F-CB4D9A89-6009D783"
+        },
+        {
+          "ParameterName": "Albedo2 RoughnessMin",
+          "ParameterValue": 0.711504,
+          "ExpressionGUID": "F772ABFF-46933046-D5BD078D-91BBFB0D"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "4DB4D719-4C34C956-D504F48A-F470941C"
+        },
+        {
+          "ParameterName": "AOPower",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "B85CE698-4415DF60-6148EB92-BD635574"
+        },
+        {
+          "ParameterName": "CavityPower",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "BC83A751-4A2EAB5E-F3BD76BC-2A20BE52"
+        },
+        {
+          "ParameterName": "CavitySpec",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "9A86779C-42FAADDD-A05DC9BB-0A83450D"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 1.3,
+          "ExpressionGUID": "C6B78966-47A9FE45-1EC7A699-C01E5F59"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone01_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone01_A"
+          },
+          "ExpressionGUID": "B98D8D37-4C554BE3-F3A418AA-5778A4DE"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone06_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone06_A"
+          },
+          "ExpressionGUID": "9D087431-48780772-D35AADA8-E64F6B58"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone06_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone06_N"
+          },
+          "ExpressionGUID": "B78FEB75-4661D488-EE326AB0-A89FD77D"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleStoneA_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_CastleStoneA_M"
+          },
+          "ExpressionGUID": "62015CE0-4FA2BA85-594B49AA-F5C345F0"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleStoneA_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_CastleStoneA_N"
+          },
+          "ExpressionGUID": "66D7663B-4637D149-25ADEE87-954F8A2A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Edge Tint",
+          "ParameterValue": {
+            "R": 0.38,
+            "G": 0.38,
+            "B": 0.38,
+            "A": 1.0,
+            "Hex": "A6A6A6"
+          },
+          "ExpressionGUID": "04E94FBC-46DE7F0E-0CEA6AA4-B90EFA98"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.75,
+            "G": 0.705134,
+            "B": 0.652212,
+            "A": 1.0,
+            "Hex": "E1DBD3"
+          },
+          "ExpressionGUID": "37FAA8E3-47D0741A-63B03AA6-D24B5010"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.7,
+            "B": 0.7,
+            "A": 1.0,
+            "Hex": "DADADA"
+          },
+          "ExpressionGUID": "10734978-499E2450-0EF2D5B2-407A259E"
+        }
+      ]
+    }
+  }
+}

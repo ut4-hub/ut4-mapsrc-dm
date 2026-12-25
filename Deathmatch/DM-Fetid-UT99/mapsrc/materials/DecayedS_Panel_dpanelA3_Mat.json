@@ -1,0 +1,83 @@
+{
+  "name": "DecayedS_Panel_dpanelA3_Mat",
+  "target": "/Game/UT99/Materials/DecayedS_Panel_dpanelA3_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/Textures/DecayedS_Panel_dpanelA3.DecayedS_Panel_dpanelA3",
+    "/Game/UT99/Textures/DecayedS_Panel_dpanelA3_N.DecayedS_Panel_dpanelA3_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DecayedS_Panel_dpanelA3_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_22",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecayedS_Panel_dpanelA3_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/DecayedS_Panel_dpanelA3_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecayedS_Panel_dpanelA3_Mat:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/DecayedS_Panel_dpanelA3_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DecayedS_Panel_dpanelA3_Mat:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/DecayedS_Panel_dpanelA3_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1C1DB6F2-4A95EE1C-401A47B9-DE571ACA"
+    }
+  }
+}

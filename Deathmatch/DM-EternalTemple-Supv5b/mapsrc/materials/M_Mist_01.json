@@ -1,0 +1,61 @@
+{
+  "name": "M_Mist_01",
+  "target": "/Game/EternalTemple/Materials/M_Mist_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EternalTemple/Textures/T_FX_Mist_01_BC.T_FX_Mist_01_BC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Mist_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Mist_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/EternalTemple/Materials/M_Mist_01.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "ADF2A10C-40F60F9B-EA4B6988-0B178040"
+    }
+  }
+}

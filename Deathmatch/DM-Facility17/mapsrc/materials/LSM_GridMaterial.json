@@ -1,0 +1,183 @@
+{
+  "name": "LSM_GridMaterial",
+  "target": "/Game/Jdbener/DEVMATERIALS/LSM_GridMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/T_Default_Material_Grid_M.T_Default_Material_Grid_M",
+    "/Engine/EngineMaterials/T_Default_Material_Grid_N.T_Default_Material_Grid_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LSM_GridMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_6",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 992,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LSM_GridMaterial:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/DEVMATERIALS/LSM_GridMaterial.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LSM_GridMaterial:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/DEVMATERIALS/LSM_GridMaterial.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LSM_GridMaterial:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/DEVMATERIALS/LSM_GridMaterial.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LSM_GridMaterial:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/DEVMATERIALS/LSM_GridMaterial.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LSM_GridMaterial:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/DEVMATERIALS/LSM_GridMaterial.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LSM_GridMaterial:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/DEVMATERIALS/LSM_GridMaterial.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'LSM_GridMaterial:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/DEVMATERIALS/LSM_GridMaterial.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'LSM_GridMaterial:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/DEVMATERIALS/LSM_GridMaterial.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "StateId": "3F0B574F-4718CD2B-BC241AA1-0ACCBD1D"
+    }
+  }
+}

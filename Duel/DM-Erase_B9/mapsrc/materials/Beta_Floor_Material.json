@@ -1,0 +1,65 @@
+{
+  "name": "Beta_Floor_Material",
+  "target": "/Game/maps/DM-Erase_Beta/Beta_Assets/Beta_Floor_Material",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase_Beta/Beta_Assets/Beta_Floor_Normal_Map.Beta_Floor_Normal_Map",
+    "/Game/Maps/DM-Erase_Beta/Beta_Assets/Beta_Floor_Texture.Beta_Floor_Texture"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Beta_Floor_Material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Beta_Floor_Material:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/maps/DM-Erase_Beta/Beta_Assets/Beta_Floor_Material.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Beta_Floor_Material:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/maps/DM-Erase_Beta/Beta_Assets/Beta_Floor_Material.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EF57E1A2-4A276B51-4EF976BE-7EA3F7CA"
+    }
+  }
+}

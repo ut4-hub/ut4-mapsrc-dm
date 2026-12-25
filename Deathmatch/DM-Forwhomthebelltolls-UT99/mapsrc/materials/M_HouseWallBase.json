@@ -1,0 +1,96 @@
+{
+  "name": "M_HouseWallBase",
+  "target": "/Game/Maps/DM-ForWhomTheBellTolls/M_HouseWallBase",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-ForWhomTheBellTolls/Textures/T_HouseWall_BC.T_HouseWall_BC",
+    "/Game/Maps/DM-ForWhomTheBellTolls/Textures/T_HouseWall_N.T_HouseWall_N",
+    "/Game/Maps/DM-ForWhomTheBellTolls/Textures/T_HouseWall_ORM.T_HouseWall_ORM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HouseWallBase",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HouseWallBase:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/M_HouseWallBase.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HouseWallBase:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/M_HouseWallBase.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HouseWallBase:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-ForWhomTheBellTolls/M_HouseWallBase.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "76DA4E82-4BCBEF25-CB9C029B-8D111945"
+    }
+  }
+}

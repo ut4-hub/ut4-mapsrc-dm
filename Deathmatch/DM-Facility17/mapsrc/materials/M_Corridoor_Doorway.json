@@ -1,0 +1,137 @@
+{
+  "name": "M_Corridoor_Doorway",
+  "target": "/Game/Jdbener/Facility17/materials/Props/Corridoors/Door/M_Corridoor_Doorway",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Jdbener/Facility17/materials/Props/Corridoors/Door/Door_Low_Corridoor_BaseColor.Door_Low_Corridoor_BaseColor",
+    "/Game/Jdbener/Facility17/materials/Props/Corridoors/Door/Door_Low_Corridoor_Normal.Door_Low_Corridoor_Normal",
+    "/Game/Jdbener/Facility17/materials/Props/Corridoors/Door/Door_Low_Corridoor_OcclusionRoughnessMetallic.Door_Low_Corridoor_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Corridoor_Doorway",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Corridoor_Doorway:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/Corridoors/Door/M_Corridoor_Doorway.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Corridoor_Doorway:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/Corridoors/Door/M_Corridoor_Doorway.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Corridoor_Doorway:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/Corridoors/Door/M_Corridoor_Doorway.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Corridoor_Doorway:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/Corridoors/Door/M_Corridoor_Doorway.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Corridoor_Doorway:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/Corridoors/Door/M_Corridoor_Doorway.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Corridoor_Doorway:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Jdbener/Facility17/materials/Props/Corridoors/Door/M_Corridoor_Doorway.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "72D4DD4F-46DCE424-E2E69CB6-C07F8F8C"
+    }
+  }
+}

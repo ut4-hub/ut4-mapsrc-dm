@@ -1,0 +1,96 @@
+{
+  "name": "UTtech1_Light_Xlight2_Mat",
+  "target": "/Game/UT99/Materials/UTtech1_Light_Xlight2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT99/Textures/UTtech1_Light_Xlight2.UTtech1_Light_Xlight2",
+    "/Game/UT99/Textures/UTtech1_Light_Xlight2_N.UTtech1_Light_Xlight2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UTtech1_Light_Xlight2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_26",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech1_Light_Xlight2_Mat:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/UTtech1_Light_Xlight2_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech1_Light_Xlight2_Mat:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/UTtech1_Light_Xlight2_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UTtech1_Light_Xlight2_Mat:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/UT99/Materials/UTtech1_Light_Xlight2_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CA010955-492D111A-97208BB1-4ED98890"
+    }
+  }
+}
