@@ -1,0 +1,611 @@
+{
+  "name": "M_PondScum",
+  "target": "/Game/Maps/DM-Codex-UT99/PondWater/M_PondScum",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Noise_Curves.T_Noise_Curves",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Noise_Progressive.T_Noise_Progressive",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Noise_Stormy.T_Noise_Stormy",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Noises.T_Noises",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Pond_Foam.T_Pond_Foam",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Pond_Moss.T_Pond_Moss",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Pond_Plants.T_Pond_Plants",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Pond_Scum.T_Pond_Scum",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Pond_SurfacePlants.T_Pond_SurfacePlants",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Pond_SurfacePlants_N.T_Pond_SurfacePlants_N",
+    "/Game/Maps/DM-Codex-UT99/PondWater/T_Water_Normal_Subtle.T_Water_Normal_Subtle"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PondScum",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_51",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_52",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_19",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": 160,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.39"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.70"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.71"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.32"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.69"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.68"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PondScum:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.79"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_77'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.43"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_80'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.36"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.35"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.73"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.72"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.57"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_89'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.66"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_74'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.40"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.62"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_135'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_136'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_115'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_116'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_117'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.74"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_92'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.51"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_78'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.59"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_86'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.47"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.58"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_84'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_87'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_90'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.50"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PondScum:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.80"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.60"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.75"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_93'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.52"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_94'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.53"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.76"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.77"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.55"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_96'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.54"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_99'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.56"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_127'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_110'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_120'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_119'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_118'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.64"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.63"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_123'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_124'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_128'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PondScum:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.78"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_131'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PondScum:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.67"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_132'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_138'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_137'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PondScum:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PondScum:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/M_PondScum.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DC78DAA7-4FA9680B-546D079A-B0ECF94D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_FakeSpecular'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/MF_FakeSpecular.12"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "B6A737C0-45C1EC7A-E47003BE-F453B7C6",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_Globals'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/PondWater/MPC_Globals.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "68C27845-4ECE2CEF-7531A386-61757079"
+    }
+  }
+}

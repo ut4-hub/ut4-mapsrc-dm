@@ -1,0 +1,60 @@
+{
+  "name": "M_LightRound1_EmissRed3",
+  "target": "/Game/Maps/DM-Core/M_LightRound1_EmissRed3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Lights/T_LightRound1_Emiss.T_LightRound1_Emiss"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightRound1_EmissRed3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TranslucentMultipleScatteringExtinction": {
+        "R": 0.0,
+        "G": 4126.811,
+        "B": 20000.0,
+        "A": 1.0,
+        "Hex": "00FFFF"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LightRound1_EmissRed3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Core/M_LightRound1_EmissRed3.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightRound1_EmissRed3:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Core/M_LightRound1_EmissRed3.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0EBC9C3C-4E0AE4F4-093B73AE-4DEF215C"
+    }
+  }
+}

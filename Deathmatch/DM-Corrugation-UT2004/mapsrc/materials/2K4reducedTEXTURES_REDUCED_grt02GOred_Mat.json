@@ -1,0 +1,136 @@
+{
+  "name": "2K4reducedTEXTURES_REDUCED_grt02GOred_Mat",
+  "target": "/Game/Maps/DM-Corrugation/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/2K4reducedTEXTURES_REDUCED_grt02GOred.2K4reducedTEXTURES_REDUCED_grt02GOred",
+    "/Game/Maps/DM-Corrugation/T/2K4reducedTEXTURES_REDUCED_grt02GOred_N.2K4reducedTEXTURES_REDUCED_grt02GOred_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "2K4reducedTEXTURES_REDUCED_grt02GOred_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_62",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_369",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_48",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'2K4reducedTEXTURES_REDUCED_grt02GOred_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'2K4reducedTEXTURES_REDUCED_grt02GOred_Mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'2K4reducedTEXTURES_REDUCED_grt02GOred_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'2K4reducedTEXTURES_REDUCED_grt02GOred_Mat:MaterialExpressionScalarParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'2K4reducedTEXTURES_REDUCED_grt02GOred_Mat:MaterialExpressionMaterialFunctionCall_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'2K4reducedTEXTURES_REDUCED_grt02GOred_Mat:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/2K4reducedTEXTURES_REDUCED_grt02GOred_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "40590AD4-41FBD3F8-76DD68BA-9CAED9C8"
+    }
+  }
+}

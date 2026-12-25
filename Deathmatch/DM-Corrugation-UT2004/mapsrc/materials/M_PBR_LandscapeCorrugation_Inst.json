@@ -1,0 +1,81 @@
+{
+  "name": "M_PBR_LandscapeCorrugation_Inst",
+  "target": "/Game/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/T_Grass01_H.T_Grass01_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_H.T_gravelTile_01A_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud01_H.T_Mud01_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_M.T_Mud02_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_PBR_LandscapeCorrugation_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_PBR_LandscapeCorrugation'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Mud Height",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "8A429777-4FBDF48A-7275248B-6AF74200"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Displacement",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mud02_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_M"
+          },
+          "ExpressionGUID": "646A3445-4CC4C103-85886888-10BD6828"
+        },
+        {
+          "ParameterName": "Grass_Height_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Grass01_H'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/T/T_Grass01_H.0"
+          },
+          "ExpressionGUID": "DE40B629-4EA59E31-D1A738B4-F312A956"
+        },
+        {
+          "ParameterName": "Gravel_Height_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_gravelTile_01A_H'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_H"
+          },
+          "ExpressionGUID": "E0093EA2-4773EBD2-1B7F4B82-83B993D2"
+        },
+        {
+          "ParameterName": "Mud_Height_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mud01_H'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud01_H"
+          },
+          "ExpressionGUID": "C63FD079-40AA894B-3841CB9E-6E40695E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Albedo Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "76FA7582-4AA0E0C2-D621A88C-4646DCCE"
+        }
+      ]
+    }
+  }
+}

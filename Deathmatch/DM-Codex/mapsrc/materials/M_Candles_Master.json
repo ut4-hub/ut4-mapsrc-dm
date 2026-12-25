@@ -1,0 +1,189 @@
+{
+  "name": "M_Candles_Master",
+  "target": "/Game/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_A.T_Candles_A",
+    "/Game/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_C.T_Candles_C",
+    "/Game/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_N.T_Candles_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Candles_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_19",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Candles_Master:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Candles_Master:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Candles_Master:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Candles_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Candles_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Candles_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Candles_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Candles_Master:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Candles_Master:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Candles_Master:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Candles_Master:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Candles_Master:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiplyAdd'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E1FB2895-4A084A80-80649CA9-E322EDE5"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "name": "M_Liandri_Ramp_SC_White",
+  "target": "/Game/Maps/ConfluxContent/M_Liandri_Ramp_SC_White",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Clean01_M.T_Liandri_Ramp_Clean01_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Clean01_N.T_Liandri_Ramp_Clean01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_Ramp_SC_White",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "UnrealTournament/Content/Maps/ConfluxContent/M_Liandri_MASTER_MATERIAL.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Grime Mask Strength",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "29D852AC-4C283457-72090985-BD956030"
+        },
+        {
+          "ParameterName": "Paint01 Normal/Roughness Tiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "85DF6C08-4F4D8154-D14FCC98-33EDEA53"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Ramp_Clean01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Clean01_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Ramp_Clean01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Ramp_Clean01_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ]
+    }
+  }
+}

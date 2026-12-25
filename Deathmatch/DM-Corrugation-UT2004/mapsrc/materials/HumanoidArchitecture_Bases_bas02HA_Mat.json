@@ -1,0 +1,101 @@
+{
+  "name": "HumanoidArchitecture_Bases_bas02HA_Mat",
+  "target": "/Game/Maps/DM-Corrugation/HumanoidArchitecture_Bases_bas02HA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/HumanoidArchitecture_Bases_bas02HA.HumanoidArchitecture_Bases_bas02HA",
+    "/Game/Maps/DM-Corrugation/T/HumanoidArchitecture_Bases_bas02HA_N.HumanoidArchitecture_Bases_bas02HA_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Bases_bas02HA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_255",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_91",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_168",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HumanoidArchitecture_Bases_bas02HA_Mat:MaterialExpressionMaterialFunctionCall_168'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Bases_bas02HA_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Bases_bas02HA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Bases_bas02HA_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Bases_bas02HA_Mat:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Bases_bas02HA_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Bases_bas02HA_Mat:MaterialExpressionScalarParameter_257'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Bases_bas02HA_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Bases_bas02HA_Mat:MaterialExpressionScalarParameter_203'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Bases_bas02HA_Mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B66F8BC2-4533D221-B50852AE-5A5E0227"
+    }
+  }
+}

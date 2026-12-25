@@ -1,0 +1,304 @@
+{
+  "name": "M_Infil1_MetalBox",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Rust_Blends_01_M.T_Infil1_Metal_Rust_Blends_01_M",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Rust_Blends_02_M.T_Infil1_Metal_Rust_Blends_02_M",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/T_Infil1_City_Deco_MetalBox_N.T_Infil1_City_Deco_MetalBox_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/MetalBox_mask.MetalBox_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Infil1_MetalBox",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_70",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -192,
+      "EditorY": -112,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_MetalBox:MaterialExpressionTextureSample_69'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_MetalBox:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_111'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_133'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_MetalBox:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_132'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_131'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_MetalBox:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_130'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_129'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_95'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_117'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_118'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_96'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_97'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_MetalBox:MaterialExpressionMaterialFunctionCall_115'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_MetalBox:MaterialExpressionTextureSample_64'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_MetalBox:MaterialExpressionTextureSample_67'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_MetalBox:MaterialExpressionTextureSample_70'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/M_Infil1_MetalBox.21"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "CAEFE81F-43F7E62B-4FA465B4-5782882E",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Metal_Grime_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Metal_Grime_01.2"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "53C6216F-4FCB0816-E10B9AA6-C18D4CC7",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Black'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Black.2"
+          }
+        },
+        {
+          "StateId": "B3381296-42684612-C138D989-2BAEC433",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Base_Dark'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Base_Dark.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "46763303-47C7E916-571A41B1-240B17C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Rust_03'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Rust_03.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "46763303-47C7E916-571A41B1-240B17C7",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Rust_03'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Rust_03.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "CAC4F1C9-4B7F4F80-359900B0-783A8EFD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Pipe_endcaps'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Pipe_endcaps.2"
+          }
+        },
+        {
+          "StateId": "99E9ED42-42F3E596-BD1A13BE-58B0CE1C",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Yellow_Painted_Metal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Yellow_Painted_Metal.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A7941460-45990EA4-6AA8778A-B9C66569"
+    }
+  }
+}

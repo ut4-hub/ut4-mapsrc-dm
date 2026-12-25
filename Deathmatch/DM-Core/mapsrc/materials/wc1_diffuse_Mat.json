@@ -1,0 +1,93 @@
+{
+  "name": "wc1_diffuse_Mat",
+  "target": "/Game/Maps/DM-Core/wc1_diffuse_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Core/Textures/wc1_diffuse.wc1_diffuse",
+    "/Game/Maps/DM-Core/Textures/wc1_normal.wc1_normal",
+    "/Game/Maps/DM-Core/Textures/wc1_specular.wc1_specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "wc1_diffuse_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wc1_diffuse_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Core/wc1_diffuse_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wc1_diffuse_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Core/wc1_diffuse_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wc1_diffuse_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Core/wc1_diffuse_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'wc1_diffuse_Mat:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Core/wc1_diffuse_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'wc1_diffuse_Mat:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Core/wc1_diffuse_Mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D4D51792-484E07DE-4CFF21BF-A73DF711"
+    }
+  }
+}

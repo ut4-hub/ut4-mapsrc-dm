@@ -1,0 +1,130 @@
+{
+  "name": "AbaddonHardwareBrush_AbLights_TorchB_Mat",
+  "target": "/Game/Maps/DM-Corrugation/AbaddonHardwareBrush_AbLights_TorchB_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/AbaddonHardwareBrush_AbLights_TorchB.AbaddonHardwareBrush_AbLights_TorchB",
+    "/Game/Maps/DM-Corrugation/T/AbaddonHardwareBrush_AbLights_TorchB_N.AbaddonHardwareBrush_AbLights_TorchB_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonHardwareBrush_AbLights_TorchB_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_85",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_185",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_29",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonHardwareBrush_AbLights_TorchB_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonHardwareBrush_AbLights_TorchB_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonHardwareBrush_AbLights_TorchB_Mat:MaterialExpressionMaterialFunctionCall_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonHardwareBrush_AbLights_TorchB_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonHardwareBrush_AbLights_TorchB_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonHardwareBrush_AbLights_TorchB_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonHardwareBrush_AbLights_TorchB_Mat:MaterialExpressionScalarParameter_87'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonHardwareBrush_AbLights_TorchB_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonHardwareBrush_AbLights_TorchB_Mat:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonHardwareBrush_AbLights_TorchB_Mat.2"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "D9B1016D-467A64E1-436422B1-B1B662FC"
+    }
+  }
+}

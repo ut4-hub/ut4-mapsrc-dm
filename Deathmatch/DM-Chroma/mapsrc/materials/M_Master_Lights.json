@@ -1,0 +1,116 @@
+{
+  "name": "M_Master_Lights",
+  "target": "/Game/_Chroma/M_Master_Lights",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Chroma/T_Lights_E.T_Lights_E"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Master_Lights",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Lights:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_Lights.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Lights:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_Lights.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Lights:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_Lights.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Lights:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_Lights.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Lights:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_Lights.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Lights:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_Lights.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "33D3854A-4CA4D596-4C46ADB9-707ABB4D"
+    }
+  }
+}

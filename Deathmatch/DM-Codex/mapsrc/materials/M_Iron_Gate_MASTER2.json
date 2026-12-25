@@ -1,0 +1,151 @@
+{
+  "name": "M_Iron_Gate_MASTER2",
+  "target": "/Game/Maps/DM-Codex-UT99/M_Iron_Gate_MASTER2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Gate/T_Castle_Gate_A.T_Castle_Gate_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Gate/T_Castle_Gate_M.T_Castle_Gate_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Gate/T_Castle_Gate_N.T_Castle_Gate_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Iron_Gate_MASTER2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 608,
+      "EditorY": -64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Iron_Gate_MASTER2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/M_Iron_Gate_MASTER2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Iron_Gate_MASTER2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/M_Iron_Gate_MASTER2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Iron_Gate_MASTER2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/M_Iron_Gate_MASTER2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Iron_Gate_MASTER2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/M_Iron_Gate_MASTER2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Iron_Gate_MASTER2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/M_Iron_Gate_MASTER2.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F33C1556-41548B8D-6BDF87BF-AD5694A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B988CE16-4DF62D32-1B492786-54E49C51",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Leaking'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_Leaking"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "3D505DDF-407B0A71-BB1D2B96-C1C08654"
+    }
+  }
+}

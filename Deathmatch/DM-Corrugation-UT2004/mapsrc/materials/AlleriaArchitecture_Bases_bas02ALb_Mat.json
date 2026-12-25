@@ -1,0 +1,101 @@
+{
+  "name": "AlleriaArchitecture_Bases_bas02ALb_Mat",
+  "target": "/Game/Maps/DM-Corrugation/AlleriaArchitecture_Bases_bas02ALb_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/AlleriaArchitecture_Bases_bas02ALb.AlleriaArchitecture_Bases_bas02ALb",
+    "/Game/Maps/DM-Corrugation/T/AlleriaArchitecture_Bases_bas02ALb_N.AlleriaArchitecture_Bases_bas02ALb_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AlleriaArchitecture_Bases_bas02ALb_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_103",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_213",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_52",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AlleriaArchitecture_Bases_bas02ALb_Mat:MaterialExpressionMaterialFunctionCall_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Bases_bas02ALb_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlleriaArchitecture_Bases_bas02ALb_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Bases_bas02ALb_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlleriaArchitecture_Bases_bas02ALb_Mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Bases_bas02ALb_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Bases_bas02ALb_Mat:MaterialExpressionScalarParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Bases_bas02ALb_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Bases_bas02ALb_Mat:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Bases_bas02ALb_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "64CA05BC-4992D52E-C21F9F97-D540F603"
+    }
+  }
+}

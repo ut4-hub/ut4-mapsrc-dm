@@ -1,0 +1,112 @@
+{
+  "name": "TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat",
+  "target": "/Game/Maps/DM-Corrugation/TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/TexturesCom_Bricks_Rough_2x2_1K_Brown_albedo.TexturesCom_Bricks_Rough_2x2_1K_Brown_albedo",
+    "/Game/Maps/DM-Corrugation/T/TexturesCom_Bricks_Rough_2x2_1K_MRA.TexturesCom_Bricks_Rough_2x2_1K_MRA",
+    "/Game/Maps/DM-Corrugation/T/TexturesCom_Bricks_Rough_2x2_1K_normal.TexturesCom_Bricks_Rough_2x2_1K_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TexturesCom_Bricks_Rough_2x2_1K_albedo_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E4D8D25D-474D5279-1E23588E-31669808"
+    }
+  }
+}

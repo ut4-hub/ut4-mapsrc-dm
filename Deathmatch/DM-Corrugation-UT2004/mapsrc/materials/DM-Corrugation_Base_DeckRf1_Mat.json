@@ -1,0 +1,101 @@
+{
+  "name": "DM-Corrugation_Base_DeckRf1_Mat",
+  "target": "/Game/Maps/DM-Corrugation/DM-Corrugation_Base_DeckRf1_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/DM-Corrugation_Base_DeckRf1.DM-Corrugation_Base_DeckRf1",
+    "/Game/Maps/DM-Corrugation/T/DM-Corrugation_Base_DeckRf1_N.DM-Corrugation_Base_DeckRf1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DM-Corrugation_Base_DeckRf1_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_231",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_65",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_99",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DM-Corrugation_Base_DeckRf1_Mat:MaterialExpressionMaterialFunctionCall_99'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Base_DeckRf1_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Corrugation_Base_DeckRf1_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Base_DeckRf1_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Corrugation_Base_DeckRf1_Mat:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Base_DeckRf1_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-Corrugation_Base_DeckRf1_Mat:MaterialExpressionScalarParameter_233'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Base_DeckRf1_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-Corrugation_Base_DeckRf1_Mat:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Base_DeckRf1_Mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "450FF99A-4D4D53A9-3DC1A9BB-47B994E3"
+    }
+  }
+}

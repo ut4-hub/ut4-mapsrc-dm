@@ -1,0 +1,101 @@
+{
+  "name": "jwDecemberArchitecture_Lights_warnfloor_Mat",
+  "target": "/Game/Maps/DM-Corrugation/jwDecemberArchitecture_Lights_warnfloor_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/jwDecemberArchitecture_Lights_warnfloor.jwDecemberArchitecture_Lights_warnfloor",
+    "/Game/Maps/DM-Corrugation/T/jwDecemberArchitecture_Lights_warnfloor_N.jwDecemberArchitecture_Lights_warnfloor_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "jwDecemberArchitecture_Lights_warnfloor_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_290",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_138",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_141",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'jwDecemberArchitecture_Lights_warnfloor_Mat:MaterialExpressionMaterialFunctionCall_141'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/jwDecemberArchitecture_Lights_warnfloor_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'jwDecemberArchitecture_Lights_warnfloor_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/jwDecemberArchitecture_Lights_warnfloor_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'jwDecemberArchitecture_Lights_warnfloor_Mat:MaterialExpressionTextureSample_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/jwDecemberArchitecture_Lights_warnfloor_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'jwDecemberArchitecture_Lights_warnfloor_Mat:MaterialExpressionScalarParameter_292'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/jwDecemberArchitecture_Lights_warnfloor_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'jwDecemberArchitecture_Lights_warnfloor_Mat:MaterialExpressionScalarParameter_148'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/jwDecemberArchitecture_Lights_warnfloor_Mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "21C324F0-4DE908FE-A814FC80-DA901F42"
+    }
+  }
+}

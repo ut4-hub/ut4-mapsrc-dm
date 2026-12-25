@@ -1,0 +1,134 @@
+{
+  "name": "MI_StoneTiles2",
+  "target": "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/MI_StoneTiles2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Concrete_Slab_Specular.Concrete_Slab_Specular",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Ambient_Occlusion.StoneTiles_Ambient_Occlusion",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Base_Color.StoneTiles_Base_Color",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Height.StoneTiles_Height",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Normal.StoneTiles_Normal",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Roughness.StoneTiles_Roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_StoneTiles2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_EgyptWall'",
+        "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": 0.302752,
+          "ExpressionGUID": "9F7989EE-41BB2178-751DEF96-0D69AE92"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.112984,
+          "ExpressionGUID": "0D48DEBD-48A94759-3A2F2DB7-6DCB40B8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'StoneTiles_Ambient_Occlusion'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Ambient_Occlusion.0"
+          },
+          "ExpressionGUID": "79FB975E-4E78A7CC-A09CFA92-945E0534"
+        },
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'StoneTiles_Base_Color'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Base_Color.0"
+          },
+          "ExpressionGUID": "3483FBA1-4D085CC5-65CD10AE-8DF78429"
+        },
+        {
+          "ParameterName": "Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'StoneTiles_Height'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Height.0"
+          },
+          "ExpressionGUID": "D5DE428E-4D9154B0-2A3BED9A-760BDF1A"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'StoneTiles_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Normal.0"
+          },
+          "ExpressionGUID": "6B6C62F2-4E2A1DA5-D2D10AA8-78E91D8E"
+        },
+        {
+          "ParameterName": "Roughness Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'StoneTiles_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/StoneTiles_Roughness.0"
+          },
+          "ExpressionGUID": "1DBF5B7A-4466DA68-D37A1AB7-DCBC44A9"
+        },
+        {
+          "ParameterName": "Specular Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Concrete_Slab_Specular'",
+            "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Concrete_Slab_Specular.0"
+          },
+          "ExpressionGUID": "C9C7AC5F-415C8DC5-89DB2394-C0E1145A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Tint",
+          "ParameterValue": {
+            "R": 0.045,
+            "G": 0.040973,
+            "B": 0.032696,
+            "A": 1.0,
+            "Hex": "3C3932"
+          },
+          "ExpressionGUID": "34DF51D1-405638D9-AC088E99-74ECA926"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use AO",
+        "value": true,
+        "overridden": true,
+        "guid": "1CC4E3AF47C69827C5727E8C29C91EB3"
+      },
+      {
+        "name": "Use Height",
+        "value": false,
+        "overridden": true,
+        "guid": "1CB6BD1744757AD98FE9ECB6AD628693"
+      },
+      {
+        "name": "Use Metallic",
+        "value": false,
+        "overridden": true,
+        "guid": "6F7F8E014CEDDF6AB485B6A8E60F3AE0"
+      },
+      {
+        "name": "Use Normal",
+        "value": true,
+        "overridden": true,
+        "guid": "1B1B92D44A0405A09F8A7FA7D08671A4"
+      }
+    ],
+    "componentMasks": []
+  }
+}

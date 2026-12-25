@@ -1,0 +1,101 @@
+{
+  "name": "TowerTerrain_General_TowerWallBroken_t_Mat",
+  "target": "/Game/Maps/DM-Corrugation/TowerTerrain_General_TowerWallBroken_t_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/TowerTerrain_General_TowerWallBroken_t.TowerTerrain_General_TowerWallBroken_t",
+    "/Game/Maps/DM-Corrugation/T/TowerTerrain_General_TowerWallBroken_t_N.TowerTerrain_General_TowerWallBroken_t_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TowerTerrain_General_TowerWallBroken_t_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_49",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_346",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_51",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TowerTerrain_General_TowerWallBroken_t_Mat:MaterialExpressionMaterialFunctionCall_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TowerTerrain_General_TowerWallBroken_t_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TowerTerrain_General_TowerWallBroken_t_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TowerTerrain_General_TowerWallBroken_t_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TowerTerrain_General_TowerWallBroken_t_Mat:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TowerTerrain_General_TowerWallBroken_t_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TowerTerrain_General_TowerWallBroken_t_Mat:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TowerTerrain_General_TowerWallBroken_t_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TowerTerrain_General_TowerWallBroken_t_Mat:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/TowerTerrain_General_TowerWallBroken_t_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0BE992B7-4A73DB8D-63EE35A6-40DA3CE4"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "M_Rocket_Fire",
+  "target": "/Game/RestrictedAssets/Weapons/RocketLauncher/VFX/Materials/M_Rocket_Fire",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/T_EFX_Flame1.T_EFX_Flame1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Rocket_Fire",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rocket_Fire:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/RocketLauncher/VFX/Materials/M_Rocket_Fire.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "AC6FC23D-4F790540-D2334E9D-D3288391"
+    }
+  }
+}

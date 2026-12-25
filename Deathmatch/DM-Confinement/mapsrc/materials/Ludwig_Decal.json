@@ -1,0 +1,58 @@
+{
+  "name": "Ludwig_Decal",
+  "target": "/Game/Decals/Ludwig_Decal/Ludwig_Decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Decals/Ludwig_Decal/imageedit_1_4591814552.imageedit_1_4591814552"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Ludwig_Decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ludwig_Decal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Decals/Ludwig_Decal/Ludwig_Decal.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "97FF27A6-40957D82-61B8CA91-7BB1545A"
+    }
+  }
+}

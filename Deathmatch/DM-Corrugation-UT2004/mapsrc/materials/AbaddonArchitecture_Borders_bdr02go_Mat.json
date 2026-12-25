@@ -1,0 +1,101 @@
+{
+  "name": "AbaddonArchitecture_Borders_bdr02go_Mat",
+  "target": "/Game/Maps/DM-Corrugation/AbaddonArchitecture_Borders_bdr02go_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/AbaddonArchitecture_Borders_bdr02go.AbaddonArchitecture_Borders_bdr02go",
+    "/Game/Maps/DM-Corrugation/T/AbaddonArchitecture_Borders_bdr02go_N.AbaddonArchitecture_Borders_bdr02go_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Borders_bdr02go_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_58",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_152",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_56",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonArchitecture_Borders_bdr02go_Mat:MaterialExpressionMaterialFunctionCall_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Borders_bdr02go_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Borders_bdr02go_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Borders_bdr02go_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Borders_bdr02go_Mat:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Borders_bdr02go_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Borders_bdr02go_Mat:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Borders_bdr02go_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Borders_bdr02go_Mat:MaterialExpressionScalarParameter_82'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Borders_bdr02go_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BE9105F2-4F5607AE-0558DCA7-E230CF5E"
+    }
+  }
+}

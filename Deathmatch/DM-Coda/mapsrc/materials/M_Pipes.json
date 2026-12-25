@@ -1,0 +1,194 @@
+{
+  "name": "M_Pipes",
+  "target": "/Game/_Chroma/M_Pipes",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Chroma/T_MetalBrushed_M.T_MetalBrushed_M",
+    "/Game/_Chroma/T_MetalBrushed_N.T_MetalBrushed_N",
+    "/Game/_Chroma/T_PipesA_D.T_PipesA_D",
+    "/Game/_Chroma/T_PipesA_N.T_PipesA_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Pipes",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_22",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_23",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_21",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "EditorY": -128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pipes:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pipes:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_Pipes:MaterialExpressionQualitySwitch_21'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_Pipes:MaterialExpressionQualitySwitch_20'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pipes:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Pipes:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pipes:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Pipes:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pipes:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pipes:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Pipes:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Pipes:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pipes:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Pipes:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Pipes:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Pipes:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Pipes:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Pipes.17"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6CA1CCED-452A6BC2-852A8388-AF34604A"
+    }
+  }
+}

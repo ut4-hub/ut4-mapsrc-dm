@@ -1,0 +1,58 @@
+{
+  "name": "Kurrgan_Decal",
+  "target": "/Game/Decals/KurrganDecals/Kurrgan_Decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Decals/KurrganDecals/imageedit_8_4107194292.imageedit_8_4107194292"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Kurrgan_Decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Kurrgan_Decal:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Decals/KurrganDecals/Kurrgan_Decal.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BE63D8D2-4CE6F94F-F2C41AB6-CC902F5D"
+    }
+  }
+}

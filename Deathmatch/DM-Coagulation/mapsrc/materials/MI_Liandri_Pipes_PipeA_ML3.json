@@ -1,0 +1,89 @@
+{
+  "name": "MI_Liandri_Pipes_PipeA_ML3",
+  "target": "/Game/RestrictedAssets/Environments/DarkFactory/MI_Liandri_Pipes_PipeA_ML3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeA_M_01.T_Liandri_PipeA_M_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeA_N_01.T_Liandri_PipeA_N_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Pipes_PipeA_ML3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_DirtPower Local Mult",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeA_N_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeA_N_01"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeA_M_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeA_M_01"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.85,
+            "Hex": "D9000000"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.41,
+            "G": 0.388271,
+            "B": 0.357868,
+            "A": 1.0,
+            "Hex": "ACA8A1"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.15,
+            "G": 0.088847,
+            "B": 0.085861,
+            "A": 1.0,
+            "Hex": "6C5453"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "name": "BarrensArchitecture_Base_bas13ba_Mat",
+  "target": "/Game/Maps/DM-Cheops-UT2004/BarrensArchitecture_Base_bas13ba_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Cheops-UT2004/Textures/BarrensArchitecture_Base_bas13ba.BarrensArchitecture_Base_bas13ba",
+    "/Game/Maps/DM-Cheops-UT2004/Textures/BarrensArchitecture_Base_bas13ba_N.BarrensArchitecture_Base_bas13ba_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BarrensArchitecture_Base_bas13ba_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_164",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_166",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_19",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_150",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BarrensArchitecture_Base_bas13ba_Mat:MaterialExpressionMaterialFunctionCall_166'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Base_bas13ba_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BarrensArchitecture_Base_bas13ba_Mat:MaterialExpressionMaterialFunctionCall_150'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Base_bas13ba_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Base_bas13ba_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Base_bas13ba_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BarrensArchitecture_Base_bas13ba_Mat:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Base_bas13ba_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BarrensArchitecture_Base_bas13ba_Mat:MaterialExpressionScalarParameter_166'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Base_bas13ba_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BarrensArchitecture_Base_bas13ba_Mat:MaterialExpressionScalarParameter_185'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/BarrensArchitecture_Base_bas13ba_Mat.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "BB2AA2E4-4A77BA8C-D8A7DCBC-2A9071A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Cheops-UT2004/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8FE0D27E-49293DB6-631D0BAC-016D2FF1"
+    }
+  }
+}

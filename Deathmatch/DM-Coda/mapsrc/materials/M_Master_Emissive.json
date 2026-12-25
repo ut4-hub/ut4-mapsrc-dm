@@ -1,0 +1,56 @@
+{
+  "name": "M_Master_Emissive",
+  "target": "/Game/_Coda/M_Master_Emissive",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Master_Emissive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Emissive:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Master_Emissive.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Emissive:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Master_Emissive.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Emissive:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Master_Emissive.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6CB0BBDA-4E798670-1D2DD191-0FA0B427"
+    }
+  }
+}

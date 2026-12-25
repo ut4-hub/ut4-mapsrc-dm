@@ -1,0 +1,128 @@
+{
+  "name": "AlleriaArchitecture_Grates_grt02AL_Mat",
+  "target": "/Game/Maps/DM-Corrugation/AlleriaArchitecture_Grates_grt02AL_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/AlleriaArchitecture_Grates_grt02AL.AlleriaArchitecture_Grates_grt02AL",
+    "/Game/Maps/DM-Corrugation/T/AlleriaArchitecture_Grates_grt02AL_N.AlleriaArchitecture_Grates_grt02AL_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AlleriaArchitecture_Grates_grt02AL_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_119",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_220",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_36",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlleriaArchitecture_Grates_grt02AL_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Grates_grt02AL_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlleriaArchitecture_Grates_grt02AL_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Grates_grt02AL_Mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Grates_grt02AL_Mat:MaterialExpressionScalarParameter_121'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Grates_grt02AL_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AlleriaArchitecture_Grates_grt02AL_Mat:MaterialExpressionMaterialFunctionCall_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Grates_grt02AL_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Grates_grt02AL_Mat:MaterialExpressionScalarParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Grates_grt02AL_Mat.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Grates_grt02AL_Mat:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Grates_grt02AL_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Grates_grt02AL_Mat:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AlleriaArchitecture_Grates_grt02AL_Mat.4"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "B8A2EC73-4344C22C-DB9E04B8-3E5A0D01"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "name": "SolidColor_Base",
+  "target": "/Game/ModularSciFiHallways/Materials/SolidColor_Base",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ModularScifiHallways/Textures/Metal_Brushed_N.Metal_Brushed_N",
+    "/Game/ModularScifiHallways/Textures/Metal_Scratches_M.Metal_Scratches_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SolidColor_Base",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_15",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_24",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 672,
+      "EditorY": -608,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SolidColor_Base:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SolidColor_Base:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SolidColor_Base:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SolidColor_Base:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SolidColor_Base:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'SolidColor_Base:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SolidColor_Base:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SolidColor_Base:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SolidColor_Base:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SolidColor_Base:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SolidColor_Base:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SolidColor_Base:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/ModularSciFiHallways/Materials/SolidColor_Base.9"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E016F2A1-45848F88-86127687-67C36A0E"
+    }
+  }
+}

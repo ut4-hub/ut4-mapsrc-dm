@@ -1,0 +1,185 @@
+{
+  "name": "M_Master_DecalNormal",
+  "target": "/Game/_Chroma/M_Master_DecalNormal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Chroma/T_Decal_IndentB_D.T_Decal_IndentB_D",
+    "/Game/_Chroma/T_Decal_IndentB_M.T_Decal_IndentB_M",
+    "/Game/_Chroma/T_Decal_IndentB_N.T_Decal_IndentB_N",
+    "/Game/_Chroma/T_DefaultLight.T_DefaultLight"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Master_DecalNormal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Stain",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_DecalNormal:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_DecalNormal:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_DecalNormal:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_DecalNormal:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_DecalNormal:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_DecalNormal:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_DecalNormal:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_DecalNormal:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_DecalNormal:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_DecalNormal:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_DecalNormal:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_DecalNormal:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_DecalNormal.11"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8E5C244B-4D35048D-28E30EBC-44D78F7C"
+    }
+  }
+}

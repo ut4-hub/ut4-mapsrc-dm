@@ -1,0 +1,101 @@
+{
+  "name": "ArboreaTerrain_Miscellaneous_treebark_Mat",
+  "target": "/Game/Maps/DM-Corrugation/ArboreaTerrain_Miscellaneous_treebark_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/ArboreaTerrain_Miscellaneous_treebark.ArboreaTerrain_Miscellaneous_treebark",
+    "/Game/Maps/DM-Corrugation/T/ArboreaTerrain_Miscellaneous_treebark_N.ArboreaTerrain_Miscellaneous_treebark_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArboreaTerrain_Miscellaneous_treebark_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_143",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_245",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_141",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ArboreaTerrain_Miscellaneous_treebark_Mat:MaterialExpressionMaterialFunctionCall_141'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/ArboreaTerrain_Miscellaneous_treebark_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaTerrain_Miscellaneous_treebark_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/ArboreaTerrain_Miscellaneous_treebark_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaTerrain_Miscellaneous_treebark_Mat:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/ArboreaTerrain_Miscellaneous_treebark_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaTerrain_Miscellaneous_treebark_Mat:MaterialExpressionScalarParameter_145'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/ArboreaTerrain_Miscellaneous_treebark_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaTerrain_Miscellaneous_treebark_Mat:MaterialExpressionScalarParameter_176'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/ArboreaTerrain_Miscellaneous_treebark_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "907F11A7-4030885C-E9A732B8-E3BD789C"
+    }
+  }
+}

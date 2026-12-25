@@ -1,0 +1,101 @@
+{
+  "name": "Pipe_Set_General_pipebarrels_t_Mat",
+  "target": "/Game/Maps/DM-Corrugation/Pipe_Set_General_pipebarrels_t_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/Pipe_Set_General_pipebarrels_t.Pipe_Set_General_pipebarrels_t",
+    "/Game/Maps/DM-Corrugation/T/Pipe_Set_General_pipebarrels_t_N.Pipe_Set_General_pipebarrels_t_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Pipe_Set_General_pipebarrels_t_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_316",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_288",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_149",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Pipe_Set_General_pipebarrels_t_Mat:MaterialExpressionMaterialFunctionCall_149'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Pipe_Set_General_pipebarrels_t_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pipe_Set_General_pipebarrels_t_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Pipe_Set_General_pipebarrels_t_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pipe_Set_General_pipebarrels_t_Mat:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Pipe_Set_General_pipebarrels_t_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pipe_Set_General_pipebarrels_t_Mat:MaterialExpressionScalarParameter_318'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Pipe_Set_General_pipebarrels_t_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pipe_Set_General_pipebarrels_t_Mat:MaterialExpressionScalarParameter_156'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Pipe_Set_General_pipebarrels_t_Mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "80BD9FE4-410C681E-DD5D7D90-FEE2A7BE"
+    }
+  }
+}

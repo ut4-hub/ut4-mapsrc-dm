@@ -1,0 +1,75 @@
+{
+  "name": "M_Ash",
+  "target": "/Game/Elemental/Effects/FX_Interaction_Effects/Materials/Fire/M_Ash",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Effects/FX_Interaction_Effects/Textures/T_Paper.T_Paper"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Ash",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ash:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/FX_Interaction_Effects/Materials/Fire/M_Ash.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "25C561AF-499712A7-CDB687B0-20FF4FAE"
+    }
+  }
+}

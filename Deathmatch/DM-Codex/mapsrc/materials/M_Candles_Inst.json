@@ -1,0 +1,81 @@
+{
+  "name": "M_Candles_Inst",
+  "target": "/Game/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_A.T_Candles_A",
+    "/Game/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_C.T_Candles_C",
+    "/Game/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_N.T_Candles_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Candles_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Candles_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/Materials/M_Candles_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A2D083B6-44AB513F-23B9D2A0-04D26D6D"
+        },
+        {
+          "ParameterName": "Normal_Intensity",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "CF494891-44176733-3252E9B3-5A0A86AD"
+        },
+        {
+          "ParameterName": "Subsurface Strength",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "99A4475B-421D5821-840B60AE-8DC24098"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Candles_A'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_A.0"
+          },
+          "ExpressionGUID": "173CFE60-480C44F7-158D56B2-058A900D"
+        },
+        {
+          "ParameterName": "Compact Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Candles_C'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_C.0"
+          },
+          "ExpressionGUID": "DE62786A-42C4B8CF-C674619D-B13CBC44"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Candles_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/MedDung/textures/T_Candles_N.0"
+          },
+          "ExpressionGUID": "88FCEA9A-405BC07E-D0D1328E-CC1960C3"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAOMap",
+        "value": true,
+        "overridden": true,
+        "guid": "C8916BB14995AEB681C517867CD700D7"
+      }
+    ],
+    "componentMasks": []
+  }
+}

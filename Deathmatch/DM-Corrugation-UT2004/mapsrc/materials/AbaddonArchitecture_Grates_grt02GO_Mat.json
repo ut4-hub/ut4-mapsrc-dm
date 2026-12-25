@@ -1,0 +1,145 @@
+{
+  "name": "AbaddonArchitecture_Grates_grt02GO_Mat",
+  "target": "/Game/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/AbaddonArchitecture_Grates_grt02GO.AbaddonArchitecture_Grates_grt02GO",
+    "/Game/Maps/DM-Corrugation/T/AbaddonArchitecture_Grates_grt02GO_N.AbaddonArchitecture_Grates_grt02GO_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Grates_grt02GO_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_67",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_68",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_173",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_38",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Grates_grt02GO_Mat:MaterialExpressionScalarParameter_68'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Grates_grt02GO_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Grates_grt02GO_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Grates_grt02GO_Mat:MaterialExpressionScalarParameter_69'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonArchitecture_Grates_grt02GO_Mat:MaterialExpressionMaterialFunctionCall_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Grates_grt02GO_Mat:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Grates_grt02GO_Mat:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Grates_grt02GO_Mat:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Grates_grt02GO_Mat.3"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "018D3F7C-47E628A4-D3769F8E-95B962C0"
+    }
+  }
+}

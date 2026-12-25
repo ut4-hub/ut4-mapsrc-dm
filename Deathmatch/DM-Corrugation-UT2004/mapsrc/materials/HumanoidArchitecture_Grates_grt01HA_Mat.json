@@ -1,0 +1,140 @@
+{
+  "name": "HumanoidArchitecture_Grates_grt01HA_Mat",
+  "target": "/Game/Maps/DM-Corrugation/HumanoidArchitecture_Grates_grt01HA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/HumanoidArchitecture_Grates_grt01HA.HumanoidArchitecture_Grates_grt01HA",
+    "/Game/Maps/DM-Corrugation/T/HumanoidArchitecture_Grates_grt01HA_N.HumanoidArchitecture_Grates_grt01HA_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Grates_grt01HA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_288",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_136",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_33",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Grates_grt01HA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Grates_grt01HA_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Grates_grt01HA_Mat:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Grates_grt01HA_Mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'HumanoidArchitecture_Grates_grt01HA_Mat:MaterialExpressionStaticBoolParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Grates_grt01HA_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Grates_grt01HA_Mat:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Grates_grt01HA_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Grates_grt01HA_Mat:MaterialExpressionScalarParameter_290'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Grates_grt01HA_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HumanoidArchitecture_Grates_grt01HA_Mat:MaterialExpressionMaterialFunctionCall_166'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Grates_grt01HA_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Grates_grt01HA_Mat:MaterialExpressionScalarParameter_201'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/HumanoidArchitecture_Grates_grt01HA_Mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "BDC60E88-4182A3CC-B25C578D-7AFC73F1"
+    }
+  }
+}

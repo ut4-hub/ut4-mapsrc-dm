@@ -1,0 +1,147 @@
+{
+  "name": "DM-Corrugation_Center_Windowgrate_01aw_Mat",
+  "target": "/Game/Maps/DM-Corrugation/DM-Corrugation_Center_Windowgrate_01aw_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/DM-Corrugation_Center_Windowgrate_01aw.DM-Corrugation_Center_Windowgrate_01aw",
+    "/Game/Maps/DM-Corrugation/T/DM-Corrugation_Center_Windowgrate_01aw_N.DM-Corrugation_Center_Windowgrate_01aw_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DM-Corrugation_Center_Windowgrate_01aw_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_230",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_35",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-Corrugation_Center_Windowgrate_01aw_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Center_Windowgrate_01aw_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Corrugation_Center_Windowgrate_01aw_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Center_Windowgrate_01aw_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DM-Corrugation_Center_Windowgrate_01aw_Mat:MaterialExpressionMaterialFunctionCall_98'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Center_Windowgrate_01aw_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Corrugation_Center_Windowgrate_01aw_Mat:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Center_Windowgrate_01aw_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-Corrugation_Center_Windowgrate_01aw_Mat:MaterialExpressionScalarParameter_232'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Center_Windowgrate_01aw_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-Corrugation_Center_Windowgrate_01aw_Mat:MaterialExpressionScalarParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/DM-Corrugation_Center_Windowgrate_01aw_Mat.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "033DB7F7-47BD49FF-D64B4DBF-39F48349"
+    }
+  }
+}

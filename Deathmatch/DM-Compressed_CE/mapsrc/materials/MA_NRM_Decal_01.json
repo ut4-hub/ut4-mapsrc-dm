@@ -1,0 +1,72 @@
+{
+  "name": "MA_NRM_Decal_01",
+  "target": "/Game/madandy/Materials/MA_NRM_Decal_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/madandy/Textures/MA_Compressed.MA_Compressed",
+    "/Game/madandy/Textures/MA_Compressed_nrm.MA_Compressed_nrm"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MA_NRM_Decal_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Decal_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Decals/M_Liandri_Decal_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness Max",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "F1AC4A77-46D13241-AFD4DBAF-56DF8E42"
+        },
+        {
+          "ParameterName": "Roughness Min",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E56A5512-4D644C6C-5D76179F-E7DA5A8F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MA_Compressed'",
+            "ObjectPath": "UnrealTournament/Content/madandy/Textures/MA_Compressed.0"
+          },
+          "ExpressionGUID": "B65883DC-4A6F838B-FF5491BC-A94C2287"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MA_Compressed_nrm'",
+            "ObjectPath": "UnrealTournament/Content/madandy/Textures/MA_Compressed_nrm.0"
+          },
+          "ExpressionGUID": "3CD1F33A-435621ED-44099781-F484CB80"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.136627,
+            "G": 0.635009,
+            "B": 0.775,
+            "A": 1.0,
+            "Hex": "67D1E4"
+          },
+          "ExpressionGUID": "24DD1C2B-491B030C-D616D1A1-544117C8"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

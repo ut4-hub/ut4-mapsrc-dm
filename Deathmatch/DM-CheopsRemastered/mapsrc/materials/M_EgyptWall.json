@@ -1,0 +1,313 @@
+{
+  "name": "M_EgyptWall",
+  "target": "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/EgyptWall_ambientOcclusion.EgyptWall_ambientOcclusion",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/EgyptWall_baseColor.EgyptWall_baseColor",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/EgyptWall_height.EgyptWall_height",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/EgyptWall_normal.EgyptWall_normal",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/EgyptWall_roughness.EgyptWall_roughness",
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/EgyptWall_specularLevel.EgyptWall_specularLevel",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Metal_01_D.T_Metal_01_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_EgyptWall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EgyptWall:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EgyptWall:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EgyptWall:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EgyptWall:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EgyptWall:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EgyptWall:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EgyptWall:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EgyptWall:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EgyptWall:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_EgyptWall:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_EgyptWall:MaterialExpressionStaticBoolParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EgyptWall:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_EgyptWall:MaterialExpressionStaticBoolParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_EgyptWall:MaterialExpressionStaticBoolParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EgyptWall:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_EgyptWall:MaterialExpressionStaticBoolParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_EgyptWall:MaterialExpressionStaticBoolParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EgyptWall:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EgyptWall:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_EgyptWall:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EgyptWall:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_EgyptWall.11"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "7058934F-46DB6582-B35FDDAE-4F588F95",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Darken'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Darken"
+          }
+        },
+        {
+          "StateId": "1FEE6B2B-4E2B3B94-60674985-44945813",
+          "Function": {
+            "ObjectName": "MaterialFunction'3PointLevels'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/3PointLevels"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "98D47079-40D8365F-C2A36B93-6444EF24"
+    }
+  }
+}

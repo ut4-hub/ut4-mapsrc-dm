@@ -1,0 +1,124 @@
+{
+  "name": "AbaddonArchitecture_Base_bas09go_Mat",
+  "target": "/Game/Maps/DM-Corrugation/AbaddonArchitecture_Base_bas09go_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/AbaddonArchitecture_Base_bas09go.AbaddonArchitecture_Base_bas09go",
+    "/Game/Maps/DM-Corrugation/T/AbaddonArchitecture_Base_bas09go_N.AbaddonArchitecture_Base_bas09go_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Base_bas09go_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_44",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_147",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonArchitecture_Base_bas09go_Mat:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Base_bas09go_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Base_bas09go_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Base_bas09go_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Base_bas09go_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Base_bas09go_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'AbaddonArchitecture_Base_bas09go_Mat:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Base_bas09go_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Base_bas09go_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Base_bas09go_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Base_bas09go_Mat:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Base_bas09go_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Base_bas09go_Mat:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/AbaddonArchitecture_Base_bas09go_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "38360D47-40F77702-6DC4EBB0-46B18099"
+    }
+  }
+}

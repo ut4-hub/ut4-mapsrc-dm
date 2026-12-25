@@ -1,0 +1,72 @@
+{
+  "name": "MI_Liandri_DrillA_SC_White",
+  "target": "/Game/Maps/ConfluxContent/MI_Liandri_DrillA_SC_White",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_M.T_Liandri_DrillWhole_A_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_N.T_Liandri_DrillWhole_A_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_DrillA_SC_White",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "56C76CE4-4BD4545C-AA0FF9A2-2368399E"
+        },
+        {
+          "ParameterName": "Grime Mask Strength",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "29D852AC-4C283457-72090985-BD956030"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DrillWhole_A_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DrillWhole_A_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_A_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.164,
+            "G": 0.442885,
+            "B": 0.8,
+            "A": 1.0,
+            "Hex": "71B2E8"
+          },
+          "ExpressionGUID": "13D3BB18-4FCA1090-467DD68A-1ACA6C42"
+        }
+      ]
+    }
+  }
+}

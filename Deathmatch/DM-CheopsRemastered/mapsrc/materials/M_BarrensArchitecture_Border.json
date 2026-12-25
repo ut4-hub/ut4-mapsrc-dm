@@ -1,0 +1,131 @@
+{
+  "name": "M_BarrensArchitecture_Border",
+  "target": "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-Cheops-UT4-V01/BarrensArchitecture_Borders_bdr01BA.BarrensArchitecture_Borders_bdr01BA"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BarrensArchitecture_Border",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 160,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BarrensArchitecture_Border:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BarrensArchitecture_Border:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BarrensArchitecture_Border:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BarrensArchitecture_Border:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BarrensArchitecture_Border:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BarrensArchitecture_Border:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BarrensArchitecture_Border:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BarrensArchitecture_Border:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_BarrensArchitecture_Border:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_BarrensArchitecture_Border:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_BarrensArchitecture_Border.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "1FEE6B2B-4E2B3B94-60674985-44945813",
+          "Function": {
+            "ObjectName": "MaterialFunction'3PointLevels'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/3PointLevels"
+          }
+        },
+        {
+          "StateId": "1FEE6B2B-4E2B3B94-60674985-44945813",
+          "Function": {
+            "ObjectName": "MaterialFunction'3PointLevels'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/3PointLevels"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D1B78A8B-4DF171A7-A4519A8E-2EE96F28"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Soap_Decal",
+  "target": "/Game/Decals/SoapsDecals/Soap_Decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Decals/SoapsDecals/imageedit_15_2756599581.imageedit_15_2756599581"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Soap_Decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Soap_Decal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Decals/SoapsDecals/Soap_Decal.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7C1006B4-41B315E2-1DCCDF8E-038009C9"
+    }
+  }
+}

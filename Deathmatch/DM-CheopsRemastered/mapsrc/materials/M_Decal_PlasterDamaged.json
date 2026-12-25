@@ -1,0 +1,157 @@
+{
+  "name": "M_Decal_PlasterDamaged",
+  "target": "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain_1.T_Decal_Stain_1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain_N.T_Decal_Stain_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_PlasterDamaged",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 656,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_PlasterDamaged:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_PlasterDamaged:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Decal_PlasterDamaged:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_PlasterDamaged:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_PlasterDamaged:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_PlasterDamaged:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_PlasterDamaged:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_PlasterDamaged:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_PlasterDamaged:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_PlasterDamaged:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_PlasterDamaged:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_PlasterDamaged:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_PlasterDamaged:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/M_Decal_PlasterDamaged.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "1FEE6B2B-4E2B3B94-60674985-44945813",
+          "Function": {
+            "ObjectName": "MaterialFunction'3PointLevels'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/3PointLevels"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C24E032E-44DCD576-74D30F83-B5889C77"
+    }
+  }
+}

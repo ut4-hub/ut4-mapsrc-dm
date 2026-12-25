@@ -1,0 +1,124 @@
+{
+  "name": "M_Smokey_Ribbon_01",
+  "target": "/Game/Elemental/Effects/Fx_Magic/Materials/M_Smokey_Ribbon_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Effects/Fx_DustAndDebris/Materials/T_NoiseNormal_01.T_NoiseNormal_01",
+    "/Game/Elemental/Effects/Fx_Magic/Materials/T_Smoke_Mist_Tile.T_Smoke_Mist_Tile"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Smokey_Ribbon_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_29",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_29",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_29",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithBeamTrails": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Smokey_Ribbon_01:MaterialExpressionMaterialFunctionCall_29'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Magic/Materials/M_Smokey_Ribbon_01.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Smokey_Ribbon_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Magic/Materials/M_Smokey_Ribbon_01.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Smokey_Ribbon_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Magic/Materials/M_Smokey_Ribbon_01.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "68B0E9D7-49FBCC63-6E6374AB-673664FD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ConvertFromDiffSpec'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec"
+          }
+        }
+      ],
+      "StateId": "A9B8E552-40C1B7D1-4ED13989-1191FA53"
+    }
+  }
+}

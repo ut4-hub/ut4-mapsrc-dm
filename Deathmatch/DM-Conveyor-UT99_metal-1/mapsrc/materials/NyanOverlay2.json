@@ -1,0 +1,179 @@
+{
+  "name": "NyanOverlay2",
+  "target": "/Game/MetalCustom/NyanCatDeemer/Material/NyanOverlay2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/NyanCatDeemer/Textures/NyanBGSparklesSheet.NyanBGSparklesSheet",
+    "/Game/MetalCustom/NyanCatDeemer/Textures/NyanCat_Face_Overlay6.NyanCat_Face_Overlay6",
+    "/Game/RestrictedAssets/Proto/UI/HUD/Crosshair/HUD_sniper_ring2.HUD_sniper_ring2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NyanOverlay2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_UI",
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NyanOverlay2:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanOverlay2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NyanOverlay2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanOverlay2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NyanOverlay2:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanOverlay2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NyanOverlay2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanOverlay2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'NyanOverlay2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanOverlay2.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NyanOverlay2:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanOverlay2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NyanOverlay2:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanOverlay2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NyanOverlay2:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanOverlay2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "13E52942-47A55759-E0B76B89-1881CA66",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Lighten'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Lighten"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "9CA10CD6-44385C18-9FE5B7B6-5A4EB9D8",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlipBook'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/FlipBook.2"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        },
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2D278317-475689F1-2643F79F-59799C77"
+    }
+  }
+}

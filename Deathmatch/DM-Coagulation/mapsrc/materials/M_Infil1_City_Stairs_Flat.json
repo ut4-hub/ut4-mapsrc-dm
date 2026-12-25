@@ -1,0 +1,150 @@
+{
+  "name": "M_Infil1_City_Stairs_Flat",
+  "target": "/Game/Env/Infil1_City_Decos/Material/M_Infil1_City_Stairs_Flat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Env/Infil1_City_Decos/Texture/T_Infil1_City_Stairs_Flat_M.T_Infil1_City_Stairs_Flat_M",
+    "/Game/Env/Infil1_City_Decos/Texture/T_Infil1_City_Stairs_Flat_N.T_Infil1_City_Stairs_Flat_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Infil1_City_Stairs_Flat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 104,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_City_Stairs_Flat:MaterialExpressionMaterialFunctionCall_196'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_City_Decos/Material/M_Infil1_City_Stairs_Flat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_City_Stairs_Flat:MaterialExpressionMaterialFunctionCall_197'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_City_Decos/Material/M_Infil1_City_Stairs_Flat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_City_Stairs_Flat:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_City_Decos/Material/M_Infil1_City_Stairs_Flat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_City_Stairs_Flat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_City_Decos/Material/M_Infil1_City_Stairs_Flat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_City_Stairs_Flat:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_City_Decos/Material/M_Infil1_City_Stairs_Flat.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_City_Stairs_Flat:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Env/Infil1_City_Decos/Material/M_Infil1_City_Stairs_Flat.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "8EC0E730-45CEFC80-E76E02B8-9FDC70EB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_AO'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AO"
+          }
+        },
+        {
+          "StateId": "B048DF4D-4012F5F6-C00089BA-AF86CFD0",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Generic_Concrete_Base07'",
+            "ObjectPath": "UnrealTournament/Content/Env/Infrastructure/Concrete/MaterialLayers/ML_Infil1_Generic_Concrete_Base07.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "860B3389-4BABD449-30DB0397-C38E55D9"
+    }
+  }
+}

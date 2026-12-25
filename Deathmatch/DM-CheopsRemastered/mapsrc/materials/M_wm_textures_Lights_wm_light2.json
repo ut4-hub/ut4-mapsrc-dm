@@ -1,0 +1,86 @@
+{
+  "name": "M_wm_textures_Lights_wm_light2",
+  "target": "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_wm_textures_Lights_wm_light2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/wm_textures_Lights_wm_light2.wm_textures_Lights_wm_light2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_wm_textures_Lights_wm_light2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_wm_textures_Lights_wm_light2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_wm_textures_Lights_wm_light2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wm_textures_Lights_wm_light2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_wm_textures_Lights_wm_light2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_wm_textures_Lights_wm_light2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_wm_textures_Lights_wm_light2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_wm_textures_Lights_wm_light2:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Mogno/Maps/DM-Cheops-Mog/1MogMats/Tex/Old/M_wm_textures_Lights_wm_light2.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B1C81F8A-4DDBAE99-A607899F-EBFCC855",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_LinearLight'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_LinearLight"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A4E98E4B-405390DD-E8450F81-289AD16F"
+    }
+  }
+}

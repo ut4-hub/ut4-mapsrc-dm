@@ -1,0 +1,120 @@
+{
+  "name": "Albatross_architecture_Floor_advoldbtile_Mat",
+  "target": "/Game/Maps/DM-Codex-UT99/Albatross_architecture_Floor_advoldbtile_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Codex-UT99/Textures/Albatross_architecture_Floor_advoldbtile.Albatross_architecture_Floor_advoldbtile",
+    "/Game/Maps/DM-Codex-UT99/Textures/Albatross_architecture_Floor_advoldbtile_N.Albatross_architecture_Floor_advoldbtile_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Albatross_architecture_Floor_advoldbtile_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Albatross_architecture_Floor_advoldbtile_Mat:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Albatross_architecture_Floor_advoldbtile_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Albatross_architecture_Floor_advoldbtile_Mat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Albatross_architecture_Floor_advoldbtile_Mat.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Albatross_architecture_Floor_advoldbtile_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Albatross_architecture_Floor_advoldbtile_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Albatross_architecture_Floor_advoldbtile_Mat:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Albatross_architecture_Floor_advoldbtile_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Albatross_architecture_Floor_advoldbtile_Mat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Albatross_architecture_Floor_advoldbtile_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Albatross_architecture_Floor_advoldbtile_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Albatross_architecture_Floor_advoldbtile_Mat.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3E065B60-48E59556-9E21A0B4-40CF0DD6"
+    }
+  }
+}

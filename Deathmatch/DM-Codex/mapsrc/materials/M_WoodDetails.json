@@ -1,0 +1,96 @@
+{
+  "name": "M_WoodDetails",
+  "target": "/Game/Maps/DM-Codex-UT99/FantVill/Materials/M_WoodDetails",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Codex-UT99/FantVill/Textures/T_WoodDetails_BC.T_WoodDetails_BC",
+    "/Game/Maps/DM-Codex-UT99/FantVill/Textures/T_WoodDetails_N.T_WoodDetails_N",
+    "/Game/Maps/DM-Codex-UT99/FantVill/Textures/T_WoodDetails_ORM.T_WoodDetails_ORM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WoodDetails",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WoodDetails:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/FantVill/Materials/M_WoodDetails.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WoodDetails:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/FantVill/Materials/M_WoodDetails.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WoodDetails:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/FantVill/Materials/M_WoodDetails.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "18071193-4A57F93F-B549858A-35A6B5FF"
+    }
+  }
+}

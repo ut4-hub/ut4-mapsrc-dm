@@ -1,0 +1,143 @@
+{
+  "name": "Compress_General_CompLightB_t_Mat",
+  "target": "/Game/Maps/DM-Corrugation/Compress_General_CompLightB_t_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/Compress_General_CompLightB_t.Compress_General_CompLightB_t",
+    "/Game/Maps/DM-Corrugation/T/Compress_General_CompLightB_t_N.Compress_General_CompLightB_t_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Compress_General_CompLightB_t_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_202",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_113",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_370",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_128",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Compress_General_CompLightB_t_Mat:MaterialExpressionMaterialFunctionCall_128'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Compress_General_CompLightB_t_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Compress_General_CompLightB_t_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Compress_General_CompLightB_t_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Compress_General_CompLightB_t_Mat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Compress_General_CompLightB_t_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Compress_General_CompLightB_t_Mat:MaterialExpressionStaticBoolParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Compress_General_CompLightB_t_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Compress_General_CompLightB_t_Mat:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Compress_General_CompLightB_t_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Compress_General_CompLightB_t_Mat:MaterialExpressionScalarParameter_204'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Compress_General_CompLightB_t_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Compress_General_CompLightB_t_Mat:MaterialExpressionScalarParameter_163'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Compress_General_CompLightB_t_Mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7304A1B0-4C04C1C8-5EFDD3A6-1E45A3C3"
+    }
+  }
+}

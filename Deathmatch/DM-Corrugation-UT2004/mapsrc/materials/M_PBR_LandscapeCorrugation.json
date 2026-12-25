@@ -1,0 +1,351 @@
+{
+  "name": "M_PBR_LandscapeCorrugation",
+  "target": "/Game/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/T_Grass01_A2.T_Grass01_A2",
+    "/Game/Maps/DM-Corrugation/T/T_Grass01_H.T_Grass01_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_N.T_Grass01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_D_R.T_gravelTile_01A_D_R",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_H.T_gravelTile_01A_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_N.T_gravelTile_01A_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_M.T_Mud02_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PBR_LandscapeCorrugation",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_20",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "EditorX": 1040,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_PBR_LandscapeCorrugation:MaterialExpressionLandscapeLayerBlend_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_PBR_LandscapeCorrugation:MaterialExpressionLandscapeLayerBlend_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'M_PBR_LandscapeCorrugation:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_PBR_LandscapeCorrugation:MaterialExpressionQualitySwitch_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_PBR_LandscapeCorrugation:MaterialExpressionQualitySwitch_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_PBR_LandscapeCorrugation:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_PBR_LandscapeCorrugation:MaterialExpressionLandscapeLayerBlend_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_PBR_LandscapeCorrugation:MaterialExpressionLandscapeLayerCoords_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerSample'M_PBR_LandscapeCorrugation:MaterialExpressionLandscapeLayerSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeGrassOutput'M_PBR_LandscapeCorrugation:MaterialExpressionLandscapeGrassOutput_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PBR_LandscapeCorrugation:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_PBR_LandscapeCorrugation:MaterialExpressionLandscapeLayerBlend_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PBR_LandscapeCorrugation:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_LandscapeCorrugation:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_LandscapeCorrugation:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Landscape/M_PBR_LandscapeCorrugation.23"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "StateId": "8F536E7D-43070E60-BDBA5DB2-F0046D8F"
+    }
+  }
+}

@@ -1,0 +1,514 @@
+{
+  "name": "M_CliffsAndRocks",
+  "target": "/Game/_Lost/M_CliffsAndRocks",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Lost/T_Cliff_1_2_AORoughMet.T_Cliff_1_2_AORoughMet",
+    "/Game/_Lost/T_Cliff_1_2_D.T_Cliff_1_2_D",
+    "/Game/_Lost/T_DummyBasecolor.T_DummyBasecolor",
+    "/Game/_Lost/T_DummyGrayscale.T_DummyGrayscale",
+    "/Game/_Lost/T_DummyMask.T_DummyMask",
+    "/Game/_Lost/T_DummyNormal.T_DummyNormal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CliffsAndRocks",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_CliffsAndRocks:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.39"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.35"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.56"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CliffsAndRocks:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CliffsAndRocks:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CliffsAndRocks:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CliffsAndRocks:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.59"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CliffsAndRocks:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.60"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.47"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_CliffsAndRocks:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CliffsAndRocks:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.61"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.53"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_25'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.51"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CliffsAndRocks:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.42"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CliffsAndRocks:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.30"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CliffsAndRocks:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CliffsAndRocks:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/_Lost/M_CliffsAndRocks.9"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        },
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        },
+        {
+          "StateId": "8889FBD6-41B2CC46-BEF5AA84-C3E308A4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/_Lost/MF_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "8889FBD6-41B2CC46-BEF5AA84-C3E308A4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/_Lost/MF_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "8889FBD6-41B2CC46-BEF5AA84-C3E308A4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/_Lost/MF_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "801CC894-4ABB815C-EC17D6A0-5E0299D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CombineNormal'",
+            "ObjectPath": "UnrealTournament/Content/_Lost/MF_CombineNormal.0"
+          }
+        },
+        {
+          "StateId": "801CC894-4ABB815C-EC17D6A0-5E0299D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CombineNormal'",
+            "ObjectPath": "UnrealTournament/Content/_Lost/MF_CombineNormal.0"
+          }
+        },
+        {
+          "StateId": "8889FBD6-41B2CC46-BEF5AA84-C3E308A4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/_Lost/MF_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7305604D-46AE21E3-88E23981-87A0A67F"
+    }
+  }
+}

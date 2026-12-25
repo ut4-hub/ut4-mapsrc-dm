@@ -1,0 +1,108 @@
+{
+  "name": "MI_sculptedfloorboards_Codex",
+  "target": "/Game/Maps/DM-Codex-UT99/MI_sculptedfloorboards_Codex",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_AO.sculptedfloorboards4_AO",
+    "/Game/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_basecolor.sculptedfloorboards4_basecolor",
+    "/Game/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_height.sculptedfloorboards4_height",
+    "/Game/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_normal.sculptedfloorboards4_normal",
+    "/Game/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_roughness.sculptedfloorboards4_roughness",
+    "/Game/Maps/DM-Codex-UT99/Textures/T_Baseline_mask.T_Baseline_mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_sculptedfloorboards_Codex",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_POM_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/M_POM_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "POM Height",
+          "ParameterValue": 0.550459,
+          "ExpressionGUID": "BDB52F48-40B41C7C-B9C88B81-40E97882"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'sculptedfloorboards4_height'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_height.0"
+          },
+          "ExpressionGUID": "83CAEB84-455B14F3-543D6AA8-8A63852D"
+        },
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'sculptedfloorboards4_basecolor'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_basecolor.0"
+          },
+          "ExpressionGUID": "27B1F88A-42F6E4CC-FE6784B0-55F0687D"
+        },
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'sculptedfloorboards4_AO'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_AO.0"
+          },
+          "ExpressionGUID": "A6F8C89F-4D593C84-C4554590-85AA61AA"
+        },
+        {
+          "ParameterName": "Metallic Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Baseline_mask'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Textures/T_Baseline_mask.0"
+          },
+          "ExpressionGUID": "00FECBFE-48D681D4-9570309B-DEB07407"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'sculptedfloorboards4_normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_normal.0"
+          },
+          "ExpressionGUID": "0A0C78CC-470C6C12-51191495-799495F3"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'sculptedfloorboards4_roughness'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Codex-UT99/Textures/sculptedfloorboards4_roughness.0"
+          },
+          "ExpressionGUID": "530F2A2A-43CE772F-BCADF392-81323288"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Metallic",
+        "value": true,
+        "overridden": true,
+        "guid": "1EAEDD3646FCED06AE5E8988F3A0CCEF"
+      },
+      {
+        "name": "Use POM",
+        "value": true,
+        "overridden": true,
+        "guid": "99F08ED1473A1438B313D8B56483D11D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": "M_Decal_RGB_MASTER",
+  "target": "/Game/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Drip_Decal_01.T_Drip_Decal_01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_03_D.T_Moss_03_D",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/Textures/Blank_Normal.Blank_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_RGB_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal_RGB_MASTER:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal_RGB_MASTER:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Decal_RGB_MASTER:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_RGB_MASTER:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_RGB_MASTER:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_RGB_MASTER:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_RGB_MASTER:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_RGB_MASTER:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_RGB_MASTER:MaterialExpressionScalarParameter_110'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_RGB_MASTER:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_RGB_MASTER:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/M_Decal_RGB_MASTER.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "98285A17-4908E954-F7FF7080-E5ECBF6F"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "CoreSpark",
+  "target": "/Game/Elemental/Effects/Fx_Magic/Materials/CoreSpark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Effects/Fx_Magic/Materials/T_Spark_Base_01.T_Spark_Base_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "CoreSpark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'CoreSpark:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Magic/Materials/CoreSpark.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "CBC6AEE3-4A60493E-353E7484-181B76CB"
+    }
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "name": "M_Master_GlassBase2",
+  "target": "/Game/_Chroma/M_Master_GlassBase2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Chroma/T_GlassDisplay.T_GlassDisplay"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Master_GlassBase2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_GlassBase2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_GlassBase2.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_GlassBase2:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_GlassBase2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_GlassBase2:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_GlassBase2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_GlassBase2:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_GlassBase2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_GlassBase2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Chroma/M_Master_GlassBase2.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "RefractionMode": "RM_PixelNormalOffset",
+      "StateId": "CA6B8495-460186AA-E5EF0D9B-EA1F4AB3"
+    }
+  }
+}

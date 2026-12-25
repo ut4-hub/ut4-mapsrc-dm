@@ -1,0 +1,101 @@
+{
+  "name": "Shiptech_Floors_flr13CS_Mat",
+  "target": "/Game/Maps/DM-Corrugation/Shiptech_Floors_flr13CS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/Shiptech_Floors_flr13CS.Shiptech_Floors_flr13CS",
+    "/Game/Maps/DM-Corrugation/T/Shiptech_Floors_flr13CS_N.Shiptech_Floors_flr13CS_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Shiptech_Floors_flr13CS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_316",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_21",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Shiptech_Floors_flr13CS_Mat:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Shiptech_Floors_flr13CS_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Shiptech_Floors_flr13CS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Shiptech_Floors_flr13CS_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Shiptech_Floors_flr13CS_Mat:MaterialExpressionTextureSample_72'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Shiptech_Floors_flr13CS_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Shiptech_Floors_flr13CS_Mat:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Shiptech_Floors_flr13CS_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Shiptech_Floors_flr13CS_Mat:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/Shiptech_Floors_flr13CS_Mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F349AC16-41A3A1BD-A6E7C0BF-C221DBCF"
+    }
+  }
+}

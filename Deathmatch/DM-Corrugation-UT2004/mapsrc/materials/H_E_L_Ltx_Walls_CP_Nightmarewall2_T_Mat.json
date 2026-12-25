@@ -1,0 +1,101 @@
+{
+  "name": "H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat",
+  "target": "/Game/Maps/DM-Corrugation/H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation/T/H_E_L_Ltx_Walls_CP_Nightmarewall2_T.H_E_L_Ltx_Walls_CP_Nightmarewall2_T",
+    "/Game/Maps/DM-Corrugation/T/H_E_L_Ltx_Walls_CP_Nightmarewall2_T_N.H_E_L_Ltx_Walls_CP_Nightmarewall2_T_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_243",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_274",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_341",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat:MaterialExpressionMaterialFunctionCall_341'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat:MaterialExpressionScalarParameter_245'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat:MaterialExpressionScalarParameter_376'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation/H_E_L_Ltx_Walls_CP_Nightmarewall2_T_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "18815923-4CFF28FB-265BBB8C-E2C81D94"
+    }
+  }
+}
