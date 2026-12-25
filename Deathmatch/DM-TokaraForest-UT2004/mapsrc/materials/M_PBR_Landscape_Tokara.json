@@ -1,0 +1,244 @@
+{
+  "name": "M_PBR_Landscape_Tokara",
+  "target": "/Game/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-TokaraForest-UT2004/Textures/T_Grass01_A2.T_Grass01_A2",
+    "/Game/Maps/DM-TokaraForest-UT2004/Textures/T_Grass01_H.T_Grass01_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_N.T_Grass01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_D_R.T_gravelTile_01A_D_R",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_N.T_gravelTile_01A_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud01_H.T_Mud01_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PBR_Landscape_Tokara",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_27",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_24",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "EditorX": 224,
+      "EditorY": 208,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_PBR_Landscape_Tokara:MaterialExpressionLandscapeLayerBlend_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'M_PBR_Landscape_Tokara:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_PBR_Landscape_Tokara:MaterialExpressionLandscapeLayerBlend_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_PBR_Landscape_Tokara:MaterialExpressionLandscapeLayerBlend_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_PBR_Landscape_Tokara:MaterialExpressionLandscapeLayerBlend_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_PBR_Landscape_Tokara:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PBR_Landscape_Tokara:MaterialExpressionMaterialFunctionCall_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_Landscape_Tokara:MaterialExpressionScalarParameter_73'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_Landscape_Tokara:MaterialExpressionScalarParameter_74'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_Landscape_Tokara:MaterialExpressionScalarParameter_82'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_Landscape_Tokara:MaterialExpressionScalarParameter_85'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PBR_Landscape_Tokara:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_Landscape_Tokara:MaterialExpressionScalarParameter_86'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PBR_Landscape_Tokara:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/M_PBR_Landscape_Tokara.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "StateId": "BAA7A7AA-4D1B3BF3-5D9A75B4-D52DC9CB"
+    }
+  }
+}

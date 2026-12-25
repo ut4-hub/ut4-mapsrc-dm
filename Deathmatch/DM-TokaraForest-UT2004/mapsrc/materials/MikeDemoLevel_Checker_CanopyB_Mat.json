@@ -1,0 +1,101 @@
+{
+  "name": "MikeDemoLevel_Checker_CanopyB_Mat",
+  "target": "/Game/Maps/DM-TokaraForest-UT2004/MikeDemoLevel_Checker_CanopyB_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-TokaraForest-UT2004/Textures/MikeDemoLevel_Checker_CanopyB.MikeDemoLevel_Checker_CanopyB",
+    "/Game/Maps/DM-TokaraForest-UT2004/Textures/MikeDemoLevel_Checker_CanopyB_N.MikeDemoLevel_Checker_CanopyB_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MikeDemoLevel_Checker_CanopyB_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MikeDemoLevel_Checker_CanopyB_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/MikeDemoLevel_Checker_CanopyB_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MikeDemoLevel_Checker_CanopyB_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/MikeDemoLevel_Checker_CanopyB_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MikeDemoLevel_Checker_CanopyB_Mat:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/MikeDemoLevel_Checker_CanopyB_Mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F18C4842-4B0D1AF9-63B752B1-EB459EA4"
+    }
+  }
+}

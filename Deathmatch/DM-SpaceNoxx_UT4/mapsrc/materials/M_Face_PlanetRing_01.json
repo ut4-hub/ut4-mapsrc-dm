@@ -1,0 +1,136 @@
+{
+  "name": "M_Face_PlanetRing_01",
+  "target": "/Game/madandy/Materials/M_Face_PlanetRing_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/madandy/Textures/T_PlanetRing_02.T_PlanetRing_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Face_PlanetRing_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Face_PlanetRing_01:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/M_Face_PlanetRing_01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Face_PlanetRing_01:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/M_Face_PlanetRing_01.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Face_PlanetRing_01:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/M_Face_PlanetRing_01.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "93E29C32-43974BBA-134D8889-4703412A",
+          "Function": {
+            "ObjectName": "MaterialFunction'PanTextureCoordinateFrom-1toN+1'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/UVs/PanTextureCoordinateFrom-1toN+1.6"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "E346E615-4EF902CE-CE31759A-24DDBA55",
+          "Function": {
+            "ObjectName": "MaterialFunction'PanTextureCoordinateChannelfrom-1ton+1'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/PanTextureCoordinateChannelfrom-1toN+1"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "54FADF99-4C20B3FB-A1375886-57CDC509"
+    }
+  }
+}

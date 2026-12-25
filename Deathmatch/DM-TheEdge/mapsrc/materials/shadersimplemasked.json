@@ -1,0 +1,180 @@
+{
+  "name": "shadersimplemasked",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/T_Diffuse.T_Diffuse",
+    "/Game/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/T_Emissive.T_Emissive",
+    "/Game/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/T_Normal.T_Normal",
+    "/Game/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/T_ReflectionMask.T_ReflectionMask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "shadersimplemasked",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_13",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 304,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'shadersimplemasked:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'shadersimplemasked:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'shadersimplemasked:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'shadersimplemasked:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'shadersimplemasked:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'shadersimplemasked:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'shadersimplemasked:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'shadersimplemasked:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'shadersimplemasked:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'shadersimplemasked:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'shadersimplemasked:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'shadersimplemasked:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'shadersimplemasked:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-TheEdge-UT3/shadersimplemasked.8"
+        }
+      ],
+      "StateId": "5D684B94-46DD8CA2-C4AAFEAD-EAD5709B"
+    }
+  }
+}

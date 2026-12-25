@@ -1,0 +1,155 @@
+{
+  "name": "M_WorldGridMaterial_Landscape",
+  "target": "/Game/M_WorldGridMaterial_Landscape",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/T_Default_Material_Grid_M.T_Default_Material_Grid_M",
+    "/Engine/EngineMaterials/T_Default_Material_Grid_N.T_Default_Material_Grid_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WorldGridMaterial_Landscape",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WorldGridMaterial_Landscape:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/M_WorldGridMaterial_Landscape.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WorldGridMaterial_Landscape:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/M_WorldGridMaterial_Landscape.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WorldGridMaterial_Landscape:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/M_WorldGridMaterial_Landscape.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WorldGridMaterial_Landscape:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/M_WorldGridMaterial_Landscape.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WorldGridMaterial_Landscape:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/M_WorldGridMaterial_Landscape.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WorldGridMaterial_Landscape:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/M_WorldGridMaterial_Landscape.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'M_WorldGridMaterial_Landscape:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/M_WorldGridMaterial_Landscape.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "StateId": "26658A8E-4AAF0F77-2C5B2293-DF68F1C8"
+    }
+  }
+}

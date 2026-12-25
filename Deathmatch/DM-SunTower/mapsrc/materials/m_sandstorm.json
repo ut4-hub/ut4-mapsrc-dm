@@ -1,0 +1,71 @@
+{
+  "name": "m_sandstorm",
+  "target": "/Game/RestrictedAssets/Maps/P4V/Y2021A-Y2-LD-M3TH/Content/Tamar/Materials/m_sandstorm",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_WhiteDesert_Pebbles01_A.T_WhiteDesert_Pebbles01_A",
+    "/Game/StarterContent/Textures/T_Smoke_SubUV.T_Smoke_SubUV"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "m_sandstorm",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 3.0,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'm_sandstorm:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2021A-Y2-LD-M3TH/Content/Tamar/Materials/m_sandstorm.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'm_sandstorm:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Y2021A-Y2-LD-M3TH/Content/Tamar/Materials/m_sandstorm.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0D14A133-41CAF327-DA1C2483-26384850"
+    }
+  }
+}

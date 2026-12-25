@@ -1,0 +1,102 @@
+{
+  "name": "M_UDamage2",
+  "target": "/Game/RestrictedAssets/Pickups/Powerups/Assets/M_UDamage2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Pickups/Powerups/Assets/T_Pickups_UDamage_D.T_Pickups_UDamage_D",
+    "/Game/RestrictedAssets/Pickups/Powerups/Assets/T_Pickups_UDamage_N.T_Pickups_UDamage_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_UDamage2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_32"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 384,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_UDamage2:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Powerups/Assets/M_UDamage2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UDamage2:MaterialExpressionTextureSample_84'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Powerups/Assets/M_UDamage2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UDamage2:MaterialExpressionMaterialFunctionCall_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Powerups/Assets/M_UDamage2.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6FAD7E45-4AE25A09-8A87E395-D4436BC4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Pickup_Sheen'",
+            "ObjectPath": "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/MF_Pickup_Sheen"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "D3D5878A-46533F7E-0D0B1E98-97F913FA"
+    }
+  }
+}

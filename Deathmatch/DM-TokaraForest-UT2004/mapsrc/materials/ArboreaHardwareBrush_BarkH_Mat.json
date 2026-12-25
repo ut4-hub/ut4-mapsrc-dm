@@ -1,0 +1,139 @@
+{
+  "name": "ArboreaHardwareBrush_BarkH_Mat",
+  "target": "/Game/Maps/DM-TokaraForest-UT2004/ArboreaHardwareBrush_BarkH_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-TokaraForest-UT2004/Textures/ArboreaHardwareBrush_BarkH.ArboreaHardwareBrush_BarkH",
+    "/Game/Maps/DM-TokaraForest-UT2004/Textures/ArboreaHardwareBrush_BarkH_N.ArboreaHardwareBrush_BarkH_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArboreaHardwareBrush_BarkH_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_124",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_125",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ArboreaHardwareBrush_BarkH_Mat:MaterialExpressionMaterialFunctionCall_124'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/ArboreaHardwareBrush_BarkH_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ArboreaHardwareBrush_BarkH_Mat:MaterialExpressionMaterialFunctionCall_125'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/ArboreaHardwareBrush_BarkH_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaHardwareBrush_BarkH_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/ArboreaHardwareBrush_BarkH_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaHardwareBrush_BarkH_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/ArboreaHardwareBrush_BarkH_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaHardwareBrush_BarkH_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/ArboreaHardwareBrush_BarkH_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaHardwareBrush_BarkH_Mat:MaterialExpressionScalarParameter_160'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/ArboreaHardwareBrush_BarkH_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A19F75FC-461DECB1-93B01387-062E2A97",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-TokaraForest-UT2004/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EA67CF0A-4A39180B-DF527AAB-43CC8839"
+    }
+  }
+}

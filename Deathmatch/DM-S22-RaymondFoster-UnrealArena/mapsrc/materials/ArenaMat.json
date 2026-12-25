@@ -1,0 +1,71 @@
+{
+  "name": "ArenaMat",
+  "target": "/Game/DM-S22-RaymondFoster-UnrealArena/ArenaMat",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArenaMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ArenaMat:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/DM-S22-RaymondFoster-UnrealArena/ArenaMat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ArenaMat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/DM-S22-RaymondFoster-UnrealArena/ArenaMat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ArenaMat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/DM-S22-RaymondFoster-UnrealArena/ArenaMat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "1EFF3EB2-4C70B1B9-F4F5719A-5716FA90",
+          "Function": {
+            "ObjectName": "MaterialFunction'MetallicShading'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Shading/MetallicShading.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C17930BF-4E2BBD41-E223A392-FA1F9ED3"
+    }
+  }
+}

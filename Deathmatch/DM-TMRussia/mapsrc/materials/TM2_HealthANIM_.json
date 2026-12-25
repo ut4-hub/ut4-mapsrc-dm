@@ -1,0 +1,129 @@
+{
+  "name": "TM2_HealthANIM_",
+  "target": "/Game/MichaelBastianelli/TwistedMetal/Stages/TM2/Health/TM2_HealthANIM_",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MichaelBastianelli/TwistedMetal/Stages/TM2/Health/TM2_health_anim_glow.TM2_health_anim_glow",
+    "/Game/MichaelBastianelli/TwistedMetal/Stages/TM2/Health/TM2_health_animted.TM2_health_animted"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TM2_HealthANIM_",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_74",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_75",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_25",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TM2_HealthANIM_:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/MichaelBastianelli/TwistedMetal/Stages/TM2/Health/TM2_HealthANIM_.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TM2_HealthANIM_:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/MichaelBastianelli/TwistedMetal/Stages/TM2/Health/TM2_HealthANIM_.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TM2_HealthANIM_:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/MichaelBastianelli/TwistedMetal/Stages/TM2/Health/TM2_HealthANIM_.3"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "9CA10CD6-44385C18-9FE5B7B6-5A4EB9D8",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlipBook'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/FlipBook.2"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        },
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C366F98B-4C629A8B-966BC3BC-CA692D0C"
+    }
+  }
+}

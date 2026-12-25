@@ -1,0 +1,507 @@
+{
+  "name": "M_FlakCannon",
+  "target": "/Game/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_FlakCannon/Textures/FlackNorm1_AO.FlackNorm1_AO",
+    "/Game/RestrictedAssets/Weapons/Flak/Textures/Old_textures/T_FlakCannon_Decals.T_FlakCannon_Decals",
+    "/Game/RestrictedAssets/Weapons/Flak/Textures/Old_textures/T_FlakCannon_M1.T_FlakCannon_M1",
+    "/Game/RestrictedAssets/Weapons/Flak/Textures/Old_textures/T_FlakCannon_M2.T_FlakCannon_M2",
+    "/Game/RestrictedAssets/Weapons/Flak/Textures/T_FlakCannon_N.T_FlakCannon_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FlakCannon",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_7"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 2640,
+      "EditorY": 80,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_91'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_46'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_94'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_96'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_97'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_98'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_99'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_50'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_100'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_51'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_101'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_102'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_103'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_104'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_105'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_106'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlakCannon:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_FlakCannon:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_FlakCannon:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlakCannon:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/Materials/Old_Materials/M_FlakCannon.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "0B02AFF3-4AF0E23D-C0C45CAE-A26E6A85",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_FLAK_Dark_Metal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/MaterialLayers/ML_FLAK_Dark_Metal.6"
+          }
+        },
+        {
+          "StateId": "4EB10C63-4FDBEC8C-C9190D86-F2B1A27E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_Standard"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "F8AD0EF5-4D0642C4-DD12B591-9321EEBC",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_FLAK_Chrome'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/MaterialLayers/ML_FLAK_Chrome.4"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "EC352795-4C79A19A-69495F92-0494B3A9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_SolidValues'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_SolidValues"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "7EC4B202-4CE4CCC9-3AE2A1B8-230B453F",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_FLAK_Dark_Plastic'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/MaterialLayers/ML_FLAK_Dark_Plastic.4"
+          }
+        },
+        {
+          "StateId": "4E29CA02-46237CEC-99E329BD-C107C1AE",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_ScratchGrime'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Lerp_ScratchGrime"
+          }
+        },
+        {
+          "StateId": "425B6AE2-44F01E1F-124421AF-2A82068F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_ScratchAndGrime'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_ScratchAndGrime"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "890C032A-463B22D6-24551BA2-D33A14B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML__Blank'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialLayers/ML__Blank"
+          }
+        },
+        {
+          "StateId": "EC352795-4C79A19A-69495F92-0494B3A9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MLC_SolidValues'",
+            "ObjectPath": "/Game/RestrictedAssets/MaterialLayerAssets/MaterialFunctions/MaterialLayerConstructors/MLC_SolidValues"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "F2182796-4D47B0FA-DDF03B83-9959089F",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_FLAK_Paint_MASTER'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/MaterialLayers/ML_FLAK_Paint_MASTER.2"
+          }
+        },
+        {
+          "StateId": "AB674131-400B6F8E-5D9A5D9A-BDFE8304",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_FLAK_Rubber_MASTER'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/MaterialLayers/ML_FLAK_Rubber_MASTER.2"
+          }
+        },
+        {
+          "StateId": "A1C92436-4C1559B3-6B560C82-2A38867F",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_FLAK_Copper_MASTER'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/MaterialLayers/ML_FLAK_Copper_MASTER.1"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "F80781CD-4A9A87ED-A3BEAC81-4ACAFFCE",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_FLAK_Dirt_MASTER'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Flak/MaterialLayers/ML_FLAK_Dirt_MASTER.4"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "2C33B839-4994E1DE-C5C779B9-A4E197BB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AO_UT'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MF_AO_UT"
+          }
+        },
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "C5F47F69-4797A73E-C0A07EB7-F2135A90"
+    }
+  }
+}
