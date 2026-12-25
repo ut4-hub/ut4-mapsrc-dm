@@ -1,0 +1,198 @@
+{
+  "name": "MA_SpiderWeb_Mat",
+  "target": "/Game/madandy/Materials/MA_SpiderWeb_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/madandy/Textures/MA_SpinnwebeW.MA_SpinnwebeW",
+    "/Game/madandy/Textures/MA_SpinnwebeW_NORM.MA_SpinnwebeW_NORM",
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Cloudmask.TeamDeco_Cloudmask",
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient.TeamDeco_Gradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MA_SpiderWeb_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -80,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_SpiderWeb_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_SpiderWeb_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_SpiderWeb_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MA_SpiderWeb_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_SpiderWeb_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_SpiderWeb_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_SpiderWeb_Mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_SpiderWeb_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MA_SpiderWeb_Mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_SpiderWeb_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_SpiderWeb_Mat:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_SpiderWeb_Mat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MA_SpiderWeb_Mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_SpiderWeb_Mat.13"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "StateId": "03AB0D5C-42304253-5A5B1E8A-04404A81"
+    }
+  }
+}

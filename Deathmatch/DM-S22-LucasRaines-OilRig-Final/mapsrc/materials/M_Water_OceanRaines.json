@@ -1,0 +1,325 @@
+{
+  "name": "M_Water_OceanRaines",
+  "target": "/Game/StarterContent/Materials/M_Water_OceanRaines",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Perlin_Noise_M.T_Perlin_Noise_M",
+    "/Game/StarterContent/Textures/T_Water_M.T_Water_M",
+    "/Game/StarterContent/Textures/T_Water_N.T_Water_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Water_OceanRaines",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 5,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 6,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 8,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 9,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 10,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 11,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 12,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 13,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 496,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water_OceanRaines:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Water_OceanRaines:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water_OceanRaines:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_OceanRaines:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_OceanRaines:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_OceanRaines:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_OceanRaines:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_OceanRaines:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water_OceanRaines:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Water_OceanRaines:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_OceanRaines:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Water_OceanRaines.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DE4E88E4-4A1C625D-2F36CB91-F942CA49"
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "name": "M_Decal_FloorTraces",
+  "target": "/Game/_Qu0/M_Decal_FloorTraces",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/Factory/Textures/T_Floor_Scratches_and_traces_BCO.T_Floor_Scratches_and_traces_BCO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_FloorTraces",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_30",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 128,
+      "EditorY": -128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_FloorTraces:MaterialExpressionTextureSampleParameter2D_30'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_Decal_FloorTraces.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_FloorTraces:MaterialExpressionScalarParameter_100'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_Decal_FloorTraces.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_FloorTraces:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_Decal_FloorTraces.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_FloorTraces:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_Decal_FloorTraces.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_FloorTraces:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_Decal_FloorTraces.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_FloorTraces:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_Decal_FloorTraces.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_FloorTraces:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_Decal_FloorTraces.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_FloorTraces:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_Decal_FloorTraces.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3BFBFC1B-46543990-F01D1799-4DFDE291"
+    }
+  }
+}

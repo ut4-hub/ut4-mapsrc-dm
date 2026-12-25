@@ -1,0 +1,190 @@
+{
+  "name": "M_Searchlight_Base",
+  "target": "/Game/Effects/Lights/M_Searchlight_Base",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/MapTemplates/TilingNoise05.TilingNoise05",
+    "/Game/Env/Materials/Textures/Noise/TilingNoise03.TilingNoise03",
+    "/Game/Env/Materials/Textures/Noise/TilingNoise04.TilingNoise04"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Searchlight_Base",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithMeshParticles": true,
+      "EditorX": -48,
+      "EditorY": 576,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Searchlight_Base:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Searchlight_Base:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Searchlight_Base:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Searchlight_Base:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Searchlight_Base:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Searchlight_Base:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Searchlight_Base:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Searchlight_Base:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Searchlight_Base:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Lights/M_Searchlight_Base.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "813E27D4-4C7DBB85-5313B39F-CB30CEFE",
+          "Function": {
+            "ObjectName": "MaterialFunction'SCurve'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "813E27D4-4C7DBB85-5313B39F-CB30CEFE",
+          "Function": {
+            "ObjectName": "MaterialFunction'SCurve'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7CBB8620-470F69B4-207054A8-6289BBE6"
+    }
+  }
+}

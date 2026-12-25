@@ -1,0 +1,203 @@
+{
+  "name": "MA_floors_stone_06a_Mat",
+  "target": "/Game/madandy/Materials/MA_floors_stone_06a_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/madandy/Textures/GameBasics_Normals_2.GameBasics_Normals_2",
+    "/Game/madandy/Textures/MA_floors_stone_06.MA_floors_stone_06",
+    "/Game/Textures/T_Concrete_Tiles_M.T_Concrete_Tiles_M",
+    "/Game/Textures/T_Concrete_Tiles_N.T_Concrete_Tiles_N",
+    "/Game/Textures/T_MacroVariation.T_MacroVariation"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MA_floors_stone_06a_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_16",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1264,
+      "EditorY": 528,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_floors_stone_06a_Mat:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_floors_stone_06a_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_floors_stone_06a_Mat:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MA_floors_stone_06a_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MA_floors_stone_06a_Mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_floors_stone_06a_Mat:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_floors_stone_06a_Mat:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MA_floors_stone_06a_Mat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_floors_stone_06a_Mat:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_floors_stone_06a_Mat:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MA_floors_stone_06a_Mat:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_floors_stone_06a_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MA_floors_stone_06a_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/madandy/Materials/MA_floors_stone_06a_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4CC17D83-4C1B0138-477D8AA0-A9280EA9"
+    }
+  }
+}

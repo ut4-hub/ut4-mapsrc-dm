@@ -1,0 +1,202 @@
+{
+  "name": "M_Floor03_2S",
+  "target": "/Game/_Sarr/Materials/M_Floor03_2S",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Sarr/Textures/T_Scifi_Floor_03_AO.T_Scifi_Floor_03_AO",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_03_BC.T_Scifi_Floor_03_BC",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_03_M.T_Scifi_Floor_03_M",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_03_N.T_Scifi_Floor_03_N",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_03_R.T_Scifi_Floor_03_R",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_03_S.T_Scifi_Floor_03_S",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Floor03_2S",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor03_2S:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor03_2S:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor03_2S:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor03_2S:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor03_2S:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor03_2S:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Floor03_2S:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Floor03_2S:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor03_2S:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Floor03_2S:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Floor03_2S:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Floor03_2S:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Floor03_2S:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Floor03_2S:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03_2S.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "StateId": "ABB9F8CA-4CFEC525-5332B0A4-DC8E2D72"
+    }
+  }
+}

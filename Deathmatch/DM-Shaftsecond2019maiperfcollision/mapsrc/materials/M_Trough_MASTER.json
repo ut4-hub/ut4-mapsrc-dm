@@ -1,0 +1,132 @@
+{
+  "name": "M_Trough_MASTER",
+  "target": "/Game/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Trough_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Environment/ThroneRoom_Surfaces/Textures/T_Trough_D.T_Trough_D",
+    "/Game/Elemental/Environment/ThroneRoom_Surfaces/Textures/T_Trough_M.T_Trough_M",
+    "/Game/Elemental/Environment/ThroneRoom_Surfaces/Textures/T_Trough_N.T_Trough_N",
+    "/Game/Elemental/Environment/ThroneRoom_Surfaces/Textures/T_Trough_S.T_Trough_S"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Trough_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_22",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 336,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Trough_MASTER:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Trough_MASTER.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Trough_MASTER:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Trough_MASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Trough_MASTER:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Trough_MASTER.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Trough_MASTER:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Trough_MASTER.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Trough_MASTER:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Trough_MASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Trough_MASTER:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Trough_MASTER.2"
+        },
+        null
+      ],
+      "StateId": "7430F43A-45F30C89-B97A73AC-599F9D5A"
+    }
+  }
+}

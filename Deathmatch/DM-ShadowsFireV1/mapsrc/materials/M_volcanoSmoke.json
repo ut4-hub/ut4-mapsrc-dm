@@ -1,0 +1,456 @@
+{
+  "name": "M_volcanoSmoke",
+  "target": "/Game/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Effects/Fx_Volcano/Textures/T_Volcano_DispMask.T_Volcano_DispMask",
+    "/Game/Elemental/Effects/Fx_Volcano/Textures/T_Volcano_EmissiveMask01.T_Volcano_EmissiveMask01",
+    "/Game/Elemental/Effects/Fx_Volcano/Textures/T_Volcano_EmissiveMask02.T_Volcano_EmissiveMask02",
+    "/Game/Elemental/Effects/Fx_Volcano/Textures/T_Volcano_Occlusion.T_Volcano_Occlusion",
+    "/Game/Elemental/Effects/Fx_Volcano/Textures/T_volcanoSmokeN.T_volcanoSmokeN",
+    "/Game/Elemental/Effects/Fx_Volcano/Textures/T_volcanoSmokeTex.T_volcanoSmokeTex",
+    "/Game/Elemental/Effects/Fx_Volcano/Textures/T_volcanoSmokeTexBlur.T_volcanoSmokeTexBlur",
+    "/Game/Elemental/Effects/Fx_Volcano/Textures/VolcanoSmokeTile.VolcanoSmokeTile",
+    "/Game/Elemental/Environment/TilingClouds/Textures/T_TilingNoise02.T_TilingNoise02",
+    "/Game/Elemental/Environment/TilingClouds/Textures/T_TilingSmoke_2.T_TilingSmoke_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_volcanoSmoke",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_17",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_volcanoSmoke:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_volcanoSmoke:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_volcanoSmoke:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_volcanoSmoke:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.27"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_volcanoSmoke:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_volcanoSmoke:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_volcanoSmoke:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Volcano/Materials/M_volcanoSmoke.21"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "68B0E9D7-49FBCC63-6E6374AB-673664FD",
+          "Function": {
+            "ObjectName": "MaterialFunction'ConvertFromDiffSpec'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/ConvertFromDiffSpec"
+          }
+        },
+        {
+          "StateId": "D22BC710-4366DFEB-69E58D8F-FC8EE43A",
+          "Function": {
+            "ObjectName": "MaterialFunction'SubUV_Function'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions03/Texturing/SubUV_Function.3"
+          }
+        },
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        }
+      ],
+      "StateId": "3F2E94DB-420BB8F7-F88130AE-D13E20D3"
+    }
+  }
+}

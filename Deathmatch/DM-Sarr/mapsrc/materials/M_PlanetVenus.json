@@ -1,0 +1,116 @@
+{
+  "name": "M_PlanetVenus",
+  "target": "/Game/_Thaq/M_PlanetVenus",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Thaq/T_PlanetVenusClouds.T_PlanetVenusClouds",
+    "/Game/_Thaq/T_PlanetVenusLights.T_PlanetVenusLights",
+    "/Game/_Thaq/T_PlanetVenusSurface.T_PlanetVenusSurface"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_PlanetVenus",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Planet'",
+        "ObjectPath": "UnrealTournament/Content/_Thaq/M_Planet.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "CloudsRotationSpeed",
+          "ParameterValue": 0.002,
+          "ExpressionGUID": "2F985F4E-4584BAB2-C8D8E587-7CE0B8AD"
+        },
+        {
+          "ParameterName": "DarkSideMultiplier",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "FC6F70F2-4E2D84B1-4E96BCA7-B5B666D0"
+        },
+        {
+          "ParameterName": "SurfaceColorMultiplier",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "49AC60A8-4C28ABA3-0E49F6A8-202F8C29"
+        },
+        {
+          "ParameterName": "SurfaceRotationSpeed",
+          "ParameterValue": 0.0025,
+          "ExpressionGUID": "6C9267AC-449D223F-09CD95A4-8B03F5C4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "CloudsTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PlanetVenusClouds'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_PlanetVenusClouds.0"
+          },
+          "ExpressionGUID": "5B8B81D4-473C8744-ABEB5AAB-EB4F3D28"
+        },
+        {
+          "ParameterName": "NightLightsTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PlanetVenusLights'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_PlanetVenusLights.0"
+          },
+          "ExpressionGUID": "2B1DD46C-49909119-9E6EA196-98B12468"
+        },
+        {
+          "ParameterName": "SurfaceTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PlanetVenusSurface'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_PlanetVenusSurface.0"
+          },
+          "ExpressionGUID": "E6B9B29E-49E54E48-981DFBA9-CB134D55"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "CloudsTint",
+          "ParameterValue": {
+            "R": 0.43,
+            "G": 0.56,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "AFC6FF"
+          },
+          "ExpressionGUID": "08086165-4927FDB4-6FCD1D87-11A92EED"
+        },
+        {
+          "ParameterName": "NightLightsTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.5,
+            "Hex": "7FFFFFFF"
+          },
+          "ExpressionGUID": "0AEFE211-43905A5A-33B897B4-F5E44F3A"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "CloudsActive",
+        "value": true,
+        "overridden": true,
+        "guid": "2E49B3AC4460BBAB2A5F2585DA071568"
+      },
+      {
+        "name": "NightLightsActive",
+        "value": true,
+        "overridden": true,
+        "guid": "B764783A401D6125A0AD6E8FF8F930C0"
+      }
+    ],
+    "componentMasks": []
+  }
+}

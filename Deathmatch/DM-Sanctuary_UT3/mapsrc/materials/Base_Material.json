@@ -1,0 +1,170 @@
+{
+  "name": "Base_Material",
+  "target": "/Game/SculptedRockPack/Materials/Base_Material",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SculptedRockPack/Textures/Tex-Detail_Alb.Tex-Detail_Alb",
+    "/Game/SculptedRockPack/Textures/Tex-Detail_Nrm.Tex-Detail_Nrm",
+    "/Game/SculptedRockPack/Textures/Tex-Rock_01_Alb.Tex-Rock_01_Alb",
+    "/Game/SculptedRockPack/Textures/Tex-Rock_01_Nrm.Tex-Rock_01_Nrm",
+    "/Game/SculptedRockPack/Textures/Tex-Rock_01_S-G-AO.Tex-Rock_01_S-G-AO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Base_Material",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Base_Material:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_Material:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Base_Material:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Base_Material:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Base_Material:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_Material:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_Material:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_Material:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_Material:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_Material:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Base_Material:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Base_Material:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Base_Material:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SculptedRockPack/Materials/Base_Material.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        },
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        }
+      ],
+      "StateId": "E736359D-48C1ED89-5BC1348B-AA9BF418"
+    }
+  }
+}

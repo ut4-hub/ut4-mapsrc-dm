@@ -1,0 +1,85 @@
+{
+  "name": "M_PlanetMars",
+  "target": "/Game/_Thaq/M_PlanetMars",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Thaq/T_PlanetMars.T_PlanetMars",
+    "/Game/_Thaq/T_PlanetMarsLights.T_PlanetMarsLights"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_PlanetMars",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Planet'",
+        "ObjectPath": "UnrealTournament/Content/_Thaq/M_Planet.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DarkSideMultiplier",
+          "ParameterValue": 0.015,
+          "ExpressionGUID": "FC6F70F2-4E2D84B1-4E96BCA7-B5B666D0"
+        },
+        {
+          "ParameterName": "SurfaceColorMultiplier",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "49AC60A8-4C28ABA3-0E49F6A8-202F8C29"
+        },
+        {
+          "ParameterName": "SurfaceRotationSpeed",
+          "ParameterValue": -0.002,
+          "ExpressionGUID": "6C9267AC-449D223F-09CD95A4-8B03F5C4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NightLightsTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PlanetMarsLights'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_PlanetMarsLights.0"
+          },
+          "ExpressionGUID": "2B1DD46C-49909119-9E6EA196-98B12468"
+        },
+        {
+          "ParameterName": "SurfaceTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PlanetMars'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_PlanetMars.0"
+          },
+          "ExpressionGUID": "E6B9B29E-49E54E48-981DFBA9-CB134D55"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "NightLightsTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.5,
+            "Hex": "7FFFFFFF"
+          },
+          "ExpressionGUID": "0AEFE211-43905A5A-33B897B4-F5E44F3A"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "NightLightsActive",
+        "value": true,
+        "overridden": true,
+        "guid": "B764783A401D6125A0AD6E8FF8F930C0"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "M_StarTest",
+  "target": "/Game/Domination/Mat/M_StarTest",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_StarTest",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StarTest:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Domination/Mat/M_StarTest.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StarTest:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Domination/Mat/M_StarTest.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "59444864-4EC2E098-30A8039D-35A6C7AA",
+          "Function": {
+            "ObjectName": "MaterialFunction'DebugTimeSine'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DebugTimeSine"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "83D73974-420FF5B2-AA906C97-B482AA10"
+    }
+  }
+}

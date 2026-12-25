@@ -1,0 +1,131 @@
+{
+  "name": "M_Throne_Interior_Torch",
+  "target": "/Game/Elemental/Environment/Throne_Exterior/Material/M_Throne_Interior_Torch",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Elemental/Environment/Throne_Interior_Variants/Materials/T_Pillar_M.T_Pillar_M",
+    "/Game/Elemental/Environment/Throne_Interior_Variants/Materials/T_Torch_D.T_Torch_D",
+    "/Game/Elemental/Environment/Throne_Interior_Variants/Materials/T_Torch_N.T_Torch_N",
+    "/Game/Elemental/Environment/Throne_Interior_Variants/Materials/T_Torch_S.T_Torch_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Throne_Interior_Torch",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Archtecture_MASTEER'",
+        "ObjectPath": "UnrealTournament/Content/Elemental/Environment/ThroneRoom_Surfaces/Material/M_Archtecture_MASTEER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MetalSoftness",
+          "ParameterValue": 0.054978,
+          "ExpressionGUID": "0D7EF793-4B47BB6B-F35D0F99-FCCD90DA"
+        },
+        {
+          "ParameterName": "DamageBlendRoughnessMax",
+          "ParameterValue": 0.706338,
+          "ExpressionGUID": "FFE6B642-4DC63D73-BFD1559F-3524930E"
+        },
+        {
+          "ParameterName": "DamageBlendRoughnessMin",
+          "ParameterValue": -0.15367,
+          "ExpressionGUID": "64A09848-4A609E3F-8998508C-961652AA"
+        },
+        {
+          "ParameterName": "MinumumSpecMetal",
+          "ParameterValue": 0.247706,
+          "ExpressionGUID": "814638FE-4B7353CF-07177FA2-E0F8AE5F"
+        },
+        {
+          "ParameterName": "SpecularIntensity_Metal",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "B506C6C4-408AF89F-DFCC29A1-133A8F50"
+        },
+        {
+          "ParameterName": "SpecularPower_Metal",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "206B4DF1-43C7E146-3BE06AA4-A741093A"
+        },
+        {
+          "ParameterName": "SpecularPower_Stone",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "FD35E94D-47386EF5-91C78D98-3EB50FB9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Torch_D'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Throne_Interior_Variants/Materials/T_Torch_D.0"
+          },
+          "ExpressionGUID": "865CEFFF-46FB4836-7BC75E9C-3773533E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Torch_N'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Throne_Interior_Variants/Materials/T_Torch_N.0"
+          },
+          "ExpressionGUID": "34566367-4B984C8D-D766EBA6-F6344204"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Torch_S'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Throne_Interior_Variants/Materials/T_Torch_S.0"
+          },
+          "ExpressionGUID": "A2C13A46-4F3E7429-A2801FB5-63B87CF7"
+        },
+        {
+          "ParameterName": "StoneMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pillar_M'",
+            "ObjectPath": "UnrealTournament/Content/Elemental/Environment/Throne_Interior_Variants/Materials/T_Pillar_M.0"
+          },
+          "ExpressionGUID": "7328181B-490494B7-0A5C4E81-A99B639B"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "PaintableIce",
+        "value": true,
+        "overridden": true,
+        "guid": "8ED2B98D4BD1878A90920A96FBCC7294"
+      },
+      {
+        "name": "RoughnessMaskOverride",
+        "value": true,
+        "overridden": true,
+        "guid": "41A31D8B42B8A81D1C6E709541C47438"
+      },
+      {
+        "name": "UseMetallicOveride",
+        "value": true,
+        "overridden": true,
+        "guid": "856F4D7E452797900ED5A1920433E64C"
+      },
+      {
+        "name": "AllMetal",
+        "value": true,
+        "overridden": true,
+        "guid": "323F57CC4A994800DF45DAB73526365C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "name": "ASH_Mdcal",
+  "target": "/Game/RestrictedAssets/Environments/RedCastle/ASH_Mdcal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Chill_Leather01_A.T_Chill_Leather01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_Decal01.T_Moss_Decal01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_ThickMoss_01_N.T_ThickMoss_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ASH_Mdcal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_26",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_27",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_18",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASH_Mdcal:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASH_Mdcal:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASH_Mdcal:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASH_Mdcal:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASH_Mdcal:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASH_Mdcal:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'ASH_Mdcal:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASH_Mdcal:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ASH_Mdcal:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ASH_Mdcal:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RedCastle/ASH_Mdcal.10"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8C257C0A-470A3020-9243A7AC-BA953C86"
+    }
+  }
+}

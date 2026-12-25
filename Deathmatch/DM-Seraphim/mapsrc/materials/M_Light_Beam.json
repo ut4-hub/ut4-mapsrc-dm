@@ -1,0 +1,130 @@
+{
+  "name": "M_Light_Beam",
+  "target": "/Game/ExampleContent/Blueprints/Materials/M_Light_Beam",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineVolumetrics/LightBeam/Materials/T_EV_LightBeam_Falloff_01.T_EV_LightBeam_Falloff_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Light_Beam",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_96",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1008,
+      "EditorY": -16,
+      "EditorPitch": 81750,
+      "EditorYaw": -57280,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Light_Beam:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Blueprints/Materials/M_Light_Beam.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Light_Beam:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Blueprints/Materials/M_Light_Beam.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Light_Beam:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Blueprints/Materials/M_Light_Beam.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Light_Beam:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/ExampleContent/Blueprints/Materials/M_Light_Beam.4"
+        },
+        null
+      ],
+      "StateId": "87662E83-4EB00F95-448FE6A9-A63724E4"
+    }
+  }
+}

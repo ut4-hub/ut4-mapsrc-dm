@@ -1,0 +1,69 @@
+{
+  "name": "M_Decal_SignVR720",
+  "target": "/Game/_Polar/M_Decal_SignVR720",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Polar/T_Decal_Logos_D.T_Decal_Logos_D",
+    "/Game/_Polar/T_Decal_Logos_M.T_Decal_Logos_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Decal_SignVR720",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Sign'",
+        "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Decal_Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Logos_D'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/T_Decal_Logos_D.0"
+          },
+          "ExpressionGUID": "2FDDD96D-41AA5084-0EA962B9-AFD4B73A"
+        },
+        {
+          "ParameterName": "Decal_Alpha",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Logos_M'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/T_Decal_Logos_M.0"
+          },
+          "ExpressionGUID": "8330374A-4BADBA37-337E5681-46A92FBA"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Alpha_Chooser",
+        "r": false,
+        "g": true,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "E36F9FEB42310F4CA617569856BF180A"
+      },
+      {
+        "name": "Specular_Chooser",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "5B1AE65C4FA6B8D586231D8FA76CF627"
+      }
+    ]
+  }
+}

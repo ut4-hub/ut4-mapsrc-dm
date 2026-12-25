@@ -1,0 +1,89 @@
+{
+  "name": "MI_MountainRock",
+  "target": "/Game/KiteDemo/Environments/Rocks/Mountain_RockFace_002/MI_MountainRock",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/KiteDemo/Environments/Rocks/Mountain_RockFace_002/T_MountainRock_D.T_MountainRock_D",
+    "/Game/KiteDemo/Environments/Rocks/Mountain_RockFace_002/T_MountainRock_N.T_MountainRock_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_MountainRock",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Photoscan_Master'",
+        "ObjectPath": "UnrealTournament/Content/KiteDemo/Material/M_Photoscan_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "49447891-48D27F90-988A089F-F9D71D62"
+        },
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6EB9C16D-4785AA01-6E5AFE97-5D89FBD2"
+        },
+        {
+          "ParameterName": "MaxSpec",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "242D292A-4D533EF6-BD7B778D-AC5A4832"
+        },
+        {
+          "ParameterName": "MinSpec",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "55910847-4ADADFB0-0C6EF1AC-D2DDAA9E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MountainRock_D'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Rocks/Mountain_RockFace_002/T_MountainRock_D.0"
+          },
+          "ExpressionGUID": "9345D1B9-46657E09-1C581190-D7E64356"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MountainRock_N'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Rocks/Mountain_RockFace_002/T_MountainRock_N.0"
+          },
+          "ExpressionGUID": "2E44E827-45D12C60-8CA070B3-EEDFBB40"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "DiffuseRedAsSpecMap",
+        "value": true,
+        "overridden": true,
+        "guid": "BE797C364D965356ACA86A9F624ABC8B"
+      },
+      {
+        "name": "isNewShadingModel",
+        "value": true,
+        "overridden": true,
+        "guid": "C8415FB6434F3E097AFBDB8535B41C7F"
+      },
+      {
+        "name": "UseRoughnessAsSpecMap",
+        "value": true,
+        "overridden": true,
+        "guid": "4939CBF14C82B5B35201FCA4AD7852B9"
+      }
+    ],
+    "componentMasks": []
+  }
+}

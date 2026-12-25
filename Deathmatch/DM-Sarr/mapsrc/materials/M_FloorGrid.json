@@ -1,0 +1,81 @@
+{
+  "name": "M_FloorGrid",
+  "target": "/Game/_Sarr/Materials/M_FloorGrid",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Sarr/Textures/T_Scifi_Floor_Grid_AO.T_Scifi_Floor_Grid_AO",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_Grid_BC.T_Scifi_Floor_Grid_BC",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_Grid_M.T_Scifi_Floor_Grid_M",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_Grid_N.T_Scifi_Floor_Grid_N",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_Grid_R.T_Scifi_Floor_Grid_R",
+    "/Game/_Sarr/Textures/T_Scifi_Floor_Grid_S.T_Scifi_Floor_Grid_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_FloorGrid",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Floor03'",
+        "ObjectPath": "UnrealTournament/Content/_Sarr/Materials/M_Floor03.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Floor_Grid_BC'",
+            "ObjectPath": "UnrealTournament/Content/_Sarr/Textures/T_Scifi_Floor_Grid_BC.0"
+          },
+          "ExpressionGUID": "A37B7E32-4643C0CD-AEEF4684-0C4E1E0A"
+        },
+        {
+          "ParameterName": "ao",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Floor_Grid_AO'",
+            "ObjectPath": "UnrealTournament/Content/_Sarr/Textures/T_Scifi_Floor_Grid_AO.0"
+          },
+          "ExpressionGUID": "40E3E933-4CFA4EA4-CFA8A9B9-DACF76E7"
+        },
+        {
+          "ParameterName": "metallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Floor_Grid_S'",
+            "ObjectPath": "UnrealTournament/Content/_Sarr/Textures/T_Scifi_Floor_Grid_S.0"
+          },
+          "ExpressionGUID": "D5F8A71A-45B92C9F-808EB69F-86D1CF67"
+        },
+        {
+          "ParameterName": "normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Floor_Grid_N'",
+            "ObjectPath": "UnrealTournament/Content/_Sarr/Textures/T_Scifi_Floor_Grid_N.0"
+          },
+          "ExpressionGUID": "9451E746-49B9AA7D-DF47539F-9295D338"
+        },
+        {
+          "ParameterName": "opacity",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Floor_Grid_M'",
+            "ObjectPath": "UnrealTournament/Content/_Sarr/Textures/T_Scifi_Floor_Grid_M.0"
+          },
+          "ExpressionGUID": "D97D114E-4D690E6B-3209D586-31251879"
+        },
+        {
+          "ParameterName": "roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Floor_Grid_R'",
+            "ObjectPath": "UnrealTournament/Content/_Sarr/Textures/T_Scifi_Floor_Grid_R.0"
+          },
+          "ExpressionGUID": "DCD0AC0D-4530A8EF-DDA2CE97-3CFD88F3"
+        }
+      ]
+    }
+  }
+}
