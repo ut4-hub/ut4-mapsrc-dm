@@ -1,0 +1,86 @@
+{
+  "name": "quarrywall",
+  "target": "/Game/Maps/ConcreteCanyon_assets/quarrywall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/ConcreteCanyon_assets/New_Graph_basecolor.New_Graph_basecolor",
+    "/Game/Maps/ConcreteCanyon_assets/wallmask.wallmask",
+    "/Game/Maps/ConcreteCanyon_assets/wallmasknorm.wallmasknorm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "quarrywall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'quarrywall:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/ConcreteCanyon_assets/quarrywall.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'quarrywall:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/ConcreteCanyon_assets/quarrywall.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'quarrywall:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/ConcreteCanyon_assets/quarrywall.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F52A16D4-4C1DC774-11B8F397-9647C9FD"
+    }
+  }
+}

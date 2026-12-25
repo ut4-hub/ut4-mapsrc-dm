@@ -1,0 +1,131 @@
+{
+  "name": "DM-Rankin_shaiWindow1b2_Mat",
+  "target": "/Game/Maps/DM-Rankin/DM-Rankin_shaiWindow1b2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Rankin/Textures/DM-Rankin_shaiWindow1b2.DM-Rankin_shaiWindow1b2",
+    "/Game/Maps/DM-Rankin/Textures/DM-Rankin_shaiWindow1b2_N.DM-Rankin_shaiWindow1b2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DM-Rankin_shaiWindow1b2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_61",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Rankin_shaiWindow1b2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/DM-Rankin_shaiWindow1b2_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-Rankin_shaiWindow1b2_Mat:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/DM-Rankin_shaiWindow1b2_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-Rankin_shaiWindow1b2_Mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/DM-Rankin_shaiWindow1b2_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-Rankin_shaiWindow1b2_Mat:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/DM-Rankin_shaiWindow1b2_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DM-Rankin_shaiWindow1b2_Mat:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/DM-Rankin_shaiWindow1b2_Mat.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D7640546-497A829A-E201B78F-8381570A"
+    }
+  }
+}

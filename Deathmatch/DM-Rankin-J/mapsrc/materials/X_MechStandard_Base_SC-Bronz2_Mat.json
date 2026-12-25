@@ -1,0 +1,114 @@
+{
+  "name": "X_MechStandard_Base_SC-Bronz2_Mat",
+  "target": "/Game/Maps/DM-Rankin/X_MechStandard_Base_SC-Bronz2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Rankin/Textures/X_MechStandard_Base_SC-Bronz2.X_MechStandard_Base_SC-Bronz2",
+    "/Game/Maps/DM-Rankin/Textures/X_MechStandard_Base_SC-Bronz2_N.X_MechStandard_Base_SC-Bronz2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "X_MechStandard_Base_SC-Bronz2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_361",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_331",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'X_MechStandard_Base_SC-Bronz2_Mat:MaterialExpressionMaterialFunctionCall_331'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/X_MechStandard_Base_SC-Bronz2_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'X_MechStandard_Base_SC-Bronz2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/X_MechStandard_Base_SC-Bronz2_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'X_MechStandard_Base_SC-Bronz2_Mat:MaterialExpressionTextureSample_65'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/X_MechStandard_Base_SC-Bronz2_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'X_MechStandard_Base_SC-Bronz2_Mat:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/X_MechStandard_Base_SC-Bronz2_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'X_MechStandard_Base_SC-Bronz2_Mat:MaterialExpressionScalarParameter_366'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/X_MechStandard_Base_SC-Bronz2_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8F2FE8B3-4F8037CD-4F12389F-60198B2B"
+    }
+  }
+}

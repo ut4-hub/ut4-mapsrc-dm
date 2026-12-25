@@ -1,0 +1,68 @@
+{
+  "name": "M_EnergyLoop",
+  "target": "/Game/RestrictedAssets/Weapons/LinkGun/Materials/M_EnergyLoop",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/LinkGun/Textures/T_EFX_Energy_Loop_2.T_EFX_Energy_Loop_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_EnergyLoop",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_EnergyLoop:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/LinkGun/Materials/M_EnergyLoop.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "D9749718-4FA28793-E53CC6B3-5FE80BC5"
+    }
+  }
+}

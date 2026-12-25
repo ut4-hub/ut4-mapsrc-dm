@@ -1,0 +1,155 @@
+{
+  "name": "HumanoidArchitecture_Floors_flr04HA_Mat",
+  "target": "/Game/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Rankin/Textures/HumanoidArchitecture_Floors_flr04HA.HumanoidArchitecture_Floors_flr04HA",
+    "/Game/Maps/DM-Rankin/Textures/HumanoidArchitecture_Floors_flr04HA_N.HumanoidArchitecture_Floors_flr04HA_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Floors_flr04HA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_290",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_100",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_325",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionMaterialFunctionCall_290'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionMaterialFunctionCall_325'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionTextureSample_54'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionScalarParameter_360'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'HumanoidArchitecture_Floors_flr04HA_Mat:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/HumanoidArchitecture_Floors_flr04HA_Mat.5"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "D64E38FA-4B54A30C-E6D1A782-C9CFAF3A",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "22A04EBE-42524059-E20B75A6-2D7774FB"
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "name": "GeoThermalTextures_GeoWallA_Mat",
+  "target": "/Game/Maps/DM-Rankin/GeoThermalTextures_GeoWallA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Rankin/Textures/GeoThermalTextures_GeoWallA.GeoThermalTextures_GeoWallA",
+    "/Game/Maps/DM-Rankin/Textures/GeoThermalTextures_GeoWallA_N.GeoThermalTextures_GeoWallA_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GeoThermalTextures_GeoWallA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_74",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_333",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'GeoThermalTextures_GeoWallA_Mat:MaterialExpressionMaterialFunctionCall_333'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/GeoThermalTextures_GeoWallA_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GeoThermalTextures_GeoWallA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/GeoThermalTextures_GeoWallA_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GeoThermalTextures_GeoWallA_Mat:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/GeoThermalTextures_GeoWallA_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GeoThermalTextures_GeoWallA_Mat:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/GeoThermalTextures_GeoWallA_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GeoThermalTextures_GeoWallA_Mat:MaterialExpressionScalarParameter_368'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/GeoThermalTextures_GeoWallA_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "056F497D-47157FFA-3E4103AB-0A1AEED4"
+    }
+  }
+}

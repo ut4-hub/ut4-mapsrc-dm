@@ -1,0 +1,96 @@
+{
+  "name": "M_Tree_Dead_01A",
+  "target": "/Game/Maps/DM-Rankin/DeadTree/M_Tree_Dead_01A",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Rankin/DeadTree/T_Tree_Dead_01A_Albedo.T_Tree_Dead_01A_Albedo",
+    "/Game/Maps/DM-Rankin/DeadTree/T_Tree_Dead_01A_MRA.T_Tree_Dead_01A_MRA",
+    "/Game/Maps/DM-Rankin/DeadTree/T_Tree_Dead_01A_Normal.T_Tree_Dead_01A_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tree_Dead_01A",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_20",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_20",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tree_Dead_01A:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/DeadTree/M_Tree_Dead_01A.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tree_Dead_01A:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/DeadTree/M_Tree_Dead_01A.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tree_Dead_01A:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Rankin/DeadTree/M_Tree_Dead_01A.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "69647034-48B9AD0E-C0C18097-928E9936"
+    }
+  }
+}
