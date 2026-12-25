@@ -1,0 +1,214 @@
+{
+  "name": "M_Tut_Glass_DM_Pure",
+  "target": "/Game/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tut_Glass_DM_Pure",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 752,
+      "EditorY": 320,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tut_Glass_DM_Pure:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Glass_DM_Pure:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tut_Glass_DM_Pure:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Tut_Glass_DM_Pure:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_Glass_DM_Pure:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_Glass_DM_Pure:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Glass_DM_Pure:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Tut_Glass_DM_Pure:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-1/Materials/M_Tut_Glass_DM_Pure.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A5D578E1-48C6E528-CCCE2898-EEBEC2C6"
+    }
+  }
+}

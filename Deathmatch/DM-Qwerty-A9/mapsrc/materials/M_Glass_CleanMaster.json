@@ -1,0 +1,280 @@
+{
+  "name": "M_Glass_CleanMaster",
+  "target": "/Game/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/DefaultNormal.DefaultNormal",
+    "/Engine/EngineMaterials/Grid_N.Grid_N",
+    "/Engine/EngineMaterials/T_Default_MacroVariation.T_Default_MacroVariation",
+    "/Game/AdvancedGlassPack/Textures/T_HDR_Test.T_HDR_Test"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass_CleanMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_SurfacePerPixelLighting",
+      "TranslucencyDirectionalLightingIntensity": 0.5,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 176,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass_CleanMaster:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass_CleanMaster:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass_CleanMaster:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Glass_CleanMaster:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Glass_CleanMaster:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass_CleanMaster:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Glass_CleanMaster:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_Glass_CleanMaster:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Glass_CleanMaster:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass_CleanMaster:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/01_Clean/M_Glass_CleanMaster.11"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "CEF05255-466AD99C-3171F59F-EB59405F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AdvancedUV'",
+            "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/MF_AdvancedUV.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CDB65A79-4F8BA9CB-10C882B1-E8A0D885"
+    }
+  }
+}

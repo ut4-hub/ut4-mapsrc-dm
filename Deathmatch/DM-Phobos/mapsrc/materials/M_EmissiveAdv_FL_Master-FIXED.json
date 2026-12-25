@@ -1,0 +1,182 @@
+{
+  "name": "M_EmissiveAdv_FL_Master-FIXED",
+  "target": "/Game/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Phobos/T_Fluorescent_Mask.T_Fluorescent_Mask",
+    "/Game/Maps/DM-Phobos/T_Pattern_02_N.T_Pattern_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_EmissiveAdv_FL_Master-FIXED",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_16",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_EmissiveAdv_FL_Master-FIXED:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "28A7C114-474CC77D-06489691-DA106532"
+    }
+  }
+}

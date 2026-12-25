@@ -1,0 +1,190 @@
+{
+  "name": "Metal_Master_Gree_WallA19",
+  "target": "/Game/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_cloud_mask.shell_cloud_mask",
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer",
+    "/Game/Underground_Bunker/Textures/Unique/fireex_ALB.fireex_ALB",
+    "/Game/Underground_Bunker/Textures/Unique/fireex_NRM.fireex_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_Master_Gree_WallA19",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": -560,
+      "EditorY": 176,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Metal_Master_Gree_WallA19:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Metal_Master_Gree_WallA19:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Master_Gree_WallA19:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_Master_Gree_WallA19:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal_Master_Gree_WallA19:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Metal_Master_Gree_WallA19:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Master_Gree_WallA19:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Metal_Master_Gree_WallA19:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Master_Gree_WallA19:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Master_Gree_WallA19:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Master_Gree_WallA19:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Master_Gree_WallA19:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Metal_Master_Gree_WallA19:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Master_Gree_WallA19:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Metal_Master_Gree_WallA19:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Metal_Master_Gree_WallA19:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Master_Gree_WallA19:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Metal_Master_Gree_WallA19:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/GreewallScifi/PrincipaisMat/Metal_Master_Gree_WallA19.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "516D6E8C-43F75FAB-4AD52F9A-BC44AA00"
+    }
+  }
+}

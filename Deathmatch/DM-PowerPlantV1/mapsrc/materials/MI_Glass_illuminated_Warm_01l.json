@@ -1,0 +1,89 @@
+{
+  "name": "MI_Glass_illuminated_Warm_01l",
+  "target": "/Game/Underground_Bunker/Materials/Glass/MI_Glass_illuminated_Warm_01l",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Underground_Bunker/Textures/Unique/FloodLights_glass_NRM.FloodLights_glass_NRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Glass_illuminated_Warm_01l",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_Glass_illuminated'",
+        "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emmisive Fresnel ExponentIn",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "D2233538-4AC070C3-92E871AB-F928E8EF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 12.13859,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'FloodLights_glass_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Textures/Unique/FloodLights_glass_NRM.0"
+          },
+          "ExpressionGUID": "5BF02B1C-458C0AE8-1BAFD085-5CDBE65C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emmisive Color",
+          "ParameterValue": {
+            "R": 0.785,
+            "G": 0.685871,
+            "B": 0.473364,
+            "A": 1.0,
+            "Hex": "E6D8B7"
+          },
+          "ExpressionGUID": "2DABD2D9-4501DE17-B3F76D9E-8207F0D2"
+        },
+        {
+          "ParameterName": "Emmisive Color2",
+          "ParameterValue": {
+            "R": 12.0,
+            "G": 8.16201,
+            "B": 4.153823,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B37CD163-40B49F5F-C35F1785-8469893B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Emissive?",
+        "value": true,
+        "overridden": true,
+        "guid": "4C9B757A4AB9E5C1E2A09F85F90346FE"
+      },
+      {
+        "name": "AMBOCC?",
+        "value": false,
+        "overridden": true,
+        "guid": "FB3D8BD549DCE8C21707A887A490C84C"
+      },
+      {
+        "name": "Normal Map?",
+        "value": false,
+        "overridden": true,
+        "guid": "62748DA54D2E09E868301FAF6D475201"
+      }
+    ],
+    "componentMasks": []
+  }
+}

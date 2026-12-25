@@ -1,0 +1,614 @@
+{
+  "name": "Mesas_Master",
+  "target": "/Game/InfiniteAffordableLandscapes/Materials/Mesas_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfiniteAffordableLandscapes/Textures/Blend_Mask.Blend_Mask",
+    "/Game/InfiniteAffordableLandscapes/Textures/Mask.Mask",
+    "/Game/InfiniteAffordableLandscapes/Textures/Mesa_Rock_1_D.Mesa_Rock_1_D",
+    "/Game/InfiniteAffordableLandscapes/Textures/Mesa_Rock_1_N.Mesa_Rock_1_N",
+    "/Game/InfiniteAffordableLandscapes/Textures/Mesa_Sands_D.Mesa_Sands_D",
+    "/Game/InfiniteAffordableLandscapes/Textures/Mesa_Sands_N.Mesa_Sands_N",
+    "/Game/InfiniteAffordableLandscapes/Textures/Mesas_Splat.Mesas_Splat",
+    "/Game/InfiniteAffordableLandscapes/Textures/Soil_3_D.Soil_3_D",
+    "/Game/InfiniteAffordableLandscapes/Textures/Soil_N.Soil_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mesas_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_24",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1632,
+      "EditorY": -128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Mesas_Master:MaterialExpressionLandscapeLayerCoords_36'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mesas_Master:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_6'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mesas_Master:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Mesas_Master:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_7'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_15'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_17'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.44"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_5'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.45"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mesas_Master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.48"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Mesas_Master:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.27"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_12'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_13'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_14'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Mesas_Master:MaterialExpressionTextureObject_16'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mesas_Master:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Mesas_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.51"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mesas_Master:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/InfiniteAffordableLandscapes/Materials/Mesas_Master.25"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3F4CEB1A-4ADF3FE9-F4CFC9A5-91954DF8"
+    }
+  }
+}

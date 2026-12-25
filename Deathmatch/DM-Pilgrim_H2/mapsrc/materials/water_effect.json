@@ -1,0 +1,62 @@
+{
+  "name": "water_effect",
+  "target": "/Game/raster/goat/Materials/water_effect",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Atmos/Dust/Textures/TankMoteNoise.TankMoteNoise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "water_effect",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionSceneTexture_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_PostProcess",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'water_effect:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/water_effect.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'water_effect:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/water_effect.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "BlendableLocation": "BL_BeforeTranslucency",
+      "StateId": "11A02925-4F923B17-A1444AAC-C5B78919"
+    }
+  }
+}

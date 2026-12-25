@@ -1,0 +1,64 @@
+{
+  "name": "MI_Old_Floor",
+  "target": "/Game/Maps/DM-Phobos/MI_Old_Floor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/Untitled2_rk.Untitled2_rk",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D.T_Metal_colorfloor01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Old_Floor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_White_Floor'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_White_Floor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Main Roughness Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C2A4B3D1-4BC21708-61349B85-BC6FA9EF"
+        },
+        {
+          "ParameterName": "Metal",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "7F69BE42-49F16740-FF7C1999-3245B533"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "2nd Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_colorfloor01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D"
+          },
+          "ExpressionGUID": "11E109AC-41CC87B7-53900989-DBE7A6D3"
+        },
+        {
+          "ParameterName": "Diffue Main",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Untitled2_rk'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/Untitled2_rk"
+          },
+          "ExpressionGUID": "C3D52D91-4A977933-AE4DF485-4B57AD9B"
+        },
+        {
+          "ParameterName": "Main Rough Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "327E4CDA-41AADA56-597DDDB0-46D582A3"
+        }
+      ]
+    }
+  }
+}

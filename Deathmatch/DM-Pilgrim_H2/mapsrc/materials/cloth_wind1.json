@@ -1,0 +1,236 @@
+{
+  "name": "cloth_wind1",
+  "target": "/Game/raster/goat/Materials/cloth_wind1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D.T_Metal_03_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Flags/T_Castle_Flag_N.T_Castle_Flag_N",
+    "/Game/RestrictedAssets/Textures/T_Cloth02_N.T_Cloth02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "cloth_wind1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Subsurface",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 400,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cloth_wind1:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cloth_wind1:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cloth_wind1:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cloth_wind1:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cloth_wind1:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cloth_wind1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cloth_wind1:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cloth_wind1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'cloth_wind1:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cloth_wind1:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cloth_wind1:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cloth_wind1:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/cloth_wind1.11"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DED65213-4C46C199-087CB2AF-BDF1C4D7"
+    }
+  }
+}

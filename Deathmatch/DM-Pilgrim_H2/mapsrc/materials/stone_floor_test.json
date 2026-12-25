@@ -1,0 +1,103 @@
+{
+  "name": "stone_floor_test",
+  "target": "/Game/raster/goat/Materials/stone_floor_test",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Brick/T_Brick_HerringboneBroken_A.T_Brick_HerringboneBroken_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Brick/T_Brick_HerringboneBroken_M.T_Brick_HerringboneBroken_M",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Brick/T_Brick_HerringboneBroken_N.T_Brick_HerringboneBroken_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Castle_Stone_01_A.T_Castle_Stone_01_A"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "stone_floor_test",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stone_floor_test:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/stone_floor_test.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stone_floor_test:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/stone_floor_test.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stone_floor_test:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/stone_floor_test.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stone_floor_test:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/stone_floor_test.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'stone_floor_test:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/stone_floor_test.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BB160C53-4B4A5042-4B533887-B56F01DC"
+    }
+  }
+}

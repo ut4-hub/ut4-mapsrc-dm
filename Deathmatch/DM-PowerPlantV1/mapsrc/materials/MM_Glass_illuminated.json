@@ -1,0 +1,202 @@
+{
+  "name": "MM_Glass_illuminated",
+  "target": "/Game/Underground_Bunker/Materials/Glass/MM_Glass_illuminated",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Underground_Bunker/Textures/Unique/FloodLights_glass_NRM.FloodLights_glass_NRM",
+    "/Game/Underground_Bunker/Textures/Unique/FloodLights_glass_RMA.FloodLights_glass_RMA"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MM_Glass_illuminated",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 2400,
+      "EditorY": -416,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_Glass_illuminated:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_Glass_illuminated:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Glass_illuminated:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MM_Glass_illuminated:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Glass_illuminated:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Glass_illuminated:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Glass_illuminated:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Glass_illuminated:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_Glass_illuminated:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Glass/MM_Glass_illuminated.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "183DDB78-423E1FED-41EA7CB5-2FF6476C"
+    }
+  }
+}

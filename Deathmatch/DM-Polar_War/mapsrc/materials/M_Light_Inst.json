@@ -1,0 +1,88 @@
+{
+  "name": "M_Light_Inst",
+  "target": "/Game/Polar/Materials/M_Light_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Polar/Textures/T_CircleFrame_CLR.T_CircleFrame_CLR",
+    "/Game/Polar/Textures/T_CircleFrame_Masks.T_CircleFrame_Masks",
+    "/Game/Polar/Textures/T_CircleFrame_NRM.T_CircleFrame_NRM",
+    "/Game/Polar/Textures/T_CircleFrame_SPEC.T_CircleFrame_SPEC"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Light_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'_M_Master_Material'",
+        "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Material.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CircleFrame_CLR'",
+            "ObjectPath": "UnrealTournament/Content/Polar/Textures/T_CircleFrame_CLR.0"
+          },
+          "ExpressionGUID": "A69CD0D3-41F92807-11D9FA97-731A9B67"
+        },
+        {
+          "ParameterName": "Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CircleFrame_Masks'",
+            "ObjectPath": "UnrealTournament/Content/Polar/Textures/T_CircleFrame_Masks.0"
+          },
+          "ExpressionGUID": "97CDBF6A-421665C1-753EC2B1-83C62B60"
+        },
+        {
+          "ParameterName": "Normals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CircleFrame_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Polar/Textures/T_CircleFrame_NRM.0"
+          },
+          "ExpressionGUID": "6B1FAA03-422339F2-28D63498-AA15555E"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CircleFrame_SPEC'",
+            "ObjectPath": "UnrealTournament/Content/Polar/Textures/T_CircleFrame_SPEC.0"
+          },
+          "ExpressionGUID": "1EB3AE04-48333934-866AB98C-7BA215AA"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive_Color",
+          "ParameterValue": {
+            "R": 0.545,
+            "G": 0.389286,
+            "B": 0.155714,
+            "A": 1.0,
+            "Hex": "C3A86E"
+          },
+          "ExpressionGUID": "C054A57B-46A67D81-703BFFA2-45D7E73B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Emissive",
+        "value": true,
+        "overridden": true,
+        "guid": "6B08717B45DF89FFAEE95D96A7D940C9"
+      }
+    ],
+    "componentMasks": []
+  }
+}

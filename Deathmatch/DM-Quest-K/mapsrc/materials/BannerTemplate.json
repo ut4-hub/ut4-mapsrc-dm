@@ -1,0 +1,147 @@
+{
+  "name": "BannerTemplate",
+  "target": "/Game/_Ransom/Maps/DM-Quest/Materials/Banner/BannerTemplate",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Ransom/Maps/DM-Quest/Textures/AbsoluteClanLogo.AbsoluteClanLogo",
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Cloudmask.TeamDeco_Cloudmask",
+    "/Game/RestrictedAssets/Environments/TeamDecos/Textures/TeamDeco_Gradient.TeamDeco_Gradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BannerTemplate",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -144,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BannerTemplate:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Banner/BannerTemplate.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BannerTemplate:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Banner/BannerTemplate.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BannerTemplate:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Banner/BannerTemplate.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BannerTemplate:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Banner/BannerTemplate.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BannerTemplate:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Banner/BannerTemplate.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BannerTemplate:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Banner/BannerTemplate.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5630414A-4A2BBF93-B709E5AD-7F049D92"
+    }
+  }
+}

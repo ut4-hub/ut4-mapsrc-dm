@@ -1,0 +1,108 @@
+{
+  "name": "mat_rock_master",
+  "target": "/Game/DesertRuins/Materials/mat_rock_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DesertRuins/Textures/rock_basecolor.rock_basecolor",
+    "/Game/DesertRuins/Textures/rock_normal.rock_normal",
+    "/Game/DesertRuins/Textures/rock_roughness.rock_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mat_rock_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mat_rock_master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/DesertRuins/Materials/mat_rock_master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mat_rock_master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/DesertRuins/Materials/mat_rock_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mat_rock_master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/DesertRuins/Materials/mat_rock_master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mat_rock_master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DesertRuins/Materials/mat_rock_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mat_rock_master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/DesertRuins/Materials/mat_rock_master.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56F2C724-4A5BF405-0F042584-4FA958E3"
+    }
+  }
+}

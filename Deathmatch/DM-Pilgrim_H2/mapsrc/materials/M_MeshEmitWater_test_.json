@@ -1,0 +1,267 @@
+{
+  "name": "M_MeshEmitWater_test_",
+  "target": "/Game/raster/goat/Particles/Waves/M_MeshEmitWater_test_",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/T_DecalMask_Radial01.T_DecalMask_Radial01",
+    "/Game/RestrictedAssets/Effects/Water/T_WaterSpray_BaseWater.T_WaterSpray_BaseWater",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Fire/Effects/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/RestrictedAssets/Environments/Tuba/Materials/T_MediumWaves_N.T_MediumWaves_N",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Beam_mask_01b.T_Beam_mask_01b",
+    "/Engine/Engine_MI_Shaders/T_Cubemap_01.T_Cubemap_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MeshEmitWater_test_",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_93",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_26",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "TwoSided": true,
+      "TranslucencyDirectionalLightingIntensity": 0.5,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_test_:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_test_:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_test_:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_MeshEmitWater_test_:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_test_:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_test_:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_test_:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_test_:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_test_:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_test_:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_test_:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_test_:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_test_:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_MeshEmitWater_test_:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_test_:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_test_:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MeshEmitWater_test_:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_test_:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MeshEmitWater_test_:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Particles/Waves/M_MeshEmitWater_test_.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F9980272-44A24810-DDF113B0-792654A7"
+    }
+  }
+}

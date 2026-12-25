@@ -1,0 +1,72 @@
+{
+  "name": "PalmLeaves04_mat",
+  "target": "/Game/DesertOasis/Materials/Nature/Palm/PalmLeaves04_mat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/DesertOasis/Textures/Nature/Palm/t_palmleaf02.t_palmleaf02",
+    "/Game/DesertOasis/Textures/Nature/Palm/t_palmleaf02_roughness.t_palmleaf02_roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "PalmLeaves04_mat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PalmLeafMaster'",
+        "ObjectPath": "UnrealTournament/Content/DesertOasis/Materials/Nature/Palm/PalmLeafMaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": -9.903768,
+          "ExpressionGUID": "4AF03CC6-4727AD43-F12BD482-8698309A"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.353211,
+          "ExpressionGUID": "7D76E74E-4FF15BBB-639F9487-1781B642"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.068207,
+          "ExpressionGUID": "4FCE2EC7-4B65D52F-91A952B3-D169E1AB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Leaf Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_palmleaf02'",
+            "ObjectPath": "UnrealTournament/Content/DesertOasis/Textures/Nature/Palm/t_palmleaf02.0"
+          },
+          "ExpressionGUID": "87D1706A-4C75244C-72839482-6EF9A2BB"
+        },
+        {
+          "ParameterName": "Roughness Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_palmleaf02_roughness'",
+            "ObjectPath": "UnrealTournament/Content/DesertOasis/Textures/Nature/Palm/t_palmleaf02_roughness.0"
+          },
+          "ExpressionGUID": "59D9C8AD-45C3D08C-750029B1-5FB34010"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Uses Roughness Map",
+        "value": true,
+        "overridden": true,
+        "guid": "5504D47B469CF1C73928529CBB6B5855"
+      }
+    ],
+    "componentMasks": []
+  }
+}

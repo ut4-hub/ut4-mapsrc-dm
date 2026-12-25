@@ -1,0 +1,105 @@
+{
+  "name": "stones_floor2",
+  "target": "/Game/raster/goat/Materials/stones_floor2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_D.T_ET_Dirt_Gravel_2_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_H.T_ET_Dirt_Gravel_2_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_N.T_ET_Dirt_Gravel_2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "stones_floor2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stones_floor2:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/stones_floor2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stones_floor2:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/stones_floor2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stones_floor2:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/stones_floor2.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2C6BF541-4BC1B515-8414D38F-2B18D8C3"
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "M_Ruins_Wall_Variant2_Inst",
+  "target": "/Game/Assets/Materials/M_Ruins_Wall_Variant2_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_CraggyWall_D.T_CraggyWall_D",
+    "/Game/Assets/Texture/T_CraggyWall_N.T_CraggyWall_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ruins_Wall_Variant2_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ruins_Master'",
+        "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Ruins_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CraggyWall_D'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Texture/T_CraggyWall_D.0"
+          },
+          "ExpressionGUID": "8448EB2F-412882F7-78313083-EE34493C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CraggyWall_N'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Texture/T_CraggyWall_N.0"
+          },
+          "ExpressionGUID": "8512812A-4077653D-162079A1-81682ED4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Stone color dark",
+          "ParameterValue": {
+            "R": 0.105,
+            "G": 0.052381,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "5B4000"
+          },
+          "ExpressionGUID": "9A941817-41F1F428-EFB29CA6-BFB444DB"
+        },
+        {
+          "ParameterName": "Stone color light",
+          "ParameterValue": {
+            "R": 0.315,
+            "G": 0.264486,
+            "B": 0.2142,
+            "A": 0.0,
+            "Hex": "988D80"
+          },
+          "ExpressionGUID": "16A4B434-449E3D1F-C31F609F-EFB7358E"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use paint modulation texture",
+        "value": false,
+        "overridden": true,
+        "guid": "9CEE19FC4225EBFEE5E3FF9295089F16"
+      }
+    ],
+    "componentMasks": []
+  }
+}

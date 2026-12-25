@@ -1,0 +1,114 @@
+{
+  "name": "M_Yarrow_Inst",
+  "target": "/Game/KiteDemo/Environments/Foliage/Flowers/Yarrow/M_Yarrow_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/KiteDemo/Environments/Foliage/Flowers/Yarrow/T_Yarrow_D.T_Yarrow_D",
+    "/Game/KiteDemo/Environments/Foliage/Flowers/Yarrow/T_Yarrow_N.T_Yarrow_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Yarrow_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_HeatherNew_Master'",
+        "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Flowers/Heather/M_HeatherNew_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SPEC",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "3D8679B0-435E4752-C9E734AC-23417B53"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Yarrow_D'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Flowers/Yarrow/T_Yarrow_D.0"
+          },
+          "ExpressionGUID": "2320A2B6-4DDCF817-FFF332A1-DD3FA5B2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Yarrow_N'",
+            "ObjectPath": "UnrealTournament/Content/KiteDemo/Environments/Foliage/Flowers/Yarrow/T_Yarrow_N.0"
+          },
+          "ExpressionGUID": "22F6749D-42E606B2-AC779280-7D5A08AE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FlowerColorDark",
+          "ParameterValue": {
+            "R": 0.11062025,
+            "G": 0.038107306,
+            "B": 0.14,
+            "A": 1.0,
+            "Hex": "5D3768"
+          },
+          "ExpressionGUID": "9FE3C7D0-42F33E09-8E7A2EA7-3DBD724E"
+        },
+        {
+          "ParameterName": "FlowerColorLight",
+          "ParameterValue": {
+            "R": 0.993077,
+            "G": 0.20740932,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FF7EFF"
+          },
+          "ExpressionGUID": "6C309F54-462D5ED8-905F7EBC-A0EC2898"
+        },
+        {
+          "ParameterName": "DiffuseTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "F5FFFA6B-451EB2B5-E5063CA0-66C2D731"
+        },
+        {
+          "ParameterName": "SubsurfaceColorTint",
+          "ParameterValue": {
+            "R": 0.37,
+            "G": 0.37,
+            "B": 0.37,
+            "A": 1.0,
+            "Hex": "A4A4A4"
+          },
+          "ExpressionGUID": "606CFC39-41B7CB65-79C507B7-3B8BA4AB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "RemoveFlowersPastZ",
+        "value": false,
+        "overridden": true,
+        "guid": "BAF18873475D69376223F69A1FC65329"
+      },
+      {
+        "name": "UseUV2",
+        "value": true,
+        "overridden": true,
+        "guid": "06B431BC4A317FB715B2C68AED0715BD"
+      }
+    ],
+    "componentMasks": []
+  }
+}

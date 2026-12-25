@@ -1,0 +1,104 @@
+{
+  "name": "M_EmissiveAdv_Fluorescent",
+  "target": "/Game/Maps/DM-Phobos/M_EmissiveAdv_Fluorescent",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Phobos/T_Fluorescent_Mask.T_Fluorescent_Mask",
+    "/Game/Maps/DM-Phobos/T_Pattern_02_N.T_Pattern_02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_EmissiveAdv_Fluorescent",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_EmissiveAdv_FL_Master-FIXED'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/M_EmissiveAdv_FL_Master-FIXED.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EmissiveMask_Contrast",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "A590179C-43323264-C6144F9D-217593ED"
+        },
+        {
+          "ParameterName": "EmissiveMask_Intensity (0-1)",
+          "ParameterValue": 0.96,
+          "ExpressionGUID": "26A60DE1-42B490E7-E3733CA0-9D5F15EA"
+        },
+        {
+          "ParameterName": "ILS_Emissive",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "EFB9353D-400C3D07-8459B192-AE0565A1"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.33,
+          "ExpressionGUID": "D9D9583B-47C4554C-71EDB98D-72B0E556"
+        },
+        {
+          "ParameterName": "Normal_Intensity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "A69FC205-4883A5DD-99574684-0A9B8B8D"
+        },
+        {
+          "ParameterName": "NormalMap_Tile",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "C1A4B559-4022D7CE-5F654C8C-B82A1505"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "081772C5-482C680F-71B16785-C9471C42"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "EmissiveMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Fluorescent_Mask'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/T_Fluorescent_Mask.0"
+          },
+          "ExpressionGUID": "ECCDD590-48AE1C84-70D65297-91911976"
+        },
+        {
+          "ParameterName": "Normal_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pattern_02_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Phobos/T_Pattern_02_N.0"
+          },
+          "ExpressionGUID": "E83DB5F8-4ABC5D42-147C3EBB-091257D8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.685,
+            "G": 0.685,
+            "B": 0.6439,
+            "A": 1.0,
+            "Hex": "D8D8D2"
+          },
+          "ExpressionGUID": "8FF8E668-4DDE5204-B5CC43B8-BBAF2952"
+        },
+        {
+          "ParameterName": "ILS_Color",
+          "ParameterValue": {
+            "R": 0.88,
+            "G": 0.755744,
+            "B": 0.56936,
+            "A": 1.0,
+            "Hex": "F1E2C7"
+          },
+          "ExpressionGUID": "41496CC3-4DEA31E7-09BF2C92-85534463"
+        }
+      ]
+    }
+  }
+}

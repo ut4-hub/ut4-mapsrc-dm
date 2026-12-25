@@ -1,0 +1,73 @@
+{
+  "name": "M_RubberFloor",
+  "target": "/Game/_DenysR/Factory/Materials/M_RubberFloor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_DenysR/Factory/Textures/T_RubberFloor_BC.T_RubberFloor_BC",
+    "/Game/_DenysR/Factory/Textures/T_RubberFloor_N.T_RubberFloor_N",
+    "/Game/_DenysR/Factory/Textures/T_RubberFloor_ORM.T_RubberFloor_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_RubberFloor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Rubber'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Rubber"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_ConcretePillar01_Master'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_ConcretePillar01_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Detail Strength",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "F280BEF3-45AC7ADD-2111EA8E-75253003"
+        },
+        {
+          "ParameterName": "Normal Detail Tiling U",
+          "ParameterValue": 40.0,
+          "ExpressionGUID": "06D9C7CB-4B980EDA-565D73BC-5D63B98B"
+        },
+        {
+          "ParameterName": "Normal Detail Tiling V",
+          "ParameterValue": 40.0,
+          "ExpressionGUID": "BEB48F09-40ADAD14-032205B6-02CD1ABD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RubberFloor_BC'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Textures/T_RubberFloor_BC.0"
+          },
+          "ExpressionGUID": "AFEFA293-4AAF019F-9C400DB5-4006C2F1"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RubberFloor_N'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Textures/T_RubberFloor_N.0"
+          },
+          "ExpressionGUID": "B96CBAE2-413BD33E-98A11B87-317B1E13"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RubberFloor_ORM'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Textures/T_RubberFloor_ORM.0"
+          },
+          "ExpressionGUID": "CEE20654-4C0D9E18-6C08AEB5-C528C2CC"
+        }
+      ]
+    }
+  }
+}

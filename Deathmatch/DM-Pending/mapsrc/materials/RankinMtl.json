@@ -1,0 +1,348 @@
+{
+  "name": "RankinMtl",
+  "target": "/Game/Converted/DM-Pending-UT2004/RankinMtl",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Rankin/Materials/Dirty_metal_weave_03_1K_AO.Dirty_metal_weave_03_1K_AO",
+    "/Game/Rankin/Materials/Dirty_metal_weave_03_1K_Height.Dirty_metal_weave_03_1K_Height",
+    "/Game/Rankin/Materials/Dirty_metal_weave_03_1K_Metallic.Dirty_metal_weave_03_1K_Metallic",
+    "/Game/Rankin/Materials/Dirty_metal_weave_03_1K_Normal.Dirty_metal_weave_03_1K_Normal",
+    "/Game/Rankin/Materials/Dirty_metal_weave_03_1K_Roughness.Dirty_metal_weave_03_1K_Roughness",
+    "/Game/Rankin/Materials/Dirty_metal_weave_03_2K_Base_Color.Dirty_metal_weave_03_2K_Base_Color"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RankinMtl",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 736,
+      "EditorY": -192,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'RankinMtl:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'RankinMtl:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinMtl:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinMtl:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinMtl:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RankinMtl:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinMtl:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinMtl:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinMtl:MaterialExpressionStaticBoolParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.22"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinMtl:MaterialExpressionStaticBoolParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinMtl:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'RankinMtl:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'RankinMtl:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinMtl:MaterialExpressionStaticBoolParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'RankinMtl:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'RankinMtl:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'RankinMtl:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'RankinMtl:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'RankinMtl:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/RankinMtl.12"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "801CC894-4ABB815C-EC17D6A0-5E0299D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'CombineNormal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Substance/SubstancePainter_MaterialLayering_Shader/Function/CombineNormal"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "58D243D3-406DA037-3025EA84-A44BDABE"
+    }
+  }
+}

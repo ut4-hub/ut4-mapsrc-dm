@@ -1,0 +1,97 @@
+{
+  "name": "M_Decal_Cracks_NoColor2",
+  "target": "/Game/raster/goat/Materials/M_Decal_Cracks_NoColor2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_Color.Rock_Decal_rk_Color",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_N.Rock_Decal_rk_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Cracks_NoColor2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_NormalRoughness",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Cracks_NoColor2:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/M_Decal_Cracks_NoColor2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Cracks_NoColor2:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/M_Decal_Cracks_NoColor2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Cracks_NoColor2:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/M_Decal_Cracks_NoColor2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Cracks_NoColor2:MaterialExpressionScalarParameter_110'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/M_Decal_Cracks_NoColor2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Cracks_NoColor2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/M_Decal_Cracks_NoColor2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Cracks_NoColor2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/M_Decal_Cracks_NoColor2.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9BD0263F-439F492C-DC487FB7-73D5F159"
+    }
+  }
+}

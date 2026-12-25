@@ -1,0 +1,193 @@
+{
+  "name": "Stuntwall",
+  "target": "/Game/_Ransom/Maps/DM-Quest/Materials/Stuntwall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Textures/T_Cream_Painted_Metal_N.T_Cream_Painted_Metal_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Stuntwall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_21",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_22",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 768,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Stuntwall:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Stuntwall.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Stuntwall:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Stuntwall.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Stuntwall:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Stuntwall.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Stuntwall:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Stuntwall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Stuntwall:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Stuntwall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Stuntwall:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/Stuntwall.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "798C7E89-4E22F227-33961ABC-43737F32",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatFunct_MeshTexCtrl'",
+            "ObjectPath": "UnrealTournament/Content/_Ransom/_Mapping-Utilities/MatFunct_MeshTexCtrl.18"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "B2F4A5A7-4EDE33D8-E70A4A83-A28D1503",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScaleUVsByCenter'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ScaleUVsByCenter"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "03FAC550-44A76BD6-64C49096-FE89D042",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatFunct_Shininess'",
+            "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Quest/Materials/MatFunct_Shininess.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "79A1EEE5-41FBA3CC-3ADCADB8-4136BF88"
+    }
+  }
+}

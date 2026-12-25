@@ -1,0 +1,111 @@
+{
+  "name": "rocks_background",
+  "target": "/Game/raster/goat/Materials/rocks_background",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_A2.T_Grass01_A2",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/RockDecal10normal.RockDecal10normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock02_A.T_Rock02_A"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "rocks_background",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 32,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'rocks_background:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/rocks_background.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'rocks_background:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/rocks_background.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'rocks_background:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/rocks_background.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'rocks_background:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/rocks_background.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'rocks_background:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/rocks_background.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D40B024F-457EB137-67E1C396-2F16CB79"
+    }
+  }
+}

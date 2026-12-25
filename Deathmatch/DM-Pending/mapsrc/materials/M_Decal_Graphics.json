@@ -1,0 +1,126 @@
+{
+  "name": "M_Decal_Graphics",
+  "target": "/Game/Converted/DM-Pending-UT2004/M_Decal_Graphics",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Texture/T_Keyhole_DecNumbers_D.T_Keyhole_DecNumbers_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Graphics",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "EditorX": 256,
+      "EditorY": -160,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Graphics:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Decal_Graphics:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Graphics:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Graphics:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Graphics:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Graphics:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal_Graphics:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_Graphics:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Graphics:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Pending-UT2004/M_Decal_Graphics.3"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "444DF0E1-477F5E39-7C35ED87-FF70586B",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Metal_Rust_04'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infrastructure/Metals/MaterialLayers/ML_Infil1_Metal_Rust_04.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BE542B14-49BED700-4A234B86-D515CA88"
+    }
+  }
+}

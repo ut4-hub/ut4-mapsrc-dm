@@ -1,0 +1,81 @@
+{
+  "name": "ceiling",
+  "target": "/Game/raster/goat/Materials/ceiling",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_A.T_Stone09_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_N.T_Stone09_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ceiling",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ceiling:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/ceiling.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ceiling:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/goat/Materials/ceiling.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8C311AF9-4943FB09-CEC84A96-5EEFCBCB"
+    }
+  }
+}

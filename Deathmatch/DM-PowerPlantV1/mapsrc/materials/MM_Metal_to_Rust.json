@@ -1,0 +1,235 @@
+{
+  "name": "MM_Metal_to_Rust",
+  "target": "/Game/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Underground_Bunker/Textures/Tiling/TX_General_Clouds01_D.TX_General_Clouds01_D",
+    "/Game/Underground_Bunker/Textures/Unique/Railing_01_ALB.Railing_01_ALB",
+    "/Game/Underground_Bunker/Textures/Unique/Railing_01_ALB2.Railing_01_ALB2",
+    "/Game/Underground_Bunker/Textures/Unique/Railing_01_RMA.Railing_01_RMA",
+    "/Game/Underground_Bunker/Textures/Unique/Railing_NRM.Railing_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MM_Metal_to_Rust",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 5,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 6,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Metal_to_Rust:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Metal_to_Rust:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Metal_to_Rust:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Metal_to_Rust:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Metal_to_Rust:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MM_Metal_to_Rust:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Metal_to_Rust:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Metal_to_Rust:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_Metal_to_Rust:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Metal_to_Rust:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Metal_to_Rust:MaterialExpressionScalarParameter_80'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Metal_to_Rust:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Metal_to_Rust:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.13"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EFA76424-4C094288-B74BCDAF-E094F192",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Functions/MF_BlendAlpha_Vertex.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "StateId": "4ECB3735-49F641EF-ECE2A8A8-F7FD95B8"
+    }
+  }
+}

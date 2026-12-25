@@ -1,0 +1,187 @@
+{
+  "name": "_M_Master_Cloth",
+  "target": "/Game/Polar/Materials/_M_Master_Cloth",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Polar/Textures/T_Cloth_CLR.T_Cloth_CLR",
+    "/Game/Polar/Textures/T_Cloth_NRM.T_Cloth_NRM",
+    "/Game/Polar/Textures/T_Masks_01.T_Masks_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "_M_Master_Cloth",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Cloth:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Cloth:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Cloth:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Cloth:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Cloth:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'_M_Master_Cloth:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Cloth:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Cloth:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'_M_Master_Cloth:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'_M_Master_Cloth:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'_M_Master_Cloth:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Polar/Materials/_M_Master_Cloth.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4536007C-4208E456-984BD2BE-4F6FAFDC",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomReflectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CustomReflectionVector"
+          }
+        }
+      ],
+      "StateId": "9583944D-4C1D0195-3A85D493-6D29DBCC"
+    }
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "name": "MI_ElectricalBox_Lights",
+  "target": "/Game/Underground_Bunker/Materials/Instances/MI_ElectricalBox_Lights",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Underground_Bunker/Textures/Unique/electricalbox_01_ALB.electricalbox_01_ALB",
+    "/Game/Underground_Bunker/Textures/Unique/electricalbox_01_NRM.electricalbox_01_NRM",
+    "/Game/Underground_Bunker/Textures/Unique/electricalbox_01_RMA.electricalbox_01_RMA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ElectricalBox_Lights",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_MASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Generic_Wear_ADD",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7AFA6D64-4248786F-C1307E80-596064BF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NRM_TXTR",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'electricalbox_01_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Textures/Unique/electricalbox_01_NRM.0"
+          },
+          "ExpressionGUID": "4192CD6D-46ED356F-593F418E-CD90A85D"
+        },
+        {
+          "ParameterName": "ROUGH_TXTR",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'electricalbox_01_RMA'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Textures/Unique/electricalbox_01_RMA.0"
+          },
+          "ExpressionGUID": "32A8DE92-455833BE-03EC829A-AAB2FC1B"
+        },
+        {
+          "ParameterName": "ALB_TXTR",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'electricalbox_01_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Textures/Unique/electricalbox_01_ALB.0"
+          },
+          "ExpressionGUID": "08EE4647-464730BE-BFD2308A-A73FAD0F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emmisive_Multiplier",
+          "ParameterValue": {
+            "R": 1.249282,
+            "G": 2.317924,
+            "B": 0.717382,
+            "A": 1.0,
+            "Hex": "FFFFDD"
+          },
+          "ExpressionGUID": "F0092BFC-49CA0084-2129AC90-A2688084"
+        },
+        {
+          "ParameterName": "Metallic_TINT",
+          "ParameterValue": {
+            "R": 0.982947,
+            "G": 1.0,
+            "B": 0.927198,
+            "A": 1.0,
+            "Hex": "FEFFF7"
+          },
+          "ExpressionGUID": "6FD2C5FA-4608B56E-49538DA3-57851C33"
+        },
+        {
+          "ParameterName": "Reg_TINT",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "E42878FC-489DC50F-9EB608AC-018897F7"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Emissive?",
+        "value": true,
+        "overridden": true,
+        "guid": "EFDEC1404366FAD1637A9CA56C49C4C1"
+      },
+      {
+        "name": "NRM?",
+        "value": true,
+        "overridden": true,
+        "guid": "8624AC1E4E3E570D463AAB81240221C6"
+      },
+      {
+        "name": "ALB?",
+        "value": true,
+        "overridden": true,
+        "guid": "E869CBFD4A5D9E4A48A504AF6FB30A6C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

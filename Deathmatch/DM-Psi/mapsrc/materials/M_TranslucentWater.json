@@ -1,0 +1,318 @@
+{
+  "name": "M_TranslucentWater",
+  "target": "/Game/WaterPlane/Translucent/Materials/M_TranslucentWater",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/WaterPlane/Lake/Textures/T_MediumWaves_H.T_MediumWaves_H",
+    "/Game/WaterPlane/Lake/Textures/T_MediumWaves_N.T_MediumWaves_N",
+    "/Game/WaterPlane/Lake/Textures/T_SmallWaves_N.T_SmallWaves_N",
+    "/Game/WaterPlane/Environment/HDRI/HDRI_Epic_Courtyard_Daylight.HDRI_Epic_Courtyard_Daylight"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TranslucentWater",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_Surface",
+      "TranslucencyDirectionalLightingIntensity": 4.0,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TranslucentWater:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TranslucentWater:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TranslucentWater:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_TranslucentWater:MaterialExpressionTextureObjectParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_TranslucentWater:MaterialExpressionTextureObjectParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TranslucentWater:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_TranslucentWater:MaterialExpressionTextureObjectParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TranslucentWater:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TranslucentWater:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_TranslucentWater:MaterialExpressionTextureObjectParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.20"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TranslucentWater:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TranslucentWater:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_TranslucentWater:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TranslucentWater:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/WaterPlane/Translucent/Materials/M_TranslucentWater.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        }
+      ],
+      "StateId": "9573A800-482ABCA3-B533CAA2-80200D4A"
+    }
+  }
+}

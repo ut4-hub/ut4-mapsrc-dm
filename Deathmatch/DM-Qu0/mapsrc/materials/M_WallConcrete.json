@@ -1,0 +1,99 @@
+{
+  "name": "M_WallConcrete",
+  "target": "/Game/_Qu0/M_WallConcrete",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Qu0/T_WallConcrete_AO.T_WallConcrete_AO",
+    "/Game/_Qu0/T_WallConcrete_BC.T_WallConcrete_BC",
+    "/Game/_Qu0/T_WallConcrete_N.T_WallConcrete_N",
+    "/Game/_Qu0/T_WallConcrete_R.T_WallConcrete_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WallConcrete",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Wall01'",
+        "ObjectPath": "UnrealTournament/Content/_Qu0/M_Wall01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D7FA1C38-49471411-1347E8BA-9329E498"
+        },
+        {
+          "ParameterName": "Roughness Max",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "FF95A63F-4F8B35C3-7B580E8F-C1C815B0"
+        },
+        {
+          "ParameterName": "Roughness Min",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D264B357-48AB6350-BEAA0E8A-32167319"
+        },
+        {
+          "ParameterName": "Normal Detail Strength",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "80E347AA-40D063DA-CFC9C594-62EEA1A2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallConcrete_AO'",
+            "ObjectPath": "UnrealTournament/Content/_Qu0/T_WallConcrete_AO.0"
+          },
+          "ExpressionGUID": "1D4C361A-416346E5-D4953DBB-381B16CD"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallConcrete_BC'",
+            "ObjectPath": "UnrealTournament/Content/_Qu0/T_WallConcrete_BC.0"
+          },
+          "ExpressionGUID": "47D3E9CE-467599C1-4C016CBC-1540FA5E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallConcrete_N'",
+            "ObjectPath": "UnrealTournament/Content/_Qu0/T_WallConcrete_N.0"
+          },
+          "ExpressionGUID": "FB17AB93-4844C6F4-6A9A5D91-28505873"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallConcrete_R'",
+            "ObjectPath": "UnrealTournament/Content/_Qu0/T_WallConcrete_R.0"
+          },
+          "ExpressionGUID": "DF426610-4275C6CD-FC7C1FBA-5F099109"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Metallic",
+        "value": false,
+        "overridden": true,
+        "guid": "7C4F06524510FF0754753F8453CFB281"
+      }
+    ],
+    "componentMasks": []
+  }
+}

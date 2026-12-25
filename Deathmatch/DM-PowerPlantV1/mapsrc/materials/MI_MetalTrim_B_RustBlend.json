@@ -1,0 +1,80 @@
+{
+  "name": "MI_MetalTrim_B_RustBlend",
+  "target": "/Game/Underground_Bunker/Materials/Instances/MI_MetalTrim_B_RustBlend",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Underground_Bunker/Textures/Tiling/metaltileable_01_NRM.metaltileable_01_NRM",
+    "/Game/Underground_Bunker/Textures/Tiling/metaltileable_02_ALB.metaltileable_02_ALB",
+    "/Game/Underground_Bunker/Textures/Tiling/metaltileable_02_RMA.metaltileable_02_RMA",
+    "/Game/Underground_Bunker/Textures/Tiling/rust_01_ALB.rust_01_ALB"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_MetalTrim_B_RustBlend",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_Metal_to_Rust'",
+        "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Materials/Masters/MM_Metal_to_Rust.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Blend Sharpness",
+          "ParameterValue": -5.884412,
+          "ExpressionGUID": "DDD19BFA-4A205996-6569A886-B6A85772"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "ALB",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metaltileable_02_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Textures/Tiling/metaltileable_02_ALB.0"
+          },
+          "ExpressionGUID": "8DF57AF6-4AFD139E-5C52988C-EBF5E348"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metaltileable_01_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Textures/Tiling/metaltileable_01_NRM.0"
+          },
+          "ExpressionGUID": "57ECDB05-4AE9CDE5-AFCAC680-72208BC4"
+        },
+        {
+          "ParameterName": "RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metaltileable_02_RMA'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Textures/Tiling/metaltileable_02_RMA.0"
+          },
+          "ExpressionGUID": "6F48A77A-4BFFB616-E4AC38AF-982FAB87"
+        },
+        {
+          "ParameterName": "Rust",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'rust_01_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Underground_Bunker/Textures/Tiling/rust_01_ALB.0"
+          },
+          "ExpressionGUID": "8CD919C5-4B42B4DA-4D4AC3B9-12CBC6DE"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_OpacityMaskClipValue": true,
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

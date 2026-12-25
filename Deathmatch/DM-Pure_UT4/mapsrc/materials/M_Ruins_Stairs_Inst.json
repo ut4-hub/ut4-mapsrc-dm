@@ -1,0 +1,68 @@
+{
+  "name": "M_Ruins_Stairs_Inst",
+  "target": "/Game/Assets/Materials/M_Ruins_Stairs_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Assets/Texture/T_Throne_Interior_Stairs_D.T_Throne_Interior_Stairs_D",
+    "/Game/Assets/Texture/T_Throne_Interior_Stairs_N.T_Throne_Interior_Stairs_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ruins_Stairs_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Ruins_Master'",
+        "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Ruins_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Interior_Stairs_D'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Texture/T_Throne_Interior_Stairs_D.0"
+          },
+          "ExpressionGUID": "8448EB2F-412882F7-78313083-EE34493C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Interior_Stairs_N'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Texture/T_Throne_Interior_Stairs_N.0"
+          },
+          "ExpressionGUID": "8512812A-4077653D-162079A1-81682ED4"
+        },
+        {
+          "ParameterName": "Painted normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Interior_Stairs_N'",
+            "ObjectPath": "UnrealTournament/Content/Assets/Texture/T_Throne_Interior_Stairs_N.0"
+          },
+          "ExpressionGUID": "3E9F569A-45F1B498-92EF6885-33313963"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use paint modulation texture",
+        "value": false,
+        "overridden": true,
+        "guid": "9CEE19FC4225EBFEE5E3FF9295089F16"
+      }
+    ],
+    "componentMasks": []
+  }
+}
