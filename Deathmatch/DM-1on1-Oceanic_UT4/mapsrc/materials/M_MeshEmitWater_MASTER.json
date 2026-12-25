@@ -1,13 +1,13 @@
 {
   "name": "M_MeshEmitWater_MASTER",
-  "target": "/Game/FX/Materials/Water/M_MeshEmitWater_MASTER",
+  "target": "/Game/Effects/Materials/Water/M_MeshEmitWater_MASTER",
   "type": "Material",
   "textureRefs": [
-    "/Game/Assets/Textures/T_Environment_Materials_Wet_FluidNormal02.T_Environment_Materials_Wet_FluidNormal02",
-    "/Game/FX/Textures/T_Clouds_01.T_Clouds_01",
-    "/Game/FX/Textures/Water/T_SplashDisc_A.T_SplashDisc_A",
-    "/Game/FX/Textures/Water/T_SplashMesh_02_N.T_SplashMesh_02_N",
-    "/Game/FX/Textures/Cube/T_HallwayCube.T_HallwayCube"
+    "/Game/Effects/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/Effects/Textures/Noise/T_TilingNoise11.T_TilingNoise11",
+    "/Game/Effects/Textures/Water/T_SplashDisc_A.T_SplashDisc_A",
+    "/Game/Effects/Textures/Water/T_SplashDisc_N.T_SplashDisc_N",
+    "/Game/Effects/Textures/Cube/CubeNearEntrance.CubeNearEntrance"
   ],
   "properties": {
     "Type": "Material",
@@ -145,6 +145,7 @@
         "UseConstant": false,
         "Constant": 0.0
       },
+      "bEnableResponsiveAA": true,
       "TranslucencyDirectionalLightingIntensity": 0.5,
       "bUsedWithParticleSprites": true,
       "bUsedWithMeshParticles": true,
@@ -154,21 +155,21 @@
         null,
         {
           "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER:MaterialExpressionStaticSwitchParameter_1'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.9"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.9"
         },
         null,
         {
           "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER:MaterialExpressionStaticSwitchParameter_2'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.10"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.10"
         },
         {
           "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER:MaterialExpressionStaticSwitchParameter_4'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.11"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.11"
         },
         null,
         {
           "ObjectName": "MaterialExpressionDynamicParameter'M_MeshEmitWater_MASTER:MaterialExpressionDynamicParameter_0'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.1"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.1"
         },
         null,
         null,
@@ -178,7 +179,7 @@
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_2'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.3"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.3"
         },
         null,
         null,
@@ -187,38 +188,40 @@
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_5'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.5"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.5"
         },
+        null,
         null,
         null,
         null,
         null,
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_4'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.16"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.16"
         },
+        null,
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_3'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.15"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.15"
         },
         null,
         null,
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_1'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.13"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.13"
         },
         null,
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_1'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.2"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.2"
         },
         null,
         null,
         null,
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_2'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.14"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.14"
         },
         null,
         null,
@@ -228,41 +231,39 @@
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_4'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.4"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.4"
         },
         null,
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_9'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.7"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.7"
         },
         {
           "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameterCube_0'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.17"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.17"
         },
         null,
         null,
         null,
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_MeshEmitWater_MASTER:MaterialExpressionScalarParameter_6'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.6"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.6"
         },
         {
           "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MeshEmitWater_MASTER:MaterialExpressionStaticSwitchParameter_0'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.8"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.8"
         },
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_MeshEmitWater_MASTER:MaterialExpressionVectorParameter_1'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.18"
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.18"
         },
         {
           "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MeshEmitWater_MASTER:MaterialExpressionTextureSampleParameter2D_0'",
-          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_MeshEmitWater_MASTER.12"
-        },
-        null,
-        null
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Water/M_MeshEmitWater_MASTER.12"
+        }
       ],
-      "StateId": "331D0FEC-4B4FF34A-F9D13B8F-163297B1"
+      "StateId": "74C8DCB7-4B607FB6-A7FA0189-448F9EE7"
     }
   }
 }
