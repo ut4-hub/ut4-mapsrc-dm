@@ -1,0 +1,75 @@
+{
+  "name": "M_WaterFogPP",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_WaterFogPP",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WaterFogPP",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_PostProcess",
+      "EditorX": 768,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WaterFogPP:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WaterFogPP.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WaterFogPP:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WaterFogPP.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFogPP:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WaterFogPP.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFogPP:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WaterFogPP.3"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6DDF95F2-4148A236-93F8F186-85D6B0F2"
+    }
+  }
+}

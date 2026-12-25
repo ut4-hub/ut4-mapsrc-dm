@@ -1,0 +1,71 @@
+{
+  "name": "M_Mountain01",
+  "target": "/Game/_Polar/M_Mountain01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Polar/T_Mountain_01_D.T_Mountain_01_D",
+    "/Game/_Polar/T_Mountain_01_N.T_Mountain_01_N",
+    "/Game/_Polar/T_Mountain_01_SPEC.T_Mountain_01_SPEC"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Mountain01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Mountains'",
+        "ObjectPath": "UnrealTournament/Content/_Polar/M_Mountains.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Reflection_Ammount",
+          "ParameterValue": 0.025,
+          "ExpressionGUID": "47F7ECDC-461BB0B6-CCBE29A1-6D7D5820"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mountain_01_D'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/T_Mountain_01_D.0"
+          },
+          "ExpressionGUID": "218C8DB5-46679123-DBF5EA8F-34ED7E64"
+        },
+        {
+          "ParameterName": "Normals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mountain_01_N'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/T_Mountain_01_N.0"
+          },
+          "ExpressionGUID": "64BAB267-4FDAF857-8E2A4AB3-22973E01"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mountain_01_SPEC'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/T_Mountain_01_SPEC.0"
+          },
+          "ExpressionGUID": "E3EC22DB-42B56DCB-114F13AA-C093318B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Reflections",
+        "value": true,
+        "overridden": true,
+        "guid": "A5CB913D4CD9C7214C9F30B9A2B6A153"
+      }
+    ],
+    "componentMasks": []
+  }
+}

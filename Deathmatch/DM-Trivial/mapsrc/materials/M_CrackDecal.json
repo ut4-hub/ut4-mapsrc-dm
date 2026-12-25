@@ -1,0 +1,98 @@
+{
+  "name": "M_CrackDecal",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_CrackDecal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/FutureMine/Textures/T_Crack01_BC.T_Crack01_BC",
+    "/Game/_DenysR/FutureMine/Textures/T_Crack01_N.T_Crack01_N",
+    "/Game/_DenysR/FutureMine/Textures/T_Crack01_ORM.T_Crack01_ORM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CrackDecal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_30",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_31",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_30",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CrackDecal:MaterialExpressionTextureSampleParameter2D_30'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_CrackDecal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CrackDecal:MaterialExpressionTextureSampleParameter2D_31'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_CrackDecal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CrackDecal:MaterialExpressionTextureSampleParameter2D_28'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_CrackDecal.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D4655C5A-4CE9D83D-12EC0F95-7CC7528C"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "name": "M_Fern2",
+  "target": "/Game/_JunglePack/M_Fern2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_JunglePack/T_TropicalFern_FO_D.T_TropicalFern_FO_D",
+    "/Game/_JunglePack/T_TropicalFern_FO_N.T_TropicalFern_FO_N",
+    "/Game/_JunglePack/T_TropicalFern_FO_S.T_TropicalFern_FO_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fern2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_PlantSimple'",
+        "ObjectPath": "UnrealTournament/Content/_JunglePack/M_PlantSimple.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Threshold",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "27C6E93C-4D988A84-22D93E90-3E979AC7"
+        },
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "AD3459F4-46FDDF2B-BAA2F7A8-C429FC4F"
+        },
+        {
+          "ParameterName": "desaturate",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "D48779AB-4F8235F3-C63461BE-072E73EC"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "F2762AC8-46466662-BE2C50AD-B79FDE5A"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.22,
+          "ExpressionGUID": "668D567D-4092A928-8AE1008F-4232E368"
+        },
+        {
+          "ParameterName": "translucency_blend_albedo",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "967CF6A8-4F368FE4-5E6A6881-920A1666"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo_map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TropicalFern_FO_D'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_TropicalFern_FO_D.0"
+          },
+          "ExpressionGUID": "C038C67A-4B55A66A-98497DA3-1A4114B6"
+        },
+        {
+          "ParameterName": "Normal_map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TropicalFern_FO_N'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_TropicalFern_FO_N.0"
+          },
+          "ExpressionGUID": "C0B45F4C-4E28EE88-DA9793A5-E69C0005"
+        },
+        {
+          "ParameterName": "Surface_map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TropicalFern_FO_S'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_TropicalFern_FO_S.0"
+          },
+          "ExpressionGUID": "EB2A4015-487BBCCE-5A0214B3-5DC3F3C4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "albedo_color",
+          "ParameterValue": {
+            "R": 0.882911,
+            "G": 0.953125,
+            "B": 0.697867,
+            "A": 1.0,
+            "Hex": "F2FADA"
+          },
+          "ExpressionGUID": "49B42E75-4D98DE26-BD07BB91-185ED5C8"
+        },
+        {
+          "ParameterName": "Translucency_Color",
+          "ParameterValue": {
+            "R": 0.273596,
+            "G": 0.34375,
+            "B": 0.04834,
+            "A": 1.0,
+            "Hex": "8F9F3E"
+          },
+          "ExpressionGUID": "AFC08467-447DA6EE-3CF879BB-17C8CB8C"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Twosided_Normal",
+        "value": true,
+        "overridden": true,
+        "guid": "2CFC30824B2A7C45A05056AB374BCF52"
+      }
+    ],
+    "componentMasks": []
+  }
+}

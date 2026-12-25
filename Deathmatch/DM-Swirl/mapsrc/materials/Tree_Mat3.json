@@ -1,0 +1,104 @@
+{
+  "name": "Tree_Mat3",
+  "target": "/Game/RestrictedAssets/Swirl/foliage/Tree_Mat3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Swirl/foliage/Skin_tree3lo_defaultMat_BaseColor.Skin_tree3lo_defaultMat_BaseColor",
+    "/Game/RestrictedAssets/Swirl/foliage/Skin_tree3lo_defaultMat_Normal.Skin_tree3lo_defaultMat_Normal",
+    "/Game/RestrictedAssets/Swirl/foliage/Skin_tree3lo_defaultMat_Roughness.Skin_tree3lo_defaultMat_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tree_Mat3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tree_Mat3:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/foliage/Tree_Mat3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tree_Mat3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/foliage/Tree_Mat3.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tree_Mat3:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/foliage/Tree_Mat3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Tree_Mat3:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/foliage/Tree_Mat3.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D6FA4282-4B965F39-1A37459C-8EAE924C"
+    }
+  }
+}

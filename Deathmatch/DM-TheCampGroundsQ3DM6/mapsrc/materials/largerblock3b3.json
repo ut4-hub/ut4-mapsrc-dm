@@ -1,0 +1,167 @@
+{
+  "name": "largerblock3b3",
+  "target": "/Game/Q3DM6/Materials/largerblock3b3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/blocks17e1024.blocks17e1024",
+    "/Game/Q3DM6/Textures/blocks17e1024_ao.blocks17e1024_ao",
+    "/Game/Q3DM6/Textures/blocks17e1024_curvature.blocks17e1024_curvature",
+    "/Game/Q3DM6/Textures/blocks17e1024_normal_tangent.blocks17e1024_normal_tangent"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "largerblock3b3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_23",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'largerblock3b3:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/largerblock3b3.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'largerblock3b3:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/largerblock3b3.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'largerblock3b3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/largerblock3b3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'largerblock3b3:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/largerblock3b3.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'largerblock3b3:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/largerblock3b3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'largerblock3b3:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/largerblock3b3.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'largerblock3b3:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/largerblock3b3.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B93B67A5-417133DE-19519C96-94C44D6D"
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": "M_DecalDrips",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_DecalDrips",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/FutureMine/Textures/T_DecalDrip.T_DecalDrip",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D.T_Moss_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_N.T_Moss_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DecalDrips",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_22",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_22",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorY": 256,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalDrips:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalDrips:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_DecalDrips:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalDrips:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalDrips:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DecalDrips:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalDrips:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalDrips:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalDrips:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_DecalDrips.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1842978A-41A5F301-12A77A88-CCB74B61"
+    }
+  }
+}

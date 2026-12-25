@@ -1,0 +1,132 @@
+{
+  "name": "M_Bush2",
+  "target": "/Game/_JunglePack/M_Bush2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_JunglePack/T_Bush1_FO_D.T_Bush1_FO_D",
+    "/Game/_JunglePack/T_Bush1_FO_N.T_Bush1_FO_N",
+    "/Game/_JunglePack/T_Bush1_FO_S.T_Bush1_FO_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Bush2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_TreeFoliageWind'",
+        "ObjectPath": "UnrealTournament/Content/_JunglePack/M_TreeFoliageWind.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "translucency_blend_albedo",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6C09BECA-479B7584-2C33ABBE-DAD587E8"
+        },
+        {
+          "ParameterName": "Leaves Wind Force",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "3229ED27-4FCBB9DA-6FA82FB3-27A12B84"
+        },
+        {
+          "ParameterName": "Wind_Sway_Height",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "64D58764-4254EF78-BE5A9EB7-C83F7AF1"
+        },
+        {
+          "ParameterName": "AO_Threshold",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C361386E-4A3CEBD4-4BD7369C-988FA380"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "3BA1374B-402FD653-EC0920A4-EC364F09"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.22,
+          "ExpressionGUID": "CCF68A35-44A1D62F-5578CDB7-52FFFA60"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Bush1_FO_D'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_Bush1_FO_D.0"
+          },
+          "ExpressionGUID": "17BB0298-4B7C11E0-FD45EF9E-272A51AC"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Bush1_FO_N'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_Bush1_FO_N.0"
+          },
+          "ExpressionGUID": "9B080969-4EAE6AB1-03D43882-CD3B7F7D"
+        },
+        {
+          "ParameterName": "Surface_map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Bush1_FO_S'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_Bush1_FO_S.0"
+          },
+          "ExpressionGUID": "1BA5556E-48EF2134-5882FBA6-DA31D5B3"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Albedo_Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.923177,
+            "B": 0.692708,
+            "A": 1.0,
+            "Hex": "FFF7D9"
+          },
+          "ExpressionGUID": "30F254E1-406D6B32-25760793-C73A55A3"
+        },
+        {
+          "ParameterName": "Translucency_Color",
+          "ParameterValue": {
+            "R": 0.670038,
+            "G": 0.78125,
+            "B": 0.067817,
+            "A": 1.0,
+            "Hex": "D6E549"
+          },
+          "ExpressionGUID": "D1216CE4-489EE3B2-7E834DA2-3EE531A9"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Twosided_Normal",
+        "value": true,
+        "overridden": true,
+        "guid": "2E0BD8BE44822A74BF3DF39FEB1770EE"
+      },
+      {
+        "name": "Leaves_Wind",
+        "value": true,
+        "overridden": true,
+        "guid": "598DCF374F1D3B294C4561AA6F3891F1"
+      },
+      {
+        "name": "Tree_Sway",
+        "value": true,
+        "overridden": true,
+        "guid": "EBEC7BFC4246EA10A2DB4793F9F10AFF"
+      }
+    ],
+    "componentMasks": []
+  }
+}

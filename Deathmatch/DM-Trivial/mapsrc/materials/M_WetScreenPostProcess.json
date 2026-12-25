@@ -1,0 +1,91 @@
+{
+  "name": "M_WetScreenPostProcess",
+  "target": "/Game/_DenysR/VFX/M_WetScreenPostProcess",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WetScreenPostProcess",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionSceneTexture_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_PostProcess",
+      "EditorX": 896,
+      "EditorY": -128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WetScreenPostProcess:MaterialExpressionMaterialFunctionCall_30'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/VFX/M_WetScreenPostProcess.1"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "1E555162-42441E4D-1DEFA693-2A620721",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RainPostProcess'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/VFX/MF_RainPostProcess.30"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "37B7FDBC-4803CE96-E25005B0-8E9763DE",
+          "Function": {
+            "ObjectName": "MaterialFunction'SteppingPannerTime'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SteppingPannerTime.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2947E185-4DF7891D-EEEEE995-595C3BE1"
+    }
+  }
+}

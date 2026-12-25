@@ -1,0 +1,58 @@
+{
+  "name": "CubeRockTopMaterial",
+  "target": "/Game/RestrictedAssets/Swirl/Rocks/CubeRock/CubeRockTop/CubeRockTopMaterial",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Swirl/Rocks/CubeRock/CubeRockTop/CubeRockTopD.CubeRockTopD",
+    "/Game/RestrictedAssets/Swirl/Rocks/CubeRock/CubeRockTop/CubeRockTopN.CubeRockTopN"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "CubeRockTopMaterial",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RockMaster'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/MasterRockMaterial/RockMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CubeRockTopD'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/CubeRock/CubeRockTop/CubeRockTopD.0"
+          },
+          "ExpressionGUID": "4506C702-4BD293B0-0103CBAC-14B00F06"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'CubeRockTopN'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/CubeRock/CubeRockTop/CubeRockTopN.0"
+          },
+          "ExpressionGUID": "FECC6F0E-4D6498DE-7053EA89-993A07B0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DetailRock",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 3.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "35F6F1CF-47004102-57989BBB-5D665CB9"
+        }
+      ]
+    }
+  }
+}

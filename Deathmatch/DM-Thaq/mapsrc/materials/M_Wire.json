@@ -1,0 +1,175 @@
+{
+  "name": "M_Wire",
+  "target": "/Game/_Thaq/M_Wire",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Akar/T_Metal_01_D.T_Metal_01_D",
+    "/Game/_Akar/T_Patina_Metal_D.T_Patina_Metal_D",
+    "/Game/_Akar/T_RubberHose_M.T_RubberHose_M",
+    "/Game/_Akar/T_RubberHose_N.T_RubberHose_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Wire",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bEnableAdaptiveTessellation": false,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wire:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wire:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wire:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wire:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wire:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Wire:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wire:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wire:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wire:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wire:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wire:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wire:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wire:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Wire.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E08BB3DB-4FAB8033-5C4CE790-AF592DC1"
+    }
+  }
+}

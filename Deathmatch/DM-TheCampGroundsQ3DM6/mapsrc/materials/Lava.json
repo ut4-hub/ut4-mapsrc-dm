@@ -1,0 +1,119 @@
+{
+  "name": "Lava",
+  "target": "/Game/Q3DM6/Materials/Lava",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Fire_Tiled_D.T_Fire_Tiled_D",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_N.T_Rock_Basalt_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Lava",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1072,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lava:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Lava.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Lava:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Lava.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lava:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Lava.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lava:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Lava.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Lava:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Lava.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Lava:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Lava.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5E2EB4FB-4A86DE3A-006882A9-F7130235"
+    }
+  }
+}

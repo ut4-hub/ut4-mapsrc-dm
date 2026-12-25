@@ -1,0 +1,92 @@
+{
+  "name": "RustPlain",
+  "target": "/Game/Q3DM6/Materials/RustPlain",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/DirtyMetalWeave03_1K_Height.DirtyMetalWeave03_1K_Height",
+    "/Game/Q3DM6/Textures/TexturesCom_Rust_Plain_1K_albedo.TexturesCom_Rust_Plain_1K_albedo",
+    "/Game/Q3DM6/Textures/TexturesCom_Rust_Plain_1K_ao.TexturesCom_Rust_Plain_1K_ao",
+    "/Game/Q3DM6/Textures/TexturesCom_Rust_Plain_1K_normal.TexturesCom_Rust_Plain_1K_normal",
+    "/Game/Q3DM6/Textures/TexturesCom_Rust_Plain_1K_roughness.TexturesCom_Rust_Plain_1K_roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RustPlain",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Q3_Master_Material'",
+        "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Q3_Master_Material.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Power",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "7F5BDEFE-4BEAA939-6525988B-1D320D23"
+        },
+        {
+          "ParameterName": "Specular Power",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "CFE5ABE9-4D6FACBB-B391618A-8D5A2E4B"
+        },
+        {
+          "ParameterName": "UV Scale X",
+          "ParameterValue": 25.6,
+          "ExpressionGUID": "F4566846-466A557A-777B2A9C-D2C32EA3"
+        },
+        {
+          "ParameterName": "UV Scale Y",
+          "ParameterValue": 25.6,
+          "ExpressionGUID": "9A108E4C-49B982B6-50987C89-1BD0F85C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Rust_Plain_1K_ao'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/TexturesCom_Rust_Plain_1K_ao.0"
+          },
+          "ExpressionGUID": "55ECA1C2-42D36849-84A949B7-A445B539"
+        },
+        {
+          "ParameterName": "Diffuse Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Rust_Plain_1K_albedo'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/TexturesCom_Rust_Plain_1K_albedo.0"
+          },
+          "ExpressionGUID": "F7717C2A-41F66AB1-FCFA1B82-7C81CDE4"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Rust_Plain_1K_normal'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/TexturesCom_Rust_Plain_1K_normal.0"
+          },
+          "ExpressionGUID": "261B13B2-4F665874-C5767C87-5F2A8147"
+        },
+        {
+          "ParameterName": "Roughness Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Rust_Plain_1K_roughness'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/TexturesCom_Rust_Plain_1K_roughness.0"
+          },
+          "ExpressionGUID": "461DB34A-4C2F0B81-CCE6E48E-97B89780"
+        },
+        {
+          "ParameterName": "Specular Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DirtyMetalWeave03_1K_Height'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/DirtyMetalWeave03_1K_Height.0"
+          },
+          "ExpressionGUID": "61EF694B-40FAE64C-05A8FCB0-BF9EE8BC"
+        }
+      ]
+    }
+  }
+}

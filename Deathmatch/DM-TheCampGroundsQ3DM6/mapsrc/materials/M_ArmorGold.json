@@ -1,0 +1,107 @@
+{
+  "name": "M_ArmorGold",
+  "target": "/Game/Q3DM6/Materials/M_ArmorGold",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Pickups/Armor/Assets/T_Pickups_Armor_D.T_Pickups_Armor_D",
+    "/Game/RestrictedAssets/Pickups/Armor/Assets/T_Pickups_Armor_N.T_Pickups_Armor_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ArmorGold",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Armor'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Armor"
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6"
+      },
+      "EditorX": 1040,
+      "EditorY": -608,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ArmorGold:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/M_ArmorGold.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ArmorGold:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/M_ArmorGold.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ArmorGold:MaterialExpressionTextureSample_38'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/M_ArmorGold.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ArmorGold:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/M_ArmorGold.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ArmorGold:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/M_ArmorGold.5"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "D24CB474-495289C2-9F64E8AE-784EC94A",
+          "Function": {
+            "ObjectName": "MaterialFunction'Q3MF_Armour_Sheen_Gold'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Q3MF_Armour_Sheen_Gold.8"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "E36855D3-4F101683-B3F0D590-4E53AD6F",
+          "Function": {
+            "ObjectName": "MaterialFunction'3ColorBlend'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/3ColorBlend.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "4E99208C-4BC0AADD-BD3D9E82-E3EC6AB6"
+    }
+  }
+}

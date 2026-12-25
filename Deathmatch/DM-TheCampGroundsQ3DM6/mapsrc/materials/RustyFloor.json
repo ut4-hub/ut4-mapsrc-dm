@@ -1,0 +1,127 @@
+{
+  "name": "RustyFloor",
+  "target": "/Game/Q3DM6/Materials/RustyFloor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/DirtyMetalWeave03_1K_Height.DirtyMetalWeave03_1K_Height",
+    "/Game/Q3DM6/Textures/Rust02_ao_4k.Rust02_ao_4k",
+    "/Game/Q3DM6/Textures/Rust02_diffuse_4k.Rust02_diffuse_4k",
+    "/Game/Q3DM6/Textures/Rust02_normal_4k.Rust02_normal_4k",
+    "/Game/Q3DM6/Textures/Rust02_roughness_4k.Rust02_roughness_4k"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RustyFloor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Q3_Master_Material'",
+        "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Q3_Master_Material.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO Power",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D1E0C063-4C31519E-145C8996-1337106A"
+        },
+        {
+          "ParameterName": "Macro Add",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "DC521253-4A18E541-CC6E5989-971AA59A"
+        },
+        {
+          "ParameterName": "Emmisive Power",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "28953FB9-41297B01-9BC76784-38EB03A3"
+        },
+        {
+          "ParameterName": "Specular Power",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "CFE5ABE9-4D6FACBB-B391618A-8D5A2E4B"
+        },
+        {
+          "ParameterName": "UV Scale X",
+          "ParameterValue": 25.6,
+          "ExpressionGUID": "F4566846-466A557A-777B2A9C-D2C32EA3"
+        },
+        {
+          "ParameterName": "UV Scale Y",
+          "ParameterValue": 25.6,
+          "ExpressionGUID": "9A108E4C-49B982B6-50987C89-1BD0F85C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rust02_ao_4k'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/Rust02_ao_4k.0"
+          },
+          "ExpressionGUID": "55ECA1C2-42D36849-84A949B7-A445B539"
+        },
+        {
+          "ParameterName": "Diffuse Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rust02_diffuse_4k'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/Rust02_diffuse_4k.0"
+          },
+          "ExpressionGUID": "F7717C2A-41F66AB1-FCFA1B82-7C81CDE4"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rust02_normal_4k'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/Rust02_normal_4k.0"
+          },
+          "ExpressionGUID": "261B13B2-4F665874-C5767C87-5F2A8147"
+        },
+        {
+          "ParameterName": "Roughness Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rust02_roughness_4k'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/Rust02_roughness_4k.0"
+          },
+          "ExpressionGUID": "461DB34A-4C2F0B81-CCE6E48E-97B89780"
+        },
+        {
+          "ParameterName": "Specular Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DirtyMetalWeave03_1K_Height'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/DirtyMetalWeave03_1K_Height.0"
+          },
+          "ExpressionGUID": "61EF694B-40FAE64C-05A8FCB0-BF9EE8BC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.35,
+            "G": 0.35,
+            "B": 0.35,
+            "A": 1.0,
+            "Hex": "A0A0A0"
+          },
+          "ExpressionGUID": "3EC6DBEC-4D9E1C8C-3EAB099A-03CF25ED"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Emmisive",
+        "value": true,
+        "overridden": true,
+        "guid": "DEE133334EC16F00F629F6BD657AF641"
+      }
+    ],
+    "componentMasks": []
+  }
+}

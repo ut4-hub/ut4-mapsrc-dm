@@ -1,0 +1,148 @@
+{
+  "name": "bLOCK001MAT",
+  "target": "/Game/ZMESHES/ZMATERIALS/bLOCK001MAT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_N.T_Ground_Gravel_N",
+    "/Game/ZMESHES/ZMATERIALS/blocklow_cube_NewUVs_BaseColor.blocklow_cube_NewUVs_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/blocklow_cube_NewUVs_Height.blocklow_cube_NewUVs_Height",
+    "/Game/ZMESHES/ZMATERIALS/blocklow_cube_NewUVs_Metallic.blocklow_cube_NewUVs_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/blocklow_cube_NewUVs_Normal.blocklow_cube_NewUVs_Normal",
+    "/Game/ZMESHES/ZMATERIALS/blocklow_cube_NewUVs_Roughness.blocklow_cube_NewUVs_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bLOCK001MAT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 160,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bLOCK001MAT:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/bLOCK001MAT.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bLOCK001MAT:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/bLOCK001MAT.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bLOCK001MAT:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/bLOCK001MAT.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bLOCK001MAT:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/bLOCK001MAT.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bLOCK001MAT:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/bLOCK001MAT.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'bLOCK001MAT:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/bLOCK001MAT.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'bLOCK001MAT:MaterialExpressionTextureObject_12'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/bLOCK001MAT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'bLOCK001MAT:MaterialExpressionTextureObject_13'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/bLOCK001MAT.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AA9CA752-4926E364-275B628B-9C30A6D5"
+    }
+  }
+}

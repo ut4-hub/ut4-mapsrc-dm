@@ -1,0 +1,149 @@
+{
+  "name": "Pilleregypt001mat13",
+  "target": "/Game/ZMESHES/ZMATERIALS/Pilleregypt001mat13",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_N.T_Ground_Gravel_N",
+    "/Game/ZMESHES/ZMATERIALS/pillaregypt011low_other_BaseColor.pillaregypt011low_other_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/pillaregypt011low_other_Height.pillaregypt011low_other_Height",
+    "/Game/ZMESHES/ZMATERIALS/pillaregypt011low_other_Metallic.pillaregypt011low_other_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/pillaregypt011low_other_Normal.pillaregypt011low_other_Normal",
+    "/Game/ZMESHES/ZMATERIALS/pillaregypt011low_other_Roughness.pillaregypt011low_other_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Pilleregypt001mat13",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_22",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_21",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pilleregypt001mat13:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Pilleregypt001mat13.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pilleregypt001mat13:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Pilleregypt001mat13.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pilleregypt001mat13:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Pilleregypt001mat13.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pilleregypt001mat13:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Pilleregypt001mat13.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Pilleregypt001mat13:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Pilleregypt001mat13.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Pilleregypt001mat13:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Pilleregypt001mat13.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Pilleregypt001mat13:MaterialExpressionTextureObject_18'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Pilleregypt001mat13.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Pilleregypt001mat13:MaterialExpressionTextureObject_19'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Pilleregypt001mat13.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BC9A50E8-4EE19E1C-A149A4A6-F9D46C85"
+    }
+  }
+}

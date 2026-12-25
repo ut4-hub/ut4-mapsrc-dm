@@ -1,0 +1,237 @@
+{
+  "name": "DemonDecoMaster",
+  "target": "/Game/Q3DM6/Materials/DemonDecoMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/demon_normal_tangent.demon_normal_tangent",
+    "/Game/Q3DM6/Textures/DemonBlackFinal.DemonBlackFinal",
+    "/Game/Q3DM6/Textures/DemonFace_ao.DemonFace_ao",
+    "/Game/Q3DM6/Textures/DemonFace_height.DemonFace_height",
+    "/Game/Q3DM6/Textures/DemonFace_metallic.DemonFace_metallic",
+    "/Game/Q3DM6/Textures/DemonFace_smoothness.DemonFace_smoothness",
+    "/Game/Q3DM6/Textures/demonltgloweyes.demonltgloweyes"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DemonDecoMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "DecalBlendMode": "DBM_DBuffer_ColorNormal",
+      "MaterialDecalResponse": "MDR_Color",
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_PNTriangles",
+      "bEnableCrackFreeDisplacement": true,
+      "bOutputVelocityOnBasePass": false,
+      "EditorX": 768,
+      "EditorY": -48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DemonDecoMaster:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DemonDecoMaster:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DemonDecoMaster:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DemonDecoMaster:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'DemonDecoMaster:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DemonDecoMaster:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DemonDecoMaster:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DemonDecoMaster:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DemonDecoMaster:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DemonDecoMaster:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DemonDecoMaster:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DemonDecoMaster:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DemonDecoMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DemonDecoMaster.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3BF1F762-490E9550-8C0AEEB0-632292D8"
+    }
+  }
+}

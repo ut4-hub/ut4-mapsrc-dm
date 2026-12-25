@@ -1,0 +1,149 @@
+{
+  "name": "M_MetalRail_BTLORD",
+  "target": "/Game/Archivos/M_MetalRail_BTLORD",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_cloud_mask.shell_cloud_mask",
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MetalRail_BTLORD",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": -560,
+      "EditorY": 176,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MetalRail_BTLORD:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MetalRail_BTLORD:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MetalRail_BTLORD:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MetalRail_BTLORD:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalRail_BTLORD:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalRail_BTLORD:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalRail_BTLORD:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalRail_BTLORD:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalRail_BTLORD:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalRail_BTLORD:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MetalRail_BTLORD:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalRail_BTLORD:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalRail_BTLORD:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MetalRail_BTLORD:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalRail_BTLORD:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalRail_BTLORD:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Archivos/M_MetalRail_BTLORD.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8751FD6D-4F2001E4-8D24D7B0-C9786575"
+    }
+  }
+}

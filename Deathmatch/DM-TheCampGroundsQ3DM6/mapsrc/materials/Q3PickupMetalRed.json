@@ -1,0 +1,78 @@
+{
+  "name": "Q3PickupMetalRed",
+  "target": "/Game/Q3DM6/Materials/Q3PickupMetalRed",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Dirty_R.T_Steel_Dirty_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Q3PickupMetalRed",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 592,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Q3PickupMetalRed:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Q3PickupMetalRed.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Q3PickupMetalRed:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Q3PickupMetalRed.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "D22CEC5D-465BC620-4B451AA6-B58F6AFC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Q3MF_Pickup_Sheen_Red'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Q3MF_Pickup_Sheen_Red.8"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "4A829507-48F5DD5D-7B123597-83D42655"
+    }
+  }
+}

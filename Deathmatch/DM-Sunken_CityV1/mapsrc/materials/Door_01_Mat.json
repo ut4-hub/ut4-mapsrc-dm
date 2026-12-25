@@ -1,0 +1,83 @@
+{
+  "name": "Door_01_Mat",
+  "target": "/Game/Maps/MultistoryDungeons/Textures/Door_01_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/MultistoryDungeons/Textures/Door_01.Door_01",
+    "/Game/Maps/MultistoryDungeons/Textures/Door_01_Normal.Door_01_Normal",
+    "/Game/Maps/MultistoryDungeons/Textures/Door_01_Roughness.Door_01_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Door_01_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Door_01_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MultistoryDungeons/Textures/Door_01_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Door_01_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MultistoryDungeons/Textures/Door_01_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Door_01_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/MultistoryDungeons/Textures/Door_01_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4482E4E5-4A0348D9-E113C292-5FB0890D"
+    }
+  }
+}

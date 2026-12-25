@@ -1,0 +1,276 @@
+{
+  "name": "M_Smoke",
+  "target": "/Game/_Thaq/M_Smoke",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_Smoke_8x8_02.T_Smoke_8x8_02",
+    "/Game/RestrictedAssets/Effects/Textures/T_Smoke_8x8_Normal_02.T_Smoke_8x8_Normal_02",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Textures/T_Gradient_Spherical_Normal_02.T_Gradient_Spherical_Normal_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Smoke",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 1.5,
+      "TranslucentSelfShadowDensityScale": 10.0,
+      "TranslucentSelfShadowSecondOpacity": 10.0,
+      "TranslucentBackscatteringExponent": 50.0,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 896,
+      "EditorY": 128,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Smoke:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Smoke:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Smoke:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Smoke:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_Smoke:MaterialExpressionTextureSampleParameterSubUV_3'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_Smoke:MaterialExpressionTextureSampleParameterSubUV_1'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Smoke:MaterialExpressionDynamicParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Smoke:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Smoke:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Smoke:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Smoke:MaterialExpressionDynamicParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Smoke:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Smoke:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Smoke:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Smoke:MaterialExpressionDynamicParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Smoke:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Smoke:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Smoke:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Smoke:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Thaq/M_Smoke.23"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C7A294D1-432F90F6-2DD7208D-1C034151",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceFade"
+          }
+        },
+        {
+          "StateId": "D74B6DC2-4C8A7C83-5A8C8B83-77B3B54A",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceSyncedFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceSyncedFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D11BFEE1-45EB8575-30D10D9B-8D131D31"
+    }
+  }
+}

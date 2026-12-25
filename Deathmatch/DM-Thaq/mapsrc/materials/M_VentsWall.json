@@ -1,0 +1,59 @@
+{
+  "name": "M_VentsWall",
+  "target": "/Game/_Thaq/M_VentsWall",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Thaq/T_VentWall_D.T_VentWall_D",
+    "/Game/_Thaq/T_VentWall_MR.T_VentWall_MR",
+    "/Game/_Thaq/T_VentWall_N.T_VentWall_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_VentsWall",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DoorsSmall'",
+        "ObjectPath": "UnrealTournament/Content/_Thaq/M_DoorsSmall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "97B1BF16-48F61F79-AF030A87-799B6F14"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_VentWall_D'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_VentWall_D.0"
+          },
+          "ExpressionGUID": "D244A1F5-4DFF33BB-92A08DB0-91921088"
+        },
+        {
+          "ParameterName": "Metal / Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_VentWall_MR'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_VentWall_MR.0"
+          },
+          "ExpressionGUID": "CD60C3E2-49A0712D-EA9A359A-67054788"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_VentWall_N'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_VentWall_N.0"
+          },
+          "ExpressionGUID": "9DFB970C-45C5303D-2EB2BD8B-97F4827F"
+        }
+      ]
+    }
+  }
+}

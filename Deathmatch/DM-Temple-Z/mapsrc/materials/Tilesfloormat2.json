@@ -1,0 +1,149 @@
+{
+  "name": "Tilesfloormat2",
+  "target": "/Game/ZMESHES/ZMATERIALS/Tilesfloormat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_N.T_Ground_Gravel_N",
+    "/Game/ZMESHES/ZMATERIALS/TILESFLOOR2_TILESFLOOR2_BaseColor.TILESFLOOR2_TILESFLOOR2_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/TILESFLOOR2_TILESFLOOR2_Height.TILESFLOOR2_TILESFLOOR2_Height",
+    "/Game/ZMESHES/ZMATERIALS/TILESFLOOR2_TILESFLOOR2_Metallic.TILESFLOOR2_TILESFLOOR2_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/TILESFLOOR2_TILESFLOOR2_Normal.TILESFLOOR2_TILESFLOOR2_Normal",
+    "/Game/ZMESHES/ZMATERIALS/TILESFLOOR2_TILESFLOOR2_Roughness.TILESFLOOR2_TILESFLOOR2_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tilesfloormat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tilesfloormat2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Tilesfloormat2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tilesfloormat2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Tilesfloormat2.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tilesfloormat2:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Tilesfloormat2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tilesfloormat2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Tilesfloormat2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tilesfloormat2:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Tilesfloormat2.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Tilesfloormat2:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Tilesfloormat2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Tilesfloormat2:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Tilesfloormat2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'Tilesfloormat2:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Tilesfloormat2.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2D9D6EDA-41E4D8DB-AECAEFA4-92D11BC5"
+    }
+  }
+}

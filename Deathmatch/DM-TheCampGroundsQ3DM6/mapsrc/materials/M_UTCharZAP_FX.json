@@ -1,0 +1,106 @@
+{
+  "name": "M_UTCharZAP_FX",
+  "target": "/Game/RestrictedAssets/Proto/Overlord/M_UTCharZAP_FX",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/Overlord/cheapoloectric.cheapoloectric",
+    "/Game/RestrictedAssets/Proto/Overlord/T_CloudScape_01_Height.T_CloudScape_01_Height"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_UTCharZAP_FX",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_29",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "MaterialDecalResponse": "MDR_None",
+      "ShadingModel": "MSM_Unlit",
+      "bDisableDepthTest": true,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 144,
+      "EditorY": 112,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_UTCharZAP_FX:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_UTCharZAP_FX.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UTCharZAP_FX:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_UTCharZAP_FX.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UTCharZAP_FX:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_UTCharZAP_FX.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_UTCharZAP_FX:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_UTCharZAP_FX.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_UTCharZAP_FX:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/Overlord/M_UTCharZAP_FX.1"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        }
+      ],
+      "StateId": "6B938671-482137CE-A94563AF-903D3676"
+    }
+  }
+}

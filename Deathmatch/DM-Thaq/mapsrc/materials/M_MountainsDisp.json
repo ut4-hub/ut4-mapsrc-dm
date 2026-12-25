@@ -1,0 +1,217 @@
+{
+  "name": "M_MountainsDisp",
+  "target": "/Game/_Polar/M_MountainsDisp",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Polar/T_Mountain_02_D.T_Mountain_02_D",
+    "/Game/_Polar/T_Mountain_02_N.T_Mountain_02_N",
+    "/Game/_Polar/T_Mountain_02_SPEC.T_Mountain_02_SPEC",
+    "/Game/_Polar/T_Mountain_Tile_D.T_Mountain_Tile_D",
+    "/Game/_Polar/T_Rubber_N.T_Rubber_N",
+    "/Game/_Polar/T_VistaCubeMap.T_VistaCubeMap",
+    "/Game/_Polar/T_VistaCubeMap02.T_VistaCubeMap02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MountainsDisp",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "bEnableAdaptiveTessellation": false,
+      "EditorX": 1024,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MountainsDisp:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MountainsDisp:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MountainsDisp:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MountainsDisp:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MountainsDisp:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MountainsDisp:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MountainsDisp:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MountainsDisp:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MountainsDisp:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MountainsDisp:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MountainsDisp:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MountainsDisp:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MountainsDisp:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_MountainsDisp.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4536007C-4208E456-984BD2BE-4F6FAFDC",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomReflectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CustomReflectionVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "832EF33B-4C1C5253-E7C99DBA-59AA5917"
+    }
+  }
+}

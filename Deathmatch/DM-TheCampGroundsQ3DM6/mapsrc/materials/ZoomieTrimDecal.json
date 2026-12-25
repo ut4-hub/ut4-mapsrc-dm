@@ -1,0 +1,104 @@
+{
+  "name": "ZoomieTrimDecal",
+  "target": "/Game/Q3DM6/Materials/ZoomieTrimDecal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/zoomieTrim_diffuseOriginal.zoomieTrim_diffuseOriginal",
+    "/Game/Q3DM6/Textures/zoomieTrim_normal.zoomieTrim_normal",
+    "/Game/Q3DM6/Textures/zoomieTrim_smoothness.zoomieTrim_smoothness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ZoomieTrimDecal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 256,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ZoomieTrimDecal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/ZoomieTrimDecal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ZoomieTrimDecal:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/ZoomieTrimDecal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ZoomieTrimDecal:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/ZoomieTrimDecal.3"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0B171C61-45773012-531F0281-449AAE67"
+    }
+  }
+}

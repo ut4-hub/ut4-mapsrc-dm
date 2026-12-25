@@ -1,0 +1,128 @@
+{
+  "name": "GreasyPan",
+  "target": "/Game/Q3DM6/Materials/GreasyPan",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/greasy-pan-2-albedo.greasy-pan-2-albedo",
+    "/Game/Q3DM6/Textures/greasy-pan-2-metal.greasy-pan-2-metal",
+    "/Game/Q3DM6/Textures/greasy-pan-2-normal.greasy-pan-2-normal",
+    "/Game/Q3DM6/Textures/greasy-pan-2-roughness.greasy-pan-2-roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GreasyPan",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 320,
+      "EditorY": 48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GreasyPan:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/GreasyPan.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GreasyPan:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/GreasyPan.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GreasyPan:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/GreasyPan.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GreasyPan:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/GreasyPan.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GreasyPan:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/GreasyPan.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'GreasyPan:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/GreasyPan.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "24703A3D-456814E1-DE3AD299-2A4FA0F0"
+    }
+  }
+}

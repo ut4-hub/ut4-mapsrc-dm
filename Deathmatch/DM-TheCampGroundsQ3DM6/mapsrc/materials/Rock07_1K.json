@@ -1,0 +1,137 @@
+{
+  "name": "Rock07_1K",
+  "target": "/Game/Q3DM6/Materials/Rock07_1K",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/Rock07_1K_AO.Rock07_1K_AO",
+    "/Game/Q3DM6/Textures/Rock07_1K_BaseColor.Rock07_1K_BaseColor",
+    "/Game/Q3DM6/Textures/Rock07_1K_Height.Rock07_1K_Height",
+    "/Game/Q3DM6/Textures/Rock07_1K_Normal.Rock07_1K_Normal",
+    "/Game/Q3DM6/Textures/Rock07_1K_Roughness.Rock07_1K_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Rock07_1K",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": -272,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock07_1K:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Rock07_1K.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock07_1K:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Rock07_1K.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock07_1K:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Rock07_1K.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock07_1K:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Rock07_1K.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock07_1K:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Rock07_1K.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Rock07_1K:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Rock07_1K.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Rock07_1K:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Rock07_1K.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Rock07_1K:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Rock07_1K.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A96F3379-4232DB67-6D753CB5-95F6CEEB"
+    }
+  }
+}

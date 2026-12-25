@@ -1,0 +1,112 @@
+{
+  "name": "MetalFloorWallGlowBlue",
+  "target": "/Game/Q3DM6/Materials/MetalFloorWallGlowBlue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/metalbridge04dNormal.metalbridge04dNormal",
+    "/Game/Q3DM6/Textures/metalfloor_wall_5bglowblu.metalfloor_wall_5bglowblu",
+    "/Game/Q3DM6/Textures/metalfloor_wall_5bglowbluAO.metalfloor_wall_5bglowbluAO"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MetalFloorWallGlowBlue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Q3_Master_Material'",
+        "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Q3_Master_Material.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emmisive Power",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "28953FB9-41297B01-9BC76784-38EB03A3"
+        },
+        {
+          "ParameterName": "Roughness Power",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "1F703FA6-4EEAC78B-088C82B3-C26D47AA"
+        },
+        {
+          "ParameterName": "Specular Power",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "CFE5ABE9-4D6FACBB-B391618A-8D5A2E4B"
+        },
+        {
+          "ParameterName": "UV Scale X",
+          "ParameterValue": 25.6,
+          "ExpressionGUID": "F4566846-466A557A-777B2A9C-D2C32EA3"
+        },
+        {
+          "ParameterName": "UV Scale Y",
+          "ParameterValue": 25.6,
+          "ExpressionGUID": "9A108E4C-49B982B6-50987C89-1BD0F85C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metalfloor_wall_5bglowbluAO'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/metalfloor_wall_5bglowbluAO.0"
+          },
+          "ExpressionGUID": "55ECA1C2-42D36849-84A949B7-A445B539"
+        },
+        {
+          "ParameterName": "Diffuse Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metalfloor_wall_5bglowblu'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/metalfloor_wall_5bglowblu.0"
+          },
+          "ExpressionGUID": "F7717C2A-41F66AB1-FCFA1B82-7C81CDE4"
+        },
+        {
+          "ParameterName": "Emmisive Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metalfloor_wall_5bglowblu'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/metalfloor_wall_5bglowblu.0"
+          },
+          "ExpressionGUID": "258CA639-42BDCC57-B50B3490-927C66E6"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'metalbridge04dNormal'",
+            "ObjectPath": "UnrealTournament/Content/Q3DM6/Textures/metalbridge04dNormal.0"
+          },
+          "ExpressionGUID": "261B13B2-4F665874-C5767C87-5F2A8147"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emmisive Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B00DABF5-44CA878A-F92D67AF-0E78D40C"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Emmisive",
+        "value": true,
+        "overridden": true,
+        "guid": "DEE133334EC16F00F629F6BD657AF641"
+      }
+    ],
+    "componentMasks": []
+  }
+}

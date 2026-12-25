@@ -1,0 +1,45 @@
+{
+  "name": "M_Temple_Dark_Soil",
+  "target": "/Game/RestrictedAssets/Environments/RH/Materials/M_Temple_Dark_Soil",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Terrain/Textures/T_Fire_Dirt_Ground_N.T_Fire_Dirt_Ground_N",
+    "/Game/RestrictedAssets/Environments/RH/Textures/T_Temple_Soil_Dark.T_Temple_Soil_Dark"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Temple_Dark_Soil",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'SimpleMaster'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/MasterMaterials/SimpleMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Temple_Soil_Dark'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/RH/Textures/T_Temple_Soil_Dark.0"
+          },
+          "ExpressionGUID": "54E21A07-4A81ADDD-A37DF789-BDB360A3"
+        },
+        {
+          "ParameterName": "Normals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Fire_Dirt_Ground_N'",
+            "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Terrain/Textures/T_Fire_Dirt_Ground_N.0"
+          },
+          "ExpressionGUID": "661CE757-4E0910C7-738014B9-5838C3C4"
+        }
+      ]
+    }
+  }
+}

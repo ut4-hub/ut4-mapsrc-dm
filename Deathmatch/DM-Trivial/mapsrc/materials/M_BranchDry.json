@@ -1,0 +1,124 @@
+{
+  "name": "M_BranchDry",
+  "target": "/Game/_JunglePack/M_BranchDry",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_JunglePack/T_GroundCover_D.T_GroundCover_D",
+    "/Game/_JunglePack/T_GroundCover_N.T_GroundCover_N",
+    "/Game/_JunglePack/T_GroundCover_S.T_GroundCover_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_BranchDry",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GrassWindPhysics'",
+        "ObjectPath": "UnrealTournament/Content/_JunglePack/M_GrassWindPhysics.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E353D148-4FC81CA0-4292E098-22D14718"
+        },
+        {
+          "ParameterName": "color_variation",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "2A17CF6F-4259D43D-D06E4480-6300C598"
+        },
+        {
+          "ParameterName": "desaturate",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "34E6D815-430034D2-D0C14FAF-52586DE6"
+        },
+        {
+          "ParameterName": "Normal_strengh",
+          "ParameterValue": 1.25,
+          "ExpressionGUID": "FCAA2B4C-4A967C94-E98C91B8-1A8FC266"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.1,
+          "ExpressionGUID": "EB19B811-4FC762B7-DFC88B9A-D42E3767"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "0A3572FD-446C3F44-27EC1894-BEC946F5"
+        },
+        {
+          "ParameterName": "translucency_blend_albedo",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "C9F9CE2A-450FA7FB-DAE439B3-85C1F3F4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo_map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GroundCover_D'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_GroundCover_D.0"
+          },
+          "ExpressionGUID": "ACEE6371-412B072B-796DC194-500F44F4"
+        },
+        {
+          "ParameterName": "Normal_map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GroundCover_N'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_GroundCover_N.0"
+          },
+          "ExpressionGUID": "341E4EF8-4182AA7E-52E519AD-3A1DFC8A"
+        },
+        {
+          "ParameterName": "Surface_map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GroundCover_S'",
+            "ObjectPath": "UnrealTournament/Content/_JunglePack/T_GroundCover_S.0"
+          },
+          "ExpressionGUID": "220B9804-4D9505A7-4D32CA84-C3977BBF"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "albedo_color",
+          "ParameterValue": {
+            "R": 0.958333,
+            "G": 0.937234,
+            "B": 0.357299,
+            "A": 1.0,
+            "Hex": "FBF8A1"
+          },
+          "ExpressionGUID": "71E1E6FE-4256AD35-5DD139A1-9DDEC520"
+        },
+        {
+          "ParameterName": "Translucency_Color",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "22D3CA3C-487F4858-1ECB0498-98C7C6B1"
+        },
+        {
+          "ParameterName": "Wind_WPO",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "96F47F8F-4A2FF5F7-745156AC-C8866B42"
+        }
+      ]
+    }
+  }
+}

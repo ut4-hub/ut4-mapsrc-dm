@@ -1,0 +1,128 @@
+{
+  "name": "M_Decal_Moss",
+  "target": "/Game/_Aly/M_Decal_Moss",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Aly/T_MossCircularAlpha.T_MossCircularAlpha",
+    "/Game/_Aly/T_ThickMoss01_D.T_ThickMoss01_D",
+    "/Game/_Aly/T_ThickMoss01_N.T_ThickMoss01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Moss",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Moss:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Moss:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Moss:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Moss:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Moss:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Moss:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Moss:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Moss:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Moss:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Decal_Moss.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2E310D68-4B4DD729-98515C8F-510DF2FA"
+    }
+  }
+}

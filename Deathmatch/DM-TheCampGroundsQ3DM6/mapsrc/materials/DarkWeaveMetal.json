@@ -1,0 +1,150 @@
+{
+  "name": "DarkWeaveMetal",
+  "target": "/Game/Q3DM6/Materials/DarkWeaveMetal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/DirtyMetalWeave03_1K_AO.DirtyMetalWeave03_1K_AO",
+    "/Game/Q3DM6/Textures/DirtyMetalWeave03_1K_BaseColor.DirtyMetalWeave03_1K_BaseColor",
+    "/Game/Q3DM6/Textures/DirtyMetalWeave03_1K_Height.DirtyMetalWeave03_1K_Height",
+    "/Game/Q3DM6/Textures/DirtyMetalWeave03_1K_Metallic.DirtyMetalWeave03_1K_Metallic",
+    "/Game/Q3DM6/Textures/DirtyMetalWeave03_1K_Normal.DirtyMetalWeave03_1K_Normal",
+    "/Game/Q3DM6/Textures/DirtyMetalWeave03_1K_Roughness.DirtyMetalWeave03_1K_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DarkWeaveMetal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": -224,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkWeaveMetal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DarkWeaveMetal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkWeaveMetal:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DarkWeaveMetal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkWeaveMetal:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DarkWeaveMetal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkWeaveMetal:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DarkWeaveMetal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkWeaveMetal:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DarkWeaveMetal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DarkWeaveMetal:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DarkWeaveMetal.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DarkWeaveMetal:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DarkWeaveMetal.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DarkWeaveMetal:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/DarkWeaveMetal.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8634F299-46849701-E6734296-B14E08D1"
+    }
+  }
+}

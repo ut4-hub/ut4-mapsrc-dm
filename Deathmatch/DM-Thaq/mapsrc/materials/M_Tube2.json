@@ -1,0 +1,77 @@
+{
+  "name": "M_Tube2",
+  "target": "/Game/_Thaq/M_Tube2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Thaq/T_Tube2_D.T_Tube2_D",
+    "/Game/_Thaq/T_Tube2_N.T_Tube2_N",
+    "/Game/_Thaq/T_Tube2_ORM.T_Tube2_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tube2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Tube'",
+        "ObjectPath": "UnrealTournament/Content/_Thaq/M_Tube.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "BF25DDB4-4145E208-70404EAC-7197FAA8"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "AD06E3F2-444B1AE7-FF3F7183-3FCA1DED"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tube2_D'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_Tube2_D.0"
+          },
+          "ExpressionGUID": "D244A1F5-4DFF33BB-92A08DB0-91921088"
+        },
+        {
+          "ParameterName": "Metal / Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tube2_ORM'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_Tube2_ORM.0"
+          },
+          "ExpressionGUID": "CD60C3E2-49A0712D-EA9A359A-67054788"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tube2_N'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_Tube2_N.0"
+          },
+          "ExpressionGUID": "9DFB970C-45C5303D-2EB2BD8B-97F4827F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Color",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "959595"
+          },
+          "ExpressionGUID": "AD9FF409-4B04E9A6-61BCA5A5-9D8BE592"
+        }
+      ]
+    }
+  }
+}

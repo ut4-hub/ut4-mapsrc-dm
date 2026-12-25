@@ -1,0 +1,135 @@
+{
+  "name": "LunaSky",
+  "target": "/Game/MyContent/LunaSky",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyContent/DarkSky1.DarkSky1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LunaSky",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameterCube_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "EditorX": 128,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'LunaSky:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/LunaSky.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LunaSky:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/LunaSky.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'LunaSky:MaterialExpressionCollectionParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/LunaSky.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'LunaSky:MaterialExpressionCollectionParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/LunaSky.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'LunaSky:MaterialExpressionCollectionParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/LunaSky.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LunaSky:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/LunaSky.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LunaSky:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/LunaSky.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LunaSky:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/LunaSky.7"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "1FEE6B2B-4E2B3B94-60674985-44945813",
+          "Function": {
+            "ObjectName": "MaterialFunction'3PointLevels'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/3PointLevels"
+          }
+        },
+        {
+          "StateId": "B860CEB9-4A749E3A-5735CEB8-09E7C0E3",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_Multiple_Float2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Lerp_Multiple_Float2.1"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "B860CEB9-4A749E3A-5735CEB8-09E7C0E3",
+          "Function": {
+            "ObjectName": "MaterialFunction'Lerp_Multiple_Float2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Lerp_Multiple_Float2.1"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "9B51186B-4B709571-E7F574B3-C596A18A",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'DarkParam'",
+            "ObjectPath": "UnrealTournament/Content/MyContent/DarkParam.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0874835A-47EF5F75-F2A453B3-8D67B129"
+    }
+  }
+}

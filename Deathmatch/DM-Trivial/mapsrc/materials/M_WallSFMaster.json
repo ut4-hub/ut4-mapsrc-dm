@@ -1,0 +1,314 @@
+{
+  "name": "M_WallSFMaster",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_WallSFMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Akar/T_Metal_Black_D.T_Metal_Black_D",
+    "/Game/_Akar/T_MetalGrime_D.T_MetalGrime_D",
+    "/Game/_DenysR/FutureMine/Textures/T_WallSF01_BC.T_WallSF01_BC",
+    "/Game/_DenysR/FutureMine/Textures/T_WallSF01_N.T_WallSF01_N",
+    "/Game/_DenysR/FutureMine/Textures/T_WallSF01_ORM.T_WallSF01_ORM",
+    "/Game/_Kir/T_DirtBrown_ALB.T_DirtBrown_ALB",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D.T_Moss_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_N.T_Moss_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WallSFMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 768,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_WallSFMaster:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_42'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallSFMaster:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallSFMaster:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WallSFMaster:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WallSFMaster:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WallSFMaster:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WallSFMaster:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.29"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WallSFMaster:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.31"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WallSFMaster:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WallSFMaster:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WallSFMaster:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WallSFMaster:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.7"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B418D4B0-49D5ECD9-55D45080-E4D26B21"
+    }
+  }
+}

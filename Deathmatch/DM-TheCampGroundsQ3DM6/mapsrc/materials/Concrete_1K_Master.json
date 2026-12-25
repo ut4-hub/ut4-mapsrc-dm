@@ -1,0 +1,132 @@
+{
+  "name": "Concrete_1K_Master",
+  "target": "/Game/Q3DM6/Materials/Concrete_1K_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/ConcreteWall01_1K_AO.ConcreteWall01_1K_AO",
+    "/Game/Q3DM6/Textures/ConcreteWall01_1K_BaseColor.ConcreteWall01_1K_BaseColor",
+    "/Game/Q3DM6/Textures/ConcreteWall01_1K_Height.ConcreteWall01_1K_Height",
+    "/Game/Q3DM6/Textures/ConcreteWall01_1K_Normal.ConcreteWall01_1K_Normal",
+    "/Game/Q3DM6/Textures/ConcreteWall01_1K_Roughness.ConcreteWall01_1K_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Concrete_1K_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": -272,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Concrete_1K_Master:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Concrete_1K_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Concrete_1K_Master:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Concrete_1K_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Concrete_1K_Master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Concrete_1K_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Concrete_1K_Master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Concrete_1K_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Concrete_1K_Master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Concrete_1K_Master.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Concrete_1K_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Concrete_1K_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Concrete_1K_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/Concrete_1K_Master.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56C8E371-498E9CC6-9868478F-9C339246"
+    }
+  }
+}

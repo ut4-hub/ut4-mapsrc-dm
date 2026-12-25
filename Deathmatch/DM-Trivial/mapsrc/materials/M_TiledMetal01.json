@@ -1,0 +1,192 @@
+{
+  "name": "M_TiledMetal01",
+  "target": "/Game/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Akar/T_Metal_Black_D.T_Metal_Black_D",
+    "/Game/_Akar/T_MetalGrime_D.T_MetalGrime_D",
+    "/Game/_Cruel/T_BaseNorm.T_BaseNorm",
+    "/Game/_DenysR/CyberpunkEnv/Textures/T_TiledMetal_BC.T_TiledMetal_BC",
+    "/Game/_DenysR/CyberpunkEnv/Textures/T_TiledMetal_R.T_TiledMetal_R",
+    "/Game/_Kir/T_DirtBrown_ALB.T_DirtBrown_ALB",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D.T_Moss_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_N.T_Moss_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TiledMetal01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_25",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 1280,
+      "EditorY": -256,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TiledMetal01:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TiledMetal01:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TiledMetal01:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TiledMetal01:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_TiledMetal01:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TiledMetal01:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TiledMetal01:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TiledMetal01:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_TiledMetal01:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TiledMetal01:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_TiledMetal01:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TiledMetal01:MaterialExpressionVectorParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TiledMetal01:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_TiledMetal01:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TiledMetal01:MaterialExpressionVectorParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TiledMetal01:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_TiledMetal01:MaterialExpressionTextureSampleParameter2D_24'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_TiledMetal01:MaterialExpressionVectorParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_TiledMetal01:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/CyberpunkEnv/Materials/M_TiledMetal01.6"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "223BEB64-45AD7E58-BA3964BF-853B0B18"
+    }
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "name": "Decal_hc_trinatek",
+  "target": "/Game/Maps/DM-Headcase/Materials/Decal_hc_trinatek",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Absolution/ClanTags/tag-trinatek-opacity.tag-trinatek-opacity",
+    "/Game/Maps/DM-Absolution/ClanTags/tag-trinatek.tag-trinatek"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_hc_trinatek",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_hc_trinatek:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Headcase/Materials/Decal_hc_trinatek.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Decal_hc_trinatek:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Headcase/Materials/Decal_hc_trinatek.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D1074E2F-417DE49C-82237AB8-F72180E3"
+    }
+  }
+}

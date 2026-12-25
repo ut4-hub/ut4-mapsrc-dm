@@ -1,0 +1,121 @@
+{
+  "name": "JumpCladding",
+  "target": "/Game/Q3DM6/Materials/JumpCladding",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Q3DM6/Textures/cube_ao.cube_ao",
+    "/Game/Q3DM6/Textures/cube_diffuse.cube_diffuse",
+    "/Game/Q3DM6/Textures/cube_metallic.cube_metallic",
+    "/Game/Q3DM6/Textures/cube_normal_tangent.cube_normal_tangent",
+    "/Game/Q3DM6/Textures/cube_roughness.cube_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "JumpCladding",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 208,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JumpCladding:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/JumpCladding.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JumpCladding:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/JumpCladding.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JumpCladding:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/JumpCladding.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JumpCladding:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/JumpCladding.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'JumpCladding:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Q3DM6/Materials/JumpCladding.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "84D0002A-4D38787C-E276F8B5-AF765D59"
+    }
+  }
+}

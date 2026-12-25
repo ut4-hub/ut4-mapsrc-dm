@@ -1,0 +1,45 @@
+{
+  "name": "ShieldTunnelMatinst",
+  "target": "/Game/RestrictedAssets/Swirl/Rocks/ShieldTunnel/ShieldTunnelMatinst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Swirl/Rocks/ShieldTunnel/TunnelsShieldD.TunnelsShieldD",
+    "/Game/RestrictedAssets/Swirl/Rocks/ShieldTunnel/TunnelsShieldN.TunnelsShieldN"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ShieldTunnelMatinst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RockMaster'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/MasterRockMaterial/RockMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TunnelsShieldD'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/ShieldTunnel/TunnelsShieldD.0"
+          },
+          "ExpressionGUID": "4506C702-4BD293B0-0103CBAC-14B00F06"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TunnelsShieldN'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/ShieldTunnel/TunnelsShieldN.0"
+          },
+          "ExpressionGUID": "FECC6F0E-4D6498DE-7053EA89-993A07B0"
+        }
+      ]
+    }
+  }
+}

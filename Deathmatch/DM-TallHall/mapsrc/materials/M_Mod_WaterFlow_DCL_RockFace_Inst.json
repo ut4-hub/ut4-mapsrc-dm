@@ -1,0 +1,103 @@
+{
+  "name": "M_Mod_WaterFlow_DCL_RockFace_Inst",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_RockFace_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Cube/CaveMap_Interior_Cube.CaveMap_Interior_Cube"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Mod_WaterFlow_DCL_RockFace_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Mod_WaterFlow_DCL_Master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AmbientCubemapScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B5BADF54-4270C89E-63DA0D84-28C83559"
+        },
+        {
+          "ParameterName": "CubemapLit",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "76EF8ABC-497E4EE1-AE5B83B1-328493B3"
+        },
+        {
+          "ParameterName": "EmissiveExponent",
+          "ParameterValue": 3.171162,
+          "ExpressionGUID": "B06530E2-45C201F7-5D2015AE-E56E36EC"
+        },
+        {
+          "ParameterName": "FlowDepth",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "68512720-4071FEEC-1F6D3796-6AE0DE33"
+        },
+        {
+          "ParameterName": "FlowSpeed",
+          "ParameterValue": 5.192896,
+          "ExpressionGUID": "74BA503C-4C6A3AF8-D1817B9C-84A9B951"
+        },
+        {
+          "ParameterName": "MaxRoughness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "FA62A0F3-47E78ED5-E46D4189-5190DB8A"
+        },
+        {
+          "ParameterName": "MinRoughness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "E4EFAC77-41A9253B-366F7E9E-722711C0"
+        },
+        {
+          "ParameterName": "NormalInensityEdge",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "251B1460-4F6C3831-BD282FA2-26AB5518"
+        },
+        {
+          "ParameterName": "PuddleDepth",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "7F2016F3-461082DA-7699D98E-FCD802F2"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "214BBAB9-42169A03-55C02B93-3DF3B428"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "LevelCubemap",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'CaveMap_Interior_Cube'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Textures/Cube/CaveMap_Interior_Cube.0"
+          },
+          "ExpressionGUID": "A35B0E47-43306218-77CCA49C-531FF83B"
+        },
+        {
+          "ParameterName": "CoreNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_HeatTile3_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Textures/Noise/T_HeatTile3_N.0"
+          },
+          "ExpressionGUID": "16980549-47200B9F-3F9FD2A5-F6C0184E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FluidColor",
+          "ParameterValue": {
+            "R": 0.1,
+            "G": 0.1,
+            "B": 0.1,
+            "A": 1.0,
+            "Hex": "595959"
+          },
+          "ExpressionGUID": "E32884C5-4FA8634D-48BA028B-1C955156"
+        }
+      ]
+    }
+  }
+}

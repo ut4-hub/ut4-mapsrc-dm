@@ -1,0 +1,54 @@
+{
+  "name": "M_WallCap",
+  "target": "/Game/_Thaq/M_WallCap",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Thaq/T_WallCap_D.T_WallCap_D",
+    "/Game/_Thaq/T_WallCap_MR.T_WallCap_MR",
+    "/Game/_Thaq/T_WallCap_N.T_WallCap_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WallCap",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DoorsSmall'",
+        "ObjectPath": "UnrealTournament/Content/_Thaq/M_DoorsSmall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallCap_D'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_WallCap_D.0"
+          },
+          "ExpressionGUID": "D244A1F5-4DFF33BB-92A08DB0-91921088"
+        },
+        {
+          "ParameterName": "Metal / Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallCap_MR'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_WallCap_MR.0"
+          },
+          "ExpressionGUID": "CD60C3E2-49A0712D-EA9A359A-67054788"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallCap_N'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/T_WallCap_N.0"
+          },
+          "ExpressionGUID": "9DFB970C-45C5303D-2EB2BD8B-97F4827F"
+        }
+      ]
+    }
+  }
+}

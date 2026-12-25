@@ -1,0 +1,147 @@
+{
+  "name": "tablet001mat",
+  "target": "/Game/ZMESHES/ZMATERIALS/tablet001mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Ground_Gravel_D.T_Ground_Gravel_D",
+    "/Game/StarterContent/Textures/T_Ground_Gravel_N.T_Ground_Gravel_N",
+    "/Game/ZMESHES/ZMATERIALS/floorplatform004LOW_TABLET_BaseColor.floorplatform004LOW_TABLET_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/floorplatform004LOW_TABLET_Height.floorplatform004LOW_TABLET_Height",
+    "/Game/ZMESHES/ZMATERIALS/floorplatform004LOW_TABLET_Metallic.floorplatform004LOW_TABLET_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/floorplatform004LOW_TABLET_Normal.floorplatform004LOW_TABLET_Normal",
+    "/Game/ZMESHES/ZMATERIALS/floorplatform004LOW_TABLET_Roughness.floorplatform004LOW_TABLET_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "tablet001mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tablet001mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tablet001mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tablet001mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tablet001mat.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tablet001mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tablet001mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tablet001mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tablet001mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tablet001mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tablet001mat.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'tablet001mat:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tablet001mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'tablet001mat:MaterialExpressionTextureObject_14'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tablet001mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'tablet001mat:MaterialExpressionTextureObject_15'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tablet001mat.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "23412F52-47F7BCB8-A0386CAB-8D96E610"
+    }
+  }
+}

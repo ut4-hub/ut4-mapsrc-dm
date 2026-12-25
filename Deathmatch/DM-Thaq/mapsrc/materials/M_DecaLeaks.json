@@ -1,0 +1,101 @@
+{
+  "name": "M_DecaLeaks",
+  "target": "/Game/_Thaq/M_DecaLeaks",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Akar/T_Metal_03_N.T_Metal_03_N",
+    "/Game/_Akar/T_Metal_Rust_D.T_Metal_Rust_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DecaLeaks",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_RGB_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Decals/M_Decal_RGB_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MultiplyStrength",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "E8F70BC7-40BF75AC-E26557BF-E7C79131"
+        },
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "3EBFECA2-46BDBE27-772DF991-65F7B4AE"
+        },
+        {
+          "ParameterName": "RoughnessMin",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "DB024320-48397E5D-CEDA549C-D5E8AA8D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Rust_D'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Metal_Rust_D.0"
+          },
+          "ExpressionGUID": "1C54839F-4DBAB553-DBE506B8-BFFC605E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_N'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Metal_03_N.0"
+          },
+          "ExpressionGUID": "B0AB5E75-4E48097D-ACF84E9A-1F4075DE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.19,
+            "G": 0.108571,
+            "B": 0.054286,
+            "A": 1.0,
+            "Hex": "795C42"
+          },
+          "ExpressionGUID": "B7C46CBA-4B292E91-E9E3F692-192CDDE6"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAlbedo",
+        "value": true,
+        "overridden": true,
+        "guid": "D1F34EB04B29378F3E773BB5590E0041"
+      },
+      {
+        "name": "UseNormal",
+        "value": true,
+        "overridden": true,
+        "guid": "605439654CE313C4AC900191DC548D19"
+      }
+    ],
+    "componentMasks": [
+      {
+        "name": "MaskChoose",
+        "r": false,
+        "g": false,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "1B9F44124E442526A2ADC098F0B22ACC"
+      }
+    ]
+  }
+}

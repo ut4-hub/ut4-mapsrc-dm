@@ -1,0 +1,145 @@
+{
+  "name": "M_Object",
+  "target": "/Game/_JunglePack/M_Object",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_JunglePack/T_Default_N.T_Default_N",
+    "/Game/_JunglePack/T_Default_S.T_Default_S",
+    "/Game/_JunglePack/T_DefaultGrey_D.T_DefaultGrey_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Object",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Object:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Object:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Object:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Object:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Object:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Object:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Object:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Object:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Object:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/_JunglePack/M_Object.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "29C26554-4C11D9F5-476C638C-618D6AFB"
+    }
+  }
+}
