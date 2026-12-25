@@ -1,0 +1,86 @@
+{
+  "name": "treeleaves",
+  "target": "/Game/ZMESHES/ZMATERIALS/treeleaves",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Meshes/Trees/AlaskaCedar_Needles_Desktop.AlaskaCedar_Needles_Desktop",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Meshes/Trees/WinterTree_Atlas.WinterTree_Atlas",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Meshes/Trees/WinterTree_Atlas_Normal.WinterTree_Atlas_Normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "treeleaves",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'treeleaves:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/treeleaves.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'treeleaves:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/treeleaves.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'treeleaves:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/treeleaves.1"
+        },
+        null
+      ],
+      "StateId": "A8786F2D-434C6A51-A68764B6-0A15D877"
+    }
+  }
+}

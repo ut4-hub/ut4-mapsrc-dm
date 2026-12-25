@@ -1,0 +1,76 @@
+{
+  "name": "city_SkylineAbtm_Mat",
+  "target": "/Game/Maps/DM-Crane-UT99/city_SkylineAbtm_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Crane-UT99/Textures/city_SkylineAbtm.city_SkylineAbtm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "city_SkylineAbtm_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'city_SkylineAbtm_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/city_SkylineAbtm_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'city_SkylineAbtm_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/city_SkylineAbtm_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B720E706-4C99F710-53A434B7-30544138"
+    }
+  }
+}

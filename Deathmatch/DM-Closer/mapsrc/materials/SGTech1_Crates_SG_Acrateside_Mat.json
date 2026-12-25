@@ -1,0 +1,140 @@
+{
+  "name": "SGTech1_Crates_SG_Acrateside_Mat",
+  "target": "/Game/Maps/DM-Closer/SGTech1_Crates_SG_Acrateside_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Closer/Textures/SGTech1_Crates_SG_Acrateside.SGTech1_Crates_SG_Acrateside",
+    "/Game/Maps/DM-Closer/Textures/SGTech1_Crates_SG_Acrateside_N.SGTech1_Crates_SG_Acrateside_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SGTech1_Crates_SG_Acrateside_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_141",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_196",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_176",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SGTech1_Crates_SG_Acrateside_Mat:MaterialExpressionMaterialFunctionCall_141'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Crates_SG_Acrateside_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SGTech1_Crates_SG_Acrateside_Mat:MaterialExpressionMaterialFunctionCall_176'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Crates_SG_Acrateside_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SGTech1_Crates_SG_Acrateside_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Crates_SG_Acrateside_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SGTech1_Crates_SG_Acrateside_Mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Crates_SG_Acrateside_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SGTech1_Crates_SG_Acrateside_Mat:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Crates_SG_Acrateside_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SGTech1_Crates_SG_Acrateside_Mat:MaterialExpressionScalarParameter_183'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Crates_SG_Acrateside_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "813CB783-48F67EEE-09D05C9E-583BA5A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BEF5F1FF-42C0B5ED-44F0608F-98362B22"
+    }
+  }
+}

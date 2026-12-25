@@ -1,0 +1,140 @@
+{
+  "name": "SGTech1_Deco_SG_cable_Mat",
+  "target": "/Game/Maps/DM-Closer/SGTech1_Deco_SG_cable_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Closer/Textures/SGTech1_Deco_SG_cable.SGTech1_Deco_SG_cable",
+    "/Game/Maps/DM-Closer/Textures/SGTech1_Deco_SG_cable_N.SGTech1_Deco_SG_cable_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SGTech1_Deco_SG_cable_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_139",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_205",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_174",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SGTech1_Deco_SG_cable_Mat:MaterialExpressionMaterialFunctionCall_139'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Deco_SG_cable_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SGTech1_Deco_SG_cable_Mat:MaterialExpressionMaterialFunctionCall_174'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Deco_SG_cable_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SGTech1_Deco_SG_cable_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Deco_SG_cable_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SGTech1_Deco_SG_cable_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Deco_SG_cable_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SGTech1_Deco_SG_cable_Mat:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Deco_SG_cable_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SGTech1_Deco_SG_cable_Mat:MaterialExpressionScalarParameter_181'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Deco_SG_cable_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "813CB783-48F67EEE-09D05C9E-583BA5A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8BA8BF4A-4E70384F-ACD8ED83-F32AB331"
+    }
+  }
+}

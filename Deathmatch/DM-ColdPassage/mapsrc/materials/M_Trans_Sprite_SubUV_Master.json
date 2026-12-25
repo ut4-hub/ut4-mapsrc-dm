@@ -1,0 +1,61 @@
+{
+  "name": "M_Trans_Sprite_SubUV_Master",
+  "target": "/Game/InfinityBladeEffects/Effects/Masters/M_Trans_Sprite_SubUV_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineResources/Black.Black"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Trans_Sprite_SubUV_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Trans_Sprite_SubUV_Master:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Trans_Sprite_SubUV_Master.1"
+        },
+        null
+      ],
+      "StateId": "A74E69DD-4E1DBD7D-65B7D894-F856E22E"
+    }
+  }
+}

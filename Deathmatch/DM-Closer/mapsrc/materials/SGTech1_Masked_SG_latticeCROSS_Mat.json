@@ -1,0 +1,156 @@
+{
+  "name": "SGTech1_Masked_SG_latticeCROSS_Mat",
+  "target": "/Game/Maps/DM-Closer/SGTech1_Masked_SG_latticeCROSS_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Closer/Textures/SGTech1_Masked_SG_latticeCROSS.SGTech1_Masked_SG_latticeCROSS",
+    "/Game/Maps/DM-Closer/Textures/SGTech1_Masked_SG_latticeCROSS_N.SGTech1_Masked_SG_latticeCROSS_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SGTech1_Masked_SG_latticeCROSS_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_146",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_181",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_27",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 208,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SGTech1_Masked_SG_latticeCROSS_Mat:MaterialExpressionMaterialFunctionCall_146'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Masked_SG_latticeCROSS_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SGTech1_Masked_SG_latticeCROSS_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Masked_SG_latticeCROSS_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SGTech1_Masked_SG_latticeCROSS_Mat:MaterialExpressionMaterialFunctionCall_181'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Masked_SG_latticeCROSS_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SGTech1_Masked_SG_latticeCROSS_Mat:MaterialExpressionTextureSample_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Masked_SG_latticeCROSS_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SGTech1_Masked_SG_latticeCROSS_Mat:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Masked_SG_latticeCROSS_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SGTech1_Masked_SG_latticeCROSS_Mat:MaterialExpressionScalarParameter_188'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SGTech1_Masked_SG_latticeCROSS_Mat.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "813CB783-48F67EEE-09D05C9E-583BA5A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "4CD3DE11-42FD6642-D0203AAF-03797B06"
+    }
+  }
+}

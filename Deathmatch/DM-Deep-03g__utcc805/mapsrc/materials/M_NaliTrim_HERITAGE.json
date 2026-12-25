@@ -1,0 +1,139 @@
+{
+  "name": "M_NaliTrim_HERITAGE",
+  "target": "/Game/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/MAT/M_NaliTrim_HERITAGE",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/TEX/T_NaliBTrim_normals_HERITAGE.T_NaliBTrim_normals_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/TEX/T_NaliTrim_AO_HERITAGE.T_NaliTrim_AO_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/TEX/T_NaliTrim_DIffuse_HERITAGE.T_NaliTrim_DIffuse_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/TEX/T_NaliTrim_roughness2_HERITAGE.T_NaliTrim_roughness2_HERITAGE",
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/T_detailMap1_HERITAGE.T_detailMap1_HERITAGE"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_NaliTrim_HERITAGE",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_NaliTrim_HERITAGE:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/MAT/M_NaliTrim_HERITAGE.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_NaliTrim_HERITAGE:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/MAT/M_NaliTrim_HERITAGE.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_NaliTrim_HERITAGE:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/MAT/M_NaliTrim_HERITAGE.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_NaliTrim_HERITAGE:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/MAT/M_NaliTrim_HERITAGE.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_NaliTrim_HERITAGE:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/MAT/M_NaliTrim_HERITAGE.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_NaliTrim_HERITAGE:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/MAT/M_NaliTrim_HERITAGE.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_NaliTrim_HERITAGE:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/NaliTemple_HERITAGE/MAT/M_NaliTrim_HERITAGE.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "35CE5944-499D10DB-9EAA1280-C5B0F98C"
+    }
+  }
+}

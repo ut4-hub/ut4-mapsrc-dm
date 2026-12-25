@@ -1,0 +1,85 @@
+{
+  "name": "Leo_Box2",
+  "target": "/Game/Leo_content/Material/Leo_Box2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Leo_content/Textures/Leo_Box1-2_d.Leo_Box1-2_d",
+    "/Game/Leo_content/Textures/Leo_Box1_n.Leo_Box1_n",
+    "/Game/Leo_content/Textures/Leo_Box1_r.Leo_Box1_r"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Leo_Box2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Leo_Box2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Leo_content/Material/Leo_Box2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Leo_Box2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Leo_content/Material/Leo_Box2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Leo_Box2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Leo_content/Material/Leo_Box2.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8F6C25C7-400EF742-85C1DE8F-F4822CB6"
+    }
+  }
+}

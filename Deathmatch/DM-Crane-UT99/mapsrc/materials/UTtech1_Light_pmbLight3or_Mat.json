@@ -1,0 +1,169 @@
+{
+  "name": "UTtech1_Light_pmbLight3or_Mat",
+  "target": "/Game/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Crane-UT99/Textures/UTtech1_Light_pmbLight3or.UTtech1_Light_pmbLight3or",
+    "/Game/Maps/DM-Crane-UT99/Textures/UTtech1_Light_pmbLight3or_N.UTtech1_Light_pmbLight3or_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UTtech1_Light_pmbLight3or_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_71",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_450",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_476",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'UTtech1_Light_pmbLight3or_Mat:MaterialExpressionMaterialFunctionCall_71'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'UTtech1_Light_pmbLight3or_Mat:MaterialExpressionMaterialFunctionCall_476'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech1_Light_pmbLight3or_Mat:MaterialExpressionTextureSample_54'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech1_Light_pmbLight3or_Mat:MaterialExpressionTextureSample_55'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UTtech1_Light_pmbLight3or_Mat:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UTtech1_Light_pmbLight3or_Mat:MaterialExpressionScalarParameter_511'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UTtech1_Light_pmbLight3or_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'UTtech1_Light_pmbLight3or_Mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/UTtech1_Light_pmbLight3or_Mat.8"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5466C181-40340600-2FF68390-602B6686",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Crane-UT99/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2912AD26-4924E7CE-4A415D9F-7EDDDBE1"
+    }
+  }
+}

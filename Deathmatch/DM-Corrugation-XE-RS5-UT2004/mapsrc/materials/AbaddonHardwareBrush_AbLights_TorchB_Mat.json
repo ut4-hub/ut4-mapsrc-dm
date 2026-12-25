@@ -1,0 +1,88 @@
+{
+  "name": "AbaddonHardwareBrush_AbLights_TorchB_Mat",
+  "target": "/Game/Maps/DM-Corrugation-XE-RS5/Textures/AbaddonHardwareBrush_AbLights_TorchB_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation-XE-RS5/Textures/AbaddonHardwareBrush_AbLights_TorchB.AbaddonHardwareBrush_AbLights_TorchB"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonHardwareBrush_AbLights_TorchB_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 336,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonHardwareBrush_AbLights_TorchB_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/AbaddonHardwareBrush_AbLights_TorchB_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonHardwareBrush_AbLights_TorchB_Mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/AbaddonHardwareBrush_AbLights_TorchB_Mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "96872B42-4096FD7E-643536BE-214F7ABA",
+          "Function": {
+            "ObjectName": "MaterialFunction'TwoSidedTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions03/Texturing/TwoSidedTexturing.1"
+          }
+        }
+      ],
+      "StateId": "DC683DCB-4FF5CEAB-FA5C22B5-33628153"
+    }
+  }
+}

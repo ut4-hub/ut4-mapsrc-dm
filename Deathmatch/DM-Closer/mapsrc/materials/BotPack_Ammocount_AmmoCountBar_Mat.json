@@ -1,0 +1,63 @@
+{
+  "name": "BotPack_Ammocount_AmmoCountBar_Mat",
+  "target": "/Game/Maps/DM-Closer/BotPack_Ammocount_AmmoCountBar_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Closer/Textures/BotPack_Ammocount_AmmoCountBar.BotPack_Ammocount_AmmoCountBar"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BotPack_Ammocount_AmmoCountBar_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_206",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 160,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BotPack_Ammocount_AmmoCountBar_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/BotPack_Ammocount_AmmoCountBar_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BotPack_Ammocount_AmmoCountBar_Mat:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Closer/BotPack_Ammocount_AmmoCountBar_Mat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D8015E93-46AFA381-B1BF7E9C-173E3339"
+    }
+  }
+}

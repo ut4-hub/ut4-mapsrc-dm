@@ -1,0 +1,63 @@
+{
+  "name": "M_tribaldecal2_HERITAGE",
+  "target": "/Game/Maps/DM-Deep/Materials/TribalDecals_HERITAGE/M_tribaldecal2_HERITAGE",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deep/Materials/TribalDecals_HERITAGE/TEX/T_decals2diffuse_HERITAGE.T_decals2diffuse_HERITAGE",
+    "/Game/Maps/DM-Deep/Materials/TribalDecals_HERITAGE/TEX/T_decals2tOpacity_HERITAGE.T_decals2tOpacity_HERITAGE"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_tribaldecal2_HERITAGE",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_Color",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_tribaldecal2_HERITAGE:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/TribalDecals_HERITAGE/M_tribaldecal2_HERITAGE.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_tribaldecal2_HERITAGE:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/TribalDecals_HERITAGE/M_tribaldecal2_HERITAGE.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "30C65DB8-43ABE808-3895DEAD-510BAB83"
+    }
+  }
+}

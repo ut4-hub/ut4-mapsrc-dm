@@ -1,0 +1,105 @@
+{
+  "name": "churchmat",
+  "target": "/Game/ZMESHES/ZMATERIALS/churchmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/churchythingyHIG_churchythingy2_BaseColor.churchythingyHIG_churchythingy2_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/churchythingyHIG_churchythingy2_Height.churchythingyHIG_churchythingy2_Height",
+    "/Game/ZMESHES/ZMATERIALS/churchythingyHIG_churchythingy2_Normal.churchythingyHIG_churchythingy2_Normal",
+    "/Game/ZMESHES/ZMATERIALS/churchythingyHIG_churchythingy2_Roughness.churchythingyHIG_churchythingy2_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "churchmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 240,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'churchmat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/churchmat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'churchmat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/churchmat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'churchmat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/churchmat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'churchmat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/churchmat.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F2D7D4E7-45DE3E02-E1903890-DD0BBD0D"
+    }
+  }
+}

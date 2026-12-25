@@ -1,0 +1,121 @@
+{
+  "name": "Terrain",
+  "target": "/Game/Maps/DM-Corrugation-XE-RS5/Textures/Terrain",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Corrugation-XE-RS5/Textures/ArboreaTerrain_ground_moss02ar.ArboreaTerrain_ground_moss02ar",
+    "/Game/Maps/DM-Corrugation-XE-RS5/Textures/ArboreaTerrain_ground_Sand01AR.ArboreaTerrain_ground_Sand01AR",
+    "/Game/Maps/DM-Corrugation-XE-RS5/Textures/ArboreaTerrain_Miscellaneous_treebark.ArboreaTerrain_Miscellaneous_treebark"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Terrain",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Terrain:MaterialExpressionLandscapeLayerBlend_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/Terrain.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'Terrain:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/Terrain.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Terrain:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/Terrain.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Terrain:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/Terrain.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Terrain:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/Terrain.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Terrain:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/Terrain.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Terrain:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Corrugation-XE-RS5/Textures/Terrain.4"
+        }
+      ],
+      "StateId": "6F91C0F3-44CF012B-D230BC99-F6E2FA75"
+    }
+  }
+}

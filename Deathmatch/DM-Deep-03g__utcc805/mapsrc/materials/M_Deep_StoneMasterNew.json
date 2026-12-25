@@ -1,0 +1,627 @@
+{
+  "name": "M_Deep_StoneMasterNew",
+  "target": "/Game/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deep/Materials/Deep_StoneWall2/Textures/T_Deep_StoneWall_Masks.T_Deep_StoneWall_Masks",
+    "/Game/Maps/DM-Deep/Materials/Deep_StoneWall2/Textures/T_Deep_StoneWall_NRM.T_Deep_StoneWall_NRM",
+    "/Game/Maps/DM-Deep/Materials/Deep_StoneWall2/Textures/T_Deep_StoneWall_RMA.T_Deep_StoneWall_RMA",
+    "/Game/Maps/DM-Deep/Materials/DeepStoneWallMat/Textures/T_Deep_StoneWallMat_ALB.T_Deep_StoneWallMat_ALB",
+    "/Game/Maps/DM-Deep/Materials/DeepStoneWallMat/Textures/T_Deep_StoneWallMat_NRM.T_Deep_StoneWallMat_NRM",
+    "/Game/Maps/DM-Deep/Textures/Alphas/CloudAlpha_2048.CloudAlpha_2048",
+    "/Game/Maps/DM-Deep/Textures/BasicColors/RMA_64x64.RMA_64x64",
+    "/Game/Maps/DM-Deep/Textures/BasicColors/T_Deep_Black_64x64_masks.T_Deep_Black_64x64_masks",
+    "/Game/Maps/DM-Deep/Textures/Deep_Moss/Deep_Moss.Deep_Moss"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Deep_StoneMasterNew",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 8096,
+      "EditorY": 224,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.51"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_Deep_StoneMasterNew:MaterialExpressionQualitySwitch_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Deep_StoneMasterNew:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.74"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Deep_StoneMasterNew:MaterialExpressionTextureSampleParameter2D_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.70"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_Deep_StoneMasterNew:MaterialExpressionQualitySwitch_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_89'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.63"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_90'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_91'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_92'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Deep_StoneMasterNew:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.71"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_93'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.67"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.64"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_94'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_95'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_96'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Deep_StoneMasterNew:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.72"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.66"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Deep_StoneMasterNew:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.73"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Deep_StoneMasterNew:MaterialExpressionMaterialFunctionCall_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Deep_StoneMasterNew:MaterialExpressionTextureObjectParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.68"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Deep_StoneMasterNew:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.69"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticBoolParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Deep_StoneMasterNew:MaterialExpressionStaticBoolParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Deep_StoneMasterNew:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Master/M_Deep_StoneMasterNew.21"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E621788A-4D5161A8-20AFB9B2-FA947774",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_SoftLight'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_SoftLight"
+          }
+        },
+        {
+          "StateId": "396C99B9-4325A6C1-AEF85985-6434CCFE",
+          "Function": {
+            "ObjectName": "MaterialFunction'M_Deep_MasterCoords'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/MaterialFunctions/M_Deep_MasterCoords.0"
+          }
+        },
+        {
+          "StateId": "8CBE63CF-40908E92-03683EA5-EBFB750E",
+          "Function": {
+            "ObjectName": "MaterialFunction'M_Deep_MasterFresnel_MFunc'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials_Functions/M_Deep_MasterFresnel_MFunc.0"
+          }
+        },
+        {
+          "StateId": "8D04E0F4-4A08BFF1-3F5EAF9A-EBFE2F8F",
+          "Function": {
+            "ObjectName": "MaterialFunction'M_Deep_StoneNew'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/MaterialFunctions/M_Deep_StoneNew.11"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "EA760FAE-43ADE814-691D5BA5-1764C15A",
+          "Function": {
+            "ObjectName": "MaterialFunction'Deep_BrightnessContrastRGB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/MaterialFunctions/Deep_BrightnessContrastRGB.0"
+          }
+        },
+        {
+          "StateId": "8D04E0F4-4A08BFF1-3F5EAF9A-EBFE2F8F",
+          "Function": {
+            "ObjectName": "MaterialFunction'M_Deep_StoneNew'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/MaterialFunctions/M_Deep_StoneNew.11"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "EA760FAE-43ADE814-691D5BA5-1764C15A",
+          "Function": {
+            "ObjectName": "MaterialFunction'Deep_BrightnessContrastRGB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/MaterialFunctions/Deep_BrightnessContrastRGB.0"
+          }
+        },
+        {
+          "StateId": "7FB8C6D3-40D5A364-C1D2BEA0-6DF8D1F5",
+          "Function": {
+            "ObjectName": "MaterialFunction'M_Deep_MossNew'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/MaterialFunctions/M_Deep_MossNew.5"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "CAC5FEDD-493425B2-0A5F30BB-501D7852",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BreakBaseColor'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BreakBaseColor"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "CAC5FEDD-493425B2-0A5F30BB-501D7852",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BreakBaseColor'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BreakBaseColor"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7888FF7F-49237E77-51DEBB97-F5F2F175"
+    }
+  }
+}

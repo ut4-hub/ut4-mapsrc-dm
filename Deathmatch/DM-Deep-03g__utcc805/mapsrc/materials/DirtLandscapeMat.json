@@ -1,0 +1,184 @@
+{
+  "name": "DirtLandscapeMat",
+  "target": "/Game/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_cloud_mask.shell_cloud_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_pebbles.shell_pebbles",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_rock_mask.shell_rock_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DirtLandscapeMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Grass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Grass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'DirtLandscapeMat:MaterialExpressionLandscapeLayerBlend_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'DirtLandscapeMat:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DirtLandscapeMat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DirtLandscapeMat:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DirtLandscapeMat:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DirtLandscapeMat:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DirtLandscapeMat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DirtLandscapeMat:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DirtLandscapeMat:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DirtLandscapeMat:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DirtLandscapeMat:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DirtLandscapeMat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'DirtLandscapeMat:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DirtLandscapeMat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DirtLandscapeMat:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DirtLandscapeMat:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DirtLandscapeMat:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'DirtLandscapeMat:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/LandscapeMats/DirtLandscapeMat.3"
+        }
+      ],
+      "StateId": "8CA6B9F9-43C43815-1DC42783-A339ED8A"
+    }
+  }
+}

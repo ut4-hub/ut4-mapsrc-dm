@@ -1,0 +1,131 @@
+{
+  "name": "SM_Nali_MineralStoneLamp_Emis_HERITAGE",
+  "target": "/Game/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/MAT/SM_Nali_MineralStoneLamp_Emis_HERITAGE",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/TEX/T_NaliLamp_AO_HERITAGE.T_NaliLamp_AO_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/TEX/T_NaliLamp_diffuse1K_HERITAGE.T_NaliLamp_diffuse1K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/TEX/T_NaliLamp_emisiive_HERITAGE.T_NaliLamp_emisiive_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/TEX/T_NaliLamp_normals1K_HERITAGE.T_NaliLamp_normals1K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/TEX/T_NaliLamp_roughness1K_HERITAGE.T_NaliLamp_roughness1K_HERITAGE"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SM_Nali_MineralStoneLamp_Emis_HERITAGE",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SM_Nali_MineralStoneLamp_Emis_HERITAGE:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/MAT/SM_Nali_MineralStoneLamp_Emis_HERITAGE.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SM_Nali_MineralStoneLamp_Emis_HERITAGE:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/MAT/SM_Nali_MineralStoneLamp_Emis_HERITAGE.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SM_Nali_MineralStoneLamp_Emis_HERITAGE:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/MAT/SM_Nali_MineralStoneLamp_Emis_HERITAGE.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SM_Nali_MineralStoneLamp_Emis_HERITAGE:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/MAT/SM_Nali_MineralStoneLamp_Emis_HERITAGE.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SM_Nali_MineralStoneLamp_Emis_HERITAGE:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/MAT/SM_Nali_MineralStoneLamp_Emis_HERITAGE.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SM_Nali_MineralStoneLamp_Emis_HERITAGE:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/MiscDecor_HERITAGE/NaliLamp/MAT/SM_Nali_MineralStoneLamp_Emis_HERITAGE.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8B035D74-4295EEEC-5D2A30B6-F0718C3D"
+    }
+  }
+}

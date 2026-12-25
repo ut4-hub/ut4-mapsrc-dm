@@ -1,0 +1,85 @@
+{
+  "name": "Leo_bigpack",
+  "target": "/Game/Leo_content/Material/Leo_bigpack",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Leo_content/Textures/Leo_soft-storage2_d.Leo_soft-storage2_d",
+    "/Game/Leo_content/Textures/Leo_soft-storage2_n.Leo_soft-storage2_n",
+    "/Game/Leo_content/Textures/Leo_soft-storage2_r.Leo_soft-storage2_r"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Leo_bigpack",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Leo_bigpack:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Leo_content/Material/Leo_bigpack.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Leo_bigpack:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Leo_content/Material/Leo_bigpack.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Leo_bigpack:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Leo_content/Material/Leo_bigpack.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5B8C9C70-4B81286F-53A5E4BB-F63EF031"
+    }
+  }
+}
