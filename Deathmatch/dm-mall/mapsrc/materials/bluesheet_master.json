@@ -1,0 +1,118 @@
+{
+  "name": "bluesheet_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_monotone.bluesheet_monotone",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_normal.bluesheet_normal",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_rough.bluesheet_rough"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bluesheet_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bluesheet_master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bluesheet_master:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bluesheet_master:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'bluesheet_master:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_master.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'bluesheet_master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/others/bluesheet_master.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C2894E94-4CC56EAA-CE8F8180-00564F93",
+          "Function": {
+            "ObjectName": "MaterialFunction'TextureTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/TextureTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E88748EC-4258FCEA-D7E244AF-E310C3DC"
+    }
+  }
+}

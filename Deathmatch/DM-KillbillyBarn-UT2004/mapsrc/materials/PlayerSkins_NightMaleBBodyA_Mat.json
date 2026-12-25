@@ -1,0 +1,139 @@
+{
+  "name": "PlayerSkins_NightMaleBBodyA_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/PlayerSkins_NightMaleBBodyA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/T/PlayerSkins_NightMaleBBodyA.PlayerSkins_NightMaleBBodyA",
+    "/Game/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/T/PlayerSkins_NightMaleBBodyA_N.PlayerSkins_NightMaleBBodyA_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PlayerSkins_NightMaleBBodyA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_69",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_122",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_65",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_288",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PlayerSkins_NightMaleBBodyA_Mat:MaterialExpressionMaterialFunctionCall_122'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/PlayerSkins_NightMaleBBodyA_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PlayerSkins_NightMaleBBodyA_Mat:MaterialExpressionMaterialFunctionCall_288'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/PlayerSkins_NightMaleBBodyA_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlayerSkins_NightMaleBBodyA_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/PlayerSkins_NightMaleBBodyA_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PlayerSkins_NightMaleBBodyA_Mat:MaterialExpressionScalarParameter_360'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/PlayerSkins_NightMaleBBodyA_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PlayerSkins_NightMaleBBodyA_Mat:MaterialExpressionScalarParameter_361'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/PlayerSkins_NightMaleBBodyA_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PlayerSkins_NightMaleBBodyA_Mat:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/PlayerSkins_NightMaleBBodyA_Mat.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "53D93702-4B08D2BB-E2B0C9BB-FC120FFE",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F876BD99-494C3B72-E147D29D-2FD2570B"
+    }
+  }
+}

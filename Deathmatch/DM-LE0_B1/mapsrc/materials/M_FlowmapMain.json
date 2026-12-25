@@ -1,0 +1,149 @@
+{
+  "name": "M_FlowmapMain",
+  "target": "/Game/_ChaoticSkies/Materials/M_FlowmapMain",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_ChaoticSkies/Textures/T_Flowmap01.T_Flowmap01",
+    "/Game/_ChaoticSkies/Textures/T_Skies01.T_Skies01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FlowmapMain",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FlowmapMain:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FlowmapMain:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_FlowmapMain:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlowmapMain:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_FlowmapMain:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FlowmapMain:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FlowmapMain:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlowmapMain:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FlowmapMain:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_FlowmapMain:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_FlowmapMain:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FlowmapMain:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FB48574B-4A86AEB5-8D7E669E-9A90D4F8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_FlowMapsSimple'",
+            "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/MF_FlowMapsSimple.11"
+          }
+        },
+        {
+          "StateId": "8AEA8FB3-4033A6EE-275AFFBB-348D9CAD",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearSine'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/LinearSine"
+          }
+        },
+        {
+          "StateId": "8189A4A8-40E739E1-E4FFE09C-1092124E",
+          "Function": {
+            "ObjectName": "MaterialFunction'AddComponents'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Math/AddComponents.0"
+          }
+        },
+        {
+          "StateId": "7C506B1D-45AAC210-E43E889B-24F3D531",
+          "Function": {
+            "ObjectName": "MaterialFunction'TimeWithSpeedVariable'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TimeWithSpeedVariable"
+          }
+        },
+        {
+          "StateId": "62CD6D66-4AE0F7FF-EE27C79D-DA466C61",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SpiralBlur'",
+            "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/MF_SpiralBlur.1"
+          }
+        },
+        {
+          "StateId": "62CD6D66-4AE0F7FF-EE27C79D-DA466C61",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SpiralBlur'",
+            "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/MF_SpiralBlur.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DB519C14-432AAFF5-9911EE88-822309CF"
+    }
+  }
+}

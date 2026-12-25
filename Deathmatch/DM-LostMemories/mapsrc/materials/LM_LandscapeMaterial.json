@@ -1,0 +1,143 @@
+{
+  "name": "LM_LandscapeMaterial",
+  "target": "/Game/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_M.T_Cave_Mud_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_D.T_ET_Dirt_Gravel_2_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_N.T_ET_Dirt_Gravel_2_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_A.T_Grass01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_N.T_Grass01_N",
+    "/Game/RestrictedAssets/MaterialLayers/mud/T_SoilMud2_N.T_SoilMud2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LM_LandscapeMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 400,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'LM_LandscapeMaterial:MaterialExpressionLandscapeLayerBlend_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'LM_LandscapeMaterial:MaterialExpressionLandscapeLayerBlend_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'LM_LandscapeMaterial:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'LM_LandscapeMaterial:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LM_LandscapeMaterial:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LM_LandscapeMaterial:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LM_LandscapeMaterial:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LM_LandscapeMaterial:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LM_LandscapeMaterial:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LM_LandscapeMaterial:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-LostmeMories_Core/landscape/LM_LandscapeMaterial.8"
+        }
+      ],
+      "StateId": "E555504B-494E684E-02C55FA2-3431143A"
+    }
+  }
+}

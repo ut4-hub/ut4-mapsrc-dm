@@ -1,0 +1,106 @@
+{
+  "name": "joint_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/joint_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/jointmat_normal.jointmat_normal",
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/jointmat_pattern.jointmat_pattern"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "joint_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'joint_mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/joint_mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'joint_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/joint_mat.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'joint_mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/joint_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'joint_mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/joint_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'joint_mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/joint_mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C2894E94-4CC56EAA-CE8F8180-00564F93",
+          "Function": {
+            "ObjectName": "MaterialFunction'TextureTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/TextureTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "58911439-4E9AC2E6-CCE9F296-E1D81102"
+    }
+  }
+}

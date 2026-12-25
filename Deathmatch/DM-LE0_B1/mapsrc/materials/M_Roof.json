@@ -1,0 +1,54 @@
+{
+  "name": "M_Roof",
+  "target": "/Game/_UT3/DM-LE0/Materials/M_Roof",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_UT3/DM-LE0/Textures/T_Roof_D.T_Roof_D",
+    "/Game/_UT3/DM-LE0/Textures/T_Roof_N.T_Roof_N",
+    "/Game/_UT3/DM-LE0/Textures/T_Roof_S.T_Roof_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Roof",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_PK01_Master'",
+        "ObjectPath": "UnrealTournament/Content/_UT3/DM-LE0/Materials/M_PK01_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Roof_D'",
+            "ObjectPath": "UnrealTournament/Content/_UT3/DM-LE0/Textures/T_Roof_D.0"
+          },
+          "ExpressionGUID": "9683306B-44E31A28-9C45A38F-1E2699B7"
+        },
+        {
+          "ParameterName": "Metallic / Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Roof_S'",
+            "ObjectPath": "UnrealTournament/Content/_UT3/DM-LE0/Textures/T_Roof_S.0"
+          },
+          "ExpressionGUID": "B9E4BE78-44C2F511-4A4A2DA2-A92FEB50"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Roof_N'",
+            "ObjectPath": "UnrealTournament/Content/_UT3/DM-LE0/Textures/T_Roof_N.0"
+          },
+          "ExpressionGUID": "BA9E87FB-4ABC7777-1C1B699C-1A552430"
+        }
+      ]
+    }
+  }
+}

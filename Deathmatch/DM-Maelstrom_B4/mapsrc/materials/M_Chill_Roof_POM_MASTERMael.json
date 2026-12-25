@@ -1,0 +1,313 @@
+{
+  "name": "M_Chill_Roof_POM_MASTERMael",
+  "target": "/Game/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Roof/T_Chill_Roof_H.T_Chill_Roof_H",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Roof/T_Chill_Roof_N.T_Chill_Roof_N",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Wall/T_Chill_StoneWall03_Tiling_A.T_Chill_StoneWall03_Tiling_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/WoodDoor/Artifact_Doorway_Wood_D.Artifact_Doorway_Wood_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Edge.T_Stain_Edge",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Chill_Roof_POM_MASTERMael",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 400,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Roof_POM_MASTERMael:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Roof_POM_MASTERMael:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Chill_Roof_POM_MASTERMael:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Roof_POM_MASTERMael:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.24"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Roof_POM_MASTERMael:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Roof_POM_MASTERMael:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Chill_Roof_POM_MASTERMael:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Chill_Roof_POM_MASTERMael:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Chill_Roof_POM_MASTERMael:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/M_Chill_Roof_POM_MASTERMael.22"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "171C7AB6-44C7F28E-D0138E87-E588CF78"
+    }
+  }
+}

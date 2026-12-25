@@ -1,0 +1,119 @@
+{
+  "name": "playgeround_pillar",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/playgeround_pillar",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/Wheel/T_Dirt_N.T_Dirt_N",
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/polka_dots.polka_dots"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "playgeround_pillar",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialDecalResponse": "MDR_ColorNormal",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'playgeround_pillar:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/playgeround_pillar.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'playgeround_pillar:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/playgeround_pillar.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'playgeround_pillar:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/playgeround_pillar.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'playgeround_pillar:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/playgeround_pillar.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'playgeround_pillar:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/playgeround_pillar.5"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C2894E94-4CC56EAA-CE8F8180-00564F93",
+          "Function": {
+            "ObjectName": "MaterialFunction'TextureTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/TextureTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C859F576-4EFA6B01-49BB3C86-637619ED"
+    }
+  }
+}

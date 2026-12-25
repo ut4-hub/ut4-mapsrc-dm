@@ -1,0 +1,227 @@
+{
+  "name": "M_flowers_LOD",
+  "target": "/Game/Maps/DM-Laputa/PoplarForest/M_flowers_LOD",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/PoplarForest/T_foliage_flower_a_bc.T_foliage_flower_a_bc",
+    "/Game/Maps/DM-Laputa/PoplarForest/T_foliage_flower_a_n.T_foliage_flower_a_n",
+    "/Game/Maps/DM-Laputa/PoplarForest/T_foliage_flower_a_s.T_foliage_flower_a_s"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_flowers_LOD",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_18",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_21",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_22",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 160,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_flowers_LOD:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_flowers_LOD:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_flowers_LOD:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_flowers_LOD:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_flowers_LOD:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_flowers_LOD:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/PoplarForest/M_flowers_LOD.10"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        }
+      ],
+      "StateId": "8CD78AFC-41487467-13D5EF8F-C285AF60"
+    }
+  }
+}

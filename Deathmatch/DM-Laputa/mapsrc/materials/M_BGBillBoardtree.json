@@ -1,0 +1,115 @@
+{
+  "name": "M_BGBillBoardtree",
+  "target": "/Game/Maps/DM-Laputa/Rocks/Materials/M_BGBillBoardtree",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/Rocks/Textures/BillboardTree.BillboardTree"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BGBillBoardtree",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableSeparateTranslucency": false,
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "bFullyRough": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BGBillBoardtree:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Rocks/Materials/M_BGBillBoardtree.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BGBillBoardtree:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Rocks/Materials/M_BGBillBoardtree.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BGBillBoardtree:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Rocks/Materials/M_BGBillBoardtree.1"
+        }
+      ],
+      "StateId": "9E4CAACB-434E5454-E752F5BC-A3572653"
+    }
+  }
+}

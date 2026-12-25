@@ -1,0 +1,215 @@
+{
+  "name": "MI_Castle_Wood_Board01m",
+  "target": "/Game/Maps/DM-Laputa/MI_Castle_Wood_Board01m",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Cream_Painted_Metal_N.T_Cream_Painted_Metal_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_A.T_Castle_Plank_Tiling_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_N.T_Castle_Plank_Tiling_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_M.T_WoodBoard01_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_N.T_WoodBoard01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Castle_Wood_Board01m",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Castle_Wood_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Wood/M_Castle_Wood_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "Albedo1 Intensity",
+          "ParameterValue": 0.79646,
+          "ExpressionGUID": "D3955759-4ED959AE-A76E36BF-0E2D503B"
+        },
+        {
+          "ParameterName": "Albedo1 Tiling",
+          "ParameterValue": 3.2,
+          "ExpressionGUID": "B20DD153-40246B8D-271644B8-40B355FF"
+        },
+        {
+          "ParameterName": "Albedo2 Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "285F5AC8-4CA1CCA4-22EC6CA1-FA5CAAC1"
+        },
+        {
+          "ParameterName": "Albedo2 Tiling",
+          "ParameterValue": 3.5,
+          "ExpressionGUID": "C4F631FF-4697EA53-1254C9B0-4EE792CE"
+        },
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "5D004A0A-43F4F493-4EE980A5-5DA66F48"
+        },
+        {
+          "ParameterName": "EdgePower",
+          "ParameterValue": 2.3,
+          "ExpressionGUID": "94B22915-4607EDF1-15742681-29120CD0"
+        },
+        {
+          "ParameterName": "Paint Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E5095C11-49E66928-0A73B2A6-51A2A5B8"
+        },
+        {
+          "ParameterName": "PaintTiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "4166EB90-4E80D2DA-0A3B2F81-BDFA3CC8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Plank_Tiling_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_A"
+          },
+          "ExpressionGUID": "4C14F637-41037937-8FD1FF88-730AA2CC"
+        },
+        {
+          "ParameterName": "Albedo2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Plank_Tiling_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_A"
+          },
+          "ExpressionGUID": "80B98624-43021C40-4325A9A7-808F91A2"
+        },
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Plank_Tiling_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_N"
+          },
+          "ExpressionGUID": "7695FF6E-4475D78C-FAFB0C99-7760CC00"
+        },
+        {
+          "ParameterName": "DetailNormal2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Plank_Tiling_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Castle_Plank_Tiling_N"
+          },
+          "ExpressionGUID": "48A9013A-4BD7A834-306CC782-9AB7DBA5"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodBoard01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_M"
+          },
+          "ExpressionGUID": "07D267A6-498080CF-F25E7998-25744B70"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodBoard01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_WoodBoard01_N"
+          },
+          "ExpressionGUID": "6023D0B0-458D56F1-763B0CA1-39E45157"
+        },
+        {
+          "ParameterName": "PaintAlbedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "0A5DB4BE-47C0D79A-603A6E82-9B88D037"
+        },
+        {
+          "ParameterName": "PaintNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Painted_Metal_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Cream_Painted_Metal_N"
+          },
+          "ExpressionGUID": "0B976377-4FFDF338-2C77C587-A14148E3"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Edge Tint",
+          "ParameterValue": {
+            "R": 0.611765,
+            "G": 0.564706,
+            "B": 0.494118,
+            "A": 1.0,
+            "Hex": "CDC6BB"
+          },
+          "ExpressionGUID": "B664DDB2-4567581E-527D5182-597E8ECD"
+        },
+        {
+          "ParameterName": "Paint Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.07,
+            "B": 0.07,
+            "A": 1.0,
+            "Hex": "FF4B4B"
+          },
+          "ExpressionGUID": "3B8CFB47-494A83CC-DF404CB3-C423FDE5"
+        },
+        {
+          "ParameterName": "PaintNormalStrength",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.4,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFAAFF"
+          },
+          "ExpressionGUID": "BF4E393B-475D2512-10FCDE97-CF019D5F"
+        },
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.92,
+            "G": 0.955081,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "F6FAFF"
+          },
+          "ExpressionGUID": "1CC8B3B2-440CC59F-631F3297-ADEB62D4"
+        },
+        {
+          "ParameterName": "Tint2",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "959595"
+          },
+          "ExpressionGUID": "D07A41EB-406A2836-7E082696-82A09EF0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Paint Buildup",
+        "value": false,
+        "overridden": true,
+        "guid": "B94833424217631BE9357FAC4292B029"
+      }
+    ],
+    "componentMasks": []
+  }
+}

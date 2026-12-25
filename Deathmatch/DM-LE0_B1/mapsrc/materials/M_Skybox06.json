@@ -1,0 +1,71 @@
+{
+  "name": "M_Skybox06",
+  "target": "/Game/_ChaoticSkies/Materials/M_Skybox06",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_ChaoticSkies/Textures/T_Flowmap06.T_Flowmap06",
+    "/Game/_ChaoticSkies/Textures/T_Skies06.T_Skies06"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Skybox06",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_FlowmapMain'",
+        "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Materials/M_FlowmapMain.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "037C22B1-4AE8C2CF-26BE2DB9-6B9FA1B8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Flow",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Flowmap06'",
+            "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Textures/T_Flowmap06.0"
+          },
+          "ExpressionGUID": "EFF98C81-42D20F4A-904DD79C-4A477A38"
+        },
+        {
+          "ParameterName": "Noise",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Flowmap06'",
+            "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Textures/T_Flowmap06.0"
+          },
+          "ExpressionGUID": "AEF40156-40CAF90D-E1DF1BA1-BC3A233A"
+        },
+        {
+          "ParameterName": "Sky",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Skies06'",
+            "ObjectPath": "UnrealTournament/Content/_ChaoticSkies/Textures/T_Skies06.0"
+          },
+          "ExpressionGUID": "A87DFC9C-4DB70209-926A148B-D5D8CDDD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Skybox Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.7,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "FFDA95"
+          },
+          "ExpressionGUID": "53E74B52-42712732-B75E60B2-646D0E23"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "name": "flyingobj_sidewall",
+  "target": "/Game/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/flyingobj_sidewall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_A.T_CastleWall_01b_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_N.T_CastleWall_01b_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "flyingobj_sidewall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'flyingobj_sidewall:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/flyingobj_sidewall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'flyingobj_sidewall:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/flyingobj_sidewall.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'flyingobj_sidewall:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/flyingobj_sidewall.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'flyingobj_sidewall:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/flyingobj_sidewall.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'flyingobj_sidewall:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/flyingobj_sidewall.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'flyingobj_sidewall:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/flyingobj_sidewall.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'flyingobj_sidewall:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/flyingobj_sidewall.1"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F94CBDB2-4709B69C-B7346BAC-4DB730F1"
+    }
+  }
+}

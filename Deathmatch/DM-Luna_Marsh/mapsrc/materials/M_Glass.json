@@ -1,0 +1,124 @@
+{
+  "name": "M_Glass",
+  "target": "/Game/MyContent/DarkForest/Materials/M_Glass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyContent/DarkForest/Textures/TX_House_D.TX_House_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Glass.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Glass.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Glass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Glass.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Glass.3"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7AB4CF31-44377D95-9361F48B-59B028BF"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": "PavingStones083_2K-PNG_Color_Mat",
+  "target": "/Game/Converted/DM-Invictus/PavingStones083_2K-PNG_Color_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/DM-Invictus/PavingStones083_2K-PNG_AmbientOcclusion.PavingStones083_2K-PNG_AmbientOcclusion",
+    "/Game/Converted/DM-Invictus/PavingStones083_2K-PNG_Color.PavingStones083_2K-PNG_Color",
+    "/Game/Converted/DM-Invictus/PavingStones083_2K-PNG_Displacement.PavingStones083_2K-PNG_Displacement",
+    "/Game/Converted/DM-Invictus/PavingStones083_2K-PNG_NormalDX.PavingStones083_2K-PNG_NormalDX",
+    "/Game/Converted/DM-Invictus/PavingStones083_2K-PNG_Roughness.PavingStones083_2K-PNG_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PavingStones083_2K-PNG_Color_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PavingStones083_2K-PNG_Color_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Invictus/PavingStones083_2K-PNG_Color_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PavingStones083_2K-PNG_Color_Mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Invictus/PavingStones083_2K-PNG_Color_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PavingStones083_2K-PNG_Color_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Invictus/PavingStones083_2K-PNG_Color_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PavingStones083_2K-PNG_Color_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Invictus/PavingStones083_2K-PNG_Color_Mat.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'PavingStones083_2K-PNG_Color_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Invictus/PavingStones083_2K-PNG_Color_Mat.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PavingStones083_2K-PNG_Color_Mat:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Invictus/PavingStones083_2K-PNG_Color_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'PavingStones083_2K-PNG_Color_Mat:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-Invictus/PavingStones083_2K-PNG_Color_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "801CC894-4ABB815C-EC17D6A0-5E0299D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'CombineNormal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Substance/SubstancePainter_MaterialLayering_Shader/Function/CombineNormal"
+          }
+        },
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2DA74EBA-4472FD42-2725E4BB-F5FCBFEB"
+    }
+  }
+}

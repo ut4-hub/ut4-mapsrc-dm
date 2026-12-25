@@ -1,0 +1,108 @@
+{
+  "name": "hdriMaster",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/hdr/hdriMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/hdr/HDRI_mall1.HDRI_mall1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "hdriMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameterCube_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'hdriMaster:MaterialExpressionTextureSampleParameterCube_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/hdr/hdriMaster.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'hdriMaster:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/hdr/hdriMaster.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'hdriMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/hdr/hdriMaster.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A626543D-4B110EF0-23AA56BD-BD430E9C",
+          "Function": {
+            "ObjectName": "MaterialFunction'InteriorCubemap'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Cubemaps/InteriorCubemap.6"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7A7CA8A8-4D2472CF-AA326387-EBA2DE06",
+          "Function": {
+            "ObjectName": "MaterialFunction'Swizzle'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "ACD2A7BE-47DE5E0C-B6F4119C-C80EB9B7"
+    }
+  }
+}

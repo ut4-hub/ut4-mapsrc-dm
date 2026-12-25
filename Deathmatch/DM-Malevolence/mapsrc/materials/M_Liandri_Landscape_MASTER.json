@@ -1,0 +1,133 @@
+{
+  "name": "M_Liandri_Landscape_MASTER",
+  "target": "/Game/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Malevolence/Liandri/T_Landscape_Crater_D3.T_Landscape_Crater_D3",
+    "/Game/Maps/DM-Malevolence/Liandri/T_Landscape_Crater_N3.T_Landscape_Crater_N3",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_D.T_Patina_Metal_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Liandri_Landscape_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Liandri_Landscape_MASTER:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Liandri_Landscape_MASTER:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Liandri_Landscape_MASTER:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Liandri_Landscape_MASTER:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Liandri_Landscape_MASTER:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/Liandri/M_Liandri_Landscape_MASTER.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "24EFAFA2-4477FCC7-678B1984-AD87109C"
+    }
+  }
+}

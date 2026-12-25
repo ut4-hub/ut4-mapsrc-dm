@@ -1,0 +1,86 @@
+{
+  "name": "jp082a_arrow",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/jp082a_arrow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/decals/tex/jp82a_pict_1.jp82a_pict_1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "jp082a_arrow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'jp082a_arrow:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/jp082a_arrow.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'jp082a_arrow:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/jp082a_arrow.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'jp082a_arrow:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/jp082a_arrow.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'jp082a_arrow:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/jp082a_arrow.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'jp082a_arrow:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/jp082a_arrow.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'jp082a_arrow:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/jp082a_arrow.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CDD534D2-4B72B6BB-F25D029B-858F8B9B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiTexTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/MultiTexTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "265CB7DE-4197BD5B-6238B392-A076CC33"
+    }
+  }
+}

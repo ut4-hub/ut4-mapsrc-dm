@@ -1,0 +1,143 @@
+{
+  "name": "M_VistaCloud_Trans_Inst",
+  "target": "/Game/Maps/DM-Laputa/Clouds/M_VistaCloud_Trans_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/Clouds/T_CloudScape_08_Mask.T_CloudScape_08_Mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_VistaCloud_Trans_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_VistaCloud_Trans'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Clouds/M_VistaCloud_Trans.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "CameraDepthFadeDistance",
+          "ParameterValue": 1012.1415,
+          "ExpressionGUID": "A7D3C031-4033C336-FD00FF80-1A6CC6BD"
+        },
+        {
+          "ParameterName": "depthFade",
+          "ParameterValue": 2500.0,
+          "ExpressionGUID": "B73CB28E-4F7322DA-32EBE380-FE5B1690"
+        },
+        {
+          "ParameterName": "LerpDetail",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "6D6A6F1F-430BBB37-89F7A5A2-53E1117C"
+        },
+        {
+          "ParameterName": "OpacityScale",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "FEF889ED-43D5133E-ED1F1EA2-9D1D7754"
+        },
+        {
+          "ParameterName": "PanSpeed",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "5E7626B3-459F93D6-4AD677B8-FAA11797"
+        },
+        {
+          "ParameterName": "PanSpeedDepth",
+          "ParameterValue": -0.07,
+          "ExpressionGUID": "C7228091-4089CCA3-878937A4-7835F342"
+        },
+        {
+          "ParameterName": "Plane Size",
+          "ParameterValue": 75000.0,
+          "ExpressionGUID": "15219949-445372BE-3533A887-A98125B4"
+        },
+        {
+          "ParameterName": "Plane Size Depth",
+          "ParameterValue": 500000.0,
+          "ExpressionGUID": "2B9B5BA4-4E7A0D2D-7D953697-E1573C02"
+        },
+        {
+          "ParameterName": "TileScaleUV1",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "56DE685B-4CD83D8D-EF575386-ED4AD0F2"
+        },
+        {
+          "ParameterName": "TileScaleUV2",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "ED5AF3CC-47BB0CF9-BAAE8295-174BE970"
+        },
+        {
+          "ParameterName": "ZPlaneHeight",
+          "ParameterValue": 5000.0,
+          "ExpressionGUID": "52B9156D-49E30458-CA3D788E-62727801"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Alpha",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CloudScape_08_Mask'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Clouds/T_CloudScape_08_Mask.0"
+          },
+          "ExpressionGUID": "4A69150F-4BF4D5AD-92222798-9F2B2851"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color1",
+          "ParameterValue": {
+            "R": 0.111925,
+            "G": 0.154146,
+            "B": 0.185,
+            "A": 1.0,
+            "Hex": "5E6D77"
+          },
+          "ExpressionGUID": "80823FF3-44997F40-A7C19CA3-1AD4FB01"
+        },
+        {
+          "ParameterName": "Color2",
+          "ParameterValue": {
+            "R": 0.141814,
+            "G": 0.159429,
+            "B": 0.17,
+            "A": 1.0,
+            "Hex": "696F72"
+          },
+          "ExpressionGUID": "9CD4FEB2-4574E721-A4DC4780-ADB5F560"
+        },
+        {
+          "ParameterName": "Projection",
+          "ParameterValue": {
+            "R": 0.6,
+            "G": 1.0,
+            "B": 0.2,
+            "A": 1.0,
+            "Hex": "CCFF7C"
+          },
+          "ExpressionGUID": "C402C7B9-4A53B19E-3757C8B2-C6168CA6"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent",
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "DisableDepthBias",
+        "value": false,
+        "overridden": true,
+        "guid": "597A34144A2905921FA9B0AE40D2F503"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "MI_Boat",
+  "target": "/Game/MilitaryShipsPack/Materials/Ships/Boat/MI_Boat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MilitaryShipsPack/Textures/Boat/1K/T_Boat_M_Boat_BaseColor.T_Boat_M_Boat_BaseColor",
+    "/Game/MilitaryShipsPack/Textures/Boat/1K/T_Boat_M_Boat_Normal.T_Boat_M_Boat_Normal",
+    "/Game/MilitaryShipsPack/Textures/Boat/1K/T_Boat_M_Boat_OcclusionRoughnessMetallic.T_Boat_M_Boat_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Boat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Global_Ship_Inst'",
+        "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/MI_Global_Ship_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessMultiplier",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "9E81E8F8-437E28D6-D8F31B8C-2586BB17"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AORoughnessMetallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Boat_M_Boat_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Boat/1K/T_Boat_M_Boat_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "F1B36E44-4FD9377C-30319A9E-CF94593C"
+        },
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Boat_M_Boat_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Boat/1K/T_Boat_M_Boat_BaseColor.0"
+          },
+          "ExpressionGUID": "7AECA53A-4BB03A58-F02DA396-321E6F0B"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Boat_M_Boat_Normal'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Boat/1K/T_Boat_M_Boat_Normal.0"
+          },
+          "ExpressionGUID": "79D8B08F-4FE67BB5-9F6277B9-7DED2A0F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorMultiplier",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "8A3789D8-48CE58E8-152725AB-AD47A33F"
+        }
+      ]
+    }
+  }
+}

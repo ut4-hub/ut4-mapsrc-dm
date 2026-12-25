@@ -1,0 +1,109 @@
+{
+  "name": "buil_window_1",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/mall_buil_window_1.mall_buil_window_1",
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/mall_buil_window_1_rough.mall_buil_window_1_rough"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "buil_window_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 240,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'buil_window_1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'buil_window_1:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'buil_window_1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'buil_window_1:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'buil_window_1:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'buil_window_1:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'buil_window_1:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'buil_window_1:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'buil_window_1:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/glass/buil_window_1.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "C2894E94-4CC56EAA-CE8F8180-00564F93",
+          "Function": {
+            "ObjectName": "MaterialFunction'TextureTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/TextureTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "759FD8CF-41349AB7-78EA5E89-0CAB1377"
+    }
+  }
+}

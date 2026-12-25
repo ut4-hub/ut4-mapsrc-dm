@@ -1,0 +1,194 @@
+{
+  "name": "M_SimpleMaterial",
+  "target": "/Game/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/FortressBuilder/Textures/T_Trim_01_D.T_Trim_01_D",
+    "/Game/Maps/DM-Laputa/FortressBuilder/Textures/T_Trim_01_MRA.T_Trim_01_MRA",
+    "/Game/Maps/DM-Laputa/FortressBuilder/Textures/T_Trim_01_N.T_Trim_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SimpleMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SimpleMaterial:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SimpleMaterial:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SimpleMaterial:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SimpleMaterial:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SimpleMaterial:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SimpleMaterial:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SimpleMaterial:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SimpleMaterial:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SimpleMaterial:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SimpleMaterial:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SimpleMaterial:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SimpleMaterial:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SimpleMaterial:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SimpleMaterial:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "45B37B62-4DDA47DA-1124E5B7-95E66E74"
+    }
+  }
+}

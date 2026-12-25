@@ -1,0 +1,65 @@
+{
+  "name": "GBG_GGBbook_side_mat",
+  "target": "/Game/RestrictedAssets/mmGBGSet/texture/books/GBG_GGBbook_side_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmGBGSet/texture/books/MM_BookSide_1_tex.MM_BookSide_1_tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GBG_GGBbook_side_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GBG_GGBbook_side_mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/books/GBG_GGBbook_side_mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'GBG_GGBbook_side_mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/books/GBG_GGBbook_side_mat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GBG_GGBbook_side_mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/books/GBG_GGBbook_side_mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3E2130A4-4043168D-D08ACDAF-5052DA47"
+    }
+  }
+}

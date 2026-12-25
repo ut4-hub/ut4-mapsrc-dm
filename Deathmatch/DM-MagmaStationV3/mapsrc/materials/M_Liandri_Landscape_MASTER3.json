@@ -1,0 +1,73 @@
+{
+  "name": "M_Liandri_Landscape_MASTER3",
+  "target": "/Game/StarterContent/Meshesjk/M_Liandri_Landscape_MASTER3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_D3.T_Landscape_Crater_D3",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Landscape/T_Landscape_Crater_N3.T_Landscape_Crater_N3"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Liandri_Landscape_MASTER3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Liandri_Landscape_MASTER3:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/M_Liandri_Landscape_MASTER3.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Liandri_Landscape_MASTER3:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/M_Liandri_Landscape_MASTER3.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Liandri_Landscape_MASTER3:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/M_Liandri_Landscape_MASTER3.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9FBC8809-4A5B5BD0-EFE0B1AD-201EF417"
+    }
+  }
+}

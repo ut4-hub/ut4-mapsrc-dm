@@ -1,0 +1,49 @@
+{
+  "name": "Floor_Panels_02_flat",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/Floor_Panels_02_flat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/Blank_Normal.Blank_Normal",
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/Floor_Panels_02_flat.Floor_Panels_02_flat"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Floor_Panels_02_flat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Blank_Normal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/Blank_Normal.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_Panels_02_flat'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/tex/Floor_Panels_02_flat.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "name": "MI_Old_Floor",
+  "target": "/Game/Maps/DM-Malevolence/MI_Old_Floor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/Untitled2_rk.Untitled2_rk",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D.T_Metal_colorfloor01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Old_Floor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_White_Floor'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/M_White_Floor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "2nd Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_colorfloor01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D"
+          },
+          "ExpressionGUID": "11E109AC-41CC87B7-53900989-DBE7A6D3"
+        },
+        {
+          "ParameterName": "Diffue Main",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Untitled2_rk'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/Untitled2_rk"
+          },
+          "ExpressionGUID": "C3D52D91-4A977933-AE4DF485-4B57AD9B"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,310 @@
+{
+  "name": "M_Ship_Master_small",
+  "target": "/Game/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MilitaryShipsPack/Textures/Camouflage/T_Camo_01_small.T_Camo_01_small",
+    "/Game/MilitaryShipsPack/Textures/Camouflage/T_Camo_02_small.T_Camo_02_small",
+    "/Game/MilitaryShipsPack/Textures/Camouflage/T_Camo_03_small.T_Camo_03_small",
+    "/Game/MilitaryShipsPack/Textures/Details/T_iron_grainy_Base_Color.T_iron_grainy_Base_Color",
+    "/Game/MilitaryShipsPack/Textures/Details/T_iron_grainy_Normal.T_iron_grainy_Normal",
+    "/Game/MilitaryShipsPack/Textures/PatrolShip/1K/T_Patrol_Ship_1K_BaseColor.T_Patrol_Ship_1K_BaseColor",
+    "/Game/MilitaryShipsPack/Textures/PatrolShip/1K/T_Patrol_Ship_1K_Normal.T_Patrol_Ship_1K_Normal",
+    "/Game/MilitaryShipsPack/Textures/PatrolShip/1K/T_Patrol_Ship_1K_OcclusionRoughnessMetallic.T_Patrol_Ship_1K_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Ship_Master_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionIf_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionIf_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 6,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1584,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ship_Master_small:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Ship_Master_small:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ship_Master_small:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Ship_Master_small:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Ship_Master_small:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ship_Master_small:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ship_Master_small:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ship_Master_small:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ship_Master_small:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ship_Master_small:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ship_Master_small:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ship_Master_small:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ship_Master_small:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ship_Master_small:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ship_Master_small:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Ship_Master_small:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ship_Master_small:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Ship_Master_small:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/M_Ship_Master_small.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        },
+        {
+          "StateId": "AC1EC2D0-435A3801-D139E688-ADB574A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CloakingField'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Effects/MF_CloakingField.5"
+          }
+        }
+      ],
+      "StateId": "BF008691-4E25369D-87624EAE-16078DB4"
+    }
+  }
+}

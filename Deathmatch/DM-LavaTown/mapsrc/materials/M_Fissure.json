@@ -1,0 +1,120 @@
+{
+  "name": "M_Fissure",
+  "target": "/Game/AL2/Meshes/Fissure/Materials/M_Fissure",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fissure",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fissure:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Fissure/Materials/M_Fissure.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fissure:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Fissure/Materials/M_Fissure.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DCCD048A-496686BC-12509091-38E748D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Colorizer_01'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_Colorizer_01.36"
+          }
+        },
+        {
+          "StateId": "D9695FC0-4F85BD72-6E4978A7-655EF2DE",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Rock_01'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Seamless/F_Rock_01.19"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_DistanceFade'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_DistanceFade.2"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4448BF9A-4B68F482-84F20598-D23B62A8"
+    }
+  }
+}

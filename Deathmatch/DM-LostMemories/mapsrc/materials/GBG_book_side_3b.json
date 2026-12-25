@@ -1,0 +1,79 @@
+{
+  "name": "GBG_book_side_3b",
+  "target": "/Game/RestrictedAssets/mmGBGSet/texture/books/GBG_book_side_3b",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmGBGSet/texture/books/book_02_side_03.book_02_side_03",
+    "/Game/RestrictedAssets/mmGBGSet/texture/books/book_02_side_normal.book_02_side_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GBG_book_side_3b",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'GBG_book_side_3b:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/books/GBG_book_side_3b.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'GBG_book_side_3b:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/books/GBG_book_side_3b.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'GBG_book_side_3b:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/texture/books/GBG_book_side_3b.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D47DF60B-466E27EF-2B639DB3-504AF660"
+    }
+  }
+}

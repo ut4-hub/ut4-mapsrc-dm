@@ -1,0 +1,120 @@
+{
+  "name": "M_Cave_Rock_Slate_Inst_Moss",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock_Slate_Inst_Moss",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Slate_M.T_Cave_Rock_Slate_M",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Slate_N.T_Cave_Rock_Slate_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_CaveRock_Detail_N.T_CaveRock_Detail_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_Moss_D.T_Cave_Moss_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Cave_Rock_Slate_Inst_Moss",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Cave_Rock'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Materials/Rock/M_Cave_Rock.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SnowBlendFactor",
+          "ParameterValue": 0.65,
+          "ExpressionGUID": "54933E08-4B9C9BFB-246B40A0-2572C97D"
+        },
+        {
+          "ParameterName": "UpIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "446899FE-499F80B2-28FD11AF-CF31D5B4"
+        },
+        {
+          "ParameterName": "Snow Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "CA478681-4B979DC0-186F9D85-AF167A85"
+        },
+        {
+          "ParameterName": "SnowPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6417C705-47366B6C-B1F6CF84-9ECF4816"
+        },
+        {
+          "ParameterName": "VertexPaintWetness_Sharpness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "8D359400-4A588419-B1ED259C-F6474B07"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Rock_Slate_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Slate_M.0"
+          },
+          "ExpressionGUID": "F5180552-44EB6577-E824048A-A0247163"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Rock_Slate_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_Cave_Rock_Slate_N.0"
+          },
+          "ExpressionGUID": "1E78B7FC-49757731-16B08C81-83A93DC6"
+        },
+        {
+          "ParameterName": "SnowNRM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CaveRock_Detail_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_CaveRock_Detail_N.0"
+          },
+          "ExpressionGUID": "A7FEC704-4CF77731-D6E05EAC-DFE6312F"
+        },
+        {
+          "ParameterName": "SnowTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Moss_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_Moss_D.0"
+          },
+          "ExpressionGUID": "9725BAE9-40A558CA-80290B88-B2708DB8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SnowMultiply",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "959595"
+          },
+          "ExpressionGUID": "3F12D728-48DE794C-3B5F68BA-11E0A3B9"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "SnowVertexBlend",
+        "value": true,
+        "overridden": true,
+        "guid": "7ECA908D4C9AFA486ADCF3AAF694DD9D"
+      },
+      {
+        "name": "SnowBlend",
+        "value": true,
+        "overridden": true,
+        "guid": "1773D66B4478B7EB5EF140BFA14DB41A"
+      },
+      {
+        "name": "VertexPaintWetness_Switch",
+        "value": true,
+        "overridden": true,
+        "guid": "C4BDAFD94F771FC834F8D0977FE9FEBF"
+      }
+    ],
+    "componentMasks": []
+  }
+}

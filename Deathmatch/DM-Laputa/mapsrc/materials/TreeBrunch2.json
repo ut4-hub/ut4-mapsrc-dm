@@ -1,0 +1,95 @@
+{
+  "name": "TreeBrunch2",
+  "target": "/Game/Maps/DM-Laputa/TreeBrunch2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/NaturePack/Textures/flora/TreeBranch2_D.TreeBranch2_D",
+    "/Game/Maps/DM-Laputa/NaturePack/Textures/flora/TreeBranch2_N.TreeBranch2_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TreeBrunch2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Flora_twoSides'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Wind speed",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "94FF5AD5-4BBB167D-2A4F309D-BBC3A565"
+        },
+        {
+          "ParameterName": "Wind wave size",
+          "ParameterValue": 150.0,
+          "ExpressionGUID": "212789E2-4CF47877-10961F8A-347BB0CE"
+        },
+        {
+          "ParameterName": "Wind wave strenght",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "8140F282-42EE5B24-383CFE8F-451F01DF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TreeBranch2_D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Textures/flora/TreeBranch2_D.0"
+          },
+          "ExpressionGUID": "1307424A-4F860840-4CE948B6-24607AF4"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TreeBranch2_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Textures/flora/TreeBranch2_N.0"
+          },
+          "ExpressionGUID": "F857A375-45A62F01-D74854AC-3591DAE5"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "diffuse color",
+          "ParameterValue": {
+            "R": 0.34,
+            "G": 0.34,
+            "B": 0.34,
+            "A": 0.0,
+            "Hex": "9E9E9E"
+          },
+          "ExpressionGUID": "3D83B8BD-493F5D9B-B1F7EF92-2DA94322"
+        },
+        {
+          "ParameterName": "emissive",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.007843,
+            "B": 0.011765,
+            "A": 1.0,
+            "Hex": "00151C"
+          },
+          "ExpressionGUID": "F3DC9AE0-469B814F-D0642DA7-DF9E1D6C"
+        },
+        {
+          "ParameterName": "SubColor",
+          "ParameterValue": {
+            "R": 0.056667,
+            "G": 0.085,
+            "B": 0.011333,
+            "A": 1.0,
+            "Hex": "43521B"
+          },
+          "ExpressionGUID": "FA2934CF-43AE92BD-02B0F6AF-B4636E1A"
+        }
+      ]
+    }
+  }
+}

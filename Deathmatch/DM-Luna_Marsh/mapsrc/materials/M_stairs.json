@@ -1,0 +1,79 @@
+{
+  "name": "M_stairs",
+  "target": "/Game/MyContent/DarkForest/Materials/M_stairs",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyContent/DarkForest/Textures/TX_Stairs_D.TX_Stairs_D",
+    "/Game/MyContent/DarkForest/Textures/TX_Stairs_N.TX_Stairs_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_stairs",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_44",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_22",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_45",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_stairs:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_stairs.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_stairs:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_stairs.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1434ACEF-42C2A517-EB9470AB-11C5807A"
+    }
+  }
+}

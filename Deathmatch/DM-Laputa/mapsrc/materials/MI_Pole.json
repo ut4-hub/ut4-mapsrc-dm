@@ -1,0 +1,54 @@
+{
+  "name": "MI_Pole",
+  "target": "/Game/Maps/DM-Laputa/FortressBuilder/Materials/Material_Instances/MI_Pole",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/FortressBuilder/Textures/T_Pole_D.T_Pole_D",
+    "/Game/Maps/DM-Laputa/FortressBuilder/Textures/T_Pole_MRAE.T_Pole_MRAE",
+    "/Game/Maps/DM-Laputa/FortressBuilder/Textures/T_Pole_N.T_Pole_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Pole",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SimpleMaterial'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Materials/MasterMaterials/M_SimpleMaterial.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pole_D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Textures/T_Pole_D.0"
+          },
+          "ExpressionGUID": "E97A5430-49FFBF90-B7B9D290-6782163B"
+        },
+        {
+          "ParameterName": "MRA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pole_MRAE'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Textures/T_Pole_MRAE.0"
+          },
+          "ExpressionGUID": "D801147E-49D0B0B0-08A0F58F-2DF03D45"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pole_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/FortressBuilder/Textures/T_Pole_N.0"
+          },
+          "ExpressionGUID": "1CF4F31B-42BF719A-76AB8986-DB078F4B"
+        }
+      ]
+    }
+  }
+}

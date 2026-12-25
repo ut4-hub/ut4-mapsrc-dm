@@ -1,0 +1,184 @@
+{
+  "name": "M_LavaPool",
+  "target": "/Game/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AL2/Meshes/Lava/LavaPits/Textures/T_Lava_02_A.T_Lava_02_A",
+    "/Game/AL2/Meshes/Lava/LavaPits/Textures/T_Lava_02_N.T_Lava_02_N",
+    "/Game/AL2/Meshes/Lava/LavaPits/Textures/T_LavaPool_01_A.T_LavaPool_01_A",
+    "/Game/AL2/Meshes/Lava/LavaPits/Textures/T_LavaPool_01_N.T_LavaPool_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LavaPool",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LavaPool:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LavaPool:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LavaPool:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LavaPool:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LavaPool:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LavaPool:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LavaPool:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LavaPool:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LavaPool:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LavaPool:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaPits/Materials/M_LavaPool.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7F42085A-4D2F73EC-E9786591-C99B4ECC"
+    }
+  }
+}

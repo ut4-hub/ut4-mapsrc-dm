@@ -1,0 +1,109 @@
+{
+  "name": "mm_concrete_wall_04_master",
+  "target": "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04_master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04.mm_concrete_wall_04",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04a_normal.mm_concrete_wall_04a_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mm_concrete_wall_04_master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'mm_concrete_wall_04_master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04_master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mm_concrete_wall_04_master:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04_master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'mm_concrete_wall_04_master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04_master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'mm_concrete_wall_04_master:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04_master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_concrete_wall_04_master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04_master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'mm_concrete_wall_04_master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/otherWall/mm_concrete_wall_04_master.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C2894E94-4CC56EAA-CE8F8180-00564F93",
+          "Function": {
+            "ObjectName": "MaterialFunction'TextureTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/TextureTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "99142C6C-411CDD92-4AC91EB6-5BEDABF2"
+    }
+  }
+}

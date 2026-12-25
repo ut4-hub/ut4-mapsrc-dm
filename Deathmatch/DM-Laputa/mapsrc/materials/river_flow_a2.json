@@ -1,0 +1,156 @@
+{
+  "name": "river_flow_a2",
+  "target": "/Game/Maps/DM-Turbine-UT99/ProceduralNature/Materials/river_flow_a2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "river_flow_a2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'master_river_flow2'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Distortion Strength",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "DF0D2AC7-4A369BBB-C7D738A9-C2DB4927"
+        },
+        {
+          "ParameterName": "Water_Cloudiness",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "4CEA3903-4F26B022-198C8F9B-E30EF0FD"
+        },
+        {
+          "ParameterName": "Tesselation_Fade_Distance",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "56DDDFDB-42AB4962-D2E5E795-83A54476"
+        },
+        {
+          "ParameterName": "Tesselation_Scale",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "6C216EB5-4638933B-D4542CA1-1A1F8FAA"
+        },
+        {
+          "ParameterName": "Water_Tiling",
+          "ParameterValue": 1.6,
+          "ExpressionGUID": "9741DF86-4F4E22F2-2AE205AA-0DF2E022"
+        },
+        {
+          "ParameterName": "Water_Tiling_Horizontal",
+          "ParameterValue": 1.6,
+          "ExpressionGUID": "BF980401-4BDFD0E5-603B5596-52C82C7F"
+        },
+        {
+          "ParameterName": "Cubemap_Intensity",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "FA216262-4846D7F7-63A57D8F-8241FF63"
+        },
+        {
+          "ParameterName": "Depth",
+          "ParameterValue": 80.0,
+          "ExpressionGUID": "28B8C086-4D16A5C3-F1F74F82-DA122E52"
+        },
+        {
+          "ParameterName": "Depth_Falloff",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "96244B37-43254451-08D7F093-6DA0551E"
+        },
+        {
+          "ParameterName": "Depth_Shore_Falloff",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "F3DB9F9D-45B872FF-A0CBFE97-B67A9617"
+        },
+        {
+          "ParameterName": "Depth_Shoreline",
+          "ParameterValue": 25.0,
+          "ExpressionGUID": "E8DAE1AF-4162762C-3DFB0791-AF722520"
+        },
+        {
+          "ParameterName": "Foam_Constrast",
+          "ParameterValue": 1.6,
+          "ExpressionGUID": "27BC8ED6-4C51E863-8220AA99-A2D5082A"
+        },
+        {
+          "ParameterName": "Foam_Fade",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "B604E884-4F6B2E9D-467DB489-4806044D"
+        },
+        {
+          "ParameterName": "Foam_Intensity",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "2B935349-44321B3A-D877E8A3-EFF90E22"
+        },
+        {
+          "ParameterName": "Minimum_Opacity",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "B32FEB8C-4BB3F912-5CEF209B-12C29DF2"
+        },
+        {
+          "ParameterName": "Speed_Minimum",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AFF1C5C4-4FCD80B1-AE4B5191-109F4B2A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Water_Color_Deep",
+          "ParameterValue": {
+            "R": 0.004972,
+            "G": 0.015,
+            "B": 0.01133,
+            "A": 0.0,
+            "Hex": "0F201B"
+          },
+          "ExpressionGUID": "83363DE3-420442F8-5E1709B0-E5AC6222"
+        },
+        {
+          "ParameterName": "Water_Color_Shallow",
+          "ParameterValue": {
+            "R": 0.065,
+            "G": 0.059392,
+            "B": 0.0533,
+            "A": 0.0,
+            "Hex": "484541"
+          },
+          "ExpressionGUID": "C95F83B7-451EB893-E79B77BE-BE38157B"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Cubemap_On",
+        "value": false,
+        "overridden": true,
+        "guid": "CF12F40345D40B6A7EE2DABF6D20F893"
+      },
+      {
+        "name": "Edge_Opacity_Off",
+        "value": true,
+        "overridden": true,
+        "guid": "6168A13F4888108C8D4368BEA210A5A7"
+      },
+      {
+        "name": "Tessellation_On",
+        "value": true,
+        "overridden": true,
+        "guid": "7E18A3334C812951181DFCB9B7F6A22C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

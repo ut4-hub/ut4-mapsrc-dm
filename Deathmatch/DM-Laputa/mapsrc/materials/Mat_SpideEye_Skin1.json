@@ -1,0 +1,164 @@
+{
+  "name": "Mat_SpideEye_Skin1",
+  "target": "/Game/SpideEye/Material/Skin1/Mat_SpideEye_Skin1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SpideEye/Textures/Skin1/T_SpideEye_Skin1_Albedo.T_SpideEye_Skin1_Albedo",
+    "/Game/SpideEye/Textures/Skin1/T_SpideEye_Skin1_AO.T_SpideEye_Skin1_AO",
+    "/Game/SpideEye/Textures/Skin1/T_SpideEye_Skin1_emissive.T_SpideEye_Skin1_emissive",
+    "/Game/SpideEye/Textures/Skin1/T_SpideEye_Skin1_Metallic.T_SpideEye_Skin1_Metallic",
+    "/Game/SpideEye/Textures/Skin1/T_SpideEye_Skin1_Normal.T_SpideEye_Skin1_Normal",
+    "/Game/SpideEye/Textures/Skin1/T_SpideEye_Skin1_Opacity.T_SpideEye_Skin1_Opacity",
+    "/Game/SpideEye/Textures/Skin1/T_SpideEye_Skin1_Roughness.T_SpideEye_Skin1_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_SpideEye_Skin1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_SpideEye_Skin1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SpideEye/Material/Skin1/Mat_SpideEye_Skin1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_SpideEye_Skin1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/SpideEye/Material/Skin1/Mat_SpideEye_Skin1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_SpideEye_Skin1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/SpideEye/Material/Skin1/Mat_SpideEye_Skin1.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_SpideEye_Skin1:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/SpideEye/Material/Skin1/Mat_SpideEye_Skin1.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_SpideEye_Skin1:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/SpideEye/Material/Skin1/Mat_SpideEye_Skin1.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_SpideEye_Skin1:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/SpideEye/Material/Skin1/Mat_SpideEye_Skin1.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_SpideEye_Skin1:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/SpideEye/Material/Skin1/Mat_SpideEye_Skin1.7"
+        },
+        null,
+        null
+      ],
+      "StateId": "62CD585C-4B8D298D-9C407B83-9247721E"
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "name": "Flora_twoSides",
+  "target": "/Game/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/NaturePack/Textures/BaseTexture/base_flat_n.base_flat_n",
+    "/Game/Maps/DM-Laputa/NaturePack/Textures/BaseTexture/base_gray_d.base_gray_d",
+    "/Game/Maps/DM-Laputa/NaturePack/Textures/BaseTexture/gradient_D.gradient_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Flora_twoSides",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_19",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_19",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Subsurface",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flora_twoSides:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flora_twoSides:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Flora_twoSides:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Flora_twoSides:MaterialExpressionStaticSwitchParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Flora_twoSides:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Flora_twoSides:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Flora_twoSides:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Flora_twoSides:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Flora_twoSides:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flora_twoSides:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Flora_twoSides:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flora_twoSides:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Flora_twoSides:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flora_twoSides:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flora_twoSides:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Flora_twoSides:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flora_twoSides:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Flora_twoSides:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Flora_twoSides:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Flora_twoSides:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NaturePack/Materials/BaseMaterial/Flora_twoSides.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD3ECAB1-4171CD36-9B81A2A4-85C252BA",
+          "Function": {
+            "ObjectName": "MaterialFunction'FuzzyShading'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Shading/FuzzyShading"
+          }
+        },
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        },
+        {
+          "StateId": "C9BCF9F5-45BDB480-39A59EB6-B8A33FAE",
+          "Function": {
+            "ObjectName": "MaterialFunction'RotateVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Vectors/RotateVector"
+          }
+        }
+      ],
+      "StateId": "383CA89B-41026DC2-4DC8C193-76968E67"
+    }
+  }
+}

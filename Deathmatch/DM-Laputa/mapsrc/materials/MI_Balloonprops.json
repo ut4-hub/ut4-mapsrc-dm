@@ -1,0 +1,54 @@
+{
+  "name": "MI_Balloonprops",
+  "target": "/Game/SteamPunkEnvironment01/Materials/MI_Balloonprops",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SteamPunkEnvironment01/Textures/t_balloonleaf_diff.t_balloonleaf_diff",
+    "/Game/SteamPunkEnvironment01/Textures/t_balloonleaf_nm.t_balloonleaf_nm",
+    "/Game/SteamPunkEnvironment01/Textures/t_balloonleaf_orm.t_balloonleaf_orm"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Balloonprops",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MasterBalloon'",
+        "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Materials/M_MasterBalloon.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_balloonleaf_diff'",
+            "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Textures/t_balloonleaf_diff.0"
+          },
+          "ExpressionGUID": "0771EFA5-4D70EA55-87485F8C-14DC872D"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_balloonleaf_nm'",
+            "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Textures/t_balloonleaf_nm.0"
+          },
+          "ExpressionGUID": "4D74F9C3-421C9569-871CA182-5B1D6814"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_balloonleaf_orm'",
+            "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Textures/t_balloonleaf_orm.0"
+          },
+          "ExpressionGUID": "75E75BB6-4ACA59EC-C1330597-5D711E60"
+        }
+      ]
+    }
+  }
+}

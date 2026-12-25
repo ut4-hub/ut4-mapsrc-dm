@@ -1,0 +1,184 @@
+{
+  "name": "M_plants",
+  "target": "/Game/MyContent/DarkForest/Materials/M_plants",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyContent/DarkForest/Textures/TX_leaf_D.TX_leaf_D",
+    "/Game/MyContent/DarkForest/Textures/TX_leaf_N.TX_leaf_N",
+    "/Game/MyContent/DarkForest/Textures/TX_Leaf_R.TX_Leaf_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_plants",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_25",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_35",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_plants:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_plants:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_plants:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_plants:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_plants:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_plants:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_plants:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_plants:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_plants:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_plants:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_plants:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_plants:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_plants:MaterialExpressionScalarParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_plants.8"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        }
+      ],
+      "StateId": "6901F4A8-4AE11521-3BB10E91-DB8D4FE0"
+    }
+  }
+}

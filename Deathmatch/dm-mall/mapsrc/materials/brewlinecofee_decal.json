@@ -1,0 +1,123 @@
+{
+  "name": "brewlinecofee_decal",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/decals/brewlinecofee_decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/decals/tex/brewlinecofee.brewlinecofee"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "brewlinecofee_decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'brewlinecofee_decal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/brewlinecofee_decal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'brewlinecofee_decal:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/brewlinecofee_decal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'brewlinecofee_decal:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/brewlinecofee_decal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'brewlinecofee_decal:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/brewlinecofee_decal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'brewlinecofee_decal:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/brewlinecofee_decal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'brewlinecofee_decal:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/brewlinecofee_decal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'brewlinecofee_decal:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/brewlinecofee_decal.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CDD534D2-4B72B6BB-F25D029B-858F8B9B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiTexTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/MultiTexTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A34633E6-46B18256-855D9C80-6271EF5C"
+    }
+  }
+}

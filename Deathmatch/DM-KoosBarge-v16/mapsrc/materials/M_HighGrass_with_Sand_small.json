@@ -1,0 +1,729 @@
+{
+  "name": "M_HighGrass_with_Sand_small",
+  "target": "/Game/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Landscape_Pack_01/Textures/Bakes/T_HighGrass_A_small.T_HighGrass_A_small",
+    "/Game/Landscape_Pack_01/Textures/Bakes/T_HighGrass_N_small.T_HighGrass_N_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Forest_01_A.T_Forest_01_A",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Forest_01_N.T_Forest_01_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Grass_01_A.T_Grass_01_A",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Grass_01_N.T_Grass_01_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Grass_04_A.T_Grass_04_A",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Grass_04_N.T_Grass_04_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Pebbles_01_H.T_Pebbles_01_H",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Rock_01_A_small.T_Rock_01_A_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Rock_01_H_small.T_Rock_01_H_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Rock_01_N_small.T_Rock_01_N_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_01_H_small.T_Sand_01_H_small",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_04_A.T_Sand_04_A",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_04_N.T_Sand_04_N",
+    "/Game/Landscape_Pack_01/Textures/Tileables/T_Sand_08_H.T_Sand_08_H"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_HighGrass_with_Sand_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_39",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_37",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bEnableAdaptiveTessellation": false,
+      "EditorX": 1744,
+      "EditorY": 3056,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_HighGrass_with_Sand_small:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.56"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HighGrass_with_Sand_small:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.80"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HighGrass_with_Sand_small:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.81"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.45"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.51"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HighGrass_with_Sand_small:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.84"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerCoords_5'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HighGrass_with_Sand_small:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.85"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HighGrass_with_Sand_small:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.86"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_HighGrass_with_Sand_small:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.58"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_HighGrass_with_Sand_small:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_HighGrass_with_Sand_small:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.53"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_HighGrass_with_Sand_small:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_HighGrass_with_Sand_small:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.59"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HighGrass_with_Sand_small:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.87"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.66"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.73"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.78"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.79"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.67"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.68"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.69"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.70"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.71"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.72"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_HighGrass_with_Sand_small:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_62'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_64'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_65'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.49"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerSample'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerSample'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerSample'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HighGrass_with_Sand_small:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.82"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_HighGrass_with_Sand_small:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.83"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_HighGrass_with_Sand_small:MaterialExpressionTextureObject_7'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_HighGrass_with_Sand_small:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.74"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.75"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.76"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_HighGrass_with_Sand_small:MaterialExpressionTextureSampleParameter2D_24'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.77"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HighGrass_with_Sand_small:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HighGrass_with_Sand_small:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HighGrass_with_Sand_small:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.63"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HighGrass_with_Sand_small:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.64"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_HighGrass_with_Sand_small:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_HighGrass_with_Sand_small:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_HighGrass_with_Sand_small:MaterialExpressionLandscapeLayerCoords_4'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_HighGrass_with_Sand_small:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Landscape/M_HighGrass_with_Sand_small.29"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Fade'",
+            "ObjectPath": "UnrealTournament/Content/Landscape_Pack_01/Materials/Functions/F_Fade.2"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "52B07857-4388FD85-C946CEBA-02D12A01"
+    }
+  }
+}

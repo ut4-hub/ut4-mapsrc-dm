@@ -1,0 +1,147 @@
+{
+  "name": "M_VistaWaterFall",
+  "target": "/Game/Maps/DM-Laputa/Water/M_VistaWaterFall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/Water/T_WaterInterract_D.T_WaterInterract_D",
+    "/Game/Maps/DM-Laputa/Water/T_WaterInterract_Packed_D.T_WaterInterract_Packed_D",
+    "/Game/Maps/DM-Laputa/Water/T_WaterTile_Blur_Packed.T_WaterTile_Blur_Packed"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_VistaWaterFall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPanner_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPanner_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "NumCustomizedUVs": 2,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 480,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VistaWaterFall:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Water/M_VistaWaterFall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VistaWaterFall:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Water/M_VistaWaterFall.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VistaWaterFall:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Water/M_VistaWaterFall.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VistaWaterFall:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Water/M_VistaWaterFall.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VistaWaterFall:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Water/M_VistaWaterFall.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VistaWaterFall:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Water/M_VistaWaterFall.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VistaWaterFall:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Water/M_VistaWaterFall.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VistaWaterFall:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/Water/M_VistaWaterFall.5"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7A7CA8A8-4D2472CF-AA326387-EBA2DE06",
+          "Function": {
+            "ObjectName": "MaterialFunction'Swizzle'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle"
+          }
+        }
+      ],
+      "StateId": "57360C11-46981B9E-F788509C-812B6FFC"
+    }
+  }
+}

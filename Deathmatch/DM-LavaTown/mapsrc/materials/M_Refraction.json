@@ -1,0 +1,96 @@
+{
+  "name": "M_Refraction",
+  "target": "/Game/AL2/Meshes/Lava/LavaFlow/Materials/M_Refraction",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Refraction",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Refraction:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaFlow/Materials/M_Refraction.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Refraction:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaFlow/Materials/M_Refraction.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Refraction:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Lava/LavaFlow/Materials/M_Refraction.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "84514018-45A710FE-F536148A-1AF7033C",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_HeatHaze'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_HeatHaze.11"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C2E1E3DA-4F4FDFC7-E69831A3-FF44DEB7"
+    }
+  }
+}

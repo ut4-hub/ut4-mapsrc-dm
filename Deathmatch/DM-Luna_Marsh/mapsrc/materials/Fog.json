@@ -1,0 +1,112 @@
+{
+  "name": "Fog",
+  "target": "/Game/MyContent/MultistoryDungeons/Materials/Fog",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyContent/MultistoryDungeons/Textures/FX_Smoke_01.FX_Smoke_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Fog",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableSeparateTranslucency": false,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 464,
+      "EditorY": -48,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Fog:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/MultistoryDungeons/Materials/Fog.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Fog:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/MultistoryDungeons/Materials/Fog.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Fog:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/MultistoryDungeons/Materials/Fog.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Fog:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/MultistoryDungeons/Materials/Fog.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Fog:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/MultistoryDungeons/Materials/Fog.4"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "bUseTranslucencyVertexFog": false,
+      "StateId": "6349CE7D-48FBFCA8-B4F27A90-45FBA682"
+    }
+  }
+}

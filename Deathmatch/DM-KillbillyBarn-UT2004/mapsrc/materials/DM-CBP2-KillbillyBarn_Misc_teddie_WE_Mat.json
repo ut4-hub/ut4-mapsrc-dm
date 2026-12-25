@@ -1,0 +1,128 @@
+{
+  "name": "DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/T/DM-CBP2-KillbillyBarn_Misc_teddie_WE.DM-CBP2-KillbillyBarn_Misc_teddie_WE",
+    "/Game/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/T/DM-CBP2-KillbillyBarn_Misc_teddie_WE_N.DM-CBP2-KillbillyBarn_Misc_teddie_WE_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_37",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_33",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_256",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat:MaterialExpressionMaterialFunctionCall_256'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat:MaterialExpressionScalarParameter_296'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat:MaterialExpressionScalarParameter_297'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-CBP2-KillbillyBarn-UT2004/DM-CBP2-KillbillyBarn_Misc_teddie_WE_Mat.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "8D3A4273-483EB6F0-432116A8-F37510A4"
+    }
+  }
+}

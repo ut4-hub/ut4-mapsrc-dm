@@ -1,0 +1,81 @@
+{
+  "name": "MI_Industrial_Torch",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Materials/CastleRepurpose/MI_Industrial_Torch",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Torch/T_Castle_Torch_M.T_Castle_Torch_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Torch/T_Castle_Torch_N.T_Castle_Torch_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Industrial_Torch",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Torch_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Torch/T_Castle_Torch_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Torch_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Torch/T_Castle_Torch_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.2,
+            "G": 0.136474,
+            "B": 0.086,
+            "A": 0.85,
+            "Hex": "D97C6753"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.41,
+            "G": 0.15598,
+            "B": 0.064771,
+            "A": 0.85,
+            "Hex": "D9AC6E48"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use AO_Only If Grime2 Isnt Used",
+        "value": false,
+        "overridden": true,
+        "guid": "C05961CD4196C07CB4D8129E3C5EA62C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

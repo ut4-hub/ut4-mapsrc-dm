@@ -1,0 +1,84 @@
+{
+  "name": "cname_4nomipmap",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/decals/cname_4nomipmap",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/decals/tex/cname2_vistanova2.cname2_vistanova2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "cname_4nomipmap",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'cname_4nomipmap:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/cname_4nomipmap.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cname_4nomipmap:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/cname_4nomipmap.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cname_4nomipmap:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/cname_4nomipmap.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cname_4nomipmap:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/cname_4nomipmap.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'cname_4nomipmap:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/decals/cname_4nomipmap.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CDD534D2-4B72B6BB-F25D029B-858F8B9B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiTexTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/MultiTexTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "38C8B866-48B15F93-BEB4EA9A-12D278AB"
+    }
+  }
+}

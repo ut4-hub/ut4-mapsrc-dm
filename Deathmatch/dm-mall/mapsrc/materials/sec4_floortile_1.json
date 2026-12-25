@@ -1,0 +1,120 @@
+{
+  "name": "sec4_floortile_1",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/sec4_floortile_1.sec4_floortile_1",
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/sec4_floortile_1_normal.sec4_floortile_1_normal",
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/sec4_floortile_1_rough.sec4_floortile_1_rough"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "sec4_floortile_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'sec4_floortile_1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'sec4_floortile_1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'sec4_floortile_1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'sec4_floortile_1:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'sec4_floortile_1:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'sec4_floortile_1:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'sec4_floortile_1:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'sec4_floortile_1:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/sec4_floortile_1.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C2894E94-4CC56EAA-CE8F8180-00564F93",
+          "Function": {
+            "ObjectName": "MaterialFunction'TextureTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/TextureTiling.0"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E2BE67F2-44B4FFCD-B876DD9E-CC2318FB"
+    }
+  }
+}

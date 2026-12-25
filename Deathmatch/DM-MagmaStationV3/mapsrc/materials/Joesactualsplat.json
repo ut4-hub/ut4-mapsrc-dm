@@ -1,0 +1,98 @@
+{
+  "name": "Joesactualsplat",
+  "target": "/Game/StarterContent/Meshesjk/Joesactualsplat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Gore_Effects/Textures/T_blood_cloud_01.T_blood_cloud_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Joesactualsplat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Joesactualsplat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/Joesactualsplat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Joesactualsplat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/Joesactualsplat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Joesactualsplat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/Joesactualsplat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B26EF709-4C1B0CF7-7C04D194-32B01472"
+    }
+  }
+}

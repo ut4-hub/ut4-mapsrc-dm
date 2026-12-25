@@ -1,0 +1,54 @@
+{
+  "name": "Slipery",
+  "target": "/Game/RestrictedAssets/Maps/DM-Jumper/Materials/Slipery",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/DefaultWhiteGrid.DefaultWhiteGrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Slipery",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Slippery'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Materials/PhysMat_Slippery.0"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Slipery:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Jumper/Materials/Slipery.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Slipery:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Jumper/Materials/Slipery.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6CA9BF55-44A9EAEE-DA74BCA1-EF93D512"
+    }
+  }
+}

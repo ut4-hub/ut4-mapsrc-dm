@@ -1,0 +1,514 @@
+{
+  "name": "master_terrain_blend_procgrass",
+  "target": "/Game/Maps/DM-Laputa/master_terrain_blend_procgrass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/ground_mud_bsm_8192.ground_mud_bsm_8192",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/ground_mud_nrm_8192.ground_mud_nrm_8192",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/ground_mud_plx_8192.ground_mud_plx_8192",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/ground_mud_rgm_8192.ground_mud_rgm_8192",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/rock_ground_mud-1_bsm.rock_ground_mud-1_bsm",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/rock_ground_mud-1_nrm.rock_ground_mud-1_nrm",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/rock_ground_mud-1_plx.rock_ground_mud-1_plx",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/rock_ground_mud-1_rgm.rock_ground_mud-1_rgm",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/rubble_ground_bsm.rubble_ground_bsm",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/rubble_ground_nrm.rubble_ground_nrm",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/rubble_ground_plx.rubble_ground_plx",
+    "/Game/Maps/DM-Laputa/ProceduralNature/Textures/rubble_ground_rgm.rubble_ground_rgm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "master_terrain_blend_procgrass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionComponentMask_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionComponentMask_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "bEnableCrackFreeDisplacement": true,
+      "MaxDisplacement": 60.0,
+      "EditorX": 1264,
+      "EditorY": 336,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.48"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'master_terrain_blend_procgrass:MaterialExpressionLandscapeVisibilityMask_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'master_terrain_blend_procgrass:MaterialExpressionQualitySwitch_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.37"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'master_terrain_blend_procgrass:MaterialExpressionQualitySwitch_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.36"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerBlend_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerBlend_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerBlend_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerBlend_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerSample'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'master_terrain_blend_procgrass:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerBlend_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerBlend_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerBlend_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.24"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.52"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.34"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_terrain_blend_procgrass:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.22"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.56"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.40"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_terrain_blend_procgrass:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.21"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.29"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.60"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.45"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_terrain_blend_procgrass:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.27"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_terrain_blend_procgrass:MaterialExpressionStaticSwitchParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_58'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_57'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_terrain_blend_procgrass:MaterialExpressionTextureSampleParameter2D_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.57"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_terrain_blend_procgrass:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerSample'master_terrain_blend_procgrass:MaterialExpressionLandscapeLayerSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeGrassOutput'master_terrain_blend_procgrass:MaterialExpressionLandscapeGrassOutput_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'master_terrain_blend_procgrass:MaterialExpressionQualitySwitch_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'master_terrain_blend_procgrass:MaterialExpressionQualitySwitch_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_terrain_blend_procgrass:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/master_terrain_blend_procgrass.20"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "StateId": "A9C2647D-4082090C-FAA068BC-81FBADCB"
+    }
+  }
+}

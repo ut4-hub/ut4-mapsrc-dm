@@ -1,0 +1,95 @@
+{
+  "name": "M_Door",
+  "target": "/Game/MyContent/DarkForest/Materials/M_Door",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyContent/DarkForest/Textures/TX_door_D.TX_door_D",
+    "/Game/MyContent/DarkForest/Textures/tx_door_N.tx_door_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Door",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Door.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Door:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Door.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Door.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Door:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Door.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Door:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Door.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9DFC7A0A-429863BE-650816B1-E4A73F4F"
+    }
+  }
+}

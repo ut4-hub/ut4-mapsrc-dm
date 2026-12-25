@@ -1,0 +1,169 @@
+{
+  "name": "M_Road",
+  "target": "/Game/MyContent/DarkForest/Materials/M_Road",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyContent/DarkForest/Textures/TX_Road_D.TX_Road_D",
+    "/Game/MyContent/DarkForest/Textures/TX_Road_N.TX_Road_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Road",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_36",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_39",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_37",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Road:MaterialExpressionTextureSample_39'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Road:MaterialExpressionTextureSample_40'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Road:MaterialExpressionScalarParameter_66'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Road:MaterialExpressionScalarParameter_67'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Road:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Road:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Road:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Road:MaterialExpressionScalarParameter_68'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Road:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Road:MaterialExpressionScalarParameter_69'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Road:MaterialExpressionScalarParameter_70'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Road:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Road:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Road:MaterialExpressionScalarParameter_71'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Road:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Road.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0220286A-4296685F-13013DB2-3A9F225E"
+    }
+  }
+}

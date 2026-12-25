@@ -1,0 +1,59 @@
+{
+  "name": "MI_Submarine",
+  "target": "/Game/MilitaryShipsPack/Materials/Ships/Submarine/MI_Submarine",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MilitaryShipsPack/Textures/Submarine/1K/T_Submarine_M_Submarine_BaseColor.T_Submarine_M_Submarine_BaseColor",
+    "/Game/MilitaryShipsPack/Textures/Submarine/1K/T_Submarine_M_Submarine_Normal.T_Submarine_M_Submarine_Normal",
+    "/Game/MilitaryShipsPack/Textures/Submarine/1K/T_Submarine_M_Submarine_OcclusionRoughnessMetallic.T_Submarine_M_Submarine_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Submarine",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Global_Ship_Inst'",
+        "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/MI_Global_Ship_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessMultiplier",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "9E81E8F8-437E28D6-D8F31B8C-2586BB17"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AORoughnessMetallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Submarine_M_Submarine_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Submarine/1K/T_Submarine_M_Submarine_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "F1B36E44-4FD9377C-30319A9E-CF94593C"
+        },
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Submarine_M_Submarine_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Submarine/1K/T_Submarine_M_Submarine_BaseColor.0"
+          },
+          "ExpressionGUID": "7AECA53A-4BB03A58-F02DA396-321E6F0B"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Submarine_M_Submarine_Normal'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Submarine/1K/T_Submarine_M_Submarine_Normal.0"
+          },
+          "ExpressionGUID": "79D8B08F-4FE67BB5-9F6277B9-7DED2A0F"
+        }
+      ]
+    }
+  }
+}

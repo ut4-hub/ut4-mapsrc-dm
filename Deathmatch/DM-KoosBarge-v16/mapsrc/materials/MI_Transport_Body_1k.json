@@ -1,0 +1,100 @@
+{
+  "name": "MI_Transport_Body_1k",
+  "target": "/Game/MilitaryShipsPack/Materials/Ships/Transport/MI_Transport_Body_1k",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MilitaryShipsPack/Textures/Camouflage/T_Camo_01_small.T_Camo_01_small",
+    "/Game/MilitaryShipsPack/Textures/Camouflage/T_Camo_02_small.T_Camo_02_small",
+    "/Game/MilitaryShipsPack/Textures/Camouflage/T_Camo_03_small.T_Camo_03_small",
+    "/Game/MilitaryShipsPack/Textures/PatrolShip/1K/T_Patrol_Ship_1K_BaseColor.T_Patrol_Ship_1K_BaseColor",
+    "/Game/MilitaryShipsPack/Textures/Transport/1K/T_Transport_M_Transport_Body_BaseColor.T_Transport_M_Transport_Body_BaseColor",
+    "/Game/MilitaryShipsPack/Textures/Transport/1K/T_Transport_M_Transport_Body_Normal.T_Transport_M_Transport_Body_Normal",
+    "/Game/MilitaryShipsPack/Textures/Transport/1K/T_Transport_M_Transport_Body_OcclusionRoughnessMetallic.T_Transport_M_Transport_Body_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Transport_Body_1k",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Global_Ship_Inst_small'",
+        "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Materials/Ships/Base/MI_Global_Ship_Inst_small.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MetallicMultiplier",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0A9024A4-48189533-ED4E4BAB-56852F23"
+        },
+        {
+          "ParameterName": "RoughnessMultiplier",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "9E81E8F8-437E28D6-D8F31B8C-2586BB17"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AORoughnessMetallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Transport_M_Transport_Body_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Transport/1K/T_Transport_M_Transport_Body_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "F1B36E44-4FD9377C-30319A9E-CF94593C"
+        },
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Transport_M_Transport_Body_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Transport/1K/T_Transport_M_Transport_Body_BaseColor.0"
+          },
+          "ExpressionGUID": "7AECA53A-4BB03A58-F02DA396-321E6F0B"
+        },
+        {
+          "ParameterName": "CamouflageMask_01",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Camo_01_small'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Camouflage/T_Camo_01_small.0"
+          },
+          "ExpressionGUID": "C6A4AA5A-42C62C8E-0F91DE8D-C255FE94"
+        },
+        {
+          "ParameterName": "CamouflageMask_02",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Camo_02_small'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Camouflage/T_Camo_02_small.0"
+          },
+          "ExpressionGUID": "092332B3-4ABF9A73-3933B095-30001B1F"
+        },
+        {
+          "ParameterName": "CamouflageMask_03",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Camo_03_small'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Camouflage/T_Camo_03_small.0"
+          },
+          "ExpressionGUID": "E159C9B3-4C2AE714-A064C0A4-56EBDDA8"
+        },
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Patrol_Ship_1K_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/PatrolShip/1K/T_Patrol_Ship_1K_BaseColor.0"
+          },
+          "ExpressionGUID": "E155A3F6-4FAFBF7F-18EBF6AE-B26E4C62"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Transport_M_Transport_Body_Normal'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryShipsPack/Textures/Transport/1K/T_Transport_M_Transport_Body_Normal.0"
+          },
+          "ExpressionGUID": "79D8B08F-4FE67BB5-9F6277B9-7DED2A0F"
+        }
+      ]
+    }
+  }
+}

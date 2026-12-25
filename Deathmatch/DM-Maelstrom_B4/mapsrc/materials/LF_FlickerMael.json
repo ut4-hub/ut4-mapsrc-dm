@@ -1,0 +1,55 @@
+{
+  "name": "LF_FlickerMael",
+  "target": "/Game/DM-Maelstrom/LF_FlickerMael",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/T_DappledLight02_LF.T_DappledLight02_LF",
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/Cubemap_DappledLight01.Cubemap_DappledLight01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LF_FlickerMael",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LF_FlickerMael:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/LF_FlickerMael.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LF_FlickerMael:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/DM-Maelstrom/LF_FlickerMael.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "97A1CBD1-4F08806D-88745FA5-120C1F9E"
+    }
+  }
+}

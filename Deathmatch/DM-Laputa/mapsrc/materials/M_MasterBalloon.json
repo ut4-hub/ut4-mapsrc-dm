@@ -1,0 +1,119 @@
+{
+  "name": "M_MasterBalloon",
+  "target": "/Game/SteamPunkEnvironment01/Materials/M_MasterBalloon",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SteamPunkEnvironment01/Textures/t_balloontrim_diff.t_balloontrim_diff",
+    "/Game/SteamPunkEnvironment01/Textures/t_balloontrim_nm.t_balloontrim_nm",
+    "/Game/SteamPunkEnvironment01/Textures/t_balloontrim_orm.t_balloontrim_orm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MasterBalloon",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterBalloon:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Materials/M_MasterBalloon.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterBalloon:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Materials/M_MasterBalloon.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterBalloon:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Materials/M_MasterBalloon.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterBalloon:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Materials/M_MasterBalloon.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F55134F9-423F82D6-CCB6B7B3-ECE288EF"
+    }
+  }
+}

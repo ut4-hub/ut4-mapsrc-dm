@@ -1,0 +1,121 @@
+{
+  "name": "tile1_defaultMat_BaseColor_Mat",
+  "target": "/Game/Maps/joecapsule/tile1_defaultMat_BaseColor_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/joecapsule/tile1_defaultMat_BaseColor.tile1_defaultMat_BaseColor",
+    "/Game/Maps/joecapsule/tile1_defaultMat_Height.tile1_defaultMat_Height",
+    "/Game/Maps/joecapsule/tile1_defaultMat_Metallic.tile1_defaultMat_Metallic",
+    "/Game/Maps/joecapsule/tile1_defaultMat_Normal.tile1_defaultMat_Normal",
+    "/Game/Maps/joecapsule/tile1_defaultMat_Roughness.tile1_defaultMat_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "tile1_defaultMat_BaseColor_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tile1_defaultMat_BaseColor_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/joecapsule/tile1_defaultMat_BaseColor_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tile1_defaultMat_BaseColor_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/joecapsule/tile1_defaultMat_BaseColor_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tile1_defaultMat_BaseColor_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/joecapsule/tile1_defaultMat_BaseColor_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tile1_defaultMat_BaseColor_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/joecapsule/tile1_defaultMat_BaseColor_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tile1_defaultMat_BaseColor_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/joecapsule/tile1_defaultMat_BaseColor_Mat.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "91A513EB-492366C6-8D52BB87-34412A81"
+    }
+  }
+}

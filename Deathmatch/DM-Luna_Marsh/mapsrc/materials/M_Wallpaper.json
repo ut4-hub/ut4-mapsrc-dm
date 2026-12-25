@@ -1,0 +1,126 @@
+{
+  "name": "M_Wallpaper",
+  "target": "/Game/MyContent/DarkForest/Materials/M_Wallpaper",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MyContent/DarkForest/Textures/TX_Wallpaper_D.TX_Wallpaper_D",
+    "/Game/MyContent/DarkForest/Textures/TX_Wallpaper_N.TX_Wallpaper_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Wallpaper",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_47",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_46",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_48",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_47",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wallpaper:MaterialExpressionTextureSample_48'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Wallpaper.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wallpaper:MaterialExpressionTextureSample_46'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Wallpaper.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wallpaper:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Wallpaper.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Wallpaper:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Wallpaper.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wallpaper:MaterialExpressionScalarParameter_72'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/DarkForest/Materials/M_Wallpaper.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B1ACBDC1-444A610A-41EDD0A0-79BE7358"
+    }
+  }
+}

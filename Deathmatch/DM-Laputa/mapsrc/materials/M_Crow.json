@@ -1,0 +1,129 @@
+{
+  "name": "M_Crow",
+  "target": "/Game/Maps/DM-Laputa/NewCrow/meshes/M_Crow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Laputa/NewCrow/textures/T_Crow_BaseColor.T_Crow_BaseColor",
+    "/Game/Maps/DM-Laputa/NewCrow/textures/T_Crow_Nml.T_Crow_Nml",
+    "/Game/Maps/DM-Laputa/NewCrow/textures/T_Crow_OcclusionRoughnessMetallic.T_Crow_OcclusionRoughnessMetallic",
+    "/Game/Maps/DM-Laputa/NewCrow/textures/T_Crow_Specular.T_Crow_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Crow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorX": 224,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Crow:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NewCrow/meshes/M_Crow.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Crow:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NewCrow/meshes/M_Crow.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Crow:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NewCrow/meshes/M_Crow.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Crow:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Laputa/NewCrow/meshes/M_Crow.2"
+        }
+      ],
+      "StateId": "04169709-44468DAA-8123D3BF-C8256A7C"
+    }
+  }
+}

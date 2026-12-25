@@ -1,0 +1,141 @@
+{
+  "name": "Forklift_mat_small",
+  "target": "/Game/FactoryDistrict/Materials/Forklift_mat_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FactoryDistrict/Textures/Forklift_A_small.Forklift_A_small",
+    "/Game/FactoryDistrict/Textures/Forklift_C_small.Forklift_C_small",
+    "/Game/FactoryDistrict/Textures/Forklift_N_small.Forklift_N_small",
+    "/Game/FactoryDistrict/Textures/Steel_N_small.Steel_N_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Forklift_mat_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Forklift_mat_small:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/Forklift_mat_small.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Forklift_mat_small:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/Forklift_mat_small.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Forklift_mat_small:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/Forklift_mat_small.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Forklift_mat_small:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/Forklift_mat_small.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Forklift_mat_small:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/Forklift_mat_small.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Forklift_mat_small:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/Forklift_mat_small.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Forklift_mat_small:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/Forklift_mat_small.7"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4AF1B8D4-4D23DFCA-79277E84-04A08FF2"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "name": "MI_Sandbags-rand",
+  "target": "/Game/SteamPunkEnvironment01/Materials/MI_Sandbags-rand",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SteamPunkEnvironment01/Textures/t_sandbag_diff.t_sandbag_diff",
+    "/Game/SteamPunkEnvironment01/Textures/t_sandbag_nm.t_sandbag_nm",
+    "/Game/SteamPunkEnvironment01/Textures/t_sandbag_orm.t_sandbag_orm"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Sandbags-rand",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Leathercases'",
+        "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Materials/M_Leathercases.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Divisor",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "D3D6115C-47B4E571-C0629096-31D6779A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_sandbag_diff'",
+            "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Textures/t_sandbag_diff.0"
+          },
+          "ExpressionGUID": "D930BF38-47039E9A-4AF1D9AF-43C9A16C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_sandbag_nm'",
+            "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Textures/t_sandbag_nm.0"
+          },
+          "ExpressionGUID": "7BE74CBC-4E221E32-C298D3B1-CE7E0BCF"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D't_sandbag_orm'",
+            "ObjectPath": "UnrealTournament/Content/SteamPunkEnvironment01/Textures/t_sandbag_orm.0"
+          },
+          "ExpressionGUID": "16CCD94C-41AEBACD-243A7081-D9A1A3D8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "IsSandbag",
+        "value": true,
+        "overridden": true,
+        "guid": "859EA5B74836D29678CBAD8F74FFF958"
+      }
+    ],
+    "componentMasks": []
+  }
+}

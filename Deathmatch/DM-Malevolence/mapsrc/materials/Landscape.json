@@ -1,0 +1,373 @@
+{
+  "name": "Landscape",
+  "target": "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Textures/t_en_landscape_01_01.t_en_landscape_01_01",
+    "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Textures/t_en_landscape_01_01_h.t_en_landscape_01_01_h",
+    "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Textures/t_en_landscape_01_01_n.t_en_landscape_01_01_n",
+    "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Textures/t_en_Landscape_01_02_d.t_en_Landscape_01_02_d",
+    "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Textures/t_en_Landscape_01_02_h.t_en_Landscape_01_02_h",
+    "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Textures/t_en_Landscape_01_02_n.t_en_Landscape_01_02_n",
+    "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Textures/t_puddle_01_01_m.t_puddle_01_01_m",
+    "/Game/Maps/DM-Malevolence/AbandonedFactory/Landscape/Textures/t_puddle_01_01_n.t_puddle_01_01_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Landscape",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_73",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_81",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_PNTriangles",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'Landscape:MaterialExpressionLandscapeVisibilityMask_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Landscape:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Landscape:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_102'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_107'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_114'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_115'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_116'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_117'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_118'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_46'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_119'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_120'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_121'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.35"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_122'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.40"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Landscape:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Malevolence/AbandonedFactory/Landscape/Materials/Landscape.28"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "StateId": "89FFA903-40EEC6F2-3CCF8494-9DCFAC3E"
+    }
+  }
+}

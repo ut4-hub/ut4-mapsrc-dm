@@ -1,0 +1,227 @@
+{
+  "name": "crystal",
+  "target": "/Game/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_normals.T_Crystal_normals",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_occlusion.T_Crystal_occlusion",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_thickness.T_Crystal_thickness",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_translucency.T_Crystal_translucency",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_D.T_Rock_Basalt_D",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_N.T_Rock_Basalt_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "crystal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_18",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_18",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'crystal:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'crystal:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'crystal:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'crystal:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'crystal:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'crystal:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'crystal:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'crystal:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'crystal:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'crystal:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'crystal:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'crystal:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmGBGSet/skeltalMeshLift/material/crystal.17"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "ACBAC197-4699AE34-D2D38A80-3FD3DED5"
+    }
+  }
+}

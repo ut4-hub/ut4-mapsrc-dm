@@ -1,0 +1,63 @@
+{
+  "name": "fountain_pool_l_mat",
+  "target": "/Game/RestrictedAssets/mmMeshes/mallSet/materials/fountain_pool_l_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/mmMeshes/mallSet/materials/tex/foutain_l_tex.foutain_l_tex",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/equipment_02_tex.equipment_02_tex"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "fountain_pool_l_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'fountain_pool_l_mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/fountain_pool_l_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'fountain_pool_l_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/mallSet/materials/fountain_pool_l_mat.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "54A9E494-4FD56BB9-0A8A738A-972A8B34"
+    }
+  }
+}

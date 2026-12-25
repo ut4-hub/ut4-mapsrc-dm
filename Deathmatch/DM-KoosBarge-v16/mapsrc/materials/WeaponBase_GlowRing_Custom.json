@@ -1,0 +1,87 @@
+{
+  "name": "WeaponBase_GlowRing_Custom",
+  "target": "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/WeaponBase_GlowRing_Custom",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/WeaponBase_Glow_Alpha.WeaponBase_Glow_Alpha"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WeaponBase_GlowRing_Custom",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WeaponBase_GlowRing_Custom:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/WeaponBase_GlowRing_Custom.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'WeaponBase_GlowRing_Custom:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/WeaponBase_GlowRing_Custom.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WeaponBase_GlowRing_Custom:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Pickup_Proto/Materials/WeaponBase_GlowRing_Custom.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A690BFDC-48BCE629-D8272E8B-6780A36B"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "name": "MI_Guard_Room_small",
+  "target": "/Game/MilitaryBase/Meshes/Guard_Room_01/MI_Guard_Room_small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MilitaryBase/Meshes/Guard_Room_01/Guard_Room_01_A_small.Guard_Room_01_A_small",
+    "/Game/MilitaryBase/Meshes/Guard_Room_01/Guard_Room_01_MRA_small.Guard_Room_01_MRA_small",
+    "/Game/MilitaryBase/Meshes/Guard_Room_01/Guard_Room_01_N_small.Guard_Room_01_N_small"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Guard_Room_small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MilitaryProps_Master_small'",
+        "ObjectPath": "UnrealTournament/Content/MilitaryBase/Materials/MilitaryProps_Master_small.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Guard_Room_01_A_small'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryBase/Meshes/Guard_Room_01/Guard_Room_01_A_small.0"
+          },
+          "ExpressionGUID": "69FD60EC-478F3A65-867801BA-F1B77E5A"
+        },
+        {
+          "ParameterName": "MRA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Guard_Room_01_MRA_small'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryBase/Meshes/Guard_Room_01/Guard_Room_01_MRA_small.0"
+          },
+          "ExpressionGUID": "8F1873E7-4B6B5E6D-EA3012B7-24DE5B03"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Guard_Room_01_N_small'",
+            "ObjectPath": "UnrealTournament/Content/MilitaryBase/Meshes/Guard_Room_01/Guard_Room_01_N_small.0"
+          },
+          "ExpressionGUID": "8BB756AE-4EE536FE-F8153DAF-AC4C0408"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_ShadingModel": true,
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}
