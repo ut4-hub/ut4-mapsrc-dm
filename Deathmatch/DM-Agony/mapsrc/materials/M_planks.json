@@ -1,0 +1,168 @@
+{
+  "name": "M_planks",
+  "target": "/Game/Maps/DM-Agony/M_planks",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Agony/T_wood_planks_BC.T_wood_planks_BC",
+    "/Game/Maps/DM-Agony/T_wood_planks_M.T_wood_planks_M",
+    "/Game/Maps/DM-Agony/T_wood_planks_N.T_wood_planks_N",
+    "/Game/Maps/DM-Agony/T_wood_planks_R.T_wood_planks_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_planks",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_109",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_16",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_139",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_108",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_52",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_planks:MaterialExpressionScalarParameter_139'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_planks:MaterialExpressionMaterialFunctionCall_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_planks:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_planks:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_planks:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_planks:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_planks:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_planks:MaterialExpressionScalarParameter_133'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_planks:MaterialExpressionScalarParameter_134'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_planks:MaterialExpressionScalarParameter_135'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_planks:MaterialExpressionScalarParameter_136'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_planks:MaterialExpressionScalarParameter_137'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_planks:MaterialExpressionScalarParameter_138'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_planks.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6BE6D7D8-474EB4F6-27C688B9-3D181D95"
+    }
+  }
+}

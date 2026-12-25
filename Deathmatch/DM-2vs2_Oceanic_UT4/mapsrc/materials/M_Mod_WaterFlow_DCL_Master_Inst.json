@@ -1,0 +1,88 @@
+{
+  "name": "M_Mod_WaterFlow_DCL_Master_Inst",
+  "target": "/Game/FX/Materials/Water/M_Mod_WaterFlow_DCL_Master_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FX/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Mod_WaterFlow_DCL_Master_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Mod_WaterFlow_DCL_Master'",
+        "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_Mod_WaterFlow_DCL_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FlowDepth",
+          "ParameterValue": 0.125,
+          "ExpressionGUID": "68512720-4071FEEC-1F6D3796-6AE0DE33"
+        },
+        {
+          "ParameterName": "FlowSpeed",
+          "ParameterValue": 1.553313,
+          "ExpressionGUID": "74BA503C-4C6A3AF8-D1817B9C-84A9B951"
+        },
+        {
+          "ParameterName": "MaxRoughness",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "FA62A0F3-47E78ED5-E46D4189-5190DB8A"
+        },
+        {
+          "ParameterName": "MinRoughness",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "E4EFAC77-41A9253B-366F7E9E-722711C0"
+        },
+        {
+          "ParameterName": "NormalInensityEdge",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "251B1460-4F6C3831-BD282FA2-26AB5518"
+        },
+        {
+          "ParameterName": "PuddleDepth",
+          "ParameterValue": 0.432476,
+          "ExpressionGUID": "7F2016F3-461082DA-7699D98E-FCD802F2"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 5.156256,
+          "ExpressionGUID": "214BBAB9-42169A03-55C02B93-3DF3B428"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "CoreNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_HeatTile3_N'",
+            "ObjectPath": "UnrealTournament/Content/FX/Textures/Noise/T_HeatTile3_N.0"
+          },
+          "ExpressionGUID": "16980549-47200B9F-3F9FD2A5-F6C0184E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FluidColor",
+          "ParameterValue": {
+            "R": 0.094828,
+            "G": 0.094828,
+            "B": 0.094828,
+            "A": 1.0,
+            "Hex": "575757"
+          },
+          "ExpressionGUID": "E32884C5-4FA8634D-48BA028B-1C955156"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  }
+}

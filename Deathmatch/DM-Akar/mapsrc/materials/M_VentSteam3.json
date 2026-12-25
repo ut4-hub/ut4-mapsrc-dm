@@ -1,0 +1,86 @@
+{
+  "name": "M_VentSteam3",
+  "target": "/Game/_Akar/M_VentSteam3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Akar/T_TilingNoise16.T_TilingNoise16"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_VentSteam3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Fog'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_Fog.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FadeDistance",
+          "ParameterValue": 200.0,
+          "ExpressionGUID": "BD70630B-44FD5484-7E52E08A-7198FC28"
+        },
+        {
+          "ParameterName": "FadeDistanceMin",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "3DC8C07C-40CB8FFC-4CA27EA0-15CC4CB4"
+        },
+        {
+          "ParameterName": "MaxOpacity",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "97831BE1-4EA97B69-9D0B069D-142C80EB"
+        },
+        {
+          "ParameterName": "NoiseSize",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "19EEC752-44D44486-97A6DDB9-CD23AB6F"
+        },
+        {
+          "ParameterName": "PanningSpeed",
+          "ParameterValue": -0.7,
+          "ExpressionGUID": "FCD397EF-4BA62DD0-09672CB3-393FBA45"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tiling mask 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TilingNoise16'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_TilingNoise16.0"
+          },
+          "ExpressionGUID": "9D0E00D9-4F4349C0-48E8FAB9-F228B6B4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.4,
+            "G": 0.4,
+            "B": 0.270588,
+            "A": 1.0,
+            "Hex": "AAAA8E"
+          },
+          "ExpressionGUID": "480B22E9-4B6964F7-1C4BFDB6-59446F8E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use fade from camera",
+        "value": false,
+        "overridden": true,
+        "guid": "AB85B15740C9E25F486FBE81A2117A7E"
+      }
+    ],
+    "componentMasks": []
+  }
+}

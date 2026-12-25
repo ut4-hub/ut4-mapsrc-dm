@@ -1,0 +1,131 @@
+{
+  "name": "GenFX_Mask_moss-hng_Mat",
+  "target": "/Game/Maps/DM-Agony/GenFX_Mask_moss-hng_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Agony/GenFX_Mask_moss-hng.GenFX_Mask_moss-hng",
+    "/Game/Maps/DM-Agony/GenFX_Mask_moss-hng_N.GenFX_Mask_moss-hng_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenFX_Mask_moss-hng_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_40",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_285",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenFX_Mask_moss-hng_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/GenFX_Mask_moss-hng_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'GenFX_Mask_moss-hng_Mat:MaterialExpressionMaterialFunctionCall_244'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/GenFX_Mask_moss-hng_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenFX_Mask_moss-hng_Mat:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/GenFX_Mask_moss-hng_Mat.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GenFX_Mask_moss-hng_Mat:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/GenFX_Mask_moss-hng_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GenFX_Mask_moss-hng_Mat:MaterialExpressionScalarParameter_279'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/GenFX_Mask_moss-hng_Mat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "D50B22AC-4A5902B5-00164CBE-7B70DACF"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "name": "M_Hole",
+  "target": "/Game/_Akar/M_Hole",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Akar/T_Holes_rk.T_Holes_rk",
+    "/Game/_Akar/T_Holes_rk_N.T_Holes_rk_N",
+    "/Game/_Akar/T_MetalGrime_D.T_MetalGrime_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Floor_Circles_HM.T_Floor_Circles_HM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Hole",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_ConcreteMaster'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_ConcreteMaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt level",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "42658D40-4AE7146D-7D76A1A7-B95F4D28"
+        },
+        {
+          "ParameterName": "Dirt scale X",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "77AB365A-4199E5B1-EA824EBC-5FE3FD2A"
+        },
+        {
+          "ParameterName": "Dirt scale Y",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "091AA61D-468CB775-2D67FFA4-40C55421"
+        },
+        {
+          "ParameterName": "D/N/R scale X",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "7B5DFD92-4C742C72-A62CCCB9-B46F624D"
+        },
+        {
+          "ParameterName": "D/N/R scale Y",
+          "ParameterValue": 2.01,
+          "ExpressionGUID": "A5D5E8E6-4CC93F80-32B247A8-FEE2BB24"
+        },
+        {
+          "ParameterName": "Macro High scale",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "1A87A23A-4D21B0D1-9DDAE2BB-4EDBA3F3"
+        },
+        {
+          "ParameterName": "Macro Low scale",
+          "ParameterValue": 150.0,
+          "ExpressionGUID": "AED2707B-4AD30515-2477B7A5-60C77531"
+        },
+        {
+          "ParameterName": "Macro Mid scale",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "518DEC67-4E5C9294-39C96387-5BDB0697"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F06B0509-4B317BB1-066DE19D-5C083AE7"
+        },
+        {
+          "ParameterName": "Roughness max",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "24EA94B5-4A9C2036-611D6C8C-61564B06"
+        },
+        {
+          "ParameterName": "Roughness min",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "27E9F99B-47197890-E5DE2A8E-4CD0F282"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MetalGrime_D'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_MetalGrime_D.0"
+          },
+          "ExpressionGUID": "3C28A9F4-49396FF6-9497A3B1-DF652EC0"
+        },
+        {
+          "ParameterName": "Diffuse mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor_Circles_HM'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/RK/T_Floor_Circles_HM.0"
+          },
+          "ExpressionGUID": "27C41246-4EBDF27B-0E1684A6-6ACFFBFE"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Holes_rk'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Holes_rk.0"
+          },
+          "ExpressionGUID": "D84E241A-4F8F9D94-03DDFCBB-F4C716DC"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Holes_rk_N'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Holes_rk_N.0"
+          },
+          "ExpressionGUID": "A3B0DAE9-498278BB-B094EAA3-03D01838"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Holes_rk'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Holes_rk.0"
+          },
+          "ExpressionGUID": "D0759B43-4D216FC4-2D4C3787-C0AAD759"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse color",
+          "ParameterValue": {
+            "R": 0.505,
+            "G": 0.505,
+            "B": 0.505,
+            "A": 1.0,
+            "Hex": "BDBDBD"
+          },
+          "ExpressionGUID": "13C597DB-42CC913A-19D3C4BB-5CA3D3DE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use diffuse texture",
+        "value": true,
+        "overridden": true,
+        "guid": "A17B48C3436A4AA3C5720BB77D90B154"
+      },
+      {
+        "name": "Use dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "7063331240440911041DEC93DE0E65DE"
+      },
+      {
+        "name": "Use normal texture",
+        "value": true,
+        "overridden": true,
+        "guid": "F9B3FFA84970752F56CACE90E93C5A1E"
+      }
+    ],
+    "componentMasks": [
+      {
+        "name": "Mask channels",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "7E45893A4544598C9CE34AAD96A38216"
+      }
+    ]
+  }
+}

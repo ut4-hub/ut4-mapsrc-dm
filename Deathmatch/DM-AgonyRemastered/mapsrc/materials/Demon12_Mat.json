@@ -1,0 +1,122 @@
+{
+  "name": "Demon12_Mat",
+  "target": "/Game/UT4_AgonyRemastered/Materials/Textures/Demon12_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UT4_AgonyRemastered/Materials/Textures/Demon12.Demon12",
+    "/Game/UT4_AgonyRemastered/Materials/Textures/Demon12_NORM.Demon12_NORM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Demon12_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Demon12_Mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/Textures/Demon12_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Demon12_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/Textures/Demon12_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Demon12_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/Textures/Demon12_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Demon12_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/Textures/Demon12_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Demon12_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/Textures/Demon12_Mat.2"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DD3292DA-47BCCBCC-BD394CA6-15826938"
+    }
+  }
+}

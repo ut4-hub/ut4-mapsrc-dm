@@ -1,0 +1,82 @@
+{
+  "name": "M_DecalStripe2",
+  "target": "/Game/_Akar/M_DecalStripe2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Spill.T_Decal_Spill",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stripe.T_Decal_Stripe",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_N.T_MetalBare_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DecalStripe2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DecalMaster'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal dept",
+          "ParameterValue": 0.047754,
+          "ExpressionGUID": "23210567-4B606C89-3BDEC1AE-F71B031B"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "968079E1-4C2C05C9-271B30B9-02222766"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "90366838-48D99031-41128681-7679A469"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Spill'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Spill"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Stripe'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stripe"
+          },
+          "ExpressionGUID": "DB5AC695-4B519061-15074CA0-1B2ADBF8"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MetalBare_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_N"
+          },
+          "ExpressionGUID": "14880A93-4ED078DB-AAD234BE-A6F08273"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.6,
+            "G": 0.37,
+            "B": 0.07,
+            "A": 1.0,
+            "Hex": "CCA44B"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

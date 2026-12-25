@@ -1,0 +1,81 @@
+{
+  "name": "M_DecalCodeBarre",
+  "target": "/Game/_Akar/M_DecalCodeBarre",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Akar/T_CodeBarre.T_CodeBarre",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Spill.T_Decal_Spill",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stripe.T_Decal_Stripe",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stripes2_D.T_Stripes2_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DecalCodeBarre",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DecalAkar'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "D2754DDC-4300A644-504860B3-B300FC7F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Gradient",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stripes2_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stripes2_D"
+          },
+          "ExpressionGUID": "FCBCE03A-428CCADD-EECFF381-D8864E1B"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Stripe'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stripe"
+          },
+          "ExpressionGUID": "2F1CFC53-4D379449-346EFEA7-5E8B7042"
+        },
+        {
+          "ParameterName": "Pattern",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Spill'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Spill"
+          },
+          "ExpressionGUID": "DB188F4A-432361D2-FC47A187-AA30B921"
+        },
+        {
+          "ParameterName": "Text",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CodeBarre'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_CodeBarre.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.6,
+            "G": 0.37,
+            "B": 0.07,
+            "A": 1.0,
+            "Hex": "CCA44B"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "M_SplashDisc",
+  "target": "/Game/_Akar/M_SplashDisc",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SplashDisc",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WaterEmit'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_WaterEmit.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ColorFresnelExponent",
+          "ParameterValue": 0.125,
+          "ExpressionGUID": "8B02FE0D-432C202C-77E4F8A1-5D3D4CA0"
+        },
+        {
+          "ParameterName": "CubeMapBrightness",
+          "ParameterValue": 0.45,
+          "ExpressionGUID": "55105E50-4F1C7CD8-72B323B4-4B4EE1D9"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "6C27E232-4EB44858-60FB1E9D-E46AA242"
+        },
+        {
+          "ParameterName": "RefractFresnelExponent",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "F39E8A41-4B81A76A-4B425B8A-54D1F55C"
+        },
+        {
+          "ParameterName": "RefractScale",
+          "ParameterValue": 1.581429,
+          "ExpressionGUID": "CF05CBC6-4BCC4EFA-35F596BB-11A653B2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 0.048673,
+            "G": 0.048673,
+            "B": 0.048673,
+            "A": 1.0,
+            "Hex": "3E3E3E"
+          },
+          "ExpressionGUID": "1EC21364-408AB1B8-CA406593-E7807BA7"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Translucent"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAlphaMask",
+        "value": true,
+        "overridden": true,
+        "guid": "1EC7D4F5494C9A16BDEE288C9716B89D"
+      },
+      {
+        "name": "UseColorTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "AAE7827448B3EE43A2D61BB7D61CE984"
+      }
+    ],
+    "componentMasks": []
+  }
+}

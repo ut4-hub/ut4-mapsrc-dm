@@ -1,0 +1,172 @@
+{
+  "name": "M_DecalAkar",
+  "target": "/Game/_Akar/M_DecalAkar",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Akar/T_Akar.T_Akar",
+    "/Game/_Akar/T_Concrete_Grayscale.T_Concrete_Grayscale",
+    "/Game/_Akar/T_Decal_Stain_1.T_Decal_Stain_1",
+    "/Game/_Akar/T_MetalBare_N.T_MetalBare_N",
+    "/Game/RestrictedAssets/Proto/Overlord/T_BeamGradient.T_BeamGradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DecalAkar",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAppendVector_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalAkar:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DecalAkar:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalAkar:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalAkar:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalAkar:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalAkar:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalAkar:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.9"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "973FC374-4821F0D3-47E46A9D-BAAC94F9"
+    }
+  }
+}

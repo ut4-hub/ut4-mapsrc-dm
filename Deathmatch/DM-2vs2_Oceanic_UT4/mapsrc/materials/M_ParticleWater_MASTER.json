@@ -1,0 +1,201 @@
+{
+  "name": "M_ParticleWater_MASTER",
+  "target": "/Game/FX/Materials/Water/M_ParticleWater_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FX/Textures/Water/T_Droplets_LitShaded_D.T_Droplets_LitShaded_D",
+    "/Game/FX/Textures/Water/T_Droplets_N.T_Droplets_N",
+    "/Game/FX/Textures/Cube/T_HallwayCube.T_HallwayCube"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ParticleWater_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_93",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_27",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameterSubUV_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "TranslucencyDirectionalLightingIntensity": 0.5,
+      "bUsedWithParticleSprites": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_ParticleWater_MASTER:MaterialExpressionTextureSampleParameterSubUV_1'",
+          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_ParticleWater_MASTER.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_ParticleWater_MASTER:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_ParticleWater_MASTER.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_ParticleWater_MASTER:MaterialExpressionTextureSampleParameterSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_ParticleWater_MASTER.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_ParticleWater_MASTER:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_ParticleWater_MASTER.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ParticleWater_MASTER:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_ParticleWater_MASTER.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ParticleWater_MASTER:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_ParticleWater_MASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ParticleWater_MASTER:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_ParticleWater_MASTER.2"
+        },
+        null,
+        null
+      ],
+      "StateId": "EF17540C-4CFBE3D8-CFBF219E-D4DBD811"
+    }
+  }
+}

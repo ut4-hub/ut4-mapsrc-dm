@@ -1,0 +1,128 @@
+{
+  "name": "Mat_KRAKEN_MAIN_BODY",
+  "target": "/Game/Kraken/Materials/Mat_KRAKEN_MAIN_BODY",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Kraken/Textures/Tex_KRAKEN_BODY_AO.Tex_KRAKEN_BODY_AO",
+    "/Game/Kraken/Textures/Tex_KRAKEN_BODY_BaseColor.Tex_KRAKEN_BODY_BaseColor",
+    "/Game/Kraken/Textures/Tex_KRAKEN_BODY_NRM.Tex_KRAKEN_BODY_NRM",
+    "/Game/Kraken/Textures/Tex_KRAKEN_BODY_RoughnessMetallicSpecular.Tex_KRAKEN_BODY_RoughnessMetallicSpecular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_KRAKEN_MAIN_BODY",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_KRAKEN_MAIN_BODY:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Kraken/Materials/Mat_KRAKEN_MAIN_BODY.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_KRAKEN_MAIN_BODY:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Kraken/Materials/Mat_KRAKEN_MAIN_BODY.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_KRAKEN_MAIN_BODY:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Kraken/Materials/Mat_KRAKEN_MAIN_BODY.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_KRAKEN_MAIN_BODY:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Kraken/Materials/Mat_KRAKEN_MAIN_BODY.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F4B3FBED-4AC0E514-56C65E8C-D53D3431"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "name": "NaliCast_Deco_block2b_Mat",
+  "target": "/Game/Maps/DM-Agony/NaliCast_Deco_block2b_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Agony/NaliCast_Deco_block2b.NaliCast_Deco_block2b",
+    "/Game/Maps/DM-Agony/NaliCast_Deco_block2b_N.NaliCast_Deco_block2b_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NaliCast_Deco_block2b_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_96",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_199",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_421",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_187",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NaliCast_Deco_block2b_Mat:MaterialExpressionMaterialFunctionCall_199'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/NaliCast_Deco_block2b_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NaliCast_Deco_block2b_Mat:MaterialExpressionMaterialFunctionCall_187'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/NaliCast_Deco_block2b_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NaliCast_Deco_block2b_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/NaliCast_Deco_block2b_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NaliCast_Deco_block2b_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/NaliCast_Deco_block2b_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'NaliCast_Deco_block2b_Mat:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/NaliCast_Deco_block2b_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'NaliCast_Deco_block2b_Mat:MaterialExpressionScalarParameter_222'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/NaliCast_Deco_block2b_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E1E60BDF-4C1AE059-0DB555A8-5A63AFD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "14CDAE99-427F75FA-41AE4DAC-6D18BA12"
+    }
+  }
+}

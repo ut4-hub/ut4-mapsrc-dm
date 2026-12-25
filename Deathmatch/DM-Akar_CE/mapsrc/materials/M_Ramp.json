@@ -1,0 +1,123 @@
+{
+  "name": "M_Ramp",
+  "target": "/Game/_Akar/M_Ramp",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Akar/T_Rubber_N.T_Rubber_N",
+    "/Game/_Akar/T_Rubber_Patterned_R.T_Rubber_Patterned_R",
+    "/Game/_Akar/T_Rubber_Synthetic_R.T_Rubber_Synthetic_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Ramp",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_ConcreteMaster'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_ConcreteMaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt level",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "42658D40-4AE7146D-7D76A1A7-B95F4D28"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F06B0509-4B317BB1-066DE19D-5C083AE7"
+        },
+        {
+          "ParameterName": "Roughness max",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "24EA94B5-4A9C2036-611D6C8C-61564B06"
+        },
+        {
+          "ParameterName": "Roughness min",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "27E9F99B-47197890-E5DE2A8E-4CD0F282"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rubber_Patterned_R'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Rubber_Patterned_R.0"
+          },
+          "ExpressionGUID": "3C28A9F4-49396FF6-9497A3B1-DF652EC0"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rubber_Synthetic_R'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Rubber_Synthetic_R.0"
+          },
+          "ExpressionGUID": "D84E241A-4F8F9D94-03DDFCBB-F4C716DC"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rubber_N'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Rubber_N.0"
+          },
+          "ExpressionGUID": "A3B0DAE9-498278BB-B094EAA3-03D01838"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rubber_Synthetic_R'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Rubber_Synthetic_R.0"
+          },
+          "ExpressionGUID": "D0759B43-4D216FC4-2D4C3787-C0AAD759"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse color",
+          "ParameterValue": {
+            "R": 0.395,
+            "G": 0.378542,
+            "B": 0.378542,
+            "A": 1.0,
+            "Hex": "A9A6A6"
+          },
+          "ExpressionGUID": "13C597DB-42CC913A-19D3C4BB-5CA3D3DE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use diffuse texture",
+        "value": true,
+        "overridden": true,
+        "guid": "A17B48C3436A4AA3C5720BB77D90B154"
+      },
+      {
+        "name": "Use dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "7063331240440911041DEC93DE0E65DE"
+      },
+      {
+        "name": "Use normal texture",
+        "value": true,
+        "overridden": true,
+        "guid": "F9B3FFA84970752F56CACE90E93C5A1E"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "name": "M_DecalScratch",
+  "target": "/Game/_Akar/M_DecalScratch",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Scratches01.T_Decal_Scratches01",
+    "/Game/RestrictedAssets/Environments/Textures/GrayScale/T_Concrete_Grayscale01_Base_Color.T_Concrete_Grayscale01_Base_Color"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DecalScratch",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DecalAkar'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalAkar.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "968079E1-4C2C05C9-271B30B9-02222766"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "90366838-48D99031-41128681-7679A469"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Gradient",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Concrete_Grayscale01_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/GrayScale/T_Concrete_Grayscale01_Base_Color"
+          },
+          "ExpressionGUID": "FCBCE03A-428CCADD-EECFF381-D8864E1B"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Scratches01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Scratches01"
+          },
+          "ExpressionGUID": "2F1CFC53-4D379449-346EFEA7-5E8B7042"
+        },
+        {
+          "ParameterName": "Pattern",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Concrete_Grayscale01_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/GrayScale/T_Concrete_Grayscale01_Base_Color"
+          },
+          "ExpressionGUID": "DB188F4A-432361D2-FC47A187-AA30B921"
+        },
+        {
+          "ParameterName": "Text",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Scratches01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Decal_Scratches01"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.4,
+            "G": 0.4,
+            "B": 0.270588,
+            "A": 1.0,
+            "Hex": "AAAA8E"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  }
+}

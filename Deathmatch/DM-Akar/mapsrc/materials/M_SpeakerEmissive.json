@@ -1,0 +1,135 @@
+{
+  "name": "M_SpeakerEmissive",
+  "target": "/Game/_Akar/M_SpeakerEmissive",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Akar/T_Metal_02_D.T_Metal_02_D",
+    "/Game/_Akar/T_Metal_03_D.T_Metal_03_D",
+    "/Game/_Akar/T_WallDecoBits01_M.T_WallDecoBits01_M",
+    "/Game/_Akar/T_WallDecoBits01_N.T_WallDecoBits01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SpeakerEmissive",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_ConcreteMaster'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_ConcreteMaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt contrast",
+          "ParameterValue": 2.2,
+          "ExpressionGUID": "8F9B6E79-448CFE9E-47A9FE89-8A7D0F74"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "F06B0509-4B317BB1-066DE19D-5C083AE7"
+        },
+        {
+          "ParameterName": "Roughness max",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "24EA94B5-4A9C2036-611D6C8C-61564B06"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_02_D'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Metal_02_D.0"
+          },
+          "ExpressionGUID": "3C28A9F4-49396FF6-9497A3B1-DF652EC0"
+        },
+        {
+          "ParameterName": "Diffuse mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallDecoBits01_M'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_WallDecoBits01_M.0"
+          },
+          "ExpressionGUID": "27C41246-4EBDF27B-0E1684A6-6ACFFBFE"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Metal_03_D.0"
+          },
+          "ExpressionGUID": "D84E241A-4F8F9D94-03DDFCBB-F4C716DC"
+        },
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallDecoBits01_M'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_WallDecoBits01_M.0"
+          },
+          "ExpressionGUID": "E90F4E03-4BC29818-4D845697-EB0EA16B"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallDecoBits01_N'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_WallDecoBits01_N.0"
+          },
+          "ExpressionGUID": "A3B0DAE9-498278BB-B094EAA3-03D01838"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Metal_03_D.0"
+          },
+          "ExpressionGUID": "D0759B43-4D216FC4-2D4C3787-C0AAD759"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.5,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "FFBC95"
+          },
+          "ExpressionGUID": "57F16B18-4B50E834-FAB8A5A5-328F5FF5"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use diffuse mask",
+        "value": true,
+        "overridden": true,
+        "guid": "3C902E4D420A59883FDD4891157AC149"
+      },
+      {
+        "name": "Use dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "7063331240440911041DEC93DE0E65DE"
+      },
+      {
+        "name": "Use emissive texture",
+        "value": true,
+        "overridden": true,
+        "guid": "EF9AD6E949981EEE588C1DB16A3BE5EE"
+      }
+    ],
+    "componentMasks": []
+  }
+}

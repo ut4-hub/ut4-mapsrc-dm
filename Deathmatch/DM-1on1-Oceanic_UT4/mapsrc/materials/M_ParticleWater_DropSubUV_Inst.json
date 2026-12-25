@@ -1,0 +1,59 @@
+{
+  "name": "M_ParticleWater_DropSubUV_Inst",
+  "target": "/Game/FX/Materials/Water/M_ParticleWater_DropSubUV_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FX/Textures/Water/T_DropSubUV_A.T_DropSubUV_A",
+    "/Game/FX/Textures/Water/T_DropSubUV_N.T_DropSubUV_N",
+    "/Game/FX/Textures/Cube/T_HallwayCube_Hack.T_HallwayCube_Hack"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_ParticleWater_DropSubUV_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_ParticleWater_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/FX/Materials/Water/M_ParticleWater_MASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ColorFresnelExponent",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "8B02FE0D-432C202C-77E4F8A1-5D3D4CA0"
+        },
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "351B178C-4533C5C5-6B858A95-25D91604"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Cubemap",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'T_HallwayCube_Hack'",
+            "ObjectPath": "UnrealTournament/Content/FX/Textures/Cube/T_HallwayCube_Hack.0"
+          },
+          "ExpressionGUID": "4B82D54D-4A587949-B8A993B3-27C24895"
+        },
+        {
+          "ParameterName": "SubUV_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DropSubUV_N'",
+            "ObjectPath": "UnrealTournament/Content/FX/Textures/Water/T_DropSubUV_N.0"
+          },
+          "ExpressionGUID": "ACFA614C-4A662D8D-647EDB8D-34E7A222"
+        },
+        {
+          "ParameterName": "SubUVAlpha",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DropSubUV_A'",
+            "ObjectPath": "UnrealTournament/Content/FX/Textures/Water/T_DropSubUV_A.0"
+          },
+          "ExpressionGUID": "8B464835-450F9A1D-46DC0B9D-2849F669"
+        }
+      ]
+    }
+  }
+}

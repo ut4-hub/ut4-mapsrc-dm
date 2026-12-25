@@ -1,0 +1,184 @@
+{
+  "name": "M_Lantern",
+  "target": "/Game/UT4_AgonyRemastered/Materials/M_Lantern",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Black_D.T_Infil1_Metal_Black_D",
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Black_N.T_Infil1_Metal_Black_N",
+    "/Game/UT4_AgonyRemastered/Materials/Textures/T_LanternGradient_MSK.T_LanternGradient_MSK",
+    "/Game/UT4_AgonyRemastered/Materials/Textures/T_LanternPattern_MSK.T_LanternPattern_MSK"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Lantern",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 880,
+      "EditorY": -64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lantern:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lantern:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lantern:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Lantern:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lantern:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lantern:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lantern:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lantern:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lantern:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lantern:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lantern:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lantern:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lantern:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lantern:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_Lantern.6"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0928E6F0-47061225-FAA41982-B7A340B4"
+    }
+  }
+}

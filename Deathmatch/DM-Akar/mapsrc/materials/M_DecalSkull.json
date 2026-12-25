@@ -1,0 +1,83 @@
+{
+  "name": "M_DecalSkull",
+  "target": "/Game/_Akar/M_DecalSkull",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/Decals/Metal_Sign_RK_Mask_1.Metal_Sign_RK_Mask_1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Liandri_Stripe.T_Decal_Liandri_Stripe"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DecalSkull",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DecalMaster'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalMaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal dept",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "23210567-4B606C89-3BDEC1AE-F71B031B"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "90366838-48D99031-41128681-7679A469"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Liandri_Stripe'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Liandri_Stripe.0"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Metal_Sign_RK_Mask_1'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/Decals/Metal_Sign_RK_Mask_1.0"
+          },
+          "ExpressionGUID": "DB5AC695-4B519061-15074CA0-1B2ADBF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.84,
+            "G": 0.42,
+            "B": 0.14,
+            "A": 1.0,
+            "Hex": "EDAE68"
+          },
+          "ExpressionGUID": "7D4F8066-4E92EC00-618587B2-8FF92302"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Mask channels",
+        "r": false,
+        "g": false,
+        "b": true,
+        "a": false,
+        "overridden": true,
+        "guid": "8653BC2A483EA97D29154885D1164947"
+      }
+    ]
+  }
+}

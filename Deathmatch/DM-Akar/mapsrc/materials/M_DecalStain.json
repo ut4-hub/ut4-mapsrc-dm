@@ -1,0 +1,78 @@
+{
+  "name": "M_DecalStain",
+  "target": "/Game/_Akar/M_DecalStain",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Akar/T_Decal_Stain.T_Decal_Stain",
+    "/Game/_Infiltrate/T_Blank_N.T_Blank_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_DecalStain",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DecalStainMaster'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_DecalStainMaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "90366838-48D99031-41128681-7679A469"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Decal_Stain'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Decal_Stain.0"
+          },
+          "ExpressionGUID": "7337F7F7-43DA369A-1DA22B94-A8CD3CDD"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Blank_N'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/T_Blank_N.0"
+          },
+          "ExpressionGUID": "23980BFD-4AC8A44F-F7E7058C-98EE1C40"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.17,
+            "B": 0.05,
+            "A": 1.0,
+            "Hex": "95723F"
+          },
+          "ExpressionGUID": "8BC287CC-4BC7EA7A-57AE5482-BB7F4150"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Mask",
+        "r": false,
+        "g": false,
+        "b": false,
+        "a": true,
+        "overridden": true,
+        "guid": "8653BC2A483EA97D29154885D1164947"
+      }
+    ]
+  }
+}

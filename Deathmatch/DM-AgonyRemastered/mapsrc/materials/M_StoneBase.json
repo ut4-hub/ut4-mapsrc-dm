@@ -1,0 +1,334 @@
+{
+  "name": "M_StoneBase",
+  "target": "/Game/UT4_AgonyRemastered/Materials/M_StoneBase",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N.T_CliffRock_03_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock_Shale02_Mask.T_Rock_Shale02_Mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_StoneBase",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 976,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneBase:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_StoneBase:MaterialExpressionTextureObject_7'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_StoneBase:MaterialExpressionTextureObject_9'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneBase:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StoneBase:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_StoneBase:MaterialExpressionTextureObject_12'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneBase:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StoneBase:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_StoneBase:MaterialExpressionTextureObject_13'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneBase:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StoneBase:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.21"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneBase:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_StoneBase.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "81BF81DA-4B87D237-2BBE5489-B9F6B671"
+    }
+  }
+}

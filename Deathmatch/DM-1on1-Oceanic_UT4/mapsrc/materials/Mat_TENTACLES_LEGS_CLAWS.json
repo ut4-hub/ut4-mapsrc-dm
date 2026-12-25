@@ -1,0 +1,128 @@
+{
+  "name": "Mat_TENTACLES_LEGS_CLAWS",
+  "target": "/Game/Kraken/Materials/Mat_TENTACLES_LEGS_CLAWS",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Kraken/Textures/Tex_KRAKEN_LEG_TENTACLE_BaseColor.Tex_KRAKEN_LEG_TENTACLE_BaseColor",
+    "/Game/Kraken/Textures/Tex_KRAKEN_LEG_TENTACLE_CLAW_AO.Tex_KRAKEN_LEG_TENTACLE_CLAW_AO",
+    "/Game/Kraken/Textures/Tex_KRAKEN_LEG_TENTACLE_CLAW_NRM.Tex_KRAKEN_LEG_TENTACLE_CLAW_NRM",
+    "/Game/Kraken/Textures/Tex_KRAKEN_LEG_TENTACLE_CLAW_RoughnessMetallicSpecular.Tex_KRAKEN_LEG_TENTACLE_CLAW_RoughnessMetallicSpecular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_TENTACLES_LEGS_CLAWS",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "EditorY": 96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_TENTACLES_LEGS_CLAWS:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Kraken/Materials/Mat_TENTACLES_LEGS_CLAWS.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_TENTACLES_LEGS_CLAWS:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Kraken/Materials/Mat_TENTACLES_LEGS_CLAWS.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_TENTACLES_LEGS_CLAWS:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Kraken/Materials/Mat_TENTACLES_LEGS_CLAWS.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Mat_TENTACLES_LEGS_CLAWS:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Kraken/Materials/Mat_TENTACLES_LEGS_CLAWS.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "320493D9-4F01CB5F-D38861BD-05A9CCE6"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "name": "M_wood",
+  "target": "/Game/Maps/DM-Agony/M_wood",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Agony/T_wood_BC.T_wood_BC",
+    "/Game/Maps/DM-Agony/T_wood_N.T_wood_N",
+    "/Game/Maps/DM-Agony/T_wood_R.T_wood_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_wood",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_82",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_104",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_103",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_80",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_37",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wood:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wood:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_wood:MaterialExpressionMaterialFunctionCall_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_wood:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_wood:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_wood:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wood:MaterialExpressionScalarParameter_95'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_wood:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wood:MaterialExpressionScalarParameter_96'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wood:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wood:MaterialExpressionScalarParameter_98'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Agony/M_wood.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F1F98DD7-450553E5-DC3BF387-1E98FDB8"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "name": "M_MetalTrim",
+  "target": "/Game/UT4_AgonyRemastered/Materials/M_MetalTrim",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_MetalTrim_01_M.T_Castle_MetalTrim_01_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleTrim/T_Castle_MetalTrim_01_N.T_Castle_MetalTrim_01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_RoughMetal01.T_RoughMetal01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/TilingTextures/T_RoughMetal01_N.T_RoughMetal01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MetalTrim",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalTrim:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalTrim:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MetalTrim:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MetalTrim:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalTrim:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalTrim:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalTrim:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalTrim:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalTrim:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalTrim:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalTrim:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_MetalTrim.9"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "598999A7-4A2F94B5-50AA9DB8-0E253352"
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "name": "M_WindowxMaster",
+  "target": "/Game/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Blueprints/JumpPad/gradientZ2.gradientZ2",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/WallRun/wallrun_base.wallrun_base"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WindowxMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 688,
+      "EditorY": -224,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WindowxMaster:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowxMaster:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowxMaster:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WindowxMaster:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WindowxMaster:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_WindowxMaster:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_WindowxMaster:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_WindowxMaster:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_WindowxMaster:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WindowxMaster:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_WindowxMaster:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_WindowxMaster:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WindowxMaster:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowxMaster:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowxMaster:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowxMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowxMaster:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowxMaster:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowxMaster:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WindowxMaster:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Gallery/Geometry/Materials/M_WindowxMaster.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FEE5DDE6-43CE3A38-A584468E-729828A4"
+    }
+  }
+}

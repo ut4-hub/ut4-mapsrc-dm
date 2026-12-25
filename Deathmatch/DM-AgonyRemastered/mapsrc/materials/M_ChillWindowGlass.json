@@ -1,0 +1,141 @@
+{
+  "name": "M_ChillWindowGlass",
+  "target": "/Game/UT4_AgonyRemastered/Materials/M_ChillWindowGlass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Stained_Glass_Mask_RK.T_Stained_Glass_Mask_RK",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Stained_Glass_pattern_RK.T_Stained_Glass_pattern_RK",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Stained_Glass_pattern_RK_N.T_Stained_Glass_pattern_RK_N",
+    "/Game/RestrictedAssets/Environments/Space/Textures/Landmass_N2.Landmass_N2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ChillWindowGlass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ChillWindowGlass:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_ChillWindowGlass.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ChillWindowGlass:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_ChillWindowGlass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ChillWindowGlass:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_ChillWindowGlass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ChillWindowGlass:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_ChillWindowGlass.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ChillWindowGlass:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_ChillWindowGlass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ChillWindowGlass:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_ChillWindowGlass.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ChillWindowGlass:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/UT4_AgonyRemastered/Materials/M_ChillWindowGlass.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BB32AD56-465CCD4A-60F898AF-2C8282B2"
+    }
+  }
+}
