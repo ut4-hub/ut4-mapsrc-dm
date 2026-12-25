@@ -1,206 +1,168 @@
 {
   "name": "M_Valve2",
-  "target": "/Game/_Infiltrate/M_Valve2",
-  "type": "Material",
+  "target": "/Game/_Akar/M_Valve2",
+  "type": "MaterialInstanceConstant",
   "textureRefs": [
-    "/Game/_Infiltrate/T_PipeValves02_N.T_PipeValves02_N",
-    "/Game/_Infiltrate/T_Valve_02_M.T_Valve_02_M"
+    "/Game/_Akar/T_Metal_02_D.T_Metal_02_D",
+    "/Game/_Akar/T_Metal_03_D.T_Metal_03_D",
+    "/Game/_Infiltrate/T_PipeValves02_M.T_PipeValves02_M",
+    "/Game/_Infiltrate/T_PipeValves02_N.T_PipeValves02_N"
   ],
   "properties": {
-    "Type": "Material",
+    "Type": "MaterialInstanceConstant",
     "Name": "M_Valve2",
-    "Class": "UScriptClass'Material'",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
     "Properties": {
       "PhysMaterial": {
         "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
         "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
       },
-      "BaseColor": {
-        "Expression": null,
-        "OutputIndex": 0,
-        "InputName": "",
-        "Mask": 1,
-        "MaskR": 1,
-        "MaskG": 1,
-        "MaskB": 1,
-        "MaskA": 0,
-        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_3",
-        "UseConstant": false,
-        "Constant": {
-          "B": 128,
-          "G": 128,
-          "R": 128,
-          "A": 255,
-          "Hex": "808080"
-        }
+      "Parent": {
+        "ObjectName": "Material'M_ConcreteMaster'",
+        "ObjectPath": "UnrealTournament/Content/_Akar/M_ConcreteMaster.0"
       },
-      "Metallic": {
-        "Expression": null,
-        "OutputIndex": 1,
-        "InputName": "",
-        "Mask": 1,
-        "MaskR": 1,
-        "MaskG": 1,
-        "MaskB": 1,
-        "MaskA": 0,
-        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_3",
-        "UseConstant": false,
-        "Constant": 0.0
-      },
-      "Specular": {
-        "Expression": null,
-        "OutputIndex": 2,
-        "InputName": "",
-        "Mask": 1,
-        "MaskR": 1,
-        "MaskG": 1,
-        "MaskB": 1,
-        "MaskA": 0,
-        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_3",
-        "UseConstant": false,
-        "Constant": 0.5
-      },
-      "Roughness": {
-        "Expression": null,
-        "OutputIndex": 3,
-        "InputName": "",
-        "Mask": 1,
-        "MaskR": 1,
-        "MaskG": 1,
-        "MaskB": 1,
-        "MaskA": 0,
-        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_3",
-        "UseConstant": false,
-        "Constant": 0.5
-      },
-      "Normal": {
-        "Expression": null,
-        "OutputIndex": 7,
-        "InputName": "",
-        "Mask": 1,
-        "MaskR": 1,
-        "MaskG": 1,
-        "MaskB": 1,
-        "MaskA": 0,
-        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_3",
-        "UseConstant": false,
-        "Constant": {
-          "X": 0.0,
-          "Y": 0.0,
-          "Z": 0.0
-        }
-      },
-      "bUsedWithStaticLighting": true,
-      "EditorX": -256,
-      "EditorY": 128,
-      "Expressions": [
-        null,
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Valve2:MaterialExpressionMaterialFunctionCall_98'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.7"
+          "ParameterName": "Dirt contrast",
+          "ParameterValue": 2.2,
+          "ExpressionGUID": "8F9B6E79-448CFE9E-47A9FE89-8A7D0F74"
         },
         {
-          "ObjectName": "MaterialExpressionTextureSample'M_Valve2:MaterialExpressionTextureSample_0'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.8"
+          "ParameterName": "Dirt level",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "42658D40-4AE7146D-7D76A1A7-B95F4D28"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Valve2:MaterialExpressionMaterialFunctionCall_103'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.1"
-        },
-        null,
-        {
-          "ObjectName": "MaterialExpressionTextureSample'M_Valve2:MaterialExpressionTextureSample_2'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.9"
+          "ParameterName": "Macro High scale",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "1A87A23A-4D21B0D1-9DDAE2BB-4EDBA3F3"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Valve2:MaterialExpressionMaterialFunctionCall_15'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.2"
+          "ParameterName": "Macro Low scale",
+          "ParameterValue": 150.0,
+          "ExpressionGUID": "AED2707B-4AD30515-2477B7A5-60C77531"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Valve2:MaterialExpressionMaterialFunctionCall_16'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.3"
+          "ParameterName": "Macro Mid scale",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "518DEC67-4E5C9294-39C96387-5BDB0697"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Valve2:MaterialExpressionMaterialFunctionCall_35'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.4"
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "F06B0509-4B317BB1-066DE19D-5C083AE7"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Valve2:MaterialExpressionMaterialFunctionCall_36'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.5"
+          "ParameterName": "Roughness max",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "24EA94B5-4A9C2036-611D6C8C-61564B06"
         },
         {
-          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Valve2:MaterialExpressionMaterialFunctionCall_37'",
-          "ObjectPath": "UnrealTournament/Content/_Infiltrate/M_Valve2.6"
-        },
-        null
-      ],
-      "MaterialFunctionInfos": [
-        {
-          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
-            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
-          }
+          "ParameterName": "Roughness min",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "27E9F99B-47197890-E5DE2A8E-4CD0F282"
         },
         {
-          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
-          "Function": {
-            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
-          }
-        },
-        {
-          "StateId": "26B51AA9-4B9AF8AD-E25424B0-90A81B94",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
-            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_ModulateRoughness.0"
-          }
-        },
-        {
-          "StateId": "8E2131E0-43799AED-D5154693-EDACE955",
-          "Function": {
-            "ObjectName": "MaterialFunction'ML_Rust01'",
-            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_Rust01.3"
-          }
-        },
-        {
-          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
-          "Function": {
-            "ObjectName": "MaterialFunction'FlattenNormal'",
-            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
-          }
-        },
-        {
-          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
-            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
-          }
-        },
-        {
-          "StateId": "EDB5E26A-4FD7610B-82D8D2A0-9692B7D9",
-          "Function": {
-            "ObjectName": "MaterialFunction'ML_GreyShiny'",
-            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_GreyShiny.2"
-          }
-        },
-        {
-          "StateId": "EA8719FE-4782BBCD-8AB5B39D-B6B3C36C",
-          "Function": {
-            "ObjectName": "MaterialFunction'ML_GreyGrime'",
-            "ObjectPath": "UnrealTournament/Content/_Infiltrate/ML_GreyGrime.2"
-          }
-        },
-        {
-          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
-          "Function": {
-            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
-            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
-          }
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
         }
       ],
-      "bCanMaskedBeAssumedOpaque": true,
-      "StateId": "3F7F50B0-4CC9DD37-7DB6DFA5-52FC93A1"
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_02_D'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Metal_02_D.0"
+          },
+          "ExpressionGUID": "3C28A9F4-49396FF6-9497A3B1-DF652EC0"
+        },
+        {
+          "ParameterName": "Diffuse mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PipeValves02_M'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/T_PipeValves02_M.0"
+          },
+          "ExpressionGUID": "27C41246-4EBDF27B-0E1684A6-6ACFFBFE"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Metal_03_D.0"
+          },
+          "ExpressionGUID": "D84E241A-4F8F9D94-03DDFCBB-F4C716DC"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PipeValves02_N'",
+            "ObjectPath": "UnrealTournament/Content/_Infiltrate/T_PipeValves02_N.0"
+          },
+          "ExpressionGUID": "A3B0DAE9-498278BB-B094EAA3-03D01838"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_D'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Metal_03_D.0"
+          },
+          "ExpressionGUID": "D0759B43-4D216FC4-2D4C3787-C0AAD759"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse color",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.3,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "959595"
+          },
+          "ExpressionGUID": "13C597DB-42CC913A-19D3C4BB-5CA3D3DE"
+        }
+      ]
     }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use diffuse mask",
+        "value": true,
+        "overridden": true,
+        "guid": "3C902E4D420A59883FDD4891157AC149"
+      },
+      {
+        "name": "Use diffuse texture",
+        "value": true,
+        "overridden": true,
+        "guid": "A17B48C3436A4AA3C5720BB77D90B154"
+      },
+      {
+        "name": "Use dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "7063331240440911041DEC93DE0E65DE"
+      },
+      {
+        "name": "Use normal texture",
+        "value": true,
+        "overridden": true,
+        "guid": "F9B3FFA84970752F56CACE90E93C5A1E"
+      }
+    ],
+    "componentMasks": [
+      {
+        "name": "Mask channels",
+        "r": false,
+        "g": true,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "7E45893A4544598C9CE34AAD96A38216"
+      }
+    ]
   }
 }
