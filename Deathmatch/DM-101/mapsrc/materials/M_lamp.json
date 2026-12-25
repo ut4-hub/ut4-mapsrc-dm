@@ -1,0 +1,128 @@
+{
+  "name": "M_lamp",
+  "target": "/Game/Bunker/Materials/M_lamp",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Bunker/Textures/T_lamp_AO.T_lamp_AO",
+    "/Game/Bunker/Textures/T_lamp_BC.T_lamp_BC",
+    "/Game/Bunker/Textures/T_lamp_M.T_lamp_M",
+    "/Game/Bunker/Textures/T_lamp_N.T_lamp_N",
+    "/Game/Bunker/Textures/T_lamp_RO.T_lamp_RO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_lamp",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_58",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_59",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_57",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_lamp:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_lamp.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_lamp:MaterialExpressionTextureSample_59'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_lamp.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_lamp:MaterialExpressionTextureSample_57'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_lamp.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_lamp:MaterialExpressionTextureSample_58'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_lamp.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_lamp:MaterialExpressionTextureSample_60'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_lamp.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_lamp:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_lamp.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_lamp:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_lamp.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "56DEFFE8-4B1D1B6A-A1E57A91-7DF108A1"
+    }
+  }
+}

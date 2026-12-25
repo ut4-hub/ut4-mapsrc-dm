@@ -1,0 +1,54 @@
+{
+  "name": "MI_Glass03",
+  "target": "/Game/FactoryEnv/Materials/MI_Glass03",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_LampSet02_BC.T_LampSet02_BC",
+    "/Game/FactoryEnv/Textures/T_LampSet02_N.T_LampSet02_N",
+    "/Game/FactoryEnv/Textures/T_LampSet02_ORM.T_LampSet02_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Glass03",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GlassWithRoughness'",
+        "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor with Alpha",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_LampSet02_BC'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_LampSet02_BC.0"
+          },
+          "ExpressionGUID": "38075B34-43746E3C-C3A7A6A3-3FE3F7A3"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_LampSet02_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_LampSet02_N.0"
+          },
+          "ExpressionGUID": "E2E204B6-4176BBA8-E2C3F38C-DD1AD5A5"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_LampSet02_ORM'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_LampSet02_ORM.0"
+          },
+          "ExpressionGUID": "60D72FC5-4DE61F7C-5F7406AF-945F7A3E"
+        }
+      ]
+    }
+  }
+}

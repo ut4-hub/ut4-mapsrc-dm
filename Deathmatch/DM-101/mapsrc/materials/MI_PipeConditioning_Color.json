@@ -1,0 +1,98 @@
+{
+  "name": "MI_PipeConditioning_Color",
+  "target": "/Game/FactoryEnv/Materials/MI_PipeConditioning_Color",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_pipe_conditioning01_BC.T_pipe_conditioning01_BC",
+    "/Game/FactoryEnv/Textures/T_pipe_conditioning01_Mask.T_pipe_conditioning01_Mask",
+    "/Game/FactoryEnv/Textures/T_pipe_conditioning01_N.T_pipe_conditioning01_N",
+    "/Game/FactoryEnv/Textures/T_pipe_conditioning01_ORM.T_pipe_conditioning01_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_PipeConditioning_Color",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MetalBeam_Painted'",
+        "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_MetalBeam_Painted.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_pipe_conditioning01_BC'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_pipe_conditioning01_BC.0"
+          },
+          "ExpressionGUID": "C42C0C44-47C2644C-A99425B1-9AC423F8"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_pipe_conditioning01_Mask'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_pipe_conditioning01_Mask.0"
+          },
+          "ExpressionGUID": "BDF90CCA-421BA18B-D20C12BE-E8CFF561"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_pipe_conditioning01_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_pipe_conditioning01_N.0"
+          },
+          "ExpressionGUID": "EA135C28-44FF2707-2A140AB5-4F6CCBDD"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_pipe_conditioning01_ORM'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_pipe_conditioning01_ORM.0"
+          },
+          "ExpressionGUID": "855D16E4-448E5215-48E6A0A9-4A261458"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.390625,
+            "G": 0.390625,
+            "B": 0.390625,
+            "A": 1.0,
+            "Hex": "A8A8A8"
+          },
+          "ExpressionGUID": "D08F7974-4EB19454-9AC94B95-6B81B37F"
+        },
+        {
+          "ParameterName": "ColorC",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "9CF137FA-4B886694-1918E38B-93740BAD"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "08726773-4AB6BF73-F4E4E088-79798BD5"
+        }
+      ]
+    }
+  }
+}

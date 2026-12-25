@@ -1,0 +1,94 @@
+{
+  "name": "M_GizmoPortal",
+  "target": "/Game/Unreal2D/FX/M_GizmoPortal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Unreal2D/FX/GizmoTexture.GizmoTexture"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GizmoPortal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GizmoPortal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Unreal2D/FX/M_GizmoPortal.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GizmoPortal:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Unreal2D/FX/M_GizmoPortal.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GizmoPortal:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Unreal2D/FX/M_GizmoPortal.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "78C542B8-4C3EA360-6EEAA2B9-3C620A5E"
+    }
+  }
+}

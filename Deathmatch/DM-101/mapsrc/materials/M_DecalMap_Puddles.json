@@ -1,0 +1,148 @@
+{
+  "name": "M_DecalMap_Puddles",
+  "target": "/Game/FactoryEnv/Materials/M_DecalMap_Puddles",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_Decals_Puddles_Alpha.T_Decals_Puddles_Alpha"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DecalMap_Puddles",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_19",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_18",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Stain",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalMap_Puddles:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_Puddles.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalMap_Puddles:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_Puddles.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DecalMap_Puddles:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_Puddles.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalMap_Puddles:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_Puddles.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DecalMap_Puddles:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_Puddles.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "38735C94-4F6B3C0F-5DC77D95-6BFE943F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Atlas'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/MF/MF_Atlas.12"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4820E747-47D9CFC0-9AD65E9C-E7E59679"
+    }
+  }
+}

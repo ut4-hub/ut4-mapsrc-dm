@@ -1,0 +1,228 @@
+{
+  "name": "M_GlassWithRoughness",
+  "target": "/Game/FactoryEnv/Materials/M_GlassWithRoughness",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_VendingMachine01_BC.T_VendingMachine01_BC",
+    "/Game/FactoryEnv/Textures/T_VendingMachine01_ID1_RGBAMask.T_VendingMachine01_ID1_RGBAMask",
+    "/Game/FactoryEnv/Textures/T_VendingMachine01_N.T_VendingMachine01_N",
+    "/Game/FactoryEnv/Textures/T_VendingMachine01_ORM.T_VendingMachine01_ORM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GlassWithRoughness",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_17",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_GlassWithRoughness:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_GlassWithRoughness:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_GlassWithRoughness:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_GlassWithRoughness:MaterialExpressionFeatureLevelSwitch_3'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_GlassWithRoughness:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GlassWithRoughness:MaterialExpressionVectorParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GlassWithRoughness:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GlassWithRoughness:MaterialExpressionVectorParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassWithRoughness:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassWithRoughness:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassWithRoughness:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassWithRoughness:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassWithRoughness:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GlassWithRoughness:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_GlassWithRoughness:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_GlassWithRoughness.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "27A04527-46B07978-2EA36DA4-A500B6A7"
+    }
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "name": "M_3ColorsMaskBase",
+  "target": "/Game/FactoryEnv/Materials/M_3ColorsMaskBase",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_Metalbeam01_BC.T_Metalbeam01_BC",
+    "/Game/FactoryEnv/Textures/T_Metalbeam01_MSK.T_Metalbeam01_MSK",
+    "/Game/FactoryEnv/Textures/T_Metalbeam01_N.T_Metalbeam01_N",
+    "/Game/FactoryEnv/Textures/T_Metalbeam01_ORM.T_Metalbeam01_ORM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_3ColorsMaskBase",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_3ColorsMaskBase:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_3ColorsMaskBase.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_3ColorsMaskBase:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_3ColorsMaskBase.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_3ColorsMaskBase:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_3ColorsMaskBase.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_3ColorsMaskBase:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_3ColorsMaskBase.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_3ColorsMaskBase:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_3ColorsMaskBase.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_3ColorsMaskBase:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_3ColorsMaskBase.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_3ColorsMaskBase:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_3ColorsMaskBase.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A70CCB44-46555AAA-41462695-27047367"
+    }
+  }
+}

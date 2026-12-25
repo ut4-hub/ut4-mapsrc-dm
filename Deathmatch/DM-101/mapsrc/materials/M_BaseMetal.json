@@ -1,0 +1,76 @@
+{
+  "name": "M_BaseMetal",
+  "target": "/Game/FactoryEnv/Materials/M_BaseMetal",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BaseMetal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseMetal:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMetal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseMetal:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMetal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseMetal:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMetal.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7A7FD0DD-44CC3C67-FD063992-267FF142"
+    }
+  }
+}

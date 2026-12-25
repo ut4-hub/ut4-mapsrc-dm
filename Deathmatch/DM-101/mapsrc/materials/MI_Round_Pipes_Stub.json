@@ -1,0 +1,87 @@
+{
+  "name": "MI_Round_Pipes_Stub",
+  "target": "/Game/FactoryEnv/Materials/MI_Round_Pipes_Stub",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_Pipes_round_BC.T_Pipes_round_BC",
+    "/Game/FactoryEnv/Textures/T_Pipes_round_N.T_Pipes_round_N",
+    "/Game/FactoryEnv/Textures/T_Pipes_round_ORM.T_Pipes_round_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Round_Pipes_Stub",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_ConcretePillar01_Master'",
+        "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_ConcretePillar01_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RotationPivot_X",
+          "ParameterValue": 0.636,
+          "ExpressionGUID": "BF58D3C5-4F0CD3C0-775FDCB7-150524C2"
+        },
+        {
+          "ParameterName": "RotationPivot_Y",
+          "ParameterValue": 0.247,
+          "ExpressionGUID": "5D735EF8-470DEB5C-06F926BD-510594A1"
+        },
+        {
+          "ParameterName": "Speed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "93C0539A-4C4550A9-BCC19D81-9E63F071"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pipes_round_BC'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_Pipes_round_BC.0"
+          },
+          "ExpressionGUID": "1AA80A85-479A88C3-682688BD-A1ADE4E8"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pipes_round_N'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_Pipes_round_N.0"
+          },
+          "ExpressionGUID": "D097409F-4ABFD808-2FA10D84-08609E57"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pipes_round_ORM'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Textures/T_Pipes_round_ORM.0"
+          },
+          "ExpressionGUID": "9D6B6B27-4C5319C8-F1B8E79F-A42D45A1"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Enable Rotation",
+        "value": true,
+        "overridden": true,
+        "guid": "4FAE35804E642B9BEF9BA08AD17C67FB"
+      },
+      {
+        "name": "Use Alpha",
+        "value": true,
+        "overridden": true,
+        "guid": "37F748DA46F0655927AE71A9B695966B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "M_SignsBase",
+  "target": "/Game/FactoryEnv/Materials/M_SignsBase",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_Signs01_BC.T_Signs01_BC",
+    "/Game/FactoryEnv/Textures/T_Signs01_ORM.T_Signs01_ORM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SignsBase",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SignsBase:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_SignsBase.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SignsBase:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_SignsBase.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SignsBase:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_SignsBase.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "38735C94-4F6B3C0F-5DC77D95-6BFE943F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Atlas'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/MF/MF_Atlas.12"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2D2220DD-42C6BB41-CF4930B1-5EA9B611"
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "name": "M_BaseMaterialRGBEmissive",
+  "target": "/Game/FactoryEnv/Materials/M_BaseMaterialRGBEmissive",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_LargeWindows_BC.T_LargeWindows_BC",
+    "/Game/FactoryEnv/Textures/T_LargeWindows_E.T_LargeWindows_E",
+    "/Game/FactoryEnv/Textures/T_LargeWindows_MSK.T_LargeWindows_MSK",
+    "/Game/FactoryEnv/Textures/T_LargeWindows_N.T_LargeWindows_N",
+    "/Game/FactoryEnv/Textures/T_LargeWindows_ORM.T_LargeWindows_ORM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BaseMaterialRGBEmissive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BaseMaterialRGBEmissive:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BaseMaterialRGBEmissive:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BaseMaterialRGBEmissive:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BaseMaterialRGBEmissive:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseMaterialRGBEmissive:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseMaterialRGBEmissive:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseMaterialRGBEmissive:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseMaterialRGBEmissive:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BaseMaterialRGBEmissive:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_BaseMaterialRGBEmissive:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BaseMaterialRGBEmissive:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BaseMaterialRGBEmissive:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_BaseMaterialRGBEmissive.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5AC5CAA4-46406F55-24E25DBB-AA709736"
+    }
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "name": "M_DecalMap_FloorTraces",
+  "target": "/Game/FactoryEnv/Materials/M_DecalMap_FloorTraces",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FactoryEnv/Textures/T_Floor_Scratches_and_traces_BCO.T_Floor_Scratches_and_traces_BCO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DecalMap_FloorTraces",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalMap_FloorTraces:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_FloorTraces.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalMap_FloorTraces:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_FloorTraces.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DecalMap_FloorTraces:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_FloorTraces.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalMap_FloorTraces:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/M_DecalMap_FloorTraces.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "38735C94-4F6B3C0F-5DC77D95-6BFE943F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Atlas'",
+            "ObjectPath": "UnrealTournament/Content/FactoryEnv/Materials/MF/MF_Atlas.12"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2466BBE3-4FD57FD4-F8081B92-D93AF2DB"
+    }
+  }
+}
