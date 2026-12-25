@@ -1,0 +1,238 @@
+{
+  "name": "Tree_Bark",
+  "target": "/Game/Tree_Pack_Essential/BaseMaterial/Tree_Bark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Tree_Pack_Essential/BaseMaterial/BaseTextures/base_bark.base_bark",
+    "/Game/Tree_Pack_Essential/BaseMaterial/BaseTextures/base_bark_NRM.base_bark_NRM",
+    "/Game/Tree_Pack_Essential/BaseMaterial/BaseTextures/base_bark_OCC.base_bark_OCC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tree_Bark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_31",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Tree_Bark:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Tree_Bark:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Tree_Bark:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Tree_Bark:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Tree_Bark:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Tree_Bark:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Tree_Bark:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Tree_Bark:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Tree_Bark:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Tree_Bark:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Tree_Bark:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.5"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9ACE0310-4787BE38-91DE7DBD-0DBDE3D7"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "name": "M_Earth",
+  "target": "/Game/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Frits180851_Content/DM_Map/SkyBox/Earth/Clouds_D.Clouds_D",
+    "/Game/Frits180851_Content/DM_Map/SkyBox/Earth/EarthDay_D.EarthDay_D",
+    "/Game/Frits180851_Content/DM_Map/SkyBox/Earth/EarthLights_D.EarthLights_D",
+    "/Game/Frits180851_Content/DM_Map/SkyBox/Earth/EarthNight_D.EarthNight_D",
+    "/Game/Frits180851_Content/DM_Map/SkyBox/Earth/VertBlur_M.VertBlur_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Earth",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1008,
+      "EditorY": 176,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Earth:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Earth:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Earth:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Earth:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Earth:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Earth:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Earth:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Earth:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Earth:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Earth:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/Earth/M_Earth.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "22D33A74-4F7796BD-3732F883-A838DD68"
+    }
+  }
+}

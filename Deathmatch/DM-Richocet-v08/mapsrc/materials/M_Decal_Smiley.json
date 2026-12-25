@@ -1,0 +1,69 @@
+{
+  "name": "M_Decal_Smiley",
+  "target": "/Game/DM-Richocet/Decals/M_Decal_Smiley",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DM-Richocet/Decals/T_Smiley.T_Smiley"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Smiley",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 336,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Smiley:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/DM-Richocet/Decals/M_Decal_Smiley.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Smiley:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/DM-Richocet/Decals/M_Decal_Smiley.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Smiley:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/DM-Richocet/Decals/M_Decal_Smiley.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F6304CFC-46A5C8D5-38E3E593-78FDB5E9"
+    }
+  }
+}

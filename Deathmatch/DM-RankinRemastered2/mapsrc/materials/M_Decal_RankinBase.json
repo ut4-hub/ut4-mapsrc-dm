@@ -1,0 +1,149 @@
+{
+  "name": "M_Decal_RankinBase",
+  "target": "/Game/NickBurns/RankinRemastered/CustomMaterials/Decals/M_Decal_RankinBase",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/NickBurns/RankinRemastered/CustomMaterials/Decals/T_DirtLeaking01_MSK.T_DirtLeaking01_MSK"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_RankinBase",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "EditorX": 224,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_RankinBase:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/Decals/M_Decal_RankinBase.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_RankinBase:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/Decals/M_Decal_RankinBase.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_RankinBase:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/Decals/M_Decal_RankinBase.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Decal_RankinBase:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/Decals/M_Decal_RankinBase.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_RankinBase:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/Decals/M_Decal_RankinBase.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_RankinBase:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/Decals/M_Decal_RankinBase.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_RankinBase:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/Decals/M_Decal_RankinBase.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5EA41D84-49FD7324-9C2D0D8B-C3C66222"
+    }
+  }
+}

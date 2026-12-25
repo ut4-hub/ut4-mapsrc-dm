@@ -1,0 +1,81 @@
+{
+  "name": "grass_m",
+  "target": "/Game/NickCustomContent/WaterMill/Materials/Flora/grass_m",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/NickCustomContent/WaterMill/Textures/Flora/Flora_D.Flora_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "grass_m",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MobileFloraMaterial'",
+        "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/BaseMaterials/MobileFloraMaterial.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "wind intensity",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "6734677E-4922FEA0-06A58E85-C720B7BD"
+        },
+        {
+          "ParameterName": "wind speed",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "D909DA95-4D51568A-A3ABA6B9-7B63F7C9"
+        },
+        {
+          "ParameterName": "wind weight",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0F27CF8E-4A8D1F08-56CCFF82-3B73A0FD"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Flora_D'",
+            "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Textures/Flora/Flora_D.0"
+          },
+          "ExpressionGUID": "DFA5C6D6-48AFC0B1-D6751699-DE39474A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": null,
+          "ExpressionGUID": "A6F17D6E-4D1DF3A0-225A349D-E0E481AD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "diffuse color",
+          "ParameterValue": {
+            "R": 0.7395,
+            "G": 0.87,
+            "B": 0.844142,
+            "A": 0.0,
+            "Hex": "E0F0ED"
+          },
+          "ExpressionGUID": "1F27C861-4EBC2E44-F37727BA-19984013"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "z offset",
+        "value": false,
+        "overridden": true,
+        "guid": "B99E9BDD4000ED963D46B79215B551D2"
+      }
+    ],
+    "componentMasks": []
+  }
+}

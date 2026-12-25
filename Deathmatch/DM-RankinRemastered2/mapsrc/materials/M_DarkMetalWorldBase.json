@@ -1,0 +1,175 @@
+{
+  "name": "M_DarkMetalWorldBase",
+  "target": "/Game/NickBurns/RankinRemastered/CustomMaterials/M_DarkMetalWorldBase",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/NickCustomContent/OldTrainFactory/Textures/Metal/pipes_01_all_AO_01.pipes_01_all_AO_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DarkMetalWorldBase",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_17"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -16,
+      "EditorY": -448,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DarkMetalWorldBase:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_DarkMetalWorldBase.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_DarkMetalWorldBase:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_DarkMetalWorldBase.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DarkMetalWorldBase:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_DarkMetalWorldBase.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DarkMetalWorldBase:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_DarkMetalWorldBase.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DarkMetalWorldBase:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_DarkMetalWorldBase.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "3123E79B-4873753F-F53F55A5-20E1DFCB",
+          "Function": {
+            "ObjectName": "MaterialFunction'Metal_02'",
+            "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/Metal_02.3"
+          }
+        },
+        {
+          "StateId": "64E2E6E5-406007C7-F09A30AD-226B8298",
+          "Function": {
+            "ObjectName": "MaterialFunction'Rust_01_M_F'",
+            "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/Rust_01_M_F.2"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "A14C9278-4D45F9F0-234060A7-7F5C4EB4"
+    }
+  }
+}

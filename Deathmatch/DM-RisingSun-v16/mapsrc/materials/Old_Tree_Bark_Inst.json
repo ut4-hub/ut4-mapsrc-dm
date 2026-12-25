@@ -1,0 +1,76 @@
+{
+  "name": "Old_Tree_Bark_Inst",
+  "target": "/Game/Tree_Pack_Essential/TreeGroup_1/Materials/Old_Tree_Bark_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Tree_Pack_Essential/TreeGroup_1/Textures/bark.bark",
+    "/Game/Tree_Pack_Essential/TreeGroup_1/Textures/bark_DISP.bark_DISP",
+    "/Game/Tree_Pack_Essential/TreeGroup_1/Textures/bark_NRM.bark_NRM",
+    "/Game/Tree_Pack_Essential/TreeGroup_1/Textures/bark_OCC.bark_OCC"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Old_Tree_Bark_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Tree_Bark'",
+        "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Bark.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Ambient Occulsion",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bark_OCC'",
+            "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/TreeGroup_1/Textures/bark_OCC.0"
+          },
+          "ExpressionGUID": "21E9F79A-40F348F0-7BB7DFB1-3901644F"
+        },
+        {
+          "ParameterName": "Base Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bark'",
+            "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/TreeGroup_1/Textures/bark.0"
+          },
+          "ExpressionGUID": "3A9B263B-45CC9155-7DFF2D8A-BFAE8B9B"
+        },
+        {
+          "ParameterName": "Displacement Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bark_DISP'",
+            "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/TreeGroup_1/Textures/bark_DISP.0"
+          },
+          "ExpressionGUID": "DD05D1D8-41EFC813-C3689C96-4E23522E"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'bark_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/TreeGroup_1/Textures/bark_NRM.0"
+          },
+          "ExpressionGUID": "B41B13E2-4A51190F-09EE96B1-7DC4C128"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.768207,
+            "B": 0.326452,
+            "A": 0.0,
+            "Hex": "FFE39B"
+          },
+          "ExpressionGUID": "6D084E8A-4838A1D2-E07EF3BD-EF1651F2"
+        }
+      ]
+    }
+  }
+}

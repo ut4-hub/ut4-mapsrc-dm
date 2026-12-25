@@ -1,0 +1,67 @@
+{
+  "name": "M_CageLight_03_White",
+  "target": "/Game/NickBurns/RankinRemastered/CustomMaterials/M_CageLight_03_White",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/Light_Cage_E.Light_Cage_E",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/Light_Cage_M.Light_Cage_M",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/Light_Cage_N.Light_Cage_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CageLight_03_White",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_CageLight_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Materials/M_CageLight_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Emissive",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Light_Cage_E'",
+            "ObjectPath": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/Light_Cage_E"
+          },
+          "ExpressionGUID": "475A3A03-497B4730-B775069E-A5DA8236"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Light_Cage_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/Light_Cage_M"
+          },
+          "ExpressionGUID": "934554E7-458968BE-A0258286-12457CC5"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Light_Cage_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Infrastructure/Textures/Light_Cage_N"
+          },
+          "ExpressionGUID": "AE7F9B70-4D9CB46A-B80D0F94-DEAA1905"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColor",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 5.0,
+            "B": 10.0,
+            "A": 10.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "3AA46649-45E56AFE-7AFBF5A7-5CB3B782"
+        }
+      ]
+    }
+  }
+}

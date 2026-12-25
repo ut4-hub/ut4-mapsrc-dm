@@ -1,0 +1,124 @@
+{
+  "name": "M_MasterMaterial",
+  "target": "/Game/Grindstone_Model_Pack/M_MasterMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Grindstone_Model_Pack/Vehicles/Textures/T_Body_D.T_Body_D",
+    "/Game/Grindstone_Model_Pack/Vehicles/Textures/T_Body_N.T_Body_N",
+    "/Game/Grindstone_Model_Pack/Vehicles/Textures/T_Body_RMA.T_Body_RMA"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MasterMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMaterial:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Grindstone_Model_Pack/M_MasterMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMaterial:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Grindstone_Model_Pack/M_MasterMaterial.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMaterial:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Grindstone_Model_Pack/M_MasterMaterial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Grindstone_Model_Pack/M_MasterMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Grindstone_Model_Pack/M_MasterMaterial.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Grindstone_Model_Pack/M_MasterMaterial.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2215A58E-4A854878-D70329B0-C71F22B0"
+    }
+  }
+}

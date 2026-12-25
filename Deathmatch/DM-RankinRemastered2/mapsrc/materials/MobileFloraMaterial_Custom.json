@@ -1,0 +1,226 @@
+{
+  "name": "MobileFloraMaterial_Custom",
+  "target": "/Game/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/NickCustomContent/WaterMill/Textures/BaseTexture/base_gray_d.base_gray_d",
+    "/Game/NickCustomContent/WaterMill/Textures/BaseTexture/RadialGradient_D.RadialGradient_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MobileFloraMaterial_Custom",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_22",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "bFullyRough": true,
+      "bUseLightmapDirectionality": false,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MobileFloraMaterial_Custom:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MobileFloraMaterial_Custom:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MobileFloraMaterial_Custom:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MobileFloraMaterial_Custom:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MobileFloraMaterial_Custom:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MobileFloraMaterial_Custom:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MobileFloraMaterial_Custom:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MobileFloraMaterial_Custom:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MobileFloraMaterial_Custom:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MobileFloraMaterial_Custom:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MobileFloraMaterial_Custom:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MobileFloraMaterial_Custom:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MobileFloraMaterial_Custom:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MobileFloraMaterial_Custom:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MobileFloraMaterial_Custom:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MobileFloraMaterial_Custom:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/WaterMill/Materials/Flora/MobileFloraMaterial_Custom.13"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "StateId": "F1382B00-4CF888FA-A10F1A89-90BAA2BF"
+    }
+  }
+}

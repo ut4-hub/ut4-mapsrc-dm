@@ -1,0 +1,313 @@
+{
+  "name": "M_Shell_Water-copied",
+  "target": "/Game/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Water-copied",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Water"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "bScreenSpaceReflections": true,
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "EditorX": 2736,
+      "EditorY": 416,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water-copied:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water-copied:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water-copied:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water-copied:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water-copied:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water-copied:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Water-copied:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water-copied:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Shell_Water-copied.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1CB5A949-4CEEFA64-53BBD09C-4F473F08"
+    }
+  }
+}

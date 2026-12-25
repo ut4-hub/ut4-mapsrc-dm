@@ -1,0 +1,152 @@
+{
+  "name": "M_Landscape_Rankin",
+  "target": "/Game/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_A2.T_Grass01_A2",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_H.T_Grass01_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_N.T_Grass01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_D_R.T_gravelTile_01A_D_R",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_gravelTile_01A_N.T_gravelTile_01A_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_M.T_Mud02_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_RockyGrass01_D.T_RockyGrass01_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_RockyGrass01_N.T_RockyGrass01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Landscape_Rankin",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape_Rankin:MaterialExpressionLandscapeLayerBlend_2'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape_Rankin:MaterialExpressionLandscapeLayerBlend_5'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape_Rankin:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Rankin:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape_Rankin:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/NickBurns/RankinRemastered/CustomMaterials/M_Landscape_Rankin.14"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C58FC341-434881BF-BE6BF8B2-18CCD18B"
+    }
+  }
+}

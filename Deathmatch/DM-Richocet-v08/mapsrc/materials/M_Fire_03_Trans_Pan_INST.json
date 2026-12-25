@@ -1,0 +1,42 @@
+{
+  "name": "M_Fire_03_Trans_Pan_INST",
+  "target": "/Game/InfinityBladeEffects/Effects/FX_Materials/Fire/M_Fire_03_Trans_Pan_INST",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/InfinityBladeEffects/Effects/FX_Textures/Fire/T_FireTrail.T_FireTrail"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fire_03_Trans_Pan_INST",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Trans_Trail_2Sided_Pan_Base_Emis_Master'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Trans_Trail_2Sided_Pan_Base_Emis_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DIFF",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FireTrail'",
+            "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/FX_Textures/Fire/T_FireTrail.0"
+          },
+          "ExpressionGUID": "0F33449C-4E057807-7E2979A2-032AF680"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Additive",
+        "ShadingModel": "MSM_Unlit",
+        "TwoSided": true
+      }
+    }
+  }
+}

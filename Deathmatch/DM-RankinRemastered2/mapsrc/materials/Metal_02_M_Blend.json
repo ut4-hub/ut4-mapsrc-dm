@@ -1,0 +1,74 @@
+{
+  "name": "Metal_02_M_Blend",
+  "target": "/Game/NickCustomContent/OldTrainFactory/Materials/Metal_02_M_Blend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/NickCustomContent/OldTrainFactory/Textures/Metal/pipes_01_all_AO_01.pipes_01_all_AO_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_02_M_Blend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_14"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Metal_02_M_Blend:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/Metal_02_M_Blend.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Metal_02_M_Blend:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/Metal_02_M_Blend.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Metal_02_M_Blend:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/Metal_02_M_Blend.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_02_M_Blend:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/Metal_02_M_Blend.4"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "3123E79B-4873753F-F53F55A5-20E1DFCB",
+          "Function": {
+            "ObjectName": "MaterialFunction'Metal_02'",
+            "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/Metal_02.3"
+          }
+        },
+        {
+          "StateId": "64E2E6E5-406007C7-F09A30AD-226B8298",
+          "Function": {
+            "ObjectName": "MaterialFunction'Rust_01_M_F'",
+            "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/Rust_01_M_F.2"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "EDBC5F48-4576AC90-BC39EE82-46AD2456"
+    }
+  }
+}

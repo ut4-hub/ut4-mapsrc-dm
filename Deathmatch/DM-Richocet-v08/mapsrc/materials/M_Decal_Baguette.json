@@ -1,0 +1,88 @@
+{
+  "name": "M_Decal_Baguette",
+  "target": "/Game/DM-Richocet/Decals/M_Decal_Baguette",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/DM-Richocet/Decals/T_Baguette.T_Baguette"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Baguette",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 160,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Baguette:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/DM-Richocet/Decals/M_Decal_Baguette.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Baguette:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/DM-Richocet/Decals/M_Decal_Baguette.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Baguette:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/DM-Richocet/Decals/M_Decal_Baguette.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B150A709-4639A768-ADEC99AE-C8CF2F8B"
+    }
+  }
+}

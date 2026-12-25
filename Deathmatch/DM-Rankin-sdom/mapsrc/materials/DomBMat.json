@@ -1,0 +1,60 @@
+{
+  "name": "DomBMat",
+  "target": "/Game/Domination/DomBMat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Domination/domB_normals.domB_normals"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DomBMat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'DomXMat'",
+        "ObjectPath": "UnrealTournament/Content/Domination/DomXMat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'domB_normals'",
+            "ObjectPath": "UnrealTournament/Content/Domination/domB_normals.0"
+          },
+          "ExpressionGUID": "3FB9AF90-490D6B9D-626E7090-57116FEC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BackColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "DCEF33B7-411834DD-F37230BF-2B910EAC"
+        },
+        {
+          "ParameterName": "MainColor",
+          "ParameterValue": {
+            "R": 0.01561,
+            "G": 0.0,
+            "B": 0.76,
+            "A": 0.0,
+            "Hex": "2100E2"
+          },
+          "ExpressionGUID": "D513327A-4B2E3F36-BA8EE9A1-BE5255A7"
+        }
+      ]
+    }
+  }
+}

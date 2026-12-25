@@ -1,0 +1,180 @@
+{
+  "name": "M_Mod_WaterFlow_DCL_Master",
+  "target": "/Game/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_PuddleMask.T_PuddleMask",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_PuddleN.T_PuddleN",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_SplashDisc_N.T_SplashDisc_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Mod_WaterFlow_DCL_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_29",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Stain",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "EditorX": 992,
+      "EditorY": -128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Mod_WaterFlow_DCL_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mod_WaterFlow_DCL_Master:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Mod_WaterFlow_DCL_Master:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mod_WaterFlow_DCL_Master:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mod_WaterFlow_DCL_Master:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Mod_WaterFlow_DCL_Master:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Mod_WaterFlow_DCL_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mod_WaterFlow_DCL_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Mod_WaterFlow_DCL_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mod_WaterFlow_DCL_Master:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Mod_WaterFlow_DCL_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mod_WaterFlow_DCL_Master:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Mod_WaterFlow_DCL_Master:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_Mod_WaterFlow_DCL_Master:MaterialExpressionFeatureLevelSwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/ParticleEffects/Materials/Water/M_Mod_WaterFlow_DCL_Master.1"
+        },
+        null
+      ],
+      "StateId": "894789A0-44C448B1-AA20C69B-1652D103"
+    }
+  }
+}

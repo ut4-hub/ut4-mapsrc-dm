@@ -1,0 +1,64 @@
+{
+  "name": "DomRMat",
+  "target": "/Game/Domination/DomRMat",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Domination/domR_normals.domR_normals"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DomRMat",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'DomXMat'",
+        "ObjectPath": "UnrealTournament/Content/Domination/DomXMat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EdgeAmountFar",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "75DA02FA-40DD306B-B84AC78C-F53407B1"
+        },
+        {
+          "ParameterName": "Fade Distance",
+          "ParameterValue": 20000.0,
+          "ExpressionGUID": "687396F8-4A9728C9-A8AC7C90-992D22F4"
+        },
+        {
+          "ParameterName": "Fade Start Distance",
+          "ParameterValue": -3000.0,
+          "ExpressionGUID": "BA68160E-4072A0A9-B7538BAB-09BB1D3C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'domR_normals'",
+            "ObjectPath": "UnrealTournament/Content/Domination/domR_normals.0"
+          },
+          "ExpressionGUID": "3FB9AF90-490D6B9D-626E7090-57116FEC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MainColor",
+          "ParameterValue": {
+            "R": 0.77,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "E40000"
+          },
+          "ExpressionGUID": "D513327A-4B2E3F36-BA8EE9A1-BE5255A7"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "name": "M_Swipe_Mesh_Add_2Sided_01_INST",
+  "target": "/Game/InfinityBladeEffects/Effects/FX_Materials/Trails/M_Swipe_Mesh_Add_2Sided_01_INST",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/InfinityBladeEffects/Effects/FX_Textures/Gradient/T_SwipeTrail.T_SwipeTrail"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Swipe_Mesh_Add_2Sided_01_INST",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Add_Sprite_2Sided_Master'",
+        "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/Masters/M_Add_Sprite_2Sided_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DIFF",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SwipeTrail'",
+            "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/FX_Textures/Gradient/T_SwipeTrail.0"
+          },
+          "ExpressionGUID": "6745B0EB-4F7F0536-3A1B62A4-AA816B59"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333,
+        "BlendMode": "BLEND_Additive",
+        "ShadingModel": "MSM_Unlit",
+        "TwoSided": true
+      }
+    }
+  }
+}

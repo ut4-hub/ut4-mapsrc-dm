@@ -1,0 +1,69 @@
+{
+  "name": "Tree_Leaf_Inst",
+  "target": "/Game/Tree_Pack_Essential/TreeGroup_1/Materials/Tree_Leaf_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Tree_Pack_Essential/TreeGroup_1/Textures/leaf.leaf",
+    "/Game/Tree_Pack_Essential/TreeGroup_1/Textures/leaf_NRM.leaf_NRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Tree_Leaf_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Tree_Leaf'",
+        "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/BaseMaterial/Tree_Leaf.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'leaf'",
+            "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/TreeGroup_1/Textures/leaf.0"
+          },
+          "ExpressionGUID": "CA62ADC3-42F8E9AD-2CE57F97-473F2BBD"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'leaf_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Tree_Pack_Essential/TreeGroup_1/Textures/leaf_NRM.0"
+          },
+          "ExpressionGUID": "B38F6ED6-45A84590-E59E3983-9842FEC2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Bae Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.876666,
+            "B": 0.253117,
+            "A": 0.0,
+            "Hex": "FFF18A"
+          },
+          "ExpressionGUID": "4641895B-472E5D6F-57C3B099-93ED8387"
+        },
+        {
+          "ParameterName": "SubSurface Color",
+          "ParameterValue": {
+            "R": 0.76949,
+            "G": 0.795,
+            "B": 0.102289,
+            "A": 0.0,
+            "Hex": "E4E75A"
+          },
+          "ExpressionGUID": "F753C9CA-4D4AC483-8871EE98-CBF2C9BF"
+        }
+      ]
+    }
+  }
+}

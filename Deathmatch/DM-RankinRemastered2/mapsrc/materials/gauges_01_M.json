@@ -1,0 +1,106 @@
+{
+  "name": "gauges_01_M",
+  "target": "/Game/NickCustomContent/OldTrainFactory/Materials/gauges_01_M",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/NickCustomContent/OldTrainFactory/Textures/Metal/gauges_01_D.gauges_01_D",
+    "/Game/NickCustomContent/OldTrainFactory/Textures/Metal/gauges_01_R.gauges_01_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "gauges_01_M",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'gauges_01_M:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/gauges_01_M.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'gauges_01_M:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/NickCustomContent/OldTrainFactory/Materials/gauges_01_M.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "171BEB93-4F3C74D0-6E4DC6B7-4E675BD3"
+    }
+  }
+}

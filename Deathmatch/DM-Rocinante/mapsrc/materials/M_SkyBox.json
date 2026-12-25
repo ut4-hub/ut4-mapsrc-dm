@@ -1,0 +1,48 @@
+{
+  "name": "M_SkyBox",
+  "target": "/Game/Frits180851_Content/DM_Map/SkyBox/SkySphere/M_SkyBox",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Frits180851_Content/DM_Map/SkyBox/SkySphere/NebulaSphere.NebulaSphere"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SkyBox",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_SkyBox:MaterialExpressionTextureSampleParameterCube_1'",
+          "ObjectPath": "UnrealTournament/Content/Frits180851_Content/DM_Map/SkyBox/SkySphere/M_SkyBox.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "601BF5F6-45B4D361-B03B869E-6B8521F5"
+    }
+  }
+}
