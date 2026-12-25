@@ -1,0 +1,90 @@
+{
+  "name": "Vent_Large_Side_B_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Misc/Vent_Large_Side_B_M",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Vent_Large_Side_N.Vent_Large_Side_N",
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Vent_Large_Side_T.Vent_Large_Side_T",
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Vent_Large_Side_Tone_Map_T.Vent_Large_Side_Tone_Map_T"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Vent_Large_Side_B_M",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Erase_Master_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Erase_Master_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Vent_Large_Side_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Vent_Large_Side_N.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Vent_Large_Side_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Vent_Large_Side_T.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Tone Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Vent_Large_Side_Tone_Map_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Vent_Large_Side_Tone_Map_T.0"
+          },
+          "ExpressionGUID": "DC38E422-464E58C3-1F84A69F-C0D5A3E8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint Secondary",
+          "ParameterValue": {
+            "R": 0.17,
+            "G": 0.156895,
+            "B": 0.15215,
+            "A": 0.85,
+            "Hex": "D9726E6D"
+          },
+          "ExpressionGUID": "C10FA6C7-4E904554-213EE8A3-8E988B0D"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.819608,
+            "G": 0.776471,
+            "B": 0.698039,
+            "A": 1.0,
+            "Hex": "EAE4DA"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Two Tone Material",
+        "value": true,
+        "overridden": true,
+        "guid": "CCAF45034DC60EDD7EEA8BB08CE108E7"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "name": "Erase_Grime_Decal_Master_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Clear_Normal_N.Clear_Normal_N",
+    "/Game/Maps/DM-Erase/Assets/Materials/Decals/Tile_Cracks_N.Tile_Cracks_N",
+    "/Game/Maps/DM-Erase/Assets/Materials/Decals/Tile_Grime_A_T.Tile_Grime_A_T"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Erase_Grime_Decal_Master_M",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Erase_Grime_Decal_Master_M:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Erase_Grime_Decal_Master_M:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Erase_Grime_Decal_Master_M:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Erase_Grime_Decal_Master_M:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Erase_Grime_Decal_Master_M:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Erase_Grime_Decal_Master_M:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Erase_Grime_Decal_Master_M:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Erase_Grime_Decal_Master_M:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Erase_Grime_Decal_Master_M:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B5CEB3DD-4EDB25F6-C4B8B2AB-6E2A77D6"
+    }
+  }
+}

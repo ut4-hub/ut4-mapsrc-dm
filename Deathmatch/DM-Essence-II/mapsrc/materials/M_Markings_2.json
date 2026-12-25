@@ -1,0 +1,68 @@
+{
+  "name": "M_Markings_2",
+  "target": "/Game/Maps/DM-Essence/M_Markings_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Markings.T_Markings"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Markings_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Markings_2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_Markings_2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Markings_2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_Markings_2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Markings_2:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_Markings_2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D9A8A7E0-447923F2-A843C196-F0F1793A"
+    }
+  }
+}

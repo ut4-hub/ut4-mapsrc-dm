@@ -1,0 +1,117 @@
+{
+  "name": "M_Hose_Rubber",
+  "target": "/Game/Maps/DM-Eliminator/M_Hose_Rubber",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Rubber_Hose_D.T_Rubber_Hose_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Rubber_hose_N.T_Rubber_hose_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Patina_Metal_D.T_Patina_Metal_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Hose_Rubber",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Rubber'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Rubber"
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMakeMaterialAttributes_10"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 1744,
+      "EditorY": -160,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Hose_Rubber:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/M_Hose_Rubber.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Hose_Rubber:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/M_Hose_Rubber.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Hose_Rubber:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/M_Hose_Rubber.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Hose_Rubber:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/M_Hose_Rubber.3"
+        },
+        null,
+        null
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "4FCD4D88-4CDD5101-40E77295-11E556EE"
+    }
+  }
+}

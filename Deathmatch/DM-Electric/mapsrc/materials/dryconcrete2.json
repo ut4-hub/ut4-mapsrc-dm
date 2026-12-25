@@ -1,0 +1,85 @@
+{
+  "name": "dryconcrete2",
+  "target": "/Game/Maps/Rough_assets/dryconcrete2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/Rough_assets/dryconcrete_basecolor.dryconcrete_basecolor",
+    "/Game/Maps/Rough_assets/dryconcrete_normal.dryconcrete_normal",
+    "/Game/Maps/Rough_assets/dryconcrete_roughness.dryconcrete_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "dryconcrete2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'dryconcrete2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/Rough_assets/dryconcrete2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'dryconcrete2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/Rough_assets/dryconcrete2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'dryconcrete2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/Rough_assets/dryconcrete2.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "50296EED-4C8478A9-41ED019F-DAC871DD"
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "name": "M_green-cheese-moon",
+  "target": "/Game/Maps/DM-Essence/M_green-cheese-moon",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/green-cheese-moon.green-cheese-moon",
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Skies/Textures/T_Face_PlanetMask1.T_Face_PlanetMask1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_green-cheese-moon",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_green-cheese-moon:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_green-cheese-moon.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_green-cheese-moon:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_green-cheese-moon.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_green-cheese-moon:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_green-cheese-moon.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_green-cheese-moon:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_green-cheese-moon.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "76700A4B-4F347E63-84FD20B3-B0C47DD6"
+    }
+  }
+}

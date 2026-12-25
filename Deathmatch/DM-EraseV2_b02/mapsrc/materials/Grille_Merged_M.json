@@ -1,0 +1,86 @@
+{
+  "name": "Grille_Merged_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Misc/Grille_Merged_M",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Grille_Merged_N.Grille_Merged_N",
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Grille_Merged_T.Grille_Merged_T"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Grille_Merged_M",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Erase_Master_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Erase_Master_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Grille_Merged_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Grille_Merged_N.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Grille_Merged_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Grille_Merged_T.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint Primary B",
+          "ParameterValue": {
+            "R": 0.385,
+            "G": 0.385,
+            "B": 0.385,
+            "A": 0.85098,
+            "Hex": "D9A7A7A7"
+          },
+          "ExpressionGUID": "2DE2E6FC-45FDBF63-8CEEBDB9-AB1C577A"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.62,
+            "G": 0.4595,
+            "B": 0.279,
+            "A": 1.0,
+            "Hex": "CFB590"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Main Map Colour",
+        "value": false,
+        "overridden": true,
+        "guid": "B899FFF9445CF661934CABB11D4CBA06"
+      }
+    ],
+    "componentMasks": []
+  }
+}

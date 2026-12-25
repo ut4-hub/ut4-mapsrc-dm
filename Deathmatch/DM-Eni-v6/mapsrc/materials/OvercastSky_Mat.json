@@ -1,0 +1,60 @@
+{
+  "name": "OvercastSky_Mat",
+  "target": "/Game/rePete/Maps/DM-Eni/ShellAssets/OvercastSky_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/OvercastSky.OvercastSky"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "OvercastSky_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OvercastSky_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/rePete/Maps/DM-Eni/ShellAssets/OvercastSky_Mat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'OvercastSky_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/rePete/Maps/DM-Eni/ShellAssets/OvercastSky_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'OvercastSky_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/rePete/Maps/DM-Eni/ShellAssets/OvercastSky_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'OvercastSky_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/rePete/Maps/DM-Eni/ShellAssets/OvercastSky_Mat.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "62CCD55A-4D53B779-0774BF8A-C988AA73"
+    }
+  }
+}

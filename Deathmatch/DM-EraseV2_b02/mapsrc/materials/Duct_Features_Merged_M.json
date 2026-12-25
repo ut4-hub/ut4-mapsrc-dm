@@ -1,0 +1,96 @@
+{
+  "name": "Duct_Features_Merged_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Walls/Duct_Features_Merged_M",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Walls/Duct_Features_Merged_T.Duct_Features_Merged_T",
+    "/Game/Maps/DM-Erase/Assets/Materials/Walls/Skirting_B_Merged_Tone_Map_T.Skirting_B_Merged_Tone_Map_T"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Duct_Features_Merged_M",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Erase_Master_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Erase_Master_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MEtal01 Roughness Max",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "FC4DDD25-4C7CA05E-95D6CAA0-0EBA4456"
+        },
+        {
+          "ParameterName": "Metal01 Roughness Min",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "7A1C4211-4DD7902D-498F8FB4-F667C131"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Duct_Features_Merged_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Walls/Duct_Features_Merged_T.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Tone Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Skirting_B_Merged_Tone_Map_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Walls/Skirting_B_Merged_Tone_Map_T.0"
+          },
+          "ExpressionGUID": "DC38E422-464E58C3-1F84A69F-C0D5A3E8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint Primary A",
+          "ParameterValue": {
+            "R": 0.415686,
+            "G": 0.415686,
+            "B": 0.415686,
+            "A": 0.85098,
+            "Hex": "D9ADADAD"
+          },
+          "ExpressionGUID": "7E692A50-4AAF2836-4218F9B9-D8FA0242"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.313726,
+            "G": 0.247059,
+            "B": 0.141176,
+            "A": 1.0,
+            "Hex": "988869"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Two Tone Material",
+        "value": false,
+        "overridden": true,
+        "guid": "CCAF45034DC60EDD7EEA8BB08CE108E7"
+      }
+    ],
+    "componentMasks": []
+  }
+}

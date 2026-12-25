@@ -1,0 +1,82 @@
+{
+  "name": "M_Spotlight_Off",
+  "target": "/Game/RestrictedAssets/crazy/Edge/Materials/M_Spotlight_Off",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/crazy/Edge/Textures/C_SpotLight_D.C_SpotLight_D",
+    "/Game/RestrictedAssets/crazy/Edge/Textures/C_SpotLight_N.C_SpotLight_N",
+    "/Game/RestrictedAssets/crazy/Edge/Textures/C_SpotLight_S.C_SpotLight_S"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Spotlight_Off",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Spotlight_Off:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Edge/Materials/M_Spotlight_Off.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Spotlight_Off:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Edge/Materials/M_Spotlight_Off.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Spotlight_Off:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Edge/Materials/M_Spotlight_Off.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "94F174E8-43235752-6321C3A4-CA787FB3"
+    }
+  }
+}

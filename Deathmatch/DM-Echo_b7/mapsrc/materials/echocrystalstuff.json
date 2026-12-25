@@ -1,0 +1,274 @@
+{
+  "name": "echocrystalstuff",
+  "target": "/Game/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_normals.T_Crystal_normals",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_occlusion.T_Crystal_occlusion",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_thickness.T_Crystal_thickness",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Crystal/T_Crystal_translucency.T_Crystal_translucency",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_D.T_Rock_Basalt_D",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_N.T_Rock_Basalt_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "echocrystalstuff",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_23",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'echocrystalstuff:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'echocrystalstuff:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'echocrystalstuff:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'echocrystalstuff:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'echocrystalstuff:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'echocrystalstuff:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'echocrystalstuff:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'echocrystalstuff:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'echocrystalstuff:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'echocrystalstuff:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'echocrystalstuff:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/echocrystalstuff.17"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BE4FB823-437FB51F-482638B2-1068E4FB"
+    }
+  }
+}

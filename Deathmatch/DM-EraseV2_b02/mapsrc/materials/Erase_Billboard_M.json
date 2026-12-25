@@ -1,0 +1,100 @@
+{
+  "name": "Erase_Billboard_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Misc/Erase_Billboard_M",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Erase_Billboard_N.Erase_Billboard_N",
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Erase_Billboard_T.Erase_Billboard_T",
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Erase_Billboard_Tone_Map_T_copy.Erase_Billboard_Tone_Map_T_copy"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Erase_Billboard_M",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Erase_Master_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Erase_Master_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MEtal01 Roughness Max",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "FC4DDD25-4C7CA05E-95D6CAA0-0EBA4456"
+        },
+        {
+          "ParameterName": "Metal01 Roughness Min",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "7A1C4211-4DD7902D-498F8FB4-F667C131"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Erase_Billboard_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Erase_Billboard_N.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Erase_Billboard_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Erase_Billboard_T.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Tone Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Erase_Billboard_Tone_Map_T_copy'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Erase_Billboard_Tone_Map_T_copy.0"
+          },
+          "ExpressionGUID": "DC38E422-464E58C3-1F84A69F-C0D5A3E8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint Primary A",
+          "ParameterValue": {
+            "R": 0.419608,
+            "G": 0.387811,
+            "B": 0.090858,
+            "A": 0.85098,
+            "Hex": "D9ADA755"
+          },
+          "ExpressionGUID": "7E692A50-4AAF2836-4218F9B9-D8FA0242"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.82,
+            "G": 0.775222,
+            "B": 0.697,
+            "A": 1.0,
+            "Hex": "EAE4DA"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Two Tone Material",
+        "value": true,
+        "overridden": true,
+        "guid": "CCAF45034DC60EDD7EEA8BB08CE108E7"
+      }
+    ],
+    "componentMasks": []
+  }
+}

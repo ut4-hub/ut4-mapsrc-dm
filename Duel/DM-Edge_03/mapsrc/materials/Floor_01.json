@@ -1,0 +1,83 @@
+{
+  "name": "Floor_01",
+  "target": "/Game/RestrictedAssets/crazy/Edge/Materials/Floor_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/crazy/Edge/Textures/C_FloorTile01_N.C_FloorTile01_N",
+    "/Game/RestrictedAssets/crazy/Edge/Textures/C_FloorTile01_S.C_FloorTile01_S",
+    "/Game/RestrictedAssets/crazy/Edge/Textures/C_FloorTile01b_D.C_FloorTile01b_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Floor_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floor_01:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Edge/Materials/Floor_01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floor_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Edge/Materials/Floor_01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Floor_01:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Edge/Materials/Floor_01.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F15B8855-452F4BBE-FC498E96-10C4FCF5"
+    }
+  }
+}

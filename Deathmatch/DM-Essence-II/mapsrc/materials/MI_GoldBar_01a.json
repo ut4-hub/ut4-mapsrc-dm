@@ -1,0 +1,76 @@
+{
+  "name": "MI_GoldBar_01a",
+  "target": "/Game/Maps/DM-Essence/AncientTreasures/Materials/Instances/MI_GoldBar_01a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_GoldBar_02a_ALB.TX_GoldBar_02a_ALB",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_GoldBar_02a_NRM.TX_GoldBar_02a_NRM",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_GoldBar_02a_RMA.TX_GoldBar_02a_RMA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_GoldBar_01a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_MasterMaterial_Simple'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness Multi",
+          "ParameterValue": 0.883236,
+          "ExpressionGUID": "DE2B1291-47255E5F-E3E7B491-4DDDBC34"
+        },
+        {
+          "ParameterName": "Roughness Power",
+          "ParameterValue": 1.783695,
+          "ExpressionGUID": "3B7823E7-4B21F853-0EDD06A7-4CE4B525"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_GoldBar_02a_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_GoldBar_02a_ALB.0"
+          },
+          "ExpressionGUID": "F27AC1DF-43165E91-D13E82BE-A545554A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_GoldBar_02a_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_GoldBar_02a_NRM.0"
+          },
+          "ExpressionGUID": "55F57634-48281E7D-39858C82-191EFF03"
+        },
+        {
+          "ParameterName": "RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_GoldBar_02a_RMA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_GoldBar_02a_RMA.0"
+          },
+          "ExpressionGUID": "4A803260-436F1E61-2B83B1BC-CE9CDB72"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Additional Roughness Controls?",
+        "value": true,
+        "overridden": true,
+        "guid": "8F09F3474068A181FE5F1EB696B3045D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "name": "MI_Tree_Palm_FO",
+  "target": "/Game/Maps/DM-Deserted/Bazaar_Meshingun/MI_Tree_Palm_FO",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Deserted/Bazaar_Meshingun/Environment/Assets/Foliage/Texture/Palm/T_Tree_Palm_Fo_D.T_Tree_Palm_Fo_D",
+    "/Game/Maps/DM-Deserted/Bazaar_Meshingun/Environment/Assets/Foliage/Texture/Palm/T_Tree_Palm_Fo_M.T_Tree_Palm_Fo_M",
+    "/Game/Maps/DM-Deserted/Bazaar_Meshingun/Environment/Assets/Foliage/Texture/Palm/T_Tree_Palm_Fo_N.T_Tree_Palm_Fo_N",
+    "/Game/Maps/DM-Deserted/Bazaar_Meshingun/Environment/Assets/Foliage/Texture/Palm/T_Tree_Palm_Fo_ORS.T_Tree_Palm_Fo_ORS"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Tree_Palm_FO",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MIM_Foliage_GroundCover'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/MIM_Foliage_GroundCover.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "SSSIntensity",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "A298B179-45505584-D488BA9C-E96DAD83"
+        },
+        {
+          "ParameterName": "WindIntensity_1",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "C81DE616-4525F8AC-06ED438F-7A965D5B"
+        },
+        {
+          "ParameterName": "WindIntensity_2",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "40EA35D8-4192F9A8-5922C0BB-6AFBD9B5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tree_Palm_Fo_D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/Environment/Assets/Foliage/Texture/Palm/T_Tree_Palm_Fo_D.0"
+          },
+          "ExpressionGUID": "EEA05926-4BA98372-67A6AAAC-690E5BB3"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tree_Palm_Fo_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/Environment/Assets/Foliage/Texture/Palm/T_Tree_Palm_Fo_N.0"
+          },
+          "ExpressionGUID": "08AF2581-42B5EC90-48FD24A8-B99CB6A4"
+        },
+        {
+          "ParameterName": "ORS",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tree_Palm_Fo_ORS'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/Environment/Assets/Foliage/Texture/Palm/T_Tree_Palm_Fo_ORS.0"
+          },
+          "ExpressionGUID": "E6948CD9-48910196-8BE503BC-45666599"
+        },
+        {
+          "ParameterName": "Wind_Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Tree_Palm_Fo_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/Environment/Assets/Foliage/Texture/Palm/T_Tree_Palm_Fo_M.0"
+          },
+          "ExpressionGUID": "7FE2CA7E-4249EBFB-DA4220A0-6E1DC846"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SSSTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0580145C-4A11B10E-B24E8C98-AE6C9A5D"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "BlendMode": "BLEND_Masked"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Layer2?",
+        "value": false,
+        "overridden": true,
+        "guid": "E290EE8648E80D15071986ABFD6D9ABE"
+      },
+      {
+        "name": "Wind?",
+        "value": true,
+        "overridden": true,
+        "guid": "8059D29A46876A7D6D5D638B11DE49AE"
+      },
+      {
+        "name": "ColorVar?",
+        "value": false,
+        "overridden": true,
+        "guid": "C748DCEE472CFD0A9E28D9869BD90FB0"
+      },
+      {
+        "name": "SSFromDefuse?",
+        "value": true,
+        "overridden": true,
+        "guid": "A03A765D4625461869FD9CBF003245DD"
+      },
+      {
+        "name": "UseUvcord2?",
+        "value": false,
+        "overridden": true,
+        "guid": "00A6CBA247F08D60FFC25296EBB8DE84"
+      }
+    ],
+    "componentMasks": []
+  }
+}

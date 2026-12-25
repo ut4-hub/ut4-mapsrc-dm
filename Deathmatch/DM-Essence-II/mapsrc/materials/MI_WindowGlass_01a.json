@@ -1,0 +1,116 @@
+{
+  "name": "MI_WindowGlass_01a",
+  "target": "/Game/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Material/MI_WindowGlass_01a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Texture/T_WindowGlass_01/T_WindowGlass_01a_D.T_WindowGlass_01a_D",
+    "/Game/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Texture/T_WindowGlass_01/T_WindowGlass_01a_M.T_WindowGlass_01a_M",
+    "/Game/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Texture/T_WindowGlass_01/T_WindowGlass_01a_N.T_WindowGlass_01a_N",
+    "/Game/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Texture/T_WindowGlass_01/T_WindowGlass_01a_ORM.T_WindowGlass_01a_ORM",
+    "/Engine/MapTemplates/Sky/DaylightAmbientCubemap.DaylightAmbientCubemap"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_WindowGlass_01a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_Window'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicMP/IcePalace/MasterMaterials/MM_Window/Material/MM_Window.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnesMAX",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D3E86943-43194A39-A68AFFBB-7DFD1625"
+        },
+        {
+          "ParameterName": "RoughnesMIN",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "35D28AA9-4592CCD1-DC39B698-4359A4B8"
+        },
+        {
+          "ParameterName": "ReflectionIntensity",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "A99A3C5F-4465BA7E-77FE93BB-C740B503"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WindowGlass_01a_D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Texture/T_WindowGlass_01/T_WindowGlass_01a_D.0"
+          },
+          "ExpressionGUID": "B06AFB0E-43EC19A8-3E57A889-3E3A346A"
+        },
+        {
+          "ParameterName": "Height",
+          "ParameterValue": null,
+          "ExpressionGUID": "CA8172AE-44E92884-BB5F6AB3-0301689A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WindowGlass_01a_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Texture/T_WindowGlass_01/T_WindowGlass_01a_N.0"
+          },
+          "ExpressionGUID": "5FDB30F4-40D0E76B-0753B4B3-27255A46"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WindowGlass_01a_ORM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Texture/T_WindowGlass_01/T_WindowGlass_01a_ORM.0"
+          },
+          "ExpressionGUID": "D613732D-4F8AD9E0-9B357995-5A063AD2"
+        },
+        {
+          "ParameterName": "Cubemap",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'DaylightAmbientCubemap'",
+            "ObjectPath": "/Engine/MapTemplates/Sky/DaylightAmbientCubemap"
+          },
+          "ExpressionGUID": "DC0E55AE-4174D57A-62FBAA90-386649E8"
+        },
+        {
+          "ParameterName": "Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WindowGlass_01a_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicMP/IcePalace/Environment/Asset/Texture/T_WindowGlass_01/T_WindowGlass_01a_M.0"
+          },
+          "ExpressionGUID": "9F319DD3-4960B23E-46090890-E7FC2D5F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "AlbedoTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "58C9D7D9-43A864B7-B5EC4593-D09AFB48"
+        },
+        {
+          "ParameterName": "GlassTint",
+          "ParameterValue": {
+            "R": 0.405599,
+            "G": 0.423057,
+            "B": 0.463542,
+            "A": 1.0,
+            "Hex": "ABAEB5"
+          },
+          "ExpressionGUID": "65287C03-455DFA11-739C008E-FA386A3A"
+        }
+      ]
+    }
+  }
+}

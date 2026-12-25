@@ -1,0 +1,81 @@
+{
+  "name": "Puddle_Decal_Master_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Decals/Puddle_Decal_Master_M",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Decals/Puddle_A_T.Puddle_A_T"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Puddle_Decal_Master_M",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Puddle_Decal_Master_M:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Puddle_Decal_Master_M.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Puddle_Decal_Master_M:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Puddle_Decal_Master_M.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "41372208-4BDC4BFF-98FBE8B9-0E3F3A02"
+    }
+  }
+}

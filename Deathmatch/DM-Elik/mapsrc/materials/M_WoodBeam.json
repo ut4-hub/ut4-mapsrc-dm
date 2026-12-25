@@ -1,0 +1,69 @@
+{
+  "name": "M_WoodBeam",
+  "target": "/Game/_Elik/M_WoodBeam",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Elik/T_WoodBeam_D.T_WoodBeam_D",
+    "/Game/_Elik/T_WoodBeam_N.T_WoodBeam_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WoodBeam",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_GlowstickMASTER'",
+        "ObjectPath": "UnrealTournament/Content/_Elik/M_GlowstickMASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "FE01D4A0-4EECD188-865A7B81-BEA7D361"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "C94CD603-45E6B644-E1DE52B6-B8EB486A"
+        },
+        {
+          "ParameterName": "Normal dept",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "44971B05-47A5EE20-D4C0E4BC-CE00C83A"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "FA304B19-4911CB65-0E927390-132CD537"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodBeam_D'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_WoodBeam_D.0"
+          },
+          "ExpressionGUID": "4AEF2B20-4736B255-E0A92592-2709FD59"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodBeam_N'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_WoodBeam_N.0"
+          },
+          "ExpressionGUID": "18B01905-49EA8AAA-7986C1BD-DF2FB768"
+        }
+      ]
+    }
+  }
+}

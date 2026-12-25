@@ -1,0 +1,75 @@
+{
+  "name": "Erase_M_ConcteteTile",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Walls/Erase_M_ConcteteTile",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Tunnel_Base.T_Tunnel_Base",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Tunnel_Base_N.T_Tunnel_Base_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Erase_M_ConcteteTile",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 32,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Erase_M_ConcteteTile:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Walls/Erase_M_ConcteteTile.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Erase_M_ConcteteTile:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Walls/Erase_M_ConcteteTile.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Erase_M_ConcteteTile:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Walls/Erase_M_ConcteteTile.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "034A4A02-4E75CF22-711E379C-6A5255BD"
+    }
+  }
+}

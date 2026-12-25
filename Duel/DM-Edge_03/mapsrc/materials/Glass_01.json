@@ -1,0 +1,84 @@
+{
+  "name": "Glass_01",
+  "target": "/Game/RestrictedAssets/crazy/Edge/Materials/Glass_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/crazy/Edge/Textures/C_Glass_R-Diffuse_G-Opacity_B-Spec.C_Glass_R-Diffuse_G-Opacity_B-Spec",
+    "/Game/RestrictedAssets/crazy/Edge/Textures/C_Leaking_S.C_Leaking_S"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Glass_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 608,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Glass_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Edge/Materials/Glass_01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Glass_01:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Edge/Materials/Glass_01.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F6158138-44793473-8429458F-2FD74ED2"
+    }
+  }
+}

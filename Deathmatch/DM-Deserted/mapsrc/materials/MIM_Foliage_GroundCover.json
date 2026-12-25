@@ -1,0 +1,150 @@
+{
+  "name": "MIM_Foliage_GroundCover",
+  "target": "/Game/Maps/DM-Deserted/Bazaar_Meshingun/MIM_Foliage_GroundCover",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Engine/EngineResources/DefaultTexture.DefaultTexture",
+    "/Game/Maps/DM-Deserted/Bazaar_Meshingun/BaseFlattenNormalMap.BaseFlattenNormalMap",
+    "/Game/Maps/DM-Deserted/Bazaar_Meshingun/Gray.Gray",
+    "/Game/Maps/DM-Deserted/Bazaar_Meshingun/Master_Material/MasterShader_Meshingun/Texture/Utility/T_Height_H.T_Height_H",
+    "/Game/Maps/DM-Deserted/Bazaar_Meshingun/Master_Material/MasterShader_Meshingun/Texture/Utility/T_Mask_ORM.T_Mask_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MIM_Foliage_GroundCover",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_Foliage_GroundCover'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/MM_Foliage_GroundCover.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "2_BlendPower",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A3820CA8-494CEBAD-4C350CBD-7558D086"
+        },
+        {
+          "ParameterName": "2_HeightIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E5650030-4D36C54B-AC3885A1-EEEF047E"
+        },
+        {
+          "ParameterName": "Wind speed",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "105FFDE3-4690E6EA-015D38A9-2C04B140"
+        },
+        {
+          "ParameterName": "WindIntensity_1",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C81DE616-4525F8AC-06ED438F-7A965D5B"
+        },
+        {
+          "ParameterName": "WindIntensity_2",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "40EA35D8-4192F9A8-5922C0BB-6AFBD9B5"
+        },
+        {
+          "ParameterName": "WindwaveSize_2",
+          "ParameterValue": 10000.0,
+          "ExpressionGUID": "08413367-4C34C965-2B2DA495-65B6F5CF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DefaultTexture'",
+            "ObjectPath": "/Engine/EngineResources/DefaultTexture"
+          },
+          "ExpressionGUID": "EEA05926-4BA98372-67A6AAAC-690E5BB3"
+        },
+        {
+          "ParameterName": "2.Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Gray'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/Gray.0"
+          },
+          "ExpressionGUID": "EEC165C7-45E23717-3BF20AAC-34EA4BE7"
+        },
+        {
+          "ParameterName": "2.Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Height_H'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/Master_Material/MasterShader_Meshingun/Texture/Utility/T_Height_H.0"
+          },
+          "ExpressionGUID": "5FAF05F1-4B02FA5A-3DD34EBC-D249E219"
+        },
+        {
+          "ParameterName": "2.Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BaseFlattenNormalMap'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/BaseFlattenNormalMap.0"
+          },
+          "ExpressionGUID": "90FEFFB7-4C5594F9-D750D586-21EB9707"
+        },
+        {
+          "ParameterName": "2.ORM(E)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mask_ORM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deserted/Bazaar_Meshingun/Master_Material/MasterShader_Meshingun/Texture/Utility/T_Mask_ORM.0"
+          },
+          "ExpressionGUID": "5FB49E99-41C5EFED-E9684093-00B417F4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "2_EmissiveColor",
+          "ParameterValue": {
+            "R": 0.138432,
+            "G": 0.502887,
+            "B": 0.991102,
+            "A": 1.0,
+            "Hex": "68BCFE"
+          },
+          "ExpressionGUID": "B6791BE8-42712F3B-609FAD91-9B3974EB"
+        },
+        {
+          "ParameterName": "Wind Direction",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 1.689944,
+            "B": 0.150108,
+            "A": 0.0,
+            "Hex": "00FF6C"
+          },
+          "ExpressionGUID": "156A00D9-46EAEF11-13BA0AA1-62212D51"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Emissive?",
+        "value": true,
+        "overridden": true,
+        "guid": "F2FCBEAE47F60BB3B524838B278582DA"
+      },
+      {
+        "name": "Layer2?",
+        "value": false,
+        "overridden": true,
+        "guid": "E290EE8648E80D15071986ABFD6D9ABE"
+      },
+      {
+        "name": "2.AlphaMask?",
+        "value": true,
+        "overridden": true,
+        "guid": "7E0570164A807E2DA3D66B97FDE85D6D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

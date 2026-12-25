@@ -1,0 +1,165 @@
+{
+  "name": "M_Keyhole_Trench2",
+  "target": "/Game/Maps/DM-Eliminator/Infiltrator/Env/Underground/Keyhole/Material/M_Keyhole_Trench2",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Keyhole_Trench2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 80,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Keyhole_Trench2:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Infiltrator/Env/Underground/Keyhole/Material/M_Keyhole_Trench2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Keyhole_Trench2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Infiltrator/Env/Underground/Keyhole/Material/M_Keyhole_Trench2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Keyhole_Trench2:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Infiltrator/Env/Underground/Keyhole/Material/M_Keyhole_Trench2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Keyhole_Trench2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Infiltrator/Env/Underground/Keyhole/Material/M_Keyhole_Trench2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Keyhole_Trench2:MaterialExpressionMaterialFunctionCall_97'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Infiltrator/Env/Underground/Keyhole/Material/M_Keyhole_Trench2.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0CB6A00C-4C9DAA28-3E45E5BB-F2B6AAD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ModulateRoughness'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Infiltrator/MatLayerBlend_ModulateRoughness.0"
+          }
+        },
+        {
+          "StateId": "3CE063ED-4AD0BAD0-FDE40CB9-486F95B2",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_UNV_Wet01'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Infiltrator/Env/Materials/MaterialLayers/UNV/Wet/ML_UNV_Wet01.5"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "2DC83A8C-469D3CBC-C41EC480-211C4FDA",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_Concrete_Wall05'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Infiltrator/Env/Infrastructure/Concrete/MaterialLayers/ML_Infil1_Concrete_Wall05.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6D8F232D-45B84802-7CF5E898-9DCF1B60"
+    }
+  }
+}

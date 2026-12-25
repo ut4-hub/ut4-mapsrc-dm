@@ -1,0 +1,244 @@
+{
+  "name": "M_Water",
+  "target": "/Game/_Elik/M_Water",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_CaveWall_N.T_Cave_CaveWall_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_FlowMap_N.T_Cave_FlowMap_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/T_Cave_Water_Fluid01_N.T_Cave_Water_Fluid01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Water",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_17",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Water:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Water:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Water:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Water:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_Water.12"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "BE959437-487E0ACC-74190E8F-91DE5CAB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_TangentSpaceFlow'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/MF_TangentSpaceFlow.1"
+          }
+        },
+        {
+          "StateId": "BE959437-487E0ACC-74190E8F-91DE5CAB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_TangentSpaceFlow'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/MF_TangentSpaceFlow.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2B631503-415CD03F-B121E2BB-616DCBB9"
+    }
+  }
+}

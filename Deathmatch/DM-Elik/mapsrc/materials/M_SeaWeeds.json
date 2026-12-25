@@ -1,0 +1,73 @@
+{
+  "name": "M_SeaWeeds",
+  "target": "/Game/_Elik/M_SeaWeeds",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Seaweeds/Seaweed_Cluster_Hero_Atlas_Normal_Tex.Seaweed_Cluster_Hero_Atlas_Normal_Tex",
+    "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Seaweeds/Seaweed_Cluster_Hero_Atlas_Tex.Seaweed_Cluster_Hero_Atlas_Tex"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SeaWeeds",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LeafPileMASTER'",
+        "ObjectPath": "UnrealTournament/Content/_Elik/M_LeafPileMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Sine 1",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A139B34B-42E7B254-1AC561B2-E8030465"
+        },
+        {
+          "ParameterName": "Sine 2",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "9CCCF704-4636A95F-C67BF995-AF644BCA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Seaweed_Cluster_Hero_Atlas_Tex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Seaweeds/Seaweed_Cluster_Hero_Atlas_Tex"
+          },
+          "ExpressionGUID": "E7819404-46C44537-DE28C794-01C13B8E"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Seaweed_Cluster_Hero_Atlas_Normal_Tex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Meshes/SpeedTree/Seaweeds/Seaweed_Cluster_Hero_Atlas_Normal_Tex"
+          },
+          "ExpressionGUID": "EEFCB14B-47DD0D16-91563A8D-4AF8649E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": true,
+        "overridden": true,
+        "guid": "8D7945C2460763A207207C93F43CF08D"
+      },
+      {
+        "name": "Use Vertex Offset",
+        "value": true,
+        "overridden": true,
+        "guid": "531B20AB4FED5151ED170C887D55E3FC"
+      }
+    ],
+    "componentMasks": []
+  }
+}

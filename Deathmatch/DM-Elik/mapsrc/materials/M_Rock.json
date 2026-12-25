@@ -1,0 +1,75 @@
+{
+  "name": "M_Rock",
+  "target": "/Game/_Elik/M_Rock",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Elik/T_Rock_M.T_Rock_M",
+    "/Game/_Elik/T_Rock_N.T_Rock_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Rock",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_RockMASTERMoss'",
+        "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Depth Fade Distance",
+          "ParameterValue": 25.0,
+          "ExpressionGUID": "B49B20DD-4D0D870A-ED358FA9-EA5CB1E8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_M'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_Rock_M.0"
+          },
+          "ExpressionGUID": "22AA2D62-47070DEE-F19D928F-9A1B8630"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_N'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_Rock_N.0"
+          },
+          "ExpressionGUID": "612192D9-420A47A3-6CAFB9B4-2E8FBD74"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "N Intensity",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 3.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "7C0E123E-4D16E33E-E7FED98B-3E1C72B6"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": true,
+        "overridden": true,
+        "guid": "D7FD0FCD41BD6AA093C2E38225B84B28"
+      }
+    ],
+    "componentMasks": []
+  }
+}

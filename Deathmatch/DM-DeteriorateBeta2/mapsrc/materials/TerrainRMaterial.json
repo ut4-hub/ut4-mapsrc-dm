@@ -1,0 +1,130 @@
+{
+  "name": "TerrainRMaterial",
+  "target": "/Game/Maps/TerrainRMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/FloorRockNorm_01.FloorRockNorm_01",
+    "/Game/Maps/ground_flr01ar.ground_flr01ar",
+    "/Game/Maps/ground_flr02ar.ground_flr02ar",
+    "/Game/Maps/ground_Sand01AR.ground_Sand01AR",
+    "/Game/Maps/rockNorm_01.rockNorm_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TerrainRMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'TerrainRMaterial:MaterialExpressionLandscapeLayerBlend_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'TerrainRMaterial:MaterialExpressionLandscapeLayerBlend_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'TerrainRMaterial:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TerrainRMaterial:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TerrainRMaterial:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TerrainRMaterial:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'TerrainRMaterial:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TerrainRMaterial:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TerrainRMaterial:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'TerrainRMaterial:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/TerrainRMaterial.5"
+        }
+      ],
+      "StateId": "A0D6F78C-4D3CDAFB-60840BA6-D91D684F"
+    }
+  }
+}

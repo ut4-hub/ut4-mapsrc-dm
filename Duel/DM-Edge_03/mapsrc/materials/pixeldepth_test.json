@@ -1,0 +1,65 @@
+{
+  "name": "pixeldepth_test",
+  "target": "/Game/RestrictedAssets/crazy/Battalion/mats/pixeldepth_test",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "pixeldepth_test",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'pixeldepth_test:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/crazy/Battalion/mats/pixeldepth_test.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9EE4BD6-4065C442-7A521F95-79D6C328",
+          "Function": {
+            "ObjectName": "MaterialFunction'Distance_Blend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Particles/Distance_Blend"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BB89C11E-4E435717-96E902A8-A26E03E8"
+    }
+  }
+}

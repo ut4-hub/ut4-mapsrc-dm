@@ -1,0 +1,145 @@
+{
+  "name": "M_Decal_Stain5",
+  "target": "/Game/RestrictedAssets/Environments/Echo_fjaru/meshtime/M_Decal_Stain5",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain.T_Decal_Stain",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Stain_1.T_Decal_Stain_1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Floor_Stain_1.T_Floor_Stain_1",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Floor_Stain_1_N.T_Floor_Stain_1_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Stain_Splatter_N.T_Stain_Splatter_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Stain5",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_21",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_Stain5:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/meshtime/M_Decal_Stain5.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Stain5:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/meshtime/M_Decal_Stain5.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Stain5:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/meshtime/M_Decal_Stain5.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Stain5:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/meshtime/M_Decal_Stain5.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Stain5:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/meshtime/M_Decal_Stain5.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Stain5:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/meshtime/M_Decal_Stain5.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Stain5:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Echo_fjaru/meshtime/M_Decal_Stain5.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E75566A1-46452D2A-FFAF8D9C-AA3C37A8",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_ColorBurn'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_ColorBurn"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "386AF04F-473A6E32-066DD6AE-39B2A93E"
+    }
+  }
+}

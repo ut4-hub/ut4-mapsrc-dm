@@ -1,0 +1,324 @@
+{
+  "name": "MM_MasterMaterial_Simple",
+  "target": "/Game/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/Utility/TX_Fill_01a_ALB.TX_Fill_01a_ALB",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/Utility/TX_Fill_01a_H.TX_Fill_01a_H",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/Utility/TX_Fill_01a_NRM.TX_Fill_01a_NRM",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/Utility/TX_Fill_01a_RMA.TX_Fill_01a_RMA"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MM_MasterMaterial_Simple",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_22",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_31",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_28",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_32",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMakeMaterialAttributes_0"
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 576,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_MasterMaterial_Simple:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_MasterMaterial_Simple:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_MasterMaterial_Simple:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_MasterMaterial_Simple:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_MasterMaterial_Simple:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_MasterMaterial_Simple:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.41"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_MasterMaterial_Simple:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_MasterMaterial_Simple:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_MasterMaterial_Simple:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.42"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_MasterMaterial_Simple:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.43"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticSwitchParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MM_MasterMaterial_Simple:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_MasterMaterial_Simple:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_MasterMaterial_Simple:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_MasterMaterial_Simple:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_MasterMaterial_Simple:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticBoolParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticBoolParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MM_MasterMaterial_Simple:MaterialExpressionStaticBoolParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.16"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "EEAFBDA7-49227CDB-851767A1-FD76AEA7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Fresnel_01a'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Functions/MF_Fresnel_01a.0"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "2323414A-4A6735D2-E4C465B9-46D6BDA8"
+    }
+  }
+}

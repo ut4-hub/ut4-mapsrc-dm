@@ -1,0 +1,47 @@
+{
+  "name": "Skybox",
+  "target": "/Game/Y2021A-Y2-LD-PineappleArmy/UnrealTournament/Content/Y2021A-Y2-LD-PineappleArmy/Victor/StaticMeshes/Skybox",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Y2021A-Y2-LD-PineappleArmy/UnrealTournament/Content/Y2021A-Y2-LD-PineappleArmy/Victor/StaticMeshes/LevelSkybox.LevelSkybox"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Skybox",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameterCube_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'Skybox:MaterialExpressionTextureSampleParameterCube_2'",
+          "ObjectPath": "UnrealTournament/Content/Y2021A-Y2-LD-PineappleArmy/UnrealTournament/Content/Y2021A-Y2-LD-PineappleArmy/Victor/StaticMeshes/Skybox.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6C97C446-43D5617E-1865F1AC-4AE8E09B"
+    }
+  }
+}

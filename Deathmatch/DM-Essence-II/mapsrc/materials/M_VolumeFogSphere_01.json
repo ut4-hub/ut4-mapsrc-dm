@@ -1,0 +1,145 @@
+{
+  "name": "M_VolumeFogSphere_01",
+  "target": "/Game/Maps/DM-Essence/M_VolumeFogSphere_01",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_VolumeFogSphere_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bDisableDepthTest": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 832,
+      "EditorY": -112,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_VolumeFogSphere_01:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VolumeFogSphere_01:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VolumeFogSphere_01:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VolumeFogSphere_01:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VolumeFogSphere_01:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VolumeFogSphere_01:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VolumeFogSphere_01:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VolumeFogSphere_01:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VolumeFogSphere_01:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/M_VolumeFogSphere_01.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "D1411423-475C3565-4F4B7CA6-4F65AC75",
+          "Function": {
+            "ObjectName": "MaterialFunction'SphereGradient-3D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/SphereGradient-3D.2"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "488C2388-4E2B06EC-787D80AD-C4617C45",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionWithScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/WorldPositionWithScale"
+          }
+        },
+        {
+          "StateId": "C55AD2A5-430D280F-DC32C885-6897955F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldPositionBehindTranslucency'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/UVs/WorldPositionBehindTranslucency"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "bUseTranslucencyVertexFog": false,
+      "StateId": "F284A5EC-42A3DB3B-B30CC292-989810EA"
+    }
+  }
+}

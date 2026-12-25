@@ -1,0 +1,84 @@
+{
+  "name": "M_Tree",
+  "target": "/Game/_Elik/M_Tree",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Wood_Inner_N.T_Wood_Inner_N",
+    "/Game/RestrictedAssets/MaterialLayers/wood/T_Wood01_D.T_Wood01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Tree",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_GlowstickMASTER'",
+        "ObjectPath": "UnrealTournament/Content/_Elik/M_GlowstickMASTER.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "FE01D4A0-4EECD188-865A7B81-BEA7D361"
+        },
+        {
+          "ParameterName": "D scale X",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "D752499C-4B20BED1-683448AA-ACAAB90F"
+        },
+        {
+          "ParameterName": "D scale Y",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "8C2C0049-4C3B94E8-4D5D409C-D4AE75C3"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "C94CD603-45E6B644-E1DE52B6-B8EB486A"
+        },
+        {
+          "ParameterName": "N scale X",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "79D2DF72-4356B95C-6DEC9FAC-116C8C88"
+        },
+        {
+          "ParameterName": "N scale Y",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "6DEFC677-408A9C52-74D2E7B5-CD9BB751"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "FA304B19-4911CB65-0E927390-132CD537"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Wood01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/MaterialLayers/wood/T_Wood01_D.0"
+          },
+          "ExpressionGUID": "4AEF2B20-4736B255-E0A92592-2709FD59"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Wood_Inner_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Wood/T_Wood_Inner_N"
+          },
+          "ExpressionGUID": "18B01905-49EA8AAA-7986C1BD-DF2FB768"
+        }
+      ]
+    }
+  }
+}

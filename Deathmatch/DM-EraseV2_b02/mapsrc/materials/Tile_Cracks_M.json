@@ -1,0 +1,71 @@
+{
+  "name": "Tile_Cracks_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Decals/Tile_Cracks_M",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Decals/Tile_Cracks_T.Tile_Cracks_T"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Tile_Cracks_M",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Erase_Grime_Decal_Master_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Erase_Grime_Decal_Master_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Map Intensity",
+          "ParameterValue": -5.0,
+          "ExpressionGUID": "182CBC33-44D9C0C2-4283BBB0-ED5778A7"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "AF3C33A2-44BC92B5-27DE4E9B-37746663"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaterialExpressionTextureSampleParameter2D_6",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Tile_Cracks_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Decals/Tile_Cracks_T.0"
+          },
+          "ExpressionGUID": "E2D2E658-492122C7-241629A1-AF14645E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Colour",
+          "ParameterValue": {
+            "R": 0.129412,
+            "G": 0.119742,
+            "B": 0.065199,
+            "A": 1.0,
+            "Hex": "656148"
+          },
+          "ExpressionGUID": "E7FFDABF-4CF1A33D-2211A9AC-625723F0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Normal Map",
+        "value": true,
+        "overridden": true,
+        "guid": "0FC217694CD57F594B87CEB83D545B00"
+      }
+    ],
+    "componentMasks": []
+  }
+}

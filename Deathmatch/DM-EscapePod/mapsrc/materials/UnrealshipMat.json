@@ -1,0 +1,120 @@
+{
+  "name": "UnrealshipMat",
+  "target": "/Game/ZMESHES/ZMATERIALS/UnrealshipMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/unrealship1low_unrealship1_BaseColor.unrealship1low_unrealship1_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/unrealship1low_unrealship1_Height.unrealship1low_unrealship1_Height",
+    "/Game/ZMESHES/ZMATERIALS/unrealship1low_unrealship1_Metallic.unrealship1low_unrealship1_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/unrealship1low_unrealship1_Normal.unrealship1low_unrealship1_Normal",
+    "/Game/ZMESHES/ZMATERIALS/unrealship1low_unrealship1_Roughness.unrealship1low_unrealship1_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UnrealshipMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UnrealshipMat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/UnrealshipMat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UnrealshipMat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/UnrealshipMat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UnrealshipMat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/UnrealshipMat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UnrealshipMat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/UnrealshipMat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UnrealshipMat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/UnrealshipMat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F07CC5A3-4D578BE3-0BF1DB9D-EA5F9317"
+    }
+  }
+}

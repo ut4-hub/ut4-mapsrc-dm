@@ -1,0 +1,90 @@
+{
+  "name": "M_SnowBlowing",
+  "target": "/Game/_Elik/M_SnowBlowing",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/TilingNoise03.TilingNoise03",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Effects/Textures/Smoke/T_SmokeSubUV_8X8_02.T_SmokeSubUV_8X8_02",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Smoke/T_TilingClouds_01.T_TilingClouds_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SnowBlowing",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SnowBlowing:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_SnowBlowing.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SnowBlowing:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_SnowBlowing.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SnowBlowing:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_SnowBlowing.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E633BFF0-4A839563-EF0C4BB4-C44AA065"
+    }
+  }
+}

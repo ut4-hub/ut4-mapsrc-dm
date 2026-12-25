@@ -1,0 +1,59 @@
+{
+  "name": "MI_WoodCarving",
+  "target": "/Game/Maps/DM-Essence/Slay/MI_WoodCarving",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/Slay/WoodenBarrel/T_WoodCarving_BC.T_WoodCarving_BC",
+    "/Game/Maps/DM-Essence/Slay/WoodenBarrel/T_WoodCarving_N.T_WoodCarving_N",
+    "/Game/Maps/DM-Essence/Slay/WoodenBarrel/T_WoodCarving_ORM.T_WoodCarving_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_WoodCarving",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_StandardPOM'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Slay/MasterMaterials/Standard_POM/M_StandardPOM.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Occlusion Bias",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4CB94CAB-47BBA2A9-99143384-77F04544"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodCarving_BC'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Slay/WoodenBarrel/T_WoodCarving_BC.0"
+          },
+          "ExpressionGUID": "CAE0A1EB-42B0BBFE-5C91A382-5911A3F6"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodCarving_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Slay/WoodenBarrel/T_WoodCarving_N.0"
+          },
+          "ExpressionGUID": "6626B36E-48CA3F76-C2DF4EAE-D3F3AF64"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WoodCarving_ORM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Slay/WoodenBarrel/T_WoodCarving_ORM.0"
+          },
+          "ExpressionGUID": "39D75C8C-431F95AD-CAC6C0B1-BF51A36D"
+        }
+      ]
+    }
+  }
+}

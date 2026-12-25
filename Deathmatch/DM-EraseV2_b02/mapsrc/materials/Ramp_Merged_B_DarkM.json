@@ -1,0 +1,81 @@
+{
+  "name": "Ramp_Merged_B_DarkM",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Misc/Ramp_Merged_B_DarkM",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Ramp_Merged_B_T.Ramp_Merged_B_T",
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Ramp_Merged_N.Ramp_Merged_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Ramp_Merged_B_DarkM",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Erase_Master_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Erase_Master_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Ramp_Merged_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Ramp_Merged_N.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Ramp_Merged_B_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Ramp_Merged_B_T.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint Primary A",
+          "ParameterValue": {
+            "R": 0.156863,
+            "G": 0.156863,
+            "B": 0.156863,
+            "A": 1.0,
+            "Hex": "6E6E6E"
+          },
+          "ExpressionGUID": "7E692A50-4AAF2836-4218F9B9-D8FA0242"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.819608,
+            "G": 0.776471,
+            "B": 0.698039,
+            "A": 1.0,
+            "Hex": "EAE4DA"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use two masks",
+        "value": true,
+        "overridden": true,
+        "guid": "1CF27B6C40CB670862291881A1C868F1"
+      }
+    ],
+    "componentMasks": []
+  }
+}

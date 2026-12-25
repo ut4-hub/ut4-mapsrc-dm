@@ -1,0 +1,111 @@
+{
+  "name": "M_RockLarge01MossWet",
+  "target": "/Game/_Elik/M_RockLarge01MossWet",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Elik/T_RockLarge01_M.T_RockLarge01_M",
+    "/Game/_Elik/T_RockLarge01_N.T_RockLarge01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_RockLarge01MossWet",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_RockMASTERMoss'",
+        "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Core Darkness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "C46D45E2-49EBA982-BBA67292-380A092B"
+        },
+        {
+          "ParameterName": "Edge Brightness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "41850593-4D65A269-6115F0B6-4AAA72A5"
+        },
+        {
+          "ParameterName": "Edge Power",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "CE3A0B00-4980EC2A-2B6C4E99-319C4489"
+        },
+        {
+          "ParameterName": "MainRockRoughness max",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "4A9CD7FE-4915ECD2-645A7998-F6514D5A"
+        },
+        {
+          "ParameterName": "MainRockRoughness min",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "81FBF53D-49F657FB-CD27AB9A-D2CABD27"
+        },
+        {
+          "ParameterName": "MossRoughness max",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AC59BDC4-43C9333A-039217B3-38584631"
+        },
+        {
+          "ParameterName": "MossRoughness min",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "69E18570-4D2EB3E5-6DACF0A5-AA498A76"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RockLarge01_M'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_RockLarge01_M.0"
+          },
+          "ExpressionGUID": "22AA2D62-47070DEE-F19D928F-9A1B8630"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RockLarge01_N'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_RockLarge01_N.0"
+          },
+          "ExpressionGUID": "612192D9-420A47A3-6CAFB9B4-2E8FBD74"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "N Intensity",
+          "ParameterValue": {
+            "R": 2.0,
+            "G": 2.0,
+            "B": 2.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "7C0E123E-4D16E33E-E7FED98B-3E1C72B6"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": true,
+        "overridden": true,
+        "guid": "D7FD0FCD41BD6AA093C2E38225B84B28"
+      },
+      {
+        "name": "VertexPaintWetness_Switch",
+        "value": true,
+        "overridden": true,
+        "guid": "7B00A43A4CAC13B43F40858CE7564583"
+      }
+    ],
+    "componentMasks": []
+  }
+}

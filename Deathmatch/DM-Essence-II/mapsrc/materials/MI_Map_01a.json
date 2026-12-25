@@ -1,0 +1,70 @@
+{
+  "name": "MI_Map_01a",
+  "target": "/Game/Maps/DM-Essence/AncientTreasures/Materials/Instances/MI_Map_01a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_Map_01a_ALB.TX_Map_01a_ALB",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_Map_01a_NRM.TX_Map_01a_NRM",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_Map_01a_RMA.TX_Map_01a_RMA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Map_01a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_MasterMaterial_Simple'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Map_01a_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_Map_01a_ALB.0"
+          },
+          "ExpressionGUID": "F27AC1DF-43165E91-D13E82BE-A545554A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Map_01a_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_Map_01a_NRM.0"
+          },
+          "ExpressionGUID": "55F57634-48281E7D-39858C82-191EFF03"
+        },
+        {
+          "ParameterName": "RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Map_01a_RMA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_Map_01a_RMA.0"
+          },
+          "ExpressionGUID": "4A803260-436F1E61-2B83B1BC-CE9CDB72"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Opacity",
+        "value": true,
+        "overridden": true,
+        "guid": "3D8EFCBB4A02067D6D42E18B634A9F9E"
+      }
+    ],
+    "componentMasks": []
+  }
+}

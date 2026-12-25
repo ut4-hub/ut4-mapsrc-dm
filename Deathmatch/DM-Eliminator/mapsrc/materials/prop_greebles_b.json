@@ -1,0 +1,107 @@
+{
+  "name": "prop_greebles_b",
+  "target": "/Game/Maps/DM-Eliminator/prop_greebles_b",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Eliminator/prop_greebles_b_d.prop_greebles_b_d",
+    "/Game/Maps/DM-Eliminator/prop_greebles_b_mask.prop_greebles_b_mask",
+    "/Game/Maps/DM-Eliminator/prop_greebles_b_n.prop_greebles_b_n"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "prop_greebles_b",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Master_Props_A'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Master_Props_A.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MetallicValue",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "25BB2B7E-4DAE0943-6F3C1BAD-033E3A9E"
+        },
+        {
+          "ParameterName": "OcclusionMultiply",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5A2A2B01-43487C60-E1847E9B-D28E59DC"
+        },
+        {
+          "ParameterName": "RoughnessMultiply",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "E688F677-47A5F14F-BD5647BF-94EFC0A8"
+        },
+        {
+          "ParameterName": "RoughnessValue",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "D38AC930-402F6AD6-B87847B8-DCADA89F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'prop_greebles_b_d'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/prop_greebles_b_d.0"
+          },
+          "ExpressionGUID": "60F25BBF-4479B65E-C8F48587-E8067DE6"
+        },
+        {
+          "ParameterName": "MaskMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'prop_greebles_b_mask'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/prop_greebles_b_mask.0"
+          },
+          "ExpressionGUID": "54F8EE52-4D147760-B24859A5-C011C53D"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'prop_greebles_b_n'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/prop_greebles_b_n.0"
+          },
+          "ExpressionGUID": "D2A02F4D-4CB1ADBD-6C4AD9BB-5FC09C6A"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseDiffuseMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "8C020E3A4E196271A75BE2B2027AE73B"
+      },
+      {
+        "name": "UseMetallicMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "BA0CA5E64B9A7706EB906EABEE3581D8"
+      },
+      {
+        "name": "UseOcclusionMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "53D4E7884E5839B899E25FB4942B7D15"
+      },
+      {
+        "name": "UseRoughnessMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "6B82728D49D9355C254E3CBEA0209EFD"
+      }
+    ],
+    "componentMasks": []
+  }
+}

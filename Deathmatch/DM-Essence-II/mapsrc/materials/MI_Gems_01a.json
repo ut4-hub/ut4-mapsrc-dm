@@ -1,0 +1,127 @@
+{
+  "name": "MI_Gems_01a",
+  "target": "/Game/Maps/DM-Essence/AncientTreasures/Materials/Instances/MI_Gems_01a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_Gems_01a_ALB.TX_Gems_01a_ALB",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_Gems_01a_NRM.TX_Gems_01a_NRM",
+    "/Game/Maps/DM-Essence/AncientTreasures/Textures/TX_Gems_01a_RMA.TX_Gems_01a_RMA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Gems_01a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_MasterMaterial_Simple'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Materials/Masters/MM_MasterMaterial_Simple.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Fresnel Multiply",
+          "ParameterValue": 0.270931,
+          "ExpressionGUID": "1FCD73FB-46EBA0F8-6A354EBD-DDE28B8D"
+        },
+        {
+          "ParameterName": "Fresnel Power",
+          "ParameterValue": 2.362362,
+          "ExpressionGUID": "3A32FF21-400A80F3-D9BC82AA-A279EE1E"
+        },
+        {
+          "ParameterName": "Inner Fresnel Brightness",
+          "ParameterValue": 318.24387,
+          "ExpressionGUID": "C34062EA-4C4BA642-2DA105B5-B5463F23"
+        },
+        {
+          "ParameterName": "Metalness Value",
+          "ParameterValue": 0.515376,
+          "ExpressionGUID": "5F02AE24-49C519D5-2F1E30A1-341FF286"
+        },
+        {
+          "ParameterName": "Normal Multi",
+          "ParameterValue": 0.094509,
+          "ExpressionGUID": "129EC662-4BFEFA04-3499A6AD-E98499B8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Gems_01a_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_Gems_01a_ALB.0"
+          },
+          "ExpressionGUID": "F27AC1DF-43165E91-D13E82BE-A545554A"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Gems_01a_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_Gems_01a_NRM.0"
+          },
+          "ExpressionGUID": "55F57634-48281E7D-39858C82-191EFF03"
+        },
+        {
+          "ParameterName": "RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Gems_01a_RMA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/AncientTreasures/Textures/TX_Gems_01a_RMA.0"
+          },
+          "ExpressionGUID": "4A803260-436F1E61-2B83B1BC-CE9CDB72"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Albedo Color Tint",
+          "ParameterValue": {
+            "R": 0.225816,
+            "G": 0.40625,
+            "B": 0.288097,
+            "A": 0.0,
+            "Hex": "83AB92"
+          },
+          "ExpressionGUID": "E1325EDA-470B3E5C-40C1E8BD-ED4BBF66"
+        },
+        {
+          "ParameterName": "Fresnel Color",
+          "ParameterValue": {
+            "R": 0.119792,
+            "G": 0.119792,
+            "B": 0.119792,
+            "A": 1.0,
+            "Hex": "616161"
+          },
+          "ExpressionGUID": "DF09299A-45E3E71C-A3922F88-35EA3621"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Fresnel",
+        "value": true,
+        "overridden": true,
+        "guid": "CBAD4F8D4F529C2276C17088CC42DFE2"
+      },
+      {
+        "name": "Invert Fresnel",
+        "value": true,
+        "overridden": true,
+        "guid": "8B09599F4CBC637ECC798D9F41243CED"
+      },
+      {
+        "name": "Metalness Map?",
+        "value": false,
+        "overridden": true,
+        "guid": "F6D6464D40C940F5685669BCD32E5D83"
+      }
+    ],
+    "componentMasks": []
+  }
+}

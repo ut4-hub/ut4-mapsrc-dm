@@ -1,0 +1,161 @@
+{
+  "name": "DecaRocks",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/DecaRocks",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/RockDecal10baseColor.RockDecal10baseColor",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/RockDecal10normal.RockDecal10normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_MungeRock01.T_MungeRock01",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/T_CloudScape_01_Mask.T_CloudScape_01_Mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DecaRocks",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_33",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_32",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DecaRocks:MaterialExpressionMaterialFunctionCall_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/DecaRocks.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecaRocks:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/DecaRocks.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecaRocks:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/DecaRocks.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecaRocks:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/DecaRocks.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecaRocks:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/DecaRocks.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecaRocks:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/Ground/Decals/DecaRocks.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "29F4D318-494BCE7C-9B8B4F93-7B7750CB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Mud'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/MF_Mud"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "6FA2CF75-4BC9EF9C-81DE93BC-223ED59C",
+          "Function": {
+            "ObjectName": "MaterialFunction'UV_by_ObjectSize'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialLayers/UV_by_ObjectSize"
+          }
+        },
+        {
+          "StateId": "86C9338E-4057D8E9-2E08A793-303771FF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Pebbles'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/MF_Pebbles"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "E25C0CC3-493F7016-51FFA4B0-EFB74097",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_Outside'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/MPC_Outside"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2F632EE6-414B139B-68459886-D9638DBF"
+    }
+  }
+}

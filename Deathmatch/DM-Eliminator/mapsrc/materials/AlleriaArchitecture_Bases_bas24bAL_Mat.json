@@ -1,0 +1,139 @@
+{
+  "name": "AlleriaArchitecture_Bases_bas24bAL_Mat",
+  "target": "/Game/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL.AlleriaArchitecture_Bases_bas24bAL",
+    "/Game/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL_N.AlleriaArchitecture_Bases_bas24bAL_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AlleriaArchitecture_Bases_bas24bAL_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_124",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_103",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_225",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_107",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AlleriaArchitecture_Bases_bas24bAL_Mat:MaterialExpressionMaterialFunctionCall_103'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AlleriaArchitecture_Bases_bas24bAL_Mat:MaterialExpressionMaterialFunctionCall_107'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlleriaArchitecture_Bases_bas24bAL_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlleriaArchitecture_Bases_bas24bAL_Mat:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Bases_bas24bAL_Mat:MaterialExpressionScalarParameter_126'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlleriaArchitecture_Bases_bas24bAL_Mat:MaterialExpressionScalarParameter_142'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/AlleriaArchitecture_Bases_bas24bAL_Mat.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FF827CDB-48517856-96320F85-D5A9B6A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Env/Infil1_Background/Material/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7D53961B-453802A9-E72EE891-3DE2C3B9"
+    }
+  }
+}

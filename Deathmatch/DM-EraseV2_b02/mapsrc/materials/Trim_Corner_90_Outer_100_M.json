@@ -1,0 +1,57 @@
+{
+  "name": "Trim_Corner_90_Outer_100_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Trim/Trim_Corner_90_Outer_100_M",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Trim/Trim_Corner_90_Outer_100_N.Trim_Corner_90_Outer_100_N",
+    "/Game/Maps/DM-Erase/Assets/Materials/Trim/Trim_Corner_90_Outer_100_T.Trim_Corner_90_Outer_100_T"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Trim_Corner_90_Outer_100_M",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Erase_Master_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Erase_Master_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Trim_Corner_90_Outer_100_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Trim/Trim_Corner_90_Outer_100_N.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Trim_Corner_90_Outer_100_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Trim/Trim_Corner_90_Outer_100_T.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Main Map Colour",
+        "value": false,
+        "overridden": true,
+        "guid": "B899FFF9445CF661934CABB11D4CBA06"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "name": "M_Throne_Exterior_DoorArch",
+  "target": "/Game/Maps/DM-Essence/Elemental/M_Throne_Exterior_DoorArch",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/Elemental/Textures/M_DoorArchway_M.M_DoorArchway_M",
+    "/Game/Maps/DM-Essence/Elemental/Textures/T_Throne_Exterior_DoorArch_D.T_Throne_Exterior_DoorArch_D",
+    "/Game/Maps/DM-Essence/Elemental/Textures/T_Throne_Exterior_DoorArch_N.T_Throne_Exterior_DoorArch_N",
+    "/Game/Maps/DM-Essence/Elemental/Textures/T_Throne_Exterior_DoorArch_S.T_Throne_Exterior_DoorArch_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Throne_Exterior_DoorArch",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Archtecture_SIMPLE_MASTEER2'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Elemental/M_Archtecture_SIMPLE_MASTEER2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MetalSoftness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "D2E21614-40CEBE81-590402A7-4A9E683F"
+        },
+        {
+          "ParameterName": "DamageBlendRoughnessMax",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "B032B5B3-4E801641-4371CB94-2877EDB7"
+        },
+        {
+          "ParameterName": "DamageBlendRoughnessMin",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "58014120-45BA1F50-6BDD1EB2-29FD965A"
+        },
+        {
+          "ParameterName": "DamageStoneRoughnessMax",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "53174917-448AEF50-4050CA94-FF42D3A5"
+        },
+        {
+          "ParameterName": "DamageStoneRoughnessMin",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "FE6B38E4-4A1AE5A6-BC48359C-39BBE3E1"
+        },
+        {
+          "ParameterName": "MinumumSpecMetal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "7CF48229-472D8DD2-461967A5-4809092F"
+        },
+        {
+          "ParameterName": "SpecularIntensity_Metal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A8643343-4778AB18-6E869885-FACEEDB4"
+        },
+        {
+          "ParameterName": "SpecularPower_Metal",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "CB9AB63D-46129AB6-77507287-A9800931"
+        },
+        {
+          "ParameterName": "SpecularPower_Stone",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "1AAA1F08-4C14D1AC-B571C299-D5351104"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Exterior_DoorArch_D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Elemental/Textures/T_Throne_Exterior_DoorArch_D.0"
+          },
+          "ExpressionGUID": "2C4131D7-4271E011-51016792-03A5A603"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Exterior_DoorArch_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Elemental/Textures/T_Throne_Exterior_DoorArch_N.0"
+          },
+          "ExpressionGUID": "2935AD2F-48627319-8595D683-135E5004"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Throne_Exterior_DoorArch_S'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Elemental/Textures/T_Throne_Exterior_DoorArch_S.0"
+          },
+          "ExpressionGUID": "18079D6E-40B4C01F-A8E6EAAF-239B2D15"
+        },
+        {
+          "ParameterName": "StoneMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'M_DoorArchway_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/Elemental/Textures/M_DoorArchway_M.0"
+          },
+          "ExpressionGUID": "7473AB2C-4A0D76DB-2D4416A2-F5EDED8A"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Damage",
+        "value": true,
+        "overridden": true,
+        "guid": "796BDC0F4D8F9D5835577788DF7CF736"
+      },
+      {
+        "name": "UseMetallicOveride",
+        "value": true,
+        "overridden": true,
+        "guid": "52C87B9D4F3FC0F666530787C0758603"
+      },
+      {
+        "name": "AllMetal",
+        "value": true,
+        "overridden": true,
+        "guid": "B28142484248FD74A27D8EA3B09653CB"
+      }
+    ],
+    "componentMasks": []
+  }
+}

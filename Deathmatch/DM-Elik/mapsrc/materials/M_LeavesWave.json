@@ -1,0 +1,73 @@
+{
+  "name": "M_LeavesWave",
+  "target": "/Game/_Elik/M_LeavesWave",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Elik/T_Leaves_D.T_Leaves_D",
+    "/Game/_Elik/T_Leaves_N.T_Leaves_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_LeavesWave",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LeafPileMASTER'",
+        "ObjectPath": "UnrealTournament/Content/_Elik/M_LeafPileMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Sine 1",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "A139B34B-42E7B254-1AC561B2-E8030465"
+        },
+        {
+          "ParameterName": "Sine 2",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "9CCCF704-4636A95F-C67BF995-AF644BCA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Leaves_D'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_Leaves_D.0"
+          },
+          "ExpressionGUID": "E7819404-46C44537-DE28C794-01C13B8E"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Leaves_N'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_Leaves_N.0"
+          },
+          "ExpressionGUID": "EEFCB14B-47DD0D16-91563A8D-4AF8649E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": false,
+        "overridden": true,
+        "guid": "8D7945C2460763A207207C93F43CF08D"
+      },
+      {
+        "name": "Use vertex offset",
+        "value": true,
+        "overridden": true,
+        "guid": "531B20AB4FED5151ED170C887D55E3FC"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "name": "Rock003mat2",
+  "target": "/Game/ZMESHES/ZMATERIALS/Rock003mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/rocklowpolly3_PolySphere_BaseColor.rocklowpolly3_PolySphere_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/rocklowpolly3_PolySphere_Height.rocklowpolly3_PolySphere_Height",
+    "/Game/ZMESHES/ZMATERIALS/rocklowpolly3_PolySphere_Metallic.rocklowpolly3_PolySphere_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/rocklowpolly3_PolySphere_Normal.rocklowpolly3_PolySphere_Normal",
+    "/Game/ZMESHES/ZMATERIALS/rocklowpolly3_PolySphere_Roughness.rocklowpolly3_PolySphere_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Rock003mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 192,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock003mat2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Rock003mat2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock003mat2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Rock003mat2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock003mat2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Rock003mat2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock003mat2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Rock003mat2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Rock003mat2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Rock003mat2.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CFA3C3E0-4B51B2F7-53AA718D-4688D5A3"
+    }
+  }
+}

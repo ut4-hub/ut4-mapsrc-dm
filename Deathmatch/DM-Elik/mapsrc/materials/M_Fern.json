@@ -1,0 +1,93 @@
+{
+  "name": "M_Fern",
+  "target": "/Game/_Elik/M_Fern",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Elik/T_Fern_D.T_Fern_D",
+    "/Game/_Elik/T_Fern_N.T_Fern_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fern",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LeafPileMASTER'",
+        "ObjectPath": "UnrealTournament/Content/_Elik/M_LeafPileMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Depth Fade Distance",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "A39D1218-4C90D062-37472FB4-77C16A6B"
+        },
+        {
+          "ParameterName": "Diffuse boost",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "E440F58E-4C9B7038-EDFD0382-F6819034"
+        },
+        {
+          "ParameterName": "Roughness Max",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "A0EA4F3B-4108C5DF-A9F629B8-3367E50C"
+        },
+        {
+          "ParameterName": "Roughness Min",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "67DD6240-47CC1BD0-D1B57998-30DBD383"
+        },
+        {
+          "ParameterName": "Sine 1",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A139B34B-42E7B254-1AC561B2-E8030465"
+        },
+        {
+          "ParameterName": "Sine 2",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "9CCCF704-4636A95F-C67BF995-AF644BCA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Fern_D'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_Fern_D.0"
+          },
+          "ExpressionGUID": "E7819404-46C44537-DE28C794-01C13B8E"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Fern_N'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/T_Fern_N.0"
+          },
+          "ExpressionGUID": "EEFCB14B-47DD0D16-91563A8D-4AF8649E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": true,
+        "overridden": true,
+        "guid": "8D7945C2460763A207207C93F43CF08D"
+      },
+      {
+        "name": "Use Wind",
+        "value": true,
+        "overridden": true,
+        "guid": "6905F9884AB503ACF55CF5890201BB3F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

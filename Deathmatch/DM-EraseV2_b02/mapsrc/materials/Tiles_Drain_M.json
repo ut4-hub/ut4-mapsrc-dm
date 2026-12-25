@@ -1,0 +1,91 @@
+{
+  "name": "Tiles_Drain_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Drain_M",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Floor/Floor_Drain_Tiles_N.Floor_Drain_Tiles_N",
+    "/Game/Maps/DM-Erase/Assets/Materials/Floor/Floor_Drain_Tiles_T.Floor_Drain_Tiles_T"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Tiles_Drain_M",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Tiles_Master_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Map Intensity",
+          "ParameterValue": -3.0,
+          "ExpressionGUID": "05AC7748-4A39335B-62C0EE90-A5DBFFBA"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "6E4975B8-4940C303-EF65B78C-A7FAFF17"
+        },
+        {
+          "ParameterName": "Tile Scaling",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "58C501C1-47CAED5B-C82FBB84-C62939FF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Base Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_Drain_Tiles_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Floor_Drain_Tiles_T.0"
+          },
+          "ExpressionGUID": "02E88A9F-4A2C02A6-C432B2A6-7791F2A2"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_Drain_Tiles_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Floor_Drain_Tiles_N.0"
+          },
+          "ExpressionGUID": "A2CF0DEA-4F76BB75-96321683-E0A4DCA0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 0.81,
+            "G": 0.804295,
+            "B": 0.730141,
+            "A": 1.0,
+            "Hex": "E9E8DE"
+          },
+          "ExpressionGUID": "4858D62D-4245A97E-E599FF98-7ECE5B10"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Metallic Tile",
+        "value": true,
+        "overridden": true,
+        "guid": "BA98A70C476B981C2D85958CC514B59D"
+      },
+      {
+        "name": "Roughness Override",
+        "value": true,
+        "overridden": true,
+        "guid": "ED233BE7403B2BF5AD85259A0DFDD406"
+      }
+    ],
+    "componentMasks": []
+  }
+}

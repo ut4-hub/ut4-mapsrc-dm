@@ -1,0 +1,95 @@
+{
+  "name": "MI_Liandri_Turbine_Rotate_2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Drill/MI_Liandri_Turbine_Rotate_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_B_M.T_Liandri_DrillWhole_B_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_B_N.T_Liandri_DrillWhole_B_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Turbine_Rotate_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rotate Speed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "0A3BEB13-46051EC1-D27DC08C-CE3D56BF"
+        },
+        {
+          "ParameterName": "Grime Mask Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "29D852AC-4C283457-72090985-BD956030"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DrillWhole_B_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_B_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_DrillWhole_B_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_DrillWhole_B_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Rotate Axis",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "0000FF"
+          },
+          "ExpressionGUID": "1E5915C9-455A6447-5CE37A9A-985159A2"
+        },
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.04,
+            "G": 0.04,
+            "B": 0.04,
+            "A": 0.85,
+            "Hex": "D9383838"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Rotate",
+        "value": true,
+        "overridden": true,
+        "guid": "32D09DFC458FF01207946F9154617AA8"
+      }
+    ],
+    "componentMasks": []
+  }
+}

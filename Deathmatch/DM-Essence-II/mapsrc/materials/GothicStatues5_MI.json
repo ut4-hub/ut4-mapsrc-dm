@@ -1,0 +1,75 @@
+{
+  "name": "GothicStatues5_MI",
+  "target": "/Game/Maps/DM-Essence/GothicStatues/Materials/GothicStatues5_MI",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Essence/GothicStatues/Textures/GothicStatues_Third_color_T.GothicStatues_Third_color_T",
+    "/Game/Maps/DM-Essence/GothicStatues/Textures/GothicStatues_Third_gloss_T.GothicStatues_Third_gloss_T",
+    "/Game/Maps/DM-Essence/GothicStatues/Textures/GothicStatues_Third_metalness_T.GothicStatues_Third_metalness_T",
+    "/Game/Maps/DM-Essence/GothicStatues/Textures/GothicStatues_Third_nmap_T.GothicStatues_Third_nmap_T"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "GothicStatues5_MI",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'BaseMaterial_M'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicStatues/Materials/BaseMaterial_M.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'GothicStatues_Third_color_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicStatues/Textures/GothicStatues_Third_color_T.0"
+          },
+          "ExpressionGUID": "2681A469-43ADD6B1-BDE3078F-B486776F"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'GothicStatues_Third_metalness_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicStatues/Textures/GothicStatues_Third_metalness_T.0"
+          },
+          "ExpressionGUID": "C7420CCA-4F286989-C78270BB-0C275ED2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'GothicStatues_Third_nmap_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicStatues/Textures/GothicStatues_Third_nmap_T.0"
+          },
+          "ExpressionGUID": "2CAFDD4D-4C864450-0340978F-B1B290A1"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'GothicStatues_Third_gloss_T'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Essence/GothicStatues/Textures/GothicStatues_Third_gloss_T.0"
+          },
+          "ExpressionGUID": "ADE1B3D6-4B918A32-1A8AA894-870C13CC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Metallic",
+        "value": true,
+        "overridden": true,
+        "guid": "BA1BC76045D3A45813A8D1AEF7346AD0"
+      }
+    ],
+    "componentMasks": []
+  }
+}

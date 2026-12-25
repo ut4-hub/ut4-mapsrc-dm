@@ -1,0 +1,101 @@
+{
+  "name": "Pipe_Inst_2",
+  "target": "/Game/Maps/DM-Eliminator/Pipe/Pipe_Inst_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Eliminator/Pipe/Pipe_Set_01_normals.Pipe_Set_01_normals",
+    "/Game/Maps/DM-Eliminator/Pipe/Pipe_Set_01_occlusion.Pipe_Set_01_occlusion",
+    "/Game/Maps/DM-Eliminator/Pipe/Pipes_Set_01_Mask.Pipes_Set_01_Mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Pipe_Inst_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Master_Pipe'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Pipe/Master_Pipe.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Masked Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5894C180-44B01778-363B4296-581EE8FB"
+        },
+        {
+          "ParameterName": "Masked Roughness",
+          "ParameterValue": 0.336283,
+          "ExpressionGUID": "95C1933B-496249EE-73E4168E-5B0BF04E"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "591296ED-46F13B97-705BCCB8-05CCFF1E"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.282655,
+          "ExpressionGUID": "E7440AB3-47376C86-867AE68D-6BC81236"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Pipe_Set_01_occlusion'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Pipe/Pipe_Set_01_occlusion.0"
+          },
+          "ExpressionGUID": "617F8E97-4D39C7AC-FA1989A3-713B4F87"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Pipes_Set_01_Mask'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Pipe/Pipes_Set_01_Mask.0"
+          },
+          "ExpressionGUID": "891827F0-4F90644F-B15D9E99-92E015EE"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Pipe_Set_01_normals'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/Pipe/Pipe_Set_01_normals.0"
+          },
+          "ExpressionGUID": "78E812B4-496AE6C9-FA56299A-EDDEE49A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Base Color",
+          "ParameterValue": {
+            "R": 0.205,
+            "G": 0.192905,
+            "B": 0.1722,
+            "A": 1.0,
+            "Hex": "7D7973"
+          },
+          "ExpressionGUID": "482BD25D-47754409-18DC139C-D315023B"
+        },
+        {
+          "ParameterName": "Under Color",
+          "ParameterValue": {
+            "R": 0.235,
+            "G": 0.192483,
+            "B": 0.1551,
+            "A": 1.0,
+            "Hex": "85796E"
+          },
+          "ExpressionGUID": "6CCAF87D-40BDAB63-C587E58C-E7FC9F61"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

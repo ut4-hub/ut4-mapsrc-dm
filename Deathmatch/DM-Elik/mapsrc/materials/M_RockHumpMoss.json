@@ -1,0 +1,83 @@
+{
+  "name": "M_RockHumpMoss",
+  "target": "/Game/_Elik/M_RockHumpMoss",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N.T_Cave_Mud_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_RockHumpMoss",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_RockMASTERMoss'",
+        "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Core Darkness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "C46D45E2-49EBA982-BBA67292-380A092B"
+        },
+        {
+          "ParameterName": "Depth Fade Distance",
+          "ParameterValue": 25.0,
+          "ExpressionGUID": "B49B20DD-4D0D870A-ED358FA9-EA5CB1E8"
+        },
+        {
+          "ParameterName": "DetailRockRoughness max",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "5B918872-4CB37759-B8DEF594-383E4DAB"
+        },
+        {
+          "ParameterName": "DetailRockRoughness min",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "BD358BA4-4FF0FD0B-1FA736AB-0B71E14E"
+        },
+        {
+          "ParameterName": "Edge Brightness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "41850593-4D65A269-6115F0B6-4AAA72A5"
+        },
+        {
+          "ParameterName": "MainRockRoughness max",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "4A9CD7FE-4915ECD2-645A7998-F6514D5A"
+        },
+        {
+          "ParameterName": "MainRockRoughness min",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "81FBF53D-49F657FB-CD27AB9A-D2CABD27"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Mud_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N"
+          },
+          "ExpressionGUID": "612192D9-420A47A3-6CAFB9B4-2E8FBD74"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": true,
+        "overridden": true,
+        "guid": "D7FD0FCD41BD6AA093C2E38225B84B28"
+      }
+    ],
+    "componentMasks": []
+  }
+}

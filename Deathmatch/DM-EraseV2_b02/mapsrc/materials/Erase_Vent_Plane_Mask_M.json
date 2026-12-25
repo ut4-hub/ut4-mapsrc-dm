@@ -1,0 +1,71 @@
+{
+  "name": "Erase_Vent_Plane_Mask_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Misc/Erase_Vent_Plane_Mask_M",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Misc/Erase_Vent_Plane_Mask_T.Erase_Vent_Plane_Mask_T"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Erase_Vent_Plane_Mask_M",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Erase_Vent_Plane_Mask_M:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Misc/Erase_Vent_Plane_Mask_M.1"
+        },
+        null,
+        null
+      ],
+      "StateId": "89FFDE51-48BF86A7-28F7FD8F-9C1D2D0C"
+    }
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "name": "Tiles_Master_M",
+  "target": "/Game/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Erase/Assets/Materials/Floor/Erase_T_Concrete_Tiles_Cream.Erase_T_Concrete_Tiles_Cream",
+    "/Game/Maps/DM-Erase/Assets/Materials/Floor/ERASE_T_Concrete_Tiles_M.Erase_T_Concrete_Tiles_M",
+    "/Game/Maps/DM-Erase/Assets/Materials/Floor/ERASE_T_Concrete_Tiles_N.Erase_T_Concrete_Tiles_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Tiles_Master_M",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Tiles_Master_M:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Tiles_Master_M:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Tiles_Master_M:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Tiles_Master_M:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Tiles_Master_M:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Tiles_Master_M:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Tiles_Master_M:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Tiles_Master_M:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Tiles_Master_M:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Tiles_Master_M:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Tiles_Master_M:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Tiles_Master_M:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Tiles_Master_M.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "EB695B63-4896B5E1-68E2F5BF-5346295B",
+          "Function": {
+            "ObjectName": "MaterialFunction'Randomness_Function'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Randomness_Function.0"
+          }
+        },
+        {
+          "StateId": "EB695B63-4896B5E1-68E2F5BF-5346295B",
+          "Function": {
+            "ObjectName": "MaterialFunction'Randomness_Function'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Erase/Assets/Materials/Floor/Randomness_Function.0"
+          }
+        }
+      ],
+      "StateId": "032E43C6-48977D7E-BF7DD99E-3085BB9C"
+    }
+  }
+}

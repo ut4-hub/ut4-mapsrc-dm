@@ -1,0 +1,102 @@
+{
+  "name": "M_Face_FloorBlu1",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Materials/M_Face_FloorBlu1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Textures/T_Facefloor1_D.T_Facefloor1_D",
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Textures/T_Facefloor1_N.T_Facefloor1_N",
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Textures/T_Facefloor1_R.T_Facefloor1_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Face_FloorBlu1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Face_FloorBlu1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Materials/M_Face_FloorBlu1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Face_FloorBlu1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Materials/M_Face_FloorBlu1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Face_FloorBlu1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Materials/M_Face_FloorBlu1.3"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "12B1B3D0-47AA7002-CC3F2FBA-65C36D1C"
+    }
+  }
+}
