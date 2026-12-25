@@ -1,0 +1,269 @@
+{
+  "name": "MI_CastleWall5",
+  "target": "/Game/madandy/Materials/MI_CastleWall5",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M.T_DirtLeakAO_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01_M.T_CastleWall_01_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01a_A.T_CastleWall_01a_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_A.T_CastleWall_01b_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_N.T_CastleWall_01b_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_H.T_Cave_Mud_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N.T_Cave_Mud_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N.T_CliffRock_03_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_CastleWall5",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_CastleWall_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_Power",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "01BBB93E-4BED37A3-C5E341BB-4402A070"
+        },
+        {
+          "ParameterName": "AO_Roughness1",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "F00CDE09-4F93E2CD-2CBB9597-94E5791A"
+        },
+        {
+          "ParameterName": "AO_Roughness2",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "E3197316-4FADB2EE-7DA0B381-62CD4864"
+        },
+        {
+          "ParameterName": "AO_Value",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "71833E30-428A38C1-59307C96-A9F8389B"
+        },
+        {
+          "ParameterName": "AODirtScaleUV",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AE0E0C20-41E34492-571B6CBC-BEB0B11D"
+        },
+        {
+          "ParameterName": "Desaturate",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "F49B636F-412C9F42-73F41984-4E5E1855"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "EmissiveDirtMin",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "2743A139-45C90D9F-8C43D8BB-3EF07AF0"
+        },
+        {
+          "ParameterName": "TexMaskValue",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "372074BD-4C638FFC-B95648B4-4C077F73"
+        },
+        {
+          "ParameterName": "BrightnessBake",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "12061EF2-4CAD8F39-E0F7F0BB-A2C2A5EF"
+        },
+        {
+          "ParameterName": "LightmassDesaturate",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "C06D911F-4F9C4030-C272CF91-1E094034"
+        },
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "E26E789B-4EE114C8-68175699-CEA22C7D"
+        },
+        {
+          "ParameterName": "BlandToCement",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "C827FF9E-4B7D7C52-D4E67B9B-A24A2162"
+        },
+        {
+          "ParameterName": "Concrete_R1",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "44D4A2FB-4244610C-DE565F87-F69F45B1"
+        },
+        {
+          "ParameterName": "Concrete_R2",
+          "ParameterValue": -2.0,
+          "ExpressionGUID": "3615606A-4D6FC7CD-F2715BBB-AF0F5507"
+        },
+        {
+          "ParameterName": "Contrast",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "8E65AC2E-4F441D04-1C6812B5-6271079A"
+        },
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D8783210-4E806E42-1D519D88-10C5F095"
+        },
+        {
+          "ParameterName": "DistanceScale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "4525032E-4D0416B8-64317D89-3622ADDA"
+        },
+        {
+          "ParameterName": "Stones_R1",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "69EC78A4-4C87F811-303C5597-7E2BCA07"
+        },
+        {
+          "ParameterName": "Stones_R2",
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "4103CB71-45DAE4E8-890A39AF-E82B2EF0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "35D65A2B-48154040-09349AB8-01562BCA"
+        },
+        {
+          "ParameterName": "Base_1_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01a_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01a_A"
+          },
+          "ExpressionGUID": "4E2EB72C-48530002-8A2FCDAD-EC92FCE5"
+        },
+        {
+          "ParameterName": "Base_1_M",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01_M"
+          },
+          "ExpressionGUID": "432EC15E-4ED394B4-4C751B8C-15F51038"
+        },
+        {
+          "ParameterName": "Base_1_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01b_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_N"
+          },
+          "ExpressionGUID": "02574AA1-43CBE1F4-C04B2089-012C17CE"
+        },
+        {
+          "ParameterName": "Base_2_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01b_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_A"
+          },
+          "ExpressionGUID": "5DDE9C0D-48ED97FE-9E0D7E9A-5FA618C7"
+        },
+        {
+          "ParameterName": "Base_2_M",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01_M"
+          },
+          "ExpressionGUID": "204B1B11-43799EE1-33A141A2-FA1B4CFC"
+        },
+        {
+          "ParameterName": "Base_2_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01b_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_N"
+          },
+          "ExpressionGUID": "9721C0E0-44B814D9-00DA098A-B9D0404E"
+        },
+        {
+          "ParameterName": "Detail_1_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CastleWall_01b_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_A"
+          },
+          "ExpressionGUID": "8A388B78-42524826-B3525298-79FA7AE3"
+        },
+        {
+          "ParameterName": "Detail_1_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N"
+          },
+          "ExpressionGUID": "F71A0F2E-458A3DC4-82B34D88-DEDDB224"
+        },
+        {
+          "ParameterName": "Detail_2_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Mud_H'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_H"
+          },
+          "ExpressionGUID": "E8212C1D-4FCB3519-7D8CC8B7-409A6D22"
+        },
+        {
+          "ParameterName": "Detail_2_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Mud_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N"
+          },
+          "ExpressionGUID": "FC1601A4-409FD1A0-1FB03CB3-3255ACE8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtOverlay",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B7A3D3E7-4DBAF8AF-E5365C88-02B3B6E8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Simple Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "D312EEB24CD8FE585E055FB4CF5A7BF6"
+      },
+      {
+        "name": "Use Dirt Leak",
+        "value": true,
+        "overridden": true,
+        "guid": "D4ED8E6541295AF26EDEF9AB1AAEF2A7"
+      },
+      {
+        "name": "Use UV VS XYZ World",
+        "value": true,
+        "overridden": true,
+        "guid": "4EE9D00241DAC985664D569AFF81A4E6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

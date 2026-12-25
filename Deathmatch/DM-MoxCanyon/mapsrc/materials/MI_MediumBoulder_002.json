@@ -1,0 +1,76 @@
+{
+  "name": "MI_MediumBoulder_002",
+  "target": "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/Medium_Boulder_002/MI_MediumBoulder_002",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/Medium_Boulder_002/Medium_Boulder_002_D_CC_R.Medium_Boulder_002_D_CC_R",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/Medium_Boulder_002/Medium_Boulder_002_N_4096.Medium_Boulder_002_N_4096",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/SmallRocks_01/T_CliffRockTile_01_N.T_CliffRockTile_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_MediumBoulder_002",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Photoscan_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "D582810A-4479F4D8-8A59BB81-EA652860"
+        },
+        {
+          "ParameterName": "MaxSpec",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "72090492-40CA5ECF-1A3D5DAA-AFED773A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRockTile_01_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/SmallRocks_01/T_CliffRockTile_01_N.0"
+          },
+          "ExpressionGUID": "D0A03550-4E735B08-B78A8ABF-9AF60E92"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Medium_Boulder_002_D_CC_R'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/Medium_Boulder_002/Medium_Boulder_002_D_CC_R.0"
+          },
+          "ExpressionGUID": "342E970B-463F39B5-8D38C89F-928A9C64"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Medium_Boulder_002_N_4096'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/Medium_Boulder_002/Medium_Boulder_002_N_4096.0"
+          },
+          "ExpressionGUID": "E7FC5033-411FAD8E-4D624B8A-47E888A8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "isNewShadingModel",
+        "value": true,
+        "overridden": true,
+        "guid": "B591798146AAFA0E59CEB2A517853DDB"
+      }
+    ],
+    "componentMasks": []
+  }
+}

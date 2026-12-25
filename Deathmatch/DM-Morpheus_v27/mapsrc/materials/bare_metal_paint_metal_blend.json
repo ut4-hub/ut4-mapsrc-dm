@@ -1,0 +1,99 @@
+{
+  "name": "bare_metal_paint_metal_blend",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/bare_metal_paint_metal_blend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/dirt_overlay.dirt_overlay",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/material_mask.material_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "bare_metal_paint_metal_blend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_14"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 448,
+      "EditorY": -96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'bare_metal_paint_metal_blend:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/bare_metal_paint_metal_blend.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'bare_metal_paint_metal_blend:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/bare_metal_paint_metal_blend.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'bare_metal_paint_metal_blend:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/bare_metal_paint_metal_blend.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'bare_metal_paint_metal_blend:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/bare_metal_paint_metal_blend.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'bare_metal_paint_metal_blend:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/bare_metal_paint_metal_blend.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'bare_metal_paint_metal_blend:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/bare_metal_paint_metal_blend.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "7FA5F7EA-447ADF3D-6E1D599B-205FF8B3",
+          "Function": {
+            "ObjectName": "MaterialFunction'bare_metal_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/bare_metal_mat_function.7"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "B580BCB7-428447C7-AC2A759D-33DAD495",
+          "Function": {
+            "ObjectName": "MaterialFunction'metal_paint_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/metal_paint_mat_function.8"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "55553C48-420CE7FF-8F6A69B8-4CBE1419"
+    }
+  }
+}

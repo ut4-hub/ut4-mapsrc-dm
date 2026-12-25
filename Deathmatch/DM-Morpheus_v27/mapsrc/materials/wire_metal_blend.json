@@ -1,0 +1,85 @@
+{
+  "name": "wire_metal_blend",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/wires/wire_metal_blend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/wires/mask.mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "wire_metal_blend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'wire_metal_blend:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/wires/wire_metal_blend.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'wire_metal_blend:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/wires/wire_metal_blend.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'wire_metal_blend:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/wires/wire_metal_blend.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'wire_metal_blend:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/wires/wire_metal_blend.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "948BB8DF-44A8F322-9F77DB91-A7BD20F4",
+          "Function": {
+            "ObjectName": "MaterialFunction'wires_funct'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/wires/wires_funct.4"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "7FA5F7EA-447ADF3D-6E1D599B-205FF8B3",
+          "Function": {
+            "ObjectName": "MaterialFunction'bare_metal_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/bare_metal_mat_function.7"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "0F3571A5-4B1ABB88-0BF9F88E-BD8CECCA"
+    }
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "name": "flag_mat",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/canvas/normal.normal",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/diffuse.diffuse",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_colour_mask.flag_colour_mask",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/tangent_normals.tangent_normals"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "flag_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithClothing": true,
+      "EditorX": 80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'flag_mat:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'flag_mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'flag_mat:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'flag_mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'flag_mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'flag_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'flag_mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'flag_mat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'flag_mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/flag/flag_mat.9"
+        }
+      ],
+      "StateId": "ABC26A73-41DDD723-818409BE-58AB2899"
+    }
+  }
+}

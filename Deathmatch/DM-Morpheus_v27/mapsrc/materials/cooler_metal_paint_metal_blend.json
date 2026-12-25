@@ -1,0 +1,99 @@
+{
+  "name": "cooler_metal_paint_metal_blend",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/cooler/cooler_metal_paint_metal_blend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/dirt_overlay.dirt_overlay",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/stairs/material_mask.material_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "cooler_metal_paint_metal_blend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_14"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 448,
+      "EditorY": -96,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cooler_metal_paint_metal_blend:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cooler/cooler_metal_paint_metal_blend.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cooler_metal_paint_metal_blend:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cooler/cooler_metal_paint_metal_blend.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'cooler_metal_paint_metal_blend:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cooler/cooler_metal_paint_metal_blend.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cooler_metal_paint_metal_blend:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cooler/cooler_metal_paint_metal_blend.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'cooler_metal_paint_metal_blend:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cooler/cooler_metal_paint_metal_blend.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cooler_metal_paint_metal_blend:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cooler/cooler_metal_paint_metal_blend.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "7FA5F7EA-447ADF3D-6E1D599B-205FF8B3",
+          "Function": {
+            "ObjectName": "MaterialFunction'bare_metal_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/bare_metal_mat_function.7"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "DEA2D10A-4024211E-B81B21B4-284AC058",
+          "Function": {
+            "ObjectName": "MaterialFunction'cooler_metal_paint_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cooler/cooler_metal_paint_mat_function.9"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "C1A3313F-4152821A-0CAF2480-283DE5D4"
+    }
+  }
+}

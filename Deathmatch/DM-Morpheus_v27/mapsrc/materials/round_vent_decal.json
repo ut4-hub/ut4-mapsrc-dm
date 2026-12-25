@@ -1,0 +1,141 @@
+{
+  "name": "round_vent_decal",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/decals/round_vent_decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/decals/circle_mask.circle_mask",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/decals/vent.vent",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/decals/vent_normal.vent_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "round_vent_decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 96,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'round_vent_decal:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/decals/round_vent_decal.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'round_vent_decal:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/decals/round_vent_decal.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'round_vent_decal:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/decals/round_vent_decal.3"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "20A61FA0-4B5F73FA-96E9C3BB-BCA145AA"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "chrome_paint_blend_mat",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/pipes/chrome_paint_blend_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/pipes/2_fitting_mask.2_fitting_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "chrome_paint_blend_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_17"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'chrome_paint_blend_mat:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/pipes/chrome_paint_blend_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'chrome_paint_blend_mat:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/pipes/chrome_paint_blend_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'chrome_paint_blend_mat:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/pipes/chrome_paint_blend_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'chrome_paint_blend_mat:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/pipes/chrome_paint_blend_mat.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "0F760671-4B56B847-325A2DAC-FEC6FC1C",
+          "Function": {
+            "ObjectName": "MaterialFunction'chrome_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/chrome_function.7"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "E359EF51-4AD8910B-0CF237A8-FD43DDDB",
+          "Function": {
+            "ObjectName": "MaterialFunction'white_paint_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/pipes/white_paint_mat_function.8"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "761883B9-4969A241-E494C0B9-19BC6F7A"
+    }
+  }
+}

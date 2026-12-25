@@ -1,0 +1,54 @@
+{
+  "name": "Sand_City_Wood_Door",
+  "target": "/Game/RestrictedAssets/Maps/P4V/Ties_de_Groot/Materials/Sand_City_Wood_Door",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/WoodDoor/Artifact_Doorway_Wood_Trims_D.Artifact_Doorway_Wood_Trims_D",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/WoodDoor/Artifact_Doorway_Wood_Trims_N.Artifact_Doorway_Wood_Trims_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Sand_City_Wood_Door",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Wood'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Wood"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Chill_WoodDoor_MASTER'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/WoodDoor/M_Chill_WoodDoor_MASTER"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Mult",
+          "ParameterValue": 3.362612,
+          "ExpressionGUID": "4F1F2341-4250F291-6B77AABB-D983D64E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Artifact_Doorway_Wood_Trims_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/WoodDoor/Artifact_Doorway_Wood_Trims_D"
+          },
+          "ExpressionGUID": "C4C1985D-4C354914-7A9BC495-C2AD018D"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Artifact_Doorway_Wood_Trims_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/WoodDoor/Artifact_Doorway_Wood_Trims_N"
+          },
+          "ExpressionGUID": "0AE4B6A2-4A640F11-67824295-BA481568"
+        }
+      ]
+    }
+  }
+}

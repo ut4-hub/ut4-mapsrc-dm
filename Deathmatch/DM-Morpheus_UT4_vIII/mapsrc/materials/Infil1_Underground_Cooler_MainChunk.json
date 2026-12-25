@@ -1,0 +1,91 @@
+{
+  "name": "Infil1_Underground_Cooler_MainChunk",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Materials/Infil1_Underground_Cooler_MainChunk",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Texture/T_Infil1_Underground_Cooler_M.T_Infil1_Underground_Cooler_M",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Textures/MainChunk_normals.MainChunk_normals"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Infil1_Underground_Cooler_MainChunk",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_Metal_GenericMetal03'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Surfaces/Metal/M_Metal_GenericMetal03.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseRoughnessMAX",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "585C49F6-482A67E9-61D11DAF-A2ECD782"
+        },
+        {
+          "ParameterName": "BaseRoughnessMIN",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "246D8105-4193A095-868E96A6-74E00D0C"
+        },
+        {
+          "ParameterName": "MaskModulationTiling",
+          "ParameterValue": 16.0,
+          "ExpressionGUID": "748983CD-43FB3D89-507AB9BA-DD5B060B"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "GlobalNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'MainChunk_normals'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Textures/MainChunk_normals.0"
+          },
+          "ExpressionGUID": "26483CAD-4E9835D9-7AA00BB4-1C3CDA80"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Infil1_Underground_Cooler_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Texture/T_Infil1_Underground_Cooler_M.0"
+          },
+          "ExpressionGUID": "7895F0FB-41593A0A-B5D019BA-B95248A7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.5,
+            "Hex": "7FFFFFFF"
+          },
+          "ExpressionGUID": "0C970249-403B7160-B5C6B5A1-6C9E72DA"
+        },
+        {
+          "ParameterName": "MaskIntensity",
+          "ParameterValue": {
+            "R": 0.2,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "7CFFFF"
+          },
+          "ExpressionGUID": "6098BCF9-41CDD034-6A4B78BF-01B260BD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "MaskChannelUV1",
+        "value": true,
+        "overridden": true,
+        "guid": "6FF774FC43C5F1212FDE2DBB7636C9DA"
+      }
+    ],
+    "componentMasks": []
+  }
+}

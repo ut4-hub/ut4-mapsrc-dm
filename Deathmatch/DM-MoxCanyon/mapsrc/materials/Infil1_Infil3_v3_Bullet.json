@@ -1,0 +1,156 @@
+{
+  "name": "Infil1_Infil3_v3_Bullet",
+  "target": "/Game/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Bullet",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Barrel_normals.Infil1_Infil3_v3_Barrel_normals",
+    "/Game/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Barrel_occlusion.Infil1_Infil3_v3_Barrel_occlusion"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Infil1_Infil3_v3_Bullet",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_41",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_40",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 192,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Infil1_Infil3_v3_Bullet:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Bullet.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Infil1_Infil3_v3_Bullet:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Bullet.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Infil1_Infil3_v3_Bullet:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Bullet.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Infil1_Infil3_v3_Bullet:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Bullet.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Infil1_Infil3_v3_Bullet:MaterialExpressionMaterialFunctionCall_104'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Bullet.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Infil1_Infil3_v3_Bullet:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Bullet.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Infil1_Infil3_v3_Bullet:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Infil/Weapons/Infil1_Infil3_v3_Bullet.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "8EC0E730-45CEFC80-E76E02B8-9FDC70EB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_AO'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AO"
+          }
+        },
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "EFD1D293-4575BBBF-9C34F29F-DAB99501",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_City_Brass'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Infil/Env/ML_Infil1_City_Brass.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BBEE5119-449DF77C-756067A4-CB595225"
+    }
+  }
+}

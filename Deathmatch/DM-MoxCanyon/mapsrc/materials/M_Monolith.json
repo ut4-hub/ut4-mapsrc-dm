@@ -1,0 +1,276 @@
+{
+  "name": "M_Monolith",
+  "target": "/Game/Maps/DM-Canyon/Assets/Materials/M_Monolith",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Monolith_M.T_Monolith_M",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Ornament_D.T_Ornament_D",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Ornament_N.T_Ornament_N",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Rock_N.T_Rock_N",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Sand_N2.T_Sand_N2",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_StoneBrickWall_AO.T_StoneBrickWall_AO",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_StoneBrickWall_D.T_StoneBrickWall_D",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_StoneBrickWall_M.T_StoneBrickWall_M",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_StoneBrickWall_N.T_StoneBrickWall_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Monolith",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_22",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_24",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_25",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Monolith:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Monolith:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Monolith:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Monolith:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Monolith:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Monolith:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Monolith:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Monolith:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_Monolith.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "95426260-432E91B5-4935FDBA-08DA2387"
+    }
+  }
+}

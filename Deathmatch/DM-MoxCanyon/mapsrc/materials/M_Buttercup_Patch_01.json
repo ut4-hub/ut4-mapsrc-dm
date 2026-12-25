@@ -1,0 +1,292 @@
+{
+  "name": "M_Buttercup_Patch_01",
+  "target": "/Game/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/T_Buttercup_Patch_01_D.T_Buttercup_Patch_01_D",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/T_Buttercup_Patch_01_M.T_Buttercup_Patch_01_M",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/FieldScabious/T_SwirlNoise.T_SwirlNoise",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Foliage/Textures/T_FlowerGradient.T_FlowerGradient"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Buttercup_Patch_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_33",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_34",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_47",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_35",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 528,
+      "EditorY": -1120,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Buttercup_Patch_01:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Buttercup_Patch_01:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Buttercup_Patch_01:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Buttercup_Patch_01:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Buttercup_Patch_01:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Buttercup_Patch_01:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Buttercup_Patch_01:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Buttercup_Patch_01:MaterialExpressionMaterialFunctionCall_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Buttercup_Patch_01:MaterialExpressionScalarParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Buttercup_Patch_01:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Buttercup_Patch_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Foliage/Flowers/Buttercup/M_Buttercup_Patch_01.11"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3BAEF58A-4D27F597-8395C080-404987EC",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldCoords-XY'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/MaterialFunctions/WorldCoords-XY.0"
+          }
+        },
+        {
+          "StateId": "F24E7B70-4E3F45B5-71C51DB9-55BFD4B6",
+          "Function": {
+            "ObjectName": "MaterialFunction'PivotPainter_PerObjectData'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/PivotPainter/PivotPainter_PerObjectData"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "StateId": "75851BFB-472F59EA-3815E5A3-27AFEEAD"
+    }
+  }
+}

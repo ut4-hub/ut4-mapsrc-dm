@@ -1,0 +1,115 @@
+{
+  "name": "clean_conc_mat",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_conc_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean.clean",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_normal.clean_normal",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_spec.clean_spec",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/detail_normal.detail_normal",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/discolouration.discolouration",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/noisy_mask.noisy_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "clean_conc_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 288,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'clean_conc_mat:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_conc_mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'clean_conc_mat:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_conc_mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'clean_conc_mat:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_conc_mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'clean_conc_mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_conc_mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'clean_conc_mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_conc_mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'clean_conc_mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_conc_mat.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'clean_conc_mat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/clean_conc_mat.6"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "484FCDC2-49D820A9-C707889D-1D9A2929"
+    }
+  }
+}

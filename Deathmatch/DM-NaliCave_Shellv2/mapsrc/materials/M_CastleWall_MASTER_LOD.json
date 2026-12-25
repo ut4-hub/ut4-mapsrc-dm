@@ -1,0 +1,485 @@
+{
+  "name": "M_CastleWall_MASTER_LOD",
+  "target": "/Game/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Character/Malcom_New/Textures/T_Pore_Specular.T_Pore_Specular",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01_MBias.T_CastleWall_01_MBias",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01a_ABias.T_CastleWall_01a_ABias",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_ABias.T_CastleWall_01b_ABias",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleWall/T_CastleWall_01b_NBias.T_CastleWall_01b_NBias",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_HBias.T_Cave_Mud_HBias",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_NBias.T_Cave_Mud_NBias",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_NBias.T_CliffRock_03_NBias"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CastleWall_MASTER_LOD",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0"
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bFullyRough": true,
+      "EditorX": 3840,
+      "EditorY": 2720,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CastleWall_MASTER_LOD:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CastleWall_MASTER_LOD:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CastleWall_MASTER_LOD:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CastleWall_MASTER_LOD:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CastleWall_MASTER_LOD:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CastleWall_MASTER_LOD:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CastleWall_MASTER_LOD:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CastleWall_MASTER_LOD:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CastleWall_MASTER_LOD:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CastleWall_MASTER_LOD:MaterialExpressionFeatureLevelSwitch_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CastleWall_MASTER_LOD:MaterialExpressionFeatureLevelSwitch_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CastleWall_MASTER_LOD:MaterialExpressionFeatureLevelSwitch_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CastleWall_MASTER_LOD:MaterialExpressionFeatureLevelSwitch_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CastleWall_MASTER_LOD:MaterialExpressionFeatureLevelSwitch_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_CastleWall_MASTER_LOD:MaterialExpressionFeatureLevelSwitch_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.36"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_CastleWall_MASTER_LOD:MaterialExpressionTextureObjectParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.38"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_CastleWall_MASTER_LOD:MaterialExpressionQualitySwitch_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Materials/CastleWall/M_CastleWall_MASTER_LOD.15"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EF09C30F-4374C14D-350F35B4-FEF91ED4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LightmassReplace'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_LightmassReplace"
+          }
+        },
+        {
+          "StateId": "05FBB361-4C79855E-4E0D80BE-38B6D71C",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_MossLayer_WorldAligned'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/ML_MossLayer_WorldAligned"
+          }
+        },
+        {
+          "StateId": "D3F3EE7F-4A8928A0-4F8A0FA5-8E603BF1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BreakNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BreakNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "F7DE6DCC-41EF334D-93C133AB-DF92E6E6",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture_Details'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/WorldAlignedTexture_Details"
+          }
+        },
+        {
+          "StateId": "2951014C-4FC299A0-07324EA1-34DD4B58",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_MossGround_02'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/ML_MossGround_02"
+          }
+        },
+        {
+          "StateId": "AAA5B48D-4FD974D8-17FEA29E-18FF1D5F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_CustomOptions'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/Moss/MatLayerBlend_CustomOptions"
+          }
+        },
+        {
+          "StateId": "4DD87306-45012625-AACEC0A2-5C6FCC0E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_ReplaceNormals'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_ReplaceNormals"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "F7DE6DCC-41EF334D-93C133AB-DF92E6E6",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture_Details'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/WorldAlignedTexture_Details"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "F7DE6DCC-41EF334D-93C133AB-DF92E6E6",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture_Details'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/WorldAlignedTexture_Details"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "F33C1556-41548B8D-6BDF87BF-AD5694A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B988CE16-4DF62D32-1B492786-54E49C51",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Leaking'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_Leaking"
+          }
+        },
+        {
+          "StateId": "8433232C-42517FA8-71C049B1-220C05D4",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerpWithTwoHeightMaps'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerpWithTwoHeightMaps"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "535EC217-4F7E5969-F9164D82-AD1C3CF9"
+    }
+  }
+}

@@ -1,0 +1,516 @@
+{
+  "name": "M_Photoscan_Master_WorldVar",
+  "target": "/Game/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/FlatNormal.FlatNormal",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Atmospherics/T_Ice_Noise.T_Ice_Noise",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/Boulder_03/T_Boulder_03_D_CC_R.T_Boulder_03_D_CC_R",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/Boulder_05/T_CliffRock_03_N.T_CliffRock_03_N",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/SmallRocks_01/T_CliffRockTile_03_D.T_CliffRockTile_03_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Photoscan_Master_WorldVar",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Photoscan_Master_WorldVar:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Photoscan_Master_WorldVar:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Photoscan_Master_WorldVar:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Photoscan_Master_WorldVar:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.33"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Photoscan_Master_WorldVar:MaterialExpressionStaticBoolParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.31"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Photoscan_Master_WorldVar:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.42"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Photoscan_Master_WorldVar:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.36"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Photoscan_Master_WorldVar:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.43"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Photoscan_Master_WorldVar:MaterialExpressionStaticBoolParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Photoscan_Master_WorldVar:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.34"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Photoscan_Master_WorldVar:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Photoscan_Master_WorldVar:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.44"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Photoscan_Master_WorldVar:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Photoscan_Master_WorldVar:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Photoscan_Master_WorldVar:MaterialExpressionMaterialFunctionCall_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Photoscan_Master_WorldVar:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master_WorldVar.30"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C03E1611-4120204A-1D71869B-794B12B7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MaterialWetness_Simple'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/MaterialFunctions/MaterialWetness_Simple.3"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "3CB79B24-4BF9B0EB-750D06A8-CD5489B0",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_MossyGround_01'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/MaterialLayers/ML_MossyGround_01.57"
+          }
+        },
+        {
+          "StateId": "3BAEF58A-4D27F597-8395C080-404987EC",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldCoords-XY'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/MaterialFunctions/WorldCoords-XY.0"
+          }
+        },
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        },
+        {
+          "StateId": "F299ECE7-4D12FE3F-B4120FAF-21F5F4A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Grass_MacroMasks'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/MaterialLayers/ML_Grass_MacroMasks.9"
+          }
+        },
+        {
+          "StateId": "7A7CA8A8-4D2472CF-AA326387-EBA2DE06",
+          "Function": {
+            "ObjectName": "MaterialFunction'Swizzle'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "BA0AD67B-41D722D8-BBFE76BE-0ACD27EF",
+          "Function": {
+            "ObjectName": "MaterialFunction'TangentBasis'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/EC/TangentBasis.0"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "3BAEF58A-4D27F597-8395C080-404987EC",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldCoords-XY'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/MaterialFunctions/WorldCoords-XY.0"
+          }
+        },
+        {
+          "StateId": "3BAEF58A-4D27F597-8395C080-404987EC",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldCoords-XY'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/MaterialFunctions/WorldCoords-XY.0"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "15BC83DD-418470DB-227EAFBE-77D8BAE4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_Terrain'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/ParameterCollections/MPC_Terrain.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "63674A1E-49B099FF-EADDC7BA-57B2655A"
+    }
+  }
+}

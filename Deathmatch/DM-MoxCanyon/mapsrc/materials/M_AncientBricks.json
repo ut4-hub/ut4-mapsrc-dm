@@ -1,0 +1,308 @@
+{
+  "name": "M_AncientBricks",
+  "target": "/Game/Maps/DM-Canyon/Assets/Materials/M_AncientBricks",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Assets/Texture/AncientBricks_M.AncientBricks_M",
+    "/Game/Maps/DM-Canyon/Assets/Texture/AncientBricks_N.AncientBricks_N",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_House1_Walls_M.T_House1_Walls_M",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_House1_Walls_N.T_House1_Walls_N",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_MudWall_D.T_MudWall_D",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_MudWall_N.T_MudWall_N",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Rock_D.T_Rock_D",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Rock_N.T_Rock_N",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Sand_D.T_Sand_D",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_Sand_N2.T_Sand_N2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_AncientBricks",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_34",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_18",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AncientBricks:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AncientBricks:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientBricks:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientBricks:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.31"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AncientBricks:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AncientBricks:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AncientBricks:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AncientBricks:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AncientBricks:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AncientBricks:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientBricks:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientBricks:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AncientBricks:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AncientBricks:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.34"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AncientBricks:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AncientBricks:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AncientBricks:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AncientBricks:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AncientBricks:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AncientBricks:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_AncientBricks:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks.29"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "8433232C-42517FA8-71C049B1-220C05D4",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerpWithTwoHeightMaps'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerpWithTwoHeightMaps"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2D4620AF-4D994B8A-D8B6DBBF-A805DD2E"
+    }
+  }
+}

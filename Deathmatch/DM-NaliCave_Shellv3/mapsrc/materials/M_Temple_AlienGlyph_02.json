@@ -1,0 +1,157 @@
+{
+  "name": "M_Temple_AlienGlyph_02",
+  "target": "/Game/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Temple/Textures/Decals/T_Temple_AlienGlyph_01_M.T_Temple_AlienGlyph_01_M",
+    "/Game/RestrictedAssets/Environments/Textures/Rock_Tiling/TilingRock01_D_Bias.TilingRock01_D_Bias",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_LargeStone01_NBias.T_LargeStone01_NBias",
+    "/Game/T_Temple_AlienGlyph_02_N.T_Temple_AlienGlyph_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Temple_AlienGlyph_02",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple_AlienGlyph_02:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Temple_AlienGlyph_02:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple_AlienGlyph_02:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple_AlienGlyph_02:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Temple_AlienGlyph_02:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple_AlienGlyph_02:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple_AlienGlyph_02:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Temple_AlienGlyph_02:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple_AlienGlyph_02:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Temple_AlienGlyph_02:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Temple_AlienGlyph_02:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Temple_AlienGlyph_02:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Temple/Materials/Decals/M_Temple_AlienGlyph_02.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6780856B-44BB815D-0D8137AC-925A9946"
+    }
+  }
+}

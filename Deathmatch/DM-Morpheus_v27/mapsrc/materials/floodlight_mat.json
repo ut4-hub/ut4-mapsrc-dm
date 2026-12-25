@@ -1,0 +1,77 @@
+{
+  "name": "floodlight_mat",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/floodlights/floodlight_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/floodlights/mask.mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "floodlight_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'floodlight_mat:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/floodlights/floodlight_mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'floodlight_mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/floodlights/floodlight_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'floodlight_mat:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/floodlights/floodlight_mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'floodlight_mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/floodlights/floodlight_mat.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8987C600-44D627C9-C47FDE80-46B1DF09",
+          "Function": {
+            "ObjectName": "MaterialFunction'plastic_funct'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/floodlights/plastic_funct.1"
+          }
+        },
+        {
+          "StateId": "7FA5F7EA-447ADF3D-6E1D599B-205FF8B3",
+          "Function": {
+            "ObjectName": "MaterialFunction'bare_metal_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/bare_metal_mat_function.7"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "36673CBD-409DFB3F-C30D85B5-A86D90A0"
+    }
+  }
+}

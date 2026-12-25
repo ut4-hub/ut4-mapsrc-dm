@@ -1,0 +1,77 @@
+{
+  "name": "cable_cover_mat_blend",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/accessories/cable_cover_mat_blend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/accessories/cable_cover_mask.cable_cover_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "cable_cover_mat_blend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cable_cover_mat_blend:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/accessories/cable_cover_mat_blend.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cable_cover_mat_blend:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/accessories/cable_cover_mat_blend.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'cable_cover_mat_blend:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/accessories/cable_cover_mat_blend.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'cable_cover_mat_blend:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/accessories/cable_cover_mat_blend.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "0EF8A730-4F8360FC-8A54C88C-37621000",
+          "Function": {
+            "ObjectName": "MaterialFunction'cable_cover_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/accessories/cable_cover_function.4"
+          }
+        },
+        {
+          "StateId": "56653FC8-40072A12-9993A2BD-1E7072D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'bare_metal_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/accessories/bare_metal_mat_function.9"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "C87E55D0-43BBB3CB-3C35FB91-C19D24FF"
+    }
+  }
+}

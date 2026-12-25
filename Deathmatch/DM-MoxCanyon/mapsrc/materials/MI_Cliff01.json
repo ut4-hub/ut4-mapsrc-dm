@@ -1,0 +1,78 @@
+{
+  "name": "MI_Cliff01",
+  "target": "/Game/Maps/DM-Canyon/Kite/Environments/Cliffs/Cliff01/MI_Cliff01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Kite/Environments/Cliffs/Cliff01/T_Cliff01_D_CC_R.T_Cliff01_D_CC_R",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Cliffs/Cliff01/T_Cliff01_N.T_Cliff01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Cliff01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Photoscan_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D582810A-4479F4D8-8A59BB81-EA652860"
+        },
+        {
+          "ParameterName": "MaxSpec",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "72090492-40CA5ECF-1A3D5DAA-AFED773A"
+        },
+        {
+          "ParameterName": "SpecSubtractAmt",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D760E945-422D3882-1CFAC1A0-E2E31767"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cliff01_D_CC_R'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Cliffs/Cliff01/T_Cliff01_D_CC_R.0"
+          },
+          "ExpressionGUID": "342E970B-463F39B5-8D38C89F-928A9C64"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cliff01_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Cliffs/Cliff01/T_Cliff01_N.0"
+          },
+          "ExpressionGUID": "E7FC5033-411FAD8E-4D624B8A-47E888A8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "AlphaRoughness",
+        "value": true,
+        "overridden": true,
+        "guid": "6BEA5D1546F69D975DFDAB8952FBF889"
+      },
+      {
+        "name": "isNewShadingModel",
+        "value": true,
+        "overridden": true,
+        "guid": "B591798146AAFA0E59CEB2A517853DDB"
+      }
+    ],
+    "componentMasks": []
+  }
+}

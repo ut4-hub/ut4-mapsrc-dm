@@ -1,0 +1,132 @@
+{
+  "name": "MI_Liandri_My_DarkGreyTransparent",
+  "target": "/Game/My/Mats/MI_Liandri_My_DarkGreyTransparent",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_Floor_Panels_01_M.T_Proto_Floor_Panels_01_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_Floor_Panels_01_N.T_Proto_Floor_Panels_01_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N.T_Cream_Paint_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_My_DarkGreyTransparent",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MyLiandri_MASTER_MATERIAL_TRANSPARENT'",
+        "ObjectPath": "UnrealTournament/Content/My/Mats/M_MyLiandri_MASTER_MATERIAL_TRANSPARENT.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AODirtScaleUV",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AE0E0C20-41E34492-571B6CBC-BEB0B11D"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "403E14C7-4739D8D2-1671CA8F-A7EBFA73"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Proto_Floor_Panels_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_Floor_Panels_01_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Proto_Floor_Panels_01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_Floor_Panels_01_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Paint01Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N"
+          },
+          "ExpressionGUID": "20BB45B1-45E1FFF2-A86DF2B0-FAFFB2F0"
+        },
+        {
+          "ParameterName": "Paint01Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "8875A2AF-41286F5C-CF77FC86-9DCF01C2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.41,
+            "G": 0.34209,
+            "B": 0.26445,
+            "A": 1.0,
+            "Hex": "AC9E8D"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.255,
+            "G": 0.241075,
+            "B": 0.21675,
+            "A": 1.0,
+            "Hex": "8A8780"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      },
+      {
+        "name": "Rotate",
+        "value": false,
+        "overridden": true,
+        "guid": "32D09DFC458FF01207946F9154617AA8"
+      },
+      {
+        "name": "Shinyfloor",
+        "value": true,
+        "overridden": true,
+        "guid": "F4AFC38F4612E2448D0080AB4184784B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

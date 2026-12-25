@@ -1,0 +1,48 @@
+{
+  "name": "M_Face_Nebula_2",
+  "target": "/Game/RestrictedAssets/Environments/FacingWorlds/Skies/Materials/M_Face_Nebula_2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/FacingWorlds/Skies/Textures/T_Nebula_02.T_Nebula_02"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Face_Nebula_2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Face_Nebula_1'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/FacingWorlds/Skies/Materials/M_Face_Nebula_1"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "NebulaTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Nebula_02'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/FacingWorlds/Skies/Textures/T_Nebula_02.0"
+          },
+          "ExpressionGUID": "2B20E67F-4510C86B-4C5BE592-0A437462"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseAlpha",
+        "value": true,
+        "overridden": true,
+        "guid": "901F38AC4C9A326CDC8DBDA9262276B3"
+      }
+    ],
+    "componentMasks": []
+  }
+}

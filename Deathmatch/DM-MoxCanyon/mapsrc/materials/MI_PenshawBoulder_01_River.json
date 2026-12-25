@@ -1,0 +1,76 @@
+{
+  "name": "MI_PenshawBoulder_01_River",
+  "target": "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/PenshawBoulder_01/MI_PenshawBoulder_01_River",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/PenshawBoulder_01/T_Penshaw_Boulder_01_D_CC_R.T_Penshaw_Boulder_01_D_CC_R",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/PenshawBoulder_01/T_Penshaw_Boulder_01_N.T_Penshaw_Boulder_01_N",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/SmallRocks_01/T_CliffRockTile_01_N.T_CliffRockTile_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_PenshawBoulder_01_River",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_PenshawBoulder_01'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/PenshawBoulder_01/MI_PenshawBoulder_01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Wetness Z Height",
+          "ParameterValue": -109288.0,
+          "ExpressionGUID": "9A30A776-4ED1969C-B959CEA0-7608003E"
+        },
+        {
+          "ParameterName": "Wetness Z Length",
+          "ParameterValue": 32.0,
+          "ExpressionGUID": "EC60332E-49134946-320B49A2-C54CFE30"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRockTile_01_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/SmallRocks_01/T_CliffRockTile_01_N.0"
+          },
+          "ExpressionGUID": "D0A03550-4E735B08-B78A8ABF-9AF60E92"
+        },
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Penshaw_Boulder_01_D_CC_R'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/PenshawBoulder_01/T_Penshaw_Boulder_01_D_CC_R.0"
+          },
+          "ExpressionGUID": "342E970B-463F39B5-8D38C89F-928A9C64"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Penshaw_Boulder_01_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/PenshawBoulder_01/T_Penshaw_Boulder_01_N.0"
+          },
+          "ExpressionGUID": "E7FC5033-411FAD8E-4D624B8A-47E888A8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "World Z Wetness",
+        "value": true,
+        "overridden": true,
+        "guid": "F7DE5F924FE8F6032F4F31AC630598A9"
+      }
+    ],
+    "componentMasks": []
+  }
+}

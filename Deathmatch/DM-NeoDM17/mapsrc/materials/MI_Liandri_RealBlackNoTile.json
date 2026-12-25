@@ -1,0 +1,194 @@
+{
+  "name": "MI_Liandri_RealBlackNoTile",
+  "target": "/Game/My/Mats/MI_Liandri_RealBlackNoTile",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/My/Mats/My_Liandri_WhiteDirt.My_Liandri_WhiteDirt",
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M.T_DirtLeakAO_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N.T_Cream_Paint_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_RealBlackNoTile",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AODirtScaleUV",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "AE0E0C20-41E34492-571B6CBC-BEB0B11D"
+        },
+        {
+          "ParameterName": "DiffuseBoost",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FCC5684D-4077DF22-473EFFB1-662BBD19"
+        },
+        {
+          "ParameterName": "Grime Mask Strength",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "29D852AC-4C283457-72090985-BD956030"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Brightness",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CE2ED416-4EE60FD1-182AFBA7-97B3846D"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Strength",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "851CF543-45992692-878F7F83-DF2B8FB8"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BA614793-4A5E9BDE-964E378D-EAEB094E"
+        },
+        {
+          "ParameterName": "Grime01 NormalMap Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "BF6CC4C3-4F229254-29306BA6-ACC3F2D1"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F735F44C-4FCA864D-3C6D5584-9A1D0811"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "4A9E52A9-41CD1446-8EC717AF-47622DCD"
+        },
+        {
+          "ParameterName": "Metal01 Metallic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5092BDD7-48524DD3-475B2285-D95A9E50"
+        },
+        {
+          "ParameterName": "MEtal01 Roughness Max",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "FC4DDD25-4C7CA05E-95D6CAA0-0EBA4456"
+        },
+        {
+          "ParameterName": "Metal01 Roughness Min",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "7A1C4211-4DD7902D-498F8FB4-F667C131"
+        },
+        {
+          "ParameterName": "TileMainN",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C8D92909-42F48369-F18624A0-B743B1C0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "35D65A2B-48154040-09349AB8-01562BCA"
+        },
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'My_Liandri_WhiteDirt'",
+            "ObjectPath": "UnrealTournament/Content/My/Mats/My_Liandri_WhiteDirt.0"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Paint01Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_N"
+          },
+          "ExpressionGUID": "20BB45B1-45E1FFF2-A86DF2B0-FAFFB2F0"
+        },
+        {
+          "ParameterName": "Paint01Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "8875A2AF-41286F5C-CF77FC86-9DCF01C2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.01,
+            "G": 0.01,
+            "B": 0.01,
+            "A": 1.0,
+            "Hex": "191919"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      },
+      {
+        "name": "Rotate",
+        "value": false,
+        "overridden": true,
+        "guid": "32D09DFC458FF01207946F9154617AA8"
+      },
+      {
+        "name": "Shinyfloor",
+        "value": true,
+        "overridden": true,
+        "guid": "F4AFC38F4612E2448D0080AB4184784B"
+      },
+      {
+        "name": "Use Metal/Paint/Grime02",
+        "value": false,
+        "overridden": true,
+        "guid": "BF24B8ED440106F058FA64B1347922C0"
+      }
+    ],
+    "componentMasks": []
+  }
+}

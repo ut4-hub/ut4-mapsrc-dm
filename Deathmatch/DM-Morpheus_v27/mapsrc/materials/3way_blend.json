@@ -1,0 +1,113 @@
+{
+  "name": "3way_blend",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/3way_blend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/conrets_mask.conrets_mask",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/pipe_mask.pipe_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "3way_blend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_24"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 96,
+      "EditorY": 208,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'3way_blend:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/3way_blend.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'3way_blend:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/3way_blend.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'3way_blend:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/3way_blend.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'3way_blend:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/3way_blend.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'3way_blend:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/3way_blend.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'3way_blend:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/3way_blend.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'3way_blend:MaterialExpressionMaterialFunctionCall_30'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/3_pipes/3way_blend.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "9E275934-454D1498-C364A49F-2A883F13",
+          "Function": {
+            "ObjectName": "MaterialFunction'mid_conc_funct'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_funct.6"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "7FA5F7EA-447ADF3D-6E1D599B-205FF8B3",
+          "Function": {
+            "ObjectName": "MaterialFunction'bare_metal_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/bare_metal_mat_function.7"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "014CD7E5-4B96691B-37ED7FB3-21C73A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'white_metal_paint_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/white_metal_paint_mat_function.7"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "EB99E158-48A10F09-A3EDBC88-ACCA787D"
+    }
+  }
+}

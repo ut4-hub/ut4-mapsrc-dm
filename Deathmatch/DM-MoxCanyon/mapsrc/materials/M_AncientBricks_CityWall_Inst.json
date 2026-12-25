@@ -1,0 +1,67 @@
+{
+  "name": "M_AncientBricks_CityWall_Inst",
+  "target": "/Game/Maps/DM-Canyon/Assets/Materials/M_AncientBricks_CityWall_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Assets/Texture/AncientBricks_N.AncientBricks_N",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_CityWall_M.T_CityWall_M",
+    "/Game/Maps/DM-Canyon/Assets/Texture/T_CityWall_N.T_CityWall_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_AncientBricks_CityWall_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_AncientBricks_Inst'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Materials/M_AncientBricks_Inst.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BrickScale",
+          "ParameterValue": 2.090891,
+          "ExpressionGUID": "4CABD6B4-4F5ECA6D-F87A65BB-2D673BF9"
+        },
+        {
+          "ParameterName": "ScaleMud",
+          "ParameterValue": 0.820863,
+          "ExpressionGUID": "6AD0F5C0-42B796B1-02A5F298-E57C05DF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MasterMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CityWall_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Texture/T_CityWall_M.0"
+          },
+          "ExpressionGUID": "00AE3AD4-4B3ADC39-0806B3B7-7A20E315"
+        },
+        {
+          "ParameterName": "MasterNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CityWall_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Texture/T_CityWall_N.0"
+          },
+          "ExpressionGUID": "996ABAC8-4F4513E7-EB68A4AF-D1C06833"
+        },
+        {
+          "ParameterName": "BricksNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'AncientBricks_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Assets/Texture/AncientBricks_N.0"
+          },
+          "ExpressionGUID": "9C3B1840-4BDF0D83-D6D036AE-4B413542"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

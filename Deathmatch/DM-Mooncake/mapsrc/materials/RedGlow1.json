@@ -1,0 +1,136 @@
+{
+  "name": "RedGlow1",
+  "target": "/Game/RestrictedAssets/Maps/P4V/Ties_de_Groot/Materials/RedGlow1",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Windblown/Materials/T_FX_SmoothNoise.T_FX_SmoothNoise"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RedGlow1",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "Parent": {
+        "ObjectName": "Material'BeamMaterial2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/P4V/Ties_de_Groot/Materials/BeamMaterial2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "A Channel",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5C62051F-4F249CAE-BEB7D0BF-CA83E88E"
+        },
+        {
+          "ParameterName": "B Channel",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "3DE6723F-4A84AD38-B71901B5-62B6E573"
+        },
+        {
+          "ParameterName": "C Channel",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0F854FB3-4CCE98A9-BFBAC5A6-953806CC"
+        },
+        {
+          "ParameterName": "Clamp Mult",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "00C9A9AF-48EF1B88-B633A583-EFD65341"
+        },
+        {
+          "ParameterName": "Clamp Offset",
+          "ParameterValue": -0.433303,
+          "ExpressionGUID": "79E18ED3-45E4E78F-6BC2B58D-A50A6561"
+        },
+        {
+          "ParameterName": "Color Amp",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "28141E9F-4397727A-BB7255A1-409891FC"
+        },
+        {
+          "ParameterName": "Displacement Mult",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "AE1E82FA-4A4C2314-6C4C8E83-ECD2D561"
+        },
+        {
+          "ParameterName": "Displacement Tiling",
+          "ParameterValue": 835.82526,
+          "ExpressionGUID": "0524505C-4EBCCD31-9CB304AB-6B6E40E8"
+        },
+        {
+          "ParameterName": "Distant Thickening",
+          "ParameterValue": 0.08,
+          "ExpressionGUID": "1C0002D3-442C50FD-BF1DE0A6-340D9228"
+        },
+        {
+          "ParameterName": "Pan Speed",
+          "ParameterValue": -3.0,
+          "ExpressionGUID": "60932D2C-4505E750-E68DCE95-8153E69E"
+        },
+        {
+          "ParameterName": "PseudoRandom",
+          "ParameterValue": 42.352215,
+          "ExpressionGUID": "71E605D1-4DE2F3B2-62B69494-631902FA"
+        },
+        {
+          "ParameterName": "Thickness",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "8533E5A5-4561907E-1B255EAA-B45C4F83"
+        },
+        {
+          "ParameterName": "Tiling Factor",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5425AA44-47E54CC1-531BFBAC-F2F7D34E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Displacement Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_FX_SmoothNoise'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Windblown/Materials/T_FX_SmoothNoise"
+          },
+          "ExpressionGUID": "CF9FEE37-49F37ADB-D64BDAA1-7511227A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BeamColor",
+          "ParameterValue": {
+            "R": 0.34,
+            "G": 0.063183,
+            "B": 0.080105,
+            "A": 1.0,
+            "Hex": "9E4750"
+          },
+          "ExpressionGUID": "D38A9F16-463AA2E7-3360DEBC-C8592364"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Panini Projection",
+        "value": false,
+        "overridden": true,
+        "guid": "7C0DC9214868E66FE8678FAA4E408E88"
+      },
+      {
+        "name": "Clamp End",
+        "value": true,
+        "overridden": true,
+        "guid": "B280E1D743B1F88E522CD78B8EE4D9D9"
+      }
+    ],
+    "componentMasks": []
+  }
+}

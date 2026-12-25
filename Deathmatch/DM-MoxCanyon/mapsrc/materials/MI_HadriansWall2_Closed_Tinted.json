@@ -1,0 +1,77 @@
+{
+  "name": "MI_HadriansWall2_Closed_Tinted",
+  "target": "/Game/Maps/DM-Canyon/MI_HadriansWall2_Closed_Tinted",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/Mountain_RockFace_002/T_MountainRock_Closed_D2.T_MountainRock_Closed_D2",
+    "/Game/Maps/DM-Canyon/Kite/Environments/Rocks/Mountain_RockFace_002/T_MountainRock_Closed_N.T_MountainRock_Closed_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_HadriansWall2_Closed_Tinted",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Photoscan_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Materials/M_Photoscan_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness_Max",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "6475E363-4FB3F7BC-7CBE238C-30E93784"
+        },
+        {
+          "ParameterName": "Roughness_Min",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "00575169-45BC1086-97C3D7B5-3F724FE7"
+        },
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 0.33,
+          "ExpressionGUID": "D78E1B27-4AE2265E-2362D093-C8186A6E"
+        },
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D582810A-4479F4D8-8A59BB81-EA652860"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MountainRock_Closed_D2'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/Mountain_RockFace_002/T_MountainRock_Closed_D2.0"
+          },
+          "ExpressionGUID": "342E970B-463F39B5-8D38C89F-928A9C64"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MountainRock_Closed_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Canyon/Kite/Environments/Rocks/Mountain_RockFace_002/T_MountainRock_Closed_N.0"
+          },
+          "ExpressionGUID": "E7FC5033-411FAD8E-4D624B8A-47E888A8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "AlphaRoughness",
+        "value": true,
+        "overridden": true,
+        "guid": "6BEA5D1546F69D975DFDAB8952FBF889"
+      }
+    ],
+    "componentMasks": []
+  }
+}

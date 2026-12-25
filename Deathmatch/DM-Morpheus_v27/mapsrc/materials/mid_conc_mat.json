@@ -1,0 +1,114 @@
+{
+  "name": "mid_conc_mat",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/detail_normal.detail_normal",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/discolouration.discolouration",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid.mid",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_normal.mid_normal",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_spec.mid_spec",
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/noisy_mask.noisy_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mid_conc_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": 80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mid_conc_mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mid_conc_mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_mat.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mid_conc_mat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mid_conc_mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_mat.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mid_conc_mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_mat.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'mid_conc_mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_mat.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "98482226-4FD617AC-68D42F86-C969708D"
+    }
+  }
+}

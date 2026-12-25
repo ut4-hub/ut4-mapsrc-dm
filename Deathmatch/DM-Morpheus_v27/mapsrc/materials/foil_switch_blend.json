@@ -1,0 +1,71 @@
+{
+  "name": "foil_switch_blend",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/light/foil_switch_blend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/light/mask.mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "foil_switch_blend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'foil_switch_blend:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/light/foil_switch_blend.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'foil_switch_blend:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/light/foil_switch_blend.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'foil_switch_blend:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/light/foil_switch_blend.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'foil_switch_blend:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/light/foil_switch_blend.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "9F8C986B-45D5BB1B-21916AA0-054D73F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'foil_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/light/foil_mat_function.1"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "63045B83-48F92333-61FEADB0-8BFCB975",
+          "Function": {
+            "ObjectName": "MaterialFunction'switch_box_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/switch_box/switch_box_mat_function.2"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "1F25CAD3-4A024AF8-2FFB9F80-DA36319C"
+    }
+  }
+}

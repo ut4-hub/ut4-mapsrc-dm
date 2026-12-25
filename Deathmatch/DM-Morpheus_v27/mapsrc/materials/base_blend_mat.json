@@ -1,0 +1,77 @@
+{
+  "name": "base_blend_mat",
+  "target": "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/cell/base_blend_mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM-Morpheus/Textures/cell/base_mask.base_mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "base_blend_mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'base_blend_mat:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cell/base_blend_mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'base_blend_mat:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cell/base_blend_mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'base_blend_mat:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cell/base_blend_mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'base_blend_mat:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/cell/base_blend_mat.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "9E275934-454D1498-C364A49F-2A883F13",
+          "Function": {
+            "ObjectName": "MaterialFunction'mid_conc_funct'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/concrete/mid_conc_funct.6"
+          }
+        },
+        {
+          "StateId": "014CD7E5-4B96691B-37ED7FB3-21C73A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'white_metal_paint_mat_function'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Morpheus/Textures/metal/white_metal_paint_mat_function.7"
+          }
+        },
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "F6B49421-4B76AB7F-D0A1E4BC-A7BAA191"
+    }
+  }
+}
