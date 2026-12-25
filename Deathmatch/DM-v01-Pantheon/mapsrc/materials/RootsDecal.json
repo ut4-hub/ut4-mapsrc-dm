@@ -1,0 +1,94 @@
+{
+  "name": "RootsDecal",
+  "target": "/Game/Assets/Secondary/MeshDetails/Foliage/RootsDecal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Secondary/MeshDetails/Foliage/Roots_BC.Roots_BC",
+    "/Game/Assets/Secondary/MeshDetails/Foliage/Roots_N.Roots_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RootsDecal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RootsDecal:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/MeshDetails/Foliage/RootsDecal.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RootsDecal:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/MeshDetails/Foliage/RootsDecal.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "26966E02-437E3CC8-CAC96899-D4356CBF"
+    }
+  }
+}

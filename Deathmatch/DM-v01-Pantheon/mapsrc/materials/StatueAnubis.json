@@ -1,0 +1,109 @@
+{
+  "name": "StatueAnubis",
+  "target": "/Game/Assets/Primary/Crown/Materials/StatueAnubis",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Primary/Crown/Materials/Anubis_BC.Anubis_BC",
+    "/Game/Assets/Primary/Crown/Materials/Anubis_N.Anubis_N",
+    "/Game/Assets/Primary/Crown/Materials/Anubis_OcclusionRoughnessMetallic.Anubis_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "StatueAnubis",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_48",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_50",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_50",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_49",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_50",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'StatueAnubis:MaterialExpressionTextureSample_48'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/StatueAnubis.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'StatueAnubis:MaterialExpressionTextureSample_50'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/StatueAnubis.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'StatueAnubis:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/StatueAnubis.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7B41685D-4BB1AD5B-25008F9E-5CAB3270"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "name": "StageStairs",
+  "target": "/Game/Assets/Primary/Rooms/Materials/StageStairs",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_StageStair_AO.T_GR_StageStair_AO",
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_StageStair_BC.T_GR_StageStair_BC",
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_StageStair_NM.T_GR_StageStair_NM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "StageStairs",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'StageStairs:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/StageStairs.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'StageStairs:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/StageStairs.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'StageStairs:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/StageStairs.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A12EB125-4D3A58FC-968D5C8F-C3E2BA4B"
+    }
+  }
+}

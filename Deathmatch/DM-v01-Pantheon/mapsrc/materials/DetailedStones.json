@@ -1,0 +1,109 @@
+{
+  "name": "DetailedStones",
+  "target": "/Game/Assets/Secondary/MeshDetails/Decorative/DetailedStones",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Secondary/MeshDetails/Decorative/M_SD_StonesWall_AO.M_SD_StonesWall_AO",
+    "/Game/Assets/Secondary/MeshDetails/Decorative/M_SD_StonesWall_BC.M_SD_StonesWall_BC",
+    "/Game/Assets/Secondary/MeshDetails/Decorative/M_SD_StonesWall_NM.M_SD_StonesWall_NM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DetailedStones",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DetailedStones:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/MeshDetails/Decorative/DetailedStones.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DetailedStones:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/MeshDetails/Decorative/DetailedStones.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DetailedStones:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/MeshDetails/Decorative/DetailedStones.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4135F7DA-4F611860-57016387-B27C76B7"
+    }
+  }
+}

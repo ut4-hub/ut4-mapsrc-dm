@@ -1,0 +1,163 @@
+{
+  "name": "Godray",
+  "target": "/Game/Assets/Secondary/Lighting/Godray/Godray",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Secondary/Lighting/Godray/T_GodrayNoise.T_GodrayNoise",
+    "/Game/Assets/Secondary/Lighting/Godray/T_SandMask.T_SandMask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Godray",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPanner_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "TwoSided": true,
+      "NumCustomizedUVs": 3,
+      "bUsedWithStaticLighting": true,
+      "bUseLightmapDirectionality": false,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Godray:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Godray:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Godray:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Godray:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Godray:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Godray:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Godray:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Godray:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Godray:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Godray:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Godray/Godray.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F4EC32F3-4BFBC6A8-8EA075A5-279B9605"
+    }
+  }
+}

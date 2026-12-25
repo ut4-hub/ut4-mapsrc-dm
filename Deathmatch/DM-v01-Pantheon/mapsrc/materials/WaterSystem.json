@@ -1,0 +1,257 @@
+{
+  "name": "WaterSystem",
+  "target": "/Game/Assets/Secondary/Lighting/Water/WaterSystem",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Secondary/Lighting/Water/T_WaterMiddleLayer.T_WaterMiddleLayer",
+    "/Game/Assets/Secondary/Lighting/Water/Water_N.Water_N",
+    "/Game/Assets/Secondary/Lighting/Water/WaterAlt_N.WaterAlt_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "WaterSystem",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WaterSystem:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WaterSystem:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WaterSystem:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'WaterSystem:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WaterSystem:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'WaterSystem:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'WaterSystem:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'WaterSystem:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'WaterSystem:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'WaterSystem:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'WaterSystem:MaterialExpressionMaterialFunctionCall_37'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Water/WaterSystem.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "270CADC4-48F233C7-5530D9A5-654A2A50"
+    }
+  }
+}

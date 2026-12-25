@@ -1,0 +1,67 @@
+{
+  "name": "FireStylized2",
+  "target": "/Game/Assets/Secondary/Lighting/Objects/FireStylized2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Secondary/Lighting/Objects/T_Smoke_SubUV.T_Smoke_SubUV"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "FireStylized2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FireStylized2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Objects/FireStylized2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'FireStylized2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Objects/FireStylized2.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "68337F60-4FA9F6BE-B89790B3-9FC6439A"
+    }
+  }
+}

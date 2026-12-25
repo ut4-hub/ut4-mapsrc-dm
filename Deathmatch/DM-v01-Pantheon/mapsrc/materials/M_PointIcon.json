@@ -1,0 +1,165 @@
+{
+  "name": "M_PointIcon",
+  "target": "/Game/FreezePoint/CapturePoint/Materials/M_PointIcon",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/FreezePoint/CapturePoint/AlphaText.AlphaText",
+    "/Game/FreezePoint/CapturePoint/PointA.PointA",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_frameicon.tut_frameicon",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_holoscanline.tut_holoscanline"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PointIcon",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "bDisableDepthTest": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -272,
+      "EditorY": 208,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PointIcon:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PointIcon:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PointIcon:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PointIcon:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PointIcon:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PointIcon:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PointIcon:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_PointIcon:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PointIcon:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PointIcon:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_PointIcon:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/FreezePoint/CapturePoint/Materials/M_PointIcon.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A7A2B593-4212E5AB-9A800288-C44AF3D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'SphereGradient-2D'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-2D"
+          }
+        },
+        {
+          "StateId": "A7A2B593-4212E5AB-9A800288-C44AF3D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'SphereGradient-2D'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/SphereGradient-2D"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "90F44862-48AE9567-D1DCC69A-4CD00119"
+    }
+  }
+}

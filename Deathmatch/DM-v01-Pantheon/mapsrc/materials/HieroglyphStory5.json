@@ -1,0 +1,94 @@
+{
+  "name": "HieroglyphStory5",
+  "target": "/Game/Assets/Secondary/Lighting/Decals/HieroglyphStory5",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Secondary/Lighting/Decals/HieroglyphStory5_BC.HieroglyphStory5_BC",
+    "/Game/Assets/Secondary/Lighting/Decals/HieroglyphStory5_N.HieroglyphStory5_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HieroglyphStory5",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphStory5:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Decals/HieroglyphStory5.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HieroglyphStory5:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Lighting/Decals/HieroglyphStory5.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E47D9D9E-4491AEA5-8499A099-E2320A8B"
+    }
+  }
+}

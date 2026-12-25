@@ -1,0 +1,118 @@
+{
+  "name": "Sand",
+  "target": "/Game/Assets/Primary/Crown/Materials/Sand",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Primary/Crown/Materials/sand_N.sand_N",
+    "/Game/Assets/Primary/Crown/Materials/sand_R.sand_R",
+    "/Game/Assets/Primary/Crown/Materials/sandNeutral_BC.sandNeutral_BC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Sand",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_41",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_40",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sand:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/Sand.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sand:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/Sand.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sand:MaterialExpressionTextureSample_40'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/Sand.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Sand:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/Sand.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A5FE34AC-45427F83-5E6EA79A-0C28D36C"
+    }
+  }
+}

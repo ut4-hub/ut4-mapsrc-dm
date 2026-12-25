@@ -1,0 +1,109 @@
+{
+  "name": "SlopeStonesMat",
+  "target": "/Game/Assets/Secondary/MeshDetails/Slopes/SlopeStonesMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Secondary/MeshDetails/Slopes/T_GR_Rocks_Color_BC.T_GR_Rocks_Color_BC",
+    "/Game/Assets/Secondary/MeshDetails/Walls/T_GR_MountainWall_03_AO.T_GR_MountainWall_03_AO",
+    "/Game/Assets/Secondary/MeshDetails/Walls/T_GR_MountainWall_03_NM.T_GR_MountainWall_03_NM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SlopeStonesMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SlopeStonesMat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/MeshDetails/Slopes/SlopeStonesMat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SlopeStonesMat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/MeshDetails/Slopes/SlopeStonesMat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SlopeStonesMat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/MeshDetails/Slopes/SlopeStonesMat.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "576CA741-443D3570-CB3087AD-5179DF88"
+    }
+  }
+}

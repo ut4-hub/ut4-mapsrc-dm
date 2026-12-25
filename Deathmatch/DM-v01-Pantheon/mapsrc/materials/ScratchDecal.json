@@ -1,0 +1,69 @@
+{
+  "name": "ScratchDecal",
+  "target": "/Game/Assets/Secondary/Materials/ScratchDecal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Water/T_WallStainMask.T_WallStainMask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ScratchDecal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_Color",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'ScratchDecal:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Materials/ScratchDecal.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ScratchDecal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Materials/ScratchDecal.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ScratchDecal:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Secondary/Materials/ScratchDecal.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B8013C11-45DB57A0-38907C96-CBB3C807"
+    }
+  }
+}

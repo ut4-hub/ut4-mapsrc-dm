@@ -1,0 +1,146 @@
+{
+  "name": "RedCloth",
+  "target": "/Game/Assets/Primary/Crown/Materials/RedCloth",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Primary/Crown/Materials/RedCloth_BC.RedCloth_BC",
+    "/Game/Assets/Primary/Crown/Materials/RedCloth_N.RedCloth_N",
+    "/Game/Assets/Primary/Crown/Materials/RedCloth_O.RedCloth_O",
+    "/Game/Assets/Primary/Crown/Materials/RedCloth_R.RedCloth_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RedCloth",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_71",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_74",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithClothing": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RedCloth:MaterialExpressionTextureSample_71'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/RedCloth.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RedCloth:MaterialExpressionTextureSample_74'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/RedCloth.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'RedCloth:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/RedCloth.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RedCloth:MaterialExpressionTextureSample_72'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/RedCloth.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RedCloth:MaterialExpressionTextureSample_73'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Crown/Materials/RedCloth.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "StateId": "D131847F-4DA2A241-14CF08BA-05B63D4D"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "name": "BackPath",
+  "target": "/Game/Assets/Primary/Rooms/Materials/BackPath",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_SneakyStairs_NEW_AO.T_GR_SneakyStairs_NEW_AO",
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_SneakyStairs_NEW_BC.T_GR_SneakyStairs_NEW_BC",
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_SneakyStairs_NEW_NM.T_GR_SneakyStairs_NEW_NM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BackPath",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BackPath:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/BackPath.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BackPath:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/BackPath.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BackPath:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/BackPath.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8666E926-4B0EE974-E8C5A792-CF810684"
+    }
+  }
+}

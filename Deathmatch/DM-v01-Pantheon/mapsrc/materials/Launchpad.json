@@ -1,0 +1,109 @@
+{
+  "name": "Launchpad",
+  "target": "/Game/Assets/Primary/Rooms/Materials/Launchpad",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_JumpPad_AO.T_GR_JumpPad_AO",
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_JumpPad_BC.T_GR_JumpPad_BC",
+    "/Game/Assets/Primary/Rooms/Materials/T_GR_JumpPad_NM.T_GR_JumpPad_NM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Launchpad",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Launchpad:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/Launchpad.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Launchpad:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/Launchpad.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Launchpad:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Rooms/Materials/Launchpad.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5E38A43A-4E544A17-C9A69D88-2D7A8609"
+    }
+  }
+}

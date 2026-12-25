@@ -1,0 +1,84 @@
+{
+  "name": "FlatstoneTileable",
+  "target": "/Game/Assets/Primary/Materials/FlatstoneTileable",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Primary/Materials/flatstone_BC.flatstone_BC",
+    "/Game/Assets/Primary/Materials/flatstone_N.flatstone_N",
+    "/Game/Assets/Primary/Materials/flatstone_R.flatstone_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "FlatstoneTileable",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_18",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FlatstoneTileable:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Materials/FlatstoneTileable.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FlatstoneTileable:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Materials/FlatstoneTileable.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'FlatstoneTileable:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/Materials/FlatstoneTileable.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C3E8F227-4BAF9CC4-DBFDF0A1-CEB08ED8"
+    }
+  }
+}

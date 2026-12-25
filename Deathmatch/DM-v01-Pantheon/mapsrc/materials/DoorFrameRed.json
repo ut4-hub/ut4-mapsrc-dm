@@ -1,0 +1,109 @@
+{
+  "name": "DoorFrameRed",
+  "target": "/Game/Assets/Primary/CentralChamber/Materials/DoorFrameRed",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Primary/CentralChamber/Materials/T_ICH_InnerDoor_AO.T_ICH_InnerDoor_AO",
+    "/Game/Assets/Primary/CentralChamber/Materials/T_ICH_InnerDoor_NM.T_ICH_InnerDoor_NM",
+    "/Game/Assets/Primary/CentralChamber/Materials/T_ICH_InnerDoor_R_BC.T_ICH_InnerDoor_R_BC"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DoorFrameRed",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_32",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_29",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DoorFrameRed:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/CentralChamber/Materials/DoorFrameRed.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DoorFrameRed:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/CentralChamber/Materials/DoorFrameRed.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DoorFrameRed:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Primary/CentralChamber/Materials/DoorFrameRed.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FA816847-4673713E-C4DF9C9F-CF8CCA96"
+    }
+  }
+}
