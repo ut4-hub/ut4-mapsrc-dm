@@ -1,0 +1,83 @@
+{
+  "name": "M_Master_TXEmiss",
+  "target": "/Game/_Cruel/M_Master_TXEmiss",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Cruel/T_PowerCells_E.T_PowerCells_E"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Master_TXEmiss",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorY": 128,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_TXEmiss:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_TXEmiss.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_TXEmiss:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_TXEmiss.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_TXEmiss:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_TXEmiss.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_TXEmiss:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_TXEmiss.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4DA7544D-4F1CEC6E-D1F5FDBF-2F617460"
+    }
+  }
+}

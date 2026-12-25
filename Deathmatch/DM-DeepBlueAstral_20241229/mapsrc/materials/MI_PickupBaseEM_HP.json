@@ -1,0 +1,94 @@
+{
+  "name": "MI_PickupBaseEM_HP",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Device/PickupBase/MI_PickupBaseEM_HP",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Device/PickupBase/T_PickupBase_N_2K.T_PickupBase_N_2K",
+    "/Game/Maps/DM-DeepBlue/LC_Device/PickupBase/T_PickupBase_PHA.T_PickupBase_PHA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_PickupBaseEM_HP",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_MTB_Emissive'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/MetalNew/MI_MTB_Emissive.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EM_BoostDistance",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "714EA726-4B5BD497-049B02AD-3A857878"
+        },
+        {
+          "ParameterName": "EM_BoostMax",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D8686BDC-4D5B99BD-935D0581-C0449286"
+        },
+        {
+          "ParameterName": "EM_BoostMin",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "CC609239-4D5018D4-C54D4BB3-E71EC5E1"
+        },
+        {
+          "ParameterName": "EM_SW_BoostClamp",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "896D7428-42D97633-690E338B-D996D061"
+        },
+        {
+          "ParameterName": "EM_SW_UseMapForMask",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "6251631F-403DEBB8-9770FCAC-100F04F2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PickupBase_PHA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/PickupBase/T_PickupBase_PHA.0"
+          },
+          "ExpressionGUID": "A84FDBFF-421BC1DA-E3F788AC-932FAFDD"
+        },
+        {
+          "ParameterName": "Map_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PickupBase_N_2K'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/PickupBase/T_PickupBase_N_2K.0"
+          },
+          "ExpressionGUID": "25C617C0-4C91466D-F7DB549B-86C59F6A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EM_EmissiveColor",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 4.0,
+            "B": 1.200002,
+            "A": 1.0,
+            "Hex": "00FFFF"
+          },
+          "ExpressionGUID": "9812BD32-4B8715DE-BEB550AC-ABFA022F"
+        },
+        {
+          "ParameterName": "UVSelector_MaskEM",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "0000FF"
+          },
+          "ExpressionGUID": "D35B42E4-4BE1E7EB-3BBBA2B9-8D884C40"
+        }
+      ]
+    }
+  }
+}

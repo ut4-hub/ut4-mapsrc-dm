@@ -1,0 +1,232 @@
+{
+  "name": "DeckGlass",
+  "target": "/Game/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Blueprints/DPSDummy/boblifetall_packed2_normal.boblifetall_packed2_normal",
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/Alcantara/T_AlcantaraDetail_N.T_AlcantaraDetail_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/Flat_Steel_Normal.Flat_Steel_Normal",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DeckGlass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DeckGlass:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'DeckGlass:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'DeckGlass:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DeckGlass:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckGlass:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckGlass:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckGlass:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckGlass:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D8FA1C3C-47DACDF6-65FD54B8-89A92EDD"
+    }
+  }
+}

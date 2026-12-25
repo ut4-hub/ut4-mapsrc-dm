@@ -1,0 +1,125 @@
+{
+  "name": "MI_StoneBlock_01",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Stone/MI_StoneBlock_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Stone/T_StoneBlock_N.T_StoneBlock_N",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.T_ChisledRock_4k_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.T_ChisledRock_4k_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_StoneBlock_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Rock_02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Rocks/MI_Rock_02.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": 1.120221,
+          "ExpressionGUID": "8B61E57D-4B80C373-78AE5CAE-D6516373"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "Moss Z Offset",
+          "ParameterValue": 0.208899,
+          "ExpressionGUID": "68CD6898-481A6EC1-F95BAE96-00D8753C"
+        },
+        {
+          "ParameterName": "Moss Z Scale",
+          "ParameterValue": 1.351759,
+          "ExpressionGUID": "019FFB8C-42691CC9-E66BC6A7-02BD17E5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_BaseDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.0"
+          },
+          "ExpressionGUID": "1B7C8046-478C0403-F45AA896-BA8AD738"
+        },
+        {
+          "ParameterName": "Tex_BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.0"
+          },
+          "ExpressionGUID": "9001BAAC-4C75F656-940083B6-F10C5BA9"
+        },
+        {
+          "ParameterName": "Tex_DetailDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.0"
+          },
+          "ExpressionGUID": "6140110B-4D52D7CB-C4A12BA6-4710563C"
+        },
+        {
+          "ParameterName": "Tex_DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.0"
+          },
+          "ExpressionGUID": "B77F8C8C-422B8F10-A3B2B4B2-39C4E40B"
+        },
+        {
+          "ParameterName": "Tex_ObjectNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_StoneBlock_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Stone/T_StoneBlock_N.0"
+          },
+          "ExpressionGUID": "B9264908-4DEC3E6B-EA6DE5A9-FD875E82"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DirtOverlay",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B7A3D3E7-4DBAF8AF-E5365C88-02B3B6E8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use ObjectRadius",
+        "value": false,
+        "overridden": true,
+        "guid": "9CD6887B45087D17E4A4E48920F6A660"
+      },
+      {
+        "name": "Use UV VS XYZ World",
+        "value": false,
+        "overridden": true,
+        "guid": "4EE9D00241DAC985664D569AFF81A4E6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

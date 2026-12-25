@@ -1,0 +1,84 @@
+{
+  "name": "MAI_BrutalBlock",
+  "target": "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/Insert/MAI_BrutalBlock",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/Insert/T_BrutalBlock_AoDE.T_BrutalBlock_AoDE",
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/T_IronTowerTallFin_N.T_IronTowerTallFin_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MAI_BrutalBlock",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_MaskedBrass'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "HueShift",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "629D8134-4A076F2B-3168C8AF-756EE2C8"
+        },
+        {
+          "ParameterName": "MacroGrungeIntensity",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "64C91B5A-4C0FF8D9-CAAA86BB-54799B58"
+        },
+        {
+          "ParameterName": "MacroRoughnessOffset",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "432604FF-4142A416-A9725698-0F34FEFF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BakedMasks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_BrutalBlock_AoDE'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/Insert/T_BrutalBlock_AoDE.0"
+          },
+          "ExpressionGUID": "FF1649C5-4ADB7E06-2AD5A493-6CE3135B"
+        },
+        {
+          "ParameterName": "BakedNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_IronTowerTallFin_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/T_IronTowerTallFin_N.0"
+          },
+          "ExpressionGUID": "D1D808C6-4CCDAE48-850A8590-F844A1B0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "BakedNormal",
+        "value": false,
+        "overridden": true,
+        "guid": "B41C0F34455DE331C1D6EE946160BFAA"
+      },
+      {
+        "name": "BakedMacroMask",
+        "value": true,
+        "overridden": true,
+        "guid": "A9C5702C43E70C271F790993E2DC6B3F"
+      },
+      {
+        "name": "MacroVariation",
+        "value": true,
+        "overridden": true,
+        "guid": "46A2E44D49599F2FBD69A0A6F35C92EB"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "name": "M_IndustrialIBeamVar",
+  "target": "/Game/_Delta/M_IndustrialIBeamVar",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/IBeams/T_Ibeam_Variant_M.T_Ibeam_Variant_M",
+    "/Game/RestrictedAssets/Environments/Industrial/IBeams/T_Ibeam_Variant_N.T_Ibeam_Variant_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_IndustrialIBeamVar",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_IndustrialMetal'",
+        "ObjectPath": "UnrealTournament/Content/_Delta/M_IndustrialMetal.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Desaturate",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "F49B636F-412C9F42-73F41984-4E5E1855"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BakedNormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ibeam_Variant_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/IBeams/T_Ibeam_Variant_N.0"
+          },
+          "ExpressionGUID": "6503DB8D-4106B003-6CD899BE-BCFD6098"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ibeam_Variant_M'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Industrial/IBeams/T_Ibeam_Variant_M.0"
+          },
+          "ExpressionGUID": "41650A6D-45FB2410-209F188E-B73B5036"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B683E14F-42D230FA-E19FD899-8A9CC2B9"
+        }
+      ]
+    }
+  }
+}

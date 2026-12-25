@@ -1,0 +1,52 @@
+{
+  "name": "MI_Rock_05",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Rocks/MI_Rock_05",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Rocks/T_1_N.T_1_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Rock_05",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Rock_02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Rocks/MI_Rock_02.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_ObjectNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_1_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Rocks/T_1_N.0"
+          },
+          "ExpressionGUID": "B9264908-4DEC3E6B-EA6DE5A9-FD875E82"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Moss",
+        "value": true,
+        "overridden": true,
+        "guid": "D79D0D6A47F46EF4B4C51EA78F160DCF"
+      }
+    ],
+    "componentMasks": []
+  }
+}

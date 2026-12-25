@@ -1,0 +1,71 @@
+{
+  "name": "MI_ConcreteATrim_SupportC",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteA/SupportC/MI_ConcreteATrim_SupportC",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Building/Piece/T_SupportC_M.T_SupportC_M",
+    "/Game/Maps/DM-DeepBlue/LC_Building/Piece/T_SupportC_WetArea.T_SupportC_WetArea"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ConcreteATrim_SupportC",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_ConcreteATrim'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteA/_Parent/MI_ConcreteATrim.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "WetAreaLeakIntensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "26D43E7B-4817BD4C-A938E7A9-73DAC6E5"
+        },
+        {
+          "ParameterName": "WetAreaMaskAdditional",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "60B14EF0-4F58A919-5ECA8F9E-C093F6D5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask_Dirt",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SupportC_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Piece/T_SupportC_M.0"
+          },
+          "ExpressionGUID": "EB9D2B6E-425EBCC9-68230B83-EF44EE48"
+        },
+        {
+          "ParameterName": "Mask_Leak",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SupportC_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Piece/T_SupportC_M.0"
+          },
+          "ExpressionGUID": "EBE2A700-4E904DCD-CF10D58E-0095DC01"
+        },
+        {
+          "ParameterName": "Mask_Moss",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SupportC_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Piece/T_SupportC_M.0"
+          },
+          "ExpressionGUID": "1CBDEBD8-40DF3AAF-F4CD78B4-DF765B03"
+        },
+        {
+          "ParameterName": "Mask_WetArea",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SupportC_WetArea'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Piece/T_SupportC_WetArea.0"
+          },
+          "ExpressionGUID": "66A1215F-4093D2F8-53A024BF-2D6F7CEC"
+        }
+      ]
+    }
+  }
+}

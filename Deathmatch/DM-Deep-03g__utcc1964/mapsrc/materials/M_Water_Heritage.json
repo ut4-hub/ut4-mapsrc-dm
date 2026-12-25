@@ -1,0 +1,330 @@
+{
+  "name": "M_Water_Heritage",
+  "target": "/Game/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/Water/T_MediumWaves_H_HERITAGE.T_MediumWaves_H_HERITAGE",
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/Water/T_MediumWaves_N_HERITAGE.T_MediumWaves_N_HERITAGE",
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/Water/T_SmallWaves_N_HERITAGE.T_SmallWaves_N_HERITAGE",
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/HDRI_Epic_Courtyard_Daylight.HDRI_Epic_Courtyard_Daylight"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Water_Heritage",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_46",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_22",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_47",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_48",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_49",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_Surface",
+      "TranslucencyDirectionalLightingIntensity": 4.0,
+      "bUsedWithStaticLighting": true,
+      "EditorX": -128,
+      "EditorY": -160,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Water_Heritage:MaterialExpressionVectorParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Water_Heritage:MaterialExpressionVectorParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.32"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water_Heritage:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_113'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Water_Heritage:MaterialExpressionTextureObjectParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Water_Heritage:MaterialExpressionTextureObjectParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water_Heritage:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_114'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Water_Heritage:MaterialExpressionTextureObjectParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water_Heritage:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_115'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_116'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_117'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Water_Heritage:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Water_Heritage:MaterialExpressionTextureObjectParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_118'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_119'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_120'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_121'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_122'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_123'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_124'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_125'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Water_Heritage:MaterialExpressionVectorParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Water_Heritage:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_126'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_127'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_Water_Heritage:MaterialExpressionTextureSampleParameterCube_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_128'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_129'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_130'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.24"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_131'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Water_Heritage:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/Water_Heritage/M_Water_Heritage.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        },
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "24D3C66D-46EE1EEA-D5A86A9F-94856040",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos_Normal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos_Normal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B493441F-4E294F92-C5E1F998-5B05A862"
+    }
+  }
+}

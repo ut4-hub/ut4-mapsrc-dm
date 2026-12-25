@@ -1,0 +1,137 @@
+{
+  "name": "PH_M_SkyMaster",
+  "target": "/Game/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Skies/T_Skytest.T_Skytest",
+    "/Game/RestrictedAssets/Environments/Skies/DS360_011_2048.DS360_011_2048"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "PH_M_SkyMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PH_M_SkyMaster:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PH_M_SkyMaster:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PH_M_SkyMaster:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'PH_M_SkyMaster:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'PH_M_SkyMaster:MaterialExpressionTextureSampleParameterCube_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'PH_M_SkyMaster:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'PH_M_SkyMaster:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'PH_M_SkyMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'PH_M_SkyMaster:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH/PH_M_SkyMaster.9"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FA801E86-467F9EFA-DBD7419E-B7848240",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVToLongLat'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVToLongLat.2"
+          }
+        },
+        {
+          "StateId": "FDF0E218-49F6EE8B-E9059C85-221B2F68",
+          "Function": {
+            "ObjectName": "MaterialFunction'Pi'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Pi"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "16EED4BA-48648C95-EFC9BAA0-1E2A69DA"
+    }
+  }
+}

@@ -1,0 +1,203 @@
+{
+  "name": "M_SearchlightMaster",
+  "target": "/Game/Effects/CityFX/Searchlight/M_SearchlightMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/MapTemplates/TilingNoise05.TilingNoise05",
+    "/Game/Env/Materials/Textures/Noise/TilingNoise03.TilingNoise03",
+    "/Game/Env/Materials/Textures/Noise/TilingNoise04.TilingNoise04"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SearchlightMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableSeparateTranslucency": false,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 336,
+      "EditorY": 704,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SearchlightMaster:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SearchlightMaster:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SearchlightMaster:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SearchlightMaster:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SearchlightMaster:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SearchlightMaster:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SearchlightMaster:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SearchlightMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SearchlightMaster:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SearchlightMaster:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SearchlightMaster:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/Effects/CityFX/Searchlight/M_SearchlightMaster.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "813E27D4-4C7DBB85-5313B39F-CB30CEFE",
+          "Function": {
+            "ObjectName": "MaterialFunction'SCurve'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "813E27D4-4C7DBB85-5313B39F-CB30CEFE",
+          "Function": {
+            "ObjectName": "MaterialFunction'SCurve'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/SCurve"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B98E2AC9-4A7121F8-A150D5AC-85D27F60"
+    }
+  }
+}

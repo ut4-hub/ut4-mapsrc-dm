@@ -1,0 +1,243 @@
+{
+  "name": "deckdeckgopanel_Master",
+  "target": "/Game/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorA_01_M.T_Proto_FloorA_01_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorA_01_N.T_Proto_FloorA_01_N",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/wall_grange_02.wall_grange_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "deckdeckgopanel_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 48,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'deckdeckgopanel_Master:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'deckdeckgopanel_Master:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'deckdeckgopanel_Master:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'deckdeckgopanel_Master:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'deckdeckgopanel_Master:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'deckdeckgopanel_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'deckdeckgopanel_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'deckdeckgopanel_Master:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'deckdeckgopanel_Master:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'deckdeckgopanel_Master:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'deckdeckgopanel_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'deckdeckgopanel_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'deckdeckgopanel_Master:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'deckdeckgopanel_Master:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/deckdeckgopanel_Master.8"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C771DB3A-4D0E2952-93B00BB6-8037092A"
+    }
+  }
+}

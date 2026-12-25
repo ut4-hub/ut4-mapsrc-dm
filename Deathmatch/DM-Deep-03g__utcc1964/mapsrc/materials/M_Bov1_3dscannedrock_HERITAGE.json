@@ -1,0 +1,191 @@
+{
+  "name": "M_Bov1_3dscannedrock_HERITAGE",
+  "target": "/Game/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/TEX/T_bov2_AO2K_HERITAGE.T_bov2_AO2K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/TEX/T_bov2_diffusemixed2K_HERITAGE.T_bov2_diffusemixed2K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/TEX/T_bov2_metallicNew1K_HERITAGE.T_bov2_metallicNew1K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/TEX/T_bov2_normalNew2K_HERITAGE.T_bov2_normalNew2K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/TEX/T_bov2_roughnessNew2k_HERITAGE.T_bov2_roughnessNew2k_HERITAGE",
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/T_detailMap1_HERITAGE.T_detailMap1_HERITAGE",
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/T_detailMap2_HERITAGE.T_detailMap2_HERITAGE",
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/T_detailMap3_HERITAGE.T_detailMap3_HERITAGE"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Bov1_3dscannedrock_HERITAGE",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_29",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_25",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_27",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bov1_3dscannedrock_HERITAGE:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/RockWalls_HERITAGE/MAT/M_Bov1_3dscannedrock_HERITAGE.16"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D21DDB7E-411B355D-53DD9690-F202F7A3"
+    }
+  }
+}

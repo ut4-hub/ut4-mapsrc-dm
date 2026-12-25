@@ -1,0 +1,70 @@
+{
+  "name": "MI_Ivy_vines",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Ivy_vines",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Vines.T_Vines",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Vines_N.T_Vines_N",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Vines_RHA.T_Vines_RHA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Ivy_vines",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Foliage_master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Foliage_master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Vines'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Vines.0"
+          },
+          "ExpressionGUID": "1D7CA65E-4965DF86-C0C90D8E-F3261178"
+        },
+        {
+          "ParameterName": "Tex Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Vines_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Vines_N.0"
+          },
+          "ExpressionGUID": "448E6E81-44599137-42C88984-5DF8F855"
+        },
+        {
+          "ParameterName": "Tex RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Vines_RHA'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Vines_RHA.0"
+          },
+          "ExpressionGUID": "48EA75D0-4F3AE8CA-B8EE91A3-2941ADA7"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Enable Wind",
+        "value": false,
+        "overridden": true,
+        "guid": "8476D9214C327F0631F7B9ABC6F65513"
+      }
+    ],
+    "componentMasks": []
+  }
+}

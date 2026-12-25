@@ -1,0 +1,339 @@
+{
+  "name": "M_Shell_Water_Deck_Mat",
+  "target": "/Game/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise_N.T_BioNoise_N",
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Shell_Water_Deck_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Water"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "EditorX": 2736,
+      "EditorY": 416,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_Deck_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water_Deck_Mat:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water_Deck_Mat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Shell_Water_Deck_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_Deck_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_Deck_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Water_Deck_Mat:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_Deck_Mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.25"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Shell_Water_Deck_Mat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Shell_Water_Deck_Mat:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Shell_Water_Deck_Mat:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/M_Shell_Water_Deck_Mat.22"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8BC1EF31-4FA38BCB-D0FBA897-3ACA6B31"
+    }
+  }
+}

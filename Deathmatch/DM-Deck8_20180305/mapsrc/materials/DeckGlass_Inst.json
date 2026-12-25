@@ -1,0 +1,107 @@
+{
+  "name": "DeckGlass_Inst",
+  "target": "/Game/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/Alcantara/T_AlcantaraDetail_N.T_AlcantaraDetail_N",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DeckGlass_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "Parent": {
+        "ObjectName": "Material'DeckGlass'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Window/DeckGlass.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NormalDetail",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0A07C374-4069357B-A0D72DAB-53D49F6B"
+        },
+        {
+          "ParameterName": "NormalScale",
+          "ParameterValue": 0.03,
+          "ExpressionGUID": "6266A60E-4FE72DA5-F4E77899-109759F8"
+        },
+        {
+          "ParameterName": "NormalScale_Detail",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "425B2748-4974365A-C69398A4-9752E490"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "F3B0EE70-4F13E11D-21185DA0-DDDB81A2"
+        },
+        {
+          "ParameterName": "RefractionFarFadeDistance",
+          "ParameterValue": 3000.0,
+          "ExpressionGUID": "4001C568-4EA10008-18E0B3AF-B9C16FB6"
+        },
+        {
+          "ParameterName": "RefractionNearFadeDistance",
+          "ParameterValue": 200.0,
+          "ExpressionGUID": "9C31376E-42E1F1DE-4738D6B7-4F4DBFBD"
+        },
+        {
+          "ParameterName": "RefractionNum",
+          "ParameterValue": 1.02,
+          "ExpressionGUID": "E87D7D55-412577C9-627D1D9A-1220BDAD"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "9EC2E46D-45E05F04-F7C1A08D-E78AD5A3"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CF655A33-4E7AD160-22145AA2-A56F645A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal_Base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'water_n'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/water_n"
+          },
+          "ExpressionGUID": "561C668A-45417A12-C4C0D880-32E64335"
+        },
+        {
+          "ParameterName": "Normal_Detail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_AlcantaraDetail_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Textures/Alcantara/T_AlcantaraDetail_N.0"
+          },
+          "ExpressionGUID": "7EF5EB62-40B46885-16CEE099-1B9F41A4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.0066,
+            "G": 0.057962,
+            "B": 0.06,
+            "A": 1.0,
+            "Hex": "134445"
+          },
+          "ExpressionGUID": "44F56726-40ED7B4A-D824DAB6-7C8E19BD"
+        }
+      ]
+    }
+  }
+}

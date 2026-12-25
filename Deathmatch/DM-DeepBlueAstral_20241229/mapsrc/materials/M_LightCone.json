@@ -1,0 +1,176 @@
+{
+  "name": "M_LightCone",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineVolumetrics/LightBeam/Materials/T_EV_LightBeam_Falloff_02.T_EV_LightBeam_Falloff_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightCone",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_48",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableSeparateTranslucency": false,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "EditorX": 1696,
+      "EditorY": 400,
+      "EditorPitch": 81750,
+      "EditorYaw": -57280,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightCone:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightCone:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LightCone:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightCone:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightCone:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightCone:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightCone:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightCone:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightCone:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightCone:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightCone:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Light/LightCone/M_LightCone.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6EEF9003-4C05128F-F8679883-AED7FAE4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LogGradient'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/Base/MF_LogGradient.6"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6A6DBEED-42603718-D5E3BCB1-A4D18DC5"
+    }
+  }
+}

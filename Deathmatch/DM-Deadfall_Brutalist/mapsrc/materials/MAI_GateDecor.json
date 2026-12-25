@@ -1,0 +1,54 @@
+{
+  "name": "MAI_GateDecor",
+  "target": "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/GateDecor/MAI_GateDecor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/GateDecor/T_GateDecor_B.T_GateDecor_B",
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/GateDecor/T_GateDecor_Masks.T_GateDecor_Masks",
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/GateDecor/T_GateDecor_N.T_GateDecor_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MAI_GateDecor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_PBR'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_PBR.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GateDecor_B'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/GateDecor/T_GateDecor_B.0"
+          },
+          "ExpressionGUID": "B744B9A5-4C0B3211-8E322E90-88ED4E74"
+        },
+        {
+          "ParameterName": "Masks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GateDecor_Masks'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/GateDecor/T_GateDecor_Masks.0"
+          },
+          "ExpressionGUID": "18F106A4-4036E084-0DC7E390-632ECB80"
+        },
+        {
+          "ParameterName": "Normals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GateDecor_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/GateDecor/T_GateDecor_N.0"
+          },
+          "ExpressionGUID": "35B97D52-493A96EE-9B0183AD-6D916065"
+        }
+      ]
+    }
+  }
+}

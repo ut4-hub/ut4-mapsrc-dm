@@ -1,0 +1,346 @@
+{
+  "name": "M_OuterSplash",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/_CommonCLee/_DefaultTexture/DefaultTexture_N.DefaultTexture_N",
+    "/Game/Maps/DM-DeepBlue/LC_Water/WaterSplash/FS_T_FallingWater_01.FS_T_FallingWater_01",
+    "/Game/Maps/DM-DeepBlue/LC_Water/WaterSplash/FS_T_FallingWater_01_N.FS_T_FallingWater_01_N",
+    "/Game/Maps/DM-DeepBlue/LC_Water/WaterSplash/FS_T_FallingWater_02.FS_T_FallingWater_02",
+    "/Game/Maps/DM-DeepBlue/LC_Water/WaterSplash/FS_T_FallingWater_02_N.FS_T_FallingWater_02_N",
+    "/Game/Maps/DM-DeepBlue/LC_Water/WaterSplash/FS_T_SplashMesh_02_N.FS_T_SplashMesh_02_N",
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.Noise_NeutralRFEdge",
+    "/Game/RestrictedAssets/Environments/Skies/DS360_011Mask_LDR.DS360_011Mask_LDR"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_OuterSplash",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_16",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_15",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_17",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "TranslucencyDirectionalLightingIntensity": 0.5,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsesDistortion": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "EditorX": 896,
+      "EditorY": 480,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_OuterSplash:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.25"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_OuterSplash:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_OuterSplash:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_OuterSplash:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_OuterSplash:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_OuterSplash:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.23"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_OuterSplash:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_OuterSplash:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_OuterSplash:MaterialExpressionTextureSampleParameterCube_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_OuterSplash:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_OuterSplash:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_OuterSplash:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_OuterSplash.29"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E09A8435-4B355289-AAB81B92-858816F3"
+    }
+  }
+}

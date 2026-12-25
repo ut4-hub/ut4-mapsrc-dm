@@ -1,0 +1,57 @@
+{
+  "name": "M_Leaves",
+  "target": "/Game/_Dakylian/M_Leaves",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Dakylian/T_Leaves_D.T_Leaves_D",
+    "/Game/_Dakylian/T_Leaves_N.T_Leaves_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Leaves",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LeafPileMASTER'",
+        "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Leaves_D'",
+            "ObjectPath": "UnrealTournament/Content/_Dakylian/T_Leaves_D.0"
+          },
+          "ExpressionGUID": "E7819404-46C44537-DE28C794-01C13B8E"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Leaves_N'",
+            "ObjectPath": "UnrealTournament/Content/_Dakylian/T_Leaves_N.0"
+          },
+          "ExpressionGUID": "EEFCB14B-47DD0D16-91563A8D-4AF8649E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": false,
+        "overridden": true,
+        "guid": "8D7945C2460763A207207C93F43CF08D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

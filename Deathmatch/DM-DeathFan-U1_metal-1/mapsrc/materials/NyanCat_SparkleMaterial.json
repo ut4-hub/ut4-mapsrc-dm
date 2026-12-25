@@ -1,0 +1,106 @@
+{
+  "name": "NyanCat_SparkleMaterial",
+  "target": "/Game/MetalCustom/NyanCatDeemer/Material/NyanCat_SparkleMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalCustom/NyanCatDeemer/Textures/NyanCatSparkleSheet2_inwards.NyanCatSparkleSheet2_inwards"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NyanCat_SparkleMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 32,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NyanCat_SparkleMaterial:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanCat_SparkleMaterial.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'NyanCat_SparkleMaterial:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/NyanCat_SparkleMaterial.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "9CA10CD6-44385C18-9FE5B7B6-5A4EB9D8",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlipBook'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/FlipBook.2"
+          }
+        },
+        {
+          "StateId": "0F279F5A-47570CEF-9E7F26B6-D053B1FC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Sign'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Sign"
+          }
+        },
+        {
+          "StateId": "4D301B9D-40E6EE5F-F49454A5-F0FB8B79",
+          "Function": {
+            "ObjectName": "MaterialFunction'Round'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Round"
+          }
+        }
+      ],
+      "StateId": "37071D4D-42CCA761-94831E90-8A75F137"
+    }
+  }
+}

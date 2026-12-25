@@ -1,0 +1,137 @@
+{
+  "name": "grangedPanel",
+  "target": "/Game/RestrictedAssets/Maps/DM-Deck6/materials/grangedPanel",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Proto_FloorA_03_N.T_Proto_FloorA_03_N",
+    "/Game/RestrictedAssets/mmMeshes/oldCity/material/others/wall_grange_02.wall_grange_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "grangedPanel",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -256,
+      "EditorY": -464,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'grangedPanel:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/grangedPanel.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'grangedPanel:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/grangedPanel.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'grangedPanel:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/grangedPanel.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'grangedPanel:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/grangedPanel.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'grangedPanel:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/grangedPanel.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'grangedPanel:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/grangedPanel.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'grangedPanel:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM-Deck6/materials/grangedPanel.6"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C2894E94-4CC56EAA-CE8F8180-00564F93",
+          "Function": {
+            "ObjectName": "MaterialFunction'TextureTiling'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/mmMeshes/oldCity/material/materialFunctions/TextureTiling.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A93A8E79-45BE19A3-99642B87-0505FC87"
+    }
+  }
+}

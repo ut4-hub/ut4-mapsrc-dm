@@ -1,0 +1,148 @@
+{
+  "name": "M_Wood03Desat",
+  "target": "/Game/Maps/DM-Curse/M_Wood03Desat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Curse/Textures/t_wood_03_D.t_wood_03_D",
+    "/Game/Maps/DM-Curse/Textures/t_wood_03_N.t_wood_03_N",
+    "/Game/Maps/DM-Curse/Textures/t_wood_03_RAOH.t_wood_03_RAOH"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Wood03Desat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAppendVector_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood03Desat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood03Desat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood03Desat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Wood03Desat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood03Desat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood03Desat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Wood03Desat:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood03Desat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood03Desat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood03Desat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Wood03Desat:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/M_Wood03Desat.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2EF0240D-483AD66B-7B9733A2-1EEEED6F"
+    }
+  }
+}

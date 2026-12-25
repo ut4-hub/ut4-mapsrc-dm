@@ -1,0 +1,58 @@
+{
+  "name": "MI_DitherRock",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/ditter/MI_DitherRock",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_DitherRock",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_DitherRockMoss'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/ditter/MI_DitherRockMoss.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "HeightMapScale",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "62C91173-4A821DD0-ADB7FFA8-9590825C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "AddColor",
+          "ParameterValue": {
+            "R": 0.505,
+            "G": 0.505,
+            "B": 0.505,
+            "A": 0.0,
+            "Hex": "BDBDBD"
+          },
+          "ExpressionGUID": "38729722-42914BF7-102C7D92-C88F9FBC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Moss",
+        "value": false,
+        "overridden": true,
+        "guid": "D1857FC74ACFFF352D461BB3A3845B1F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

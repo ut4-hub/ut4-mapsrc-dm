@@ -1,0 +1,73 @@
+{
+  "name": "M_Emissive_Hot3_otherDirection",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Emissive_Hot3_otherDirection",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/T_LF_LightFlicker03.T_LF_LightFlicker03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Emissive_Hot3_otherDirection",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Emissive_Hot3_otherDirection:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Emissive_Hot3_otherDirection.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Emissive_Hot3_otherDirection:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Emissive_Hot3_otherDirection.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Emissive_Hot3_otherDirection:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/RK/M_Emissive_Hot3_otherDirection.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6E04A73A-429D2528-F536B2B8-433A894C"
+    }
+  }
+}

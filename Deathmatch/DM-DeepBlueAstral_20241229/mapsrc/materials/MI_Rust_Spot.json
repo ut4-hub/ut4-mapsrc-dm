@@ -1,0 +1,93 @@
+{
+  "name": "MI_Rust_Spot",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LC_Decal/Leak/MI_Rust_Spot",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Decal/Decal_Masks_01.Decal_Masks_01",
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.Noise_NeutralRFEdge"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Rust_Spot",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_LeakRust_A'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/Leak/MI_LeakRust_A.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BCPower",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "7D6A2A2A-4A19CDE9-6B3B00B1-AA8BCBFC"
+        },
+        {
+          "ParameterName": "BCPower_Upper",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "7646DB62-4D4C9C1B-AAF618BB-835D1184"
+        },
+        {
+          "ParameterName": "OpacityMul",
+          "ParameterValue": 3.5,
+          "ExpressionGUID": "CB9E73AD-46A44F03-18C2A488-AE2ABBAE"
+        },
+        {
+          "ParameterName": "UV_Scale_U",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5F1A7692-4A596B79-6171AD8B-8243937B"
+        },
+        {
+          "ParameterName": "UV_Scale_V",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5000E1DC-489DF37F-F336469D-D3987975"
+        },
+        {
+          "ParameterName": "UVPanner_DecalMask_U",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "3D803AE1-412CB5C9-D4128FA9-5CFF1A08"
+        },
+        {
+          "ParameterName": "UVScale_DecalMask_U",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "146D5376-4C40129F-E71904B2-EFA32F98"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_DecalMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Decal_Masks_01'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Texture/LC_Decal/Decal_Masks_01.0"
+          },
+          "ExpressionGUID": "D6910253-4B72CC6C-D888BD8F-E69592E5"
+        },
+        {
+          "ParameterName": "Map_DecalMaskNoise",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Noise_NeutralRFEdge'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.0"
+          },
+          "ExpressionGUID": "8A35BEB6-4ADC0E94-008BDF86-BCD4B55C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "UseChannel_Mask",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "BDAABBE2-495CB03F-0C2AF6AE-4DDEEACE"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "name": "SlimeFog",
+  "target": "/Game/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/T_StarNoise_M.T_StarNoise_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SlimeFog",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_PostProcess",
+      "EditorX": 2624,
+      "EditorY": -912,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlimeFog:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SlimeFog:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SlimeFog:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlimeFog:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'SlimeFog:MaterialExpressionTextureObject_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlimeFog:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlimeFog:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SlimeFog:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlimeFog:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SlimeFog:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlimeFog:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlimeFog:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlimeFog:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/SlimeFog.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5841C8D3-4A81917A-5856D885-26E72DF5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Motion_4WayChaos'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/ComplexMotion/Motion_4WayChaos"
+          }
+        },
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "BlendableLocation": "BL_BeforeTranslucency",
+      "StateId": "77C0A761-4642E5EA-2B665CB6-0B9B445C"
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "name": "MAI_TopTower01",
+  "target": "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/MAI_TopTower01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/T_TopTower01_AoDE.T_TopTower01_AoDE",
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/T_TopTower01_N.T_TopTower01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MAI_TopTower01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_MaskedBrass'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MacroGrungeIntensity",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "64C91B5A-4C0FF8D9-CAAA86BB-54799B58"
+        },
+        {
+          "ParameterName": "MacroRoughnessOffset",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "432604FF-4142A416-A9725698-0F34FEFF"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BakedMasks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TopTower01_AoDE'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/T_TopTower01_AoDE.0"
+          },
+          "ExpressionGUID": "FF1649C5-4ADB7E06-2AD5A493-6CE3135B"
+        },
+        {
+          "ParameterName": "BakedNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TopTower01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/T_TopTower01_N.0"
+          },
+          "ExpressionGUID": "D1D808C6-4CCDAE48-850A8590-F844A1B0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "BakedMacroMask",
+        "value": true,
+        "overridden": true,
+        "guid": "A9C5702C43E70C271F790993E2DC6B3F"
+      },
+      {
+        "name": "MacroVariation",
+        "value": true,
+        "overridden": true,
+        "guid": "46A2E44D49599F2FBD69A0A6F35C92EB"
+      }
+    ],
+    "componentMasks": []
+  }
+}

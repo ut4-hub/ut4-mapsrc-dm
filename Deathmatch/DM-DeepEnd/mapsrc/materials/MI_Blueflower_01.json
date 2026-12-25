@@ -1,0 +1,49 @@
+{
+  "name": "MI_Blueflower_01",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Blueflower_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_leaves_RMA.T_Flower_leaves_RMA",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_top_D.T_Flower_top_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Blueflower_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Flower_leaves_02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Flower_leaves_02.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Flower_top_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_top_D.0"
+          },
+          "ExpressionGUID": "1D7CA65E-4965DF86-C0C90D8E-F3261178"
+        },
+        {
+          "ParameterName": "Tex RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Flower_leaves_RMA'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_leaves_RMA.0"
+          },
+          "ExpressionGUID": "48EA75D0-4F3AE8CA-B8EE91A3-2941ADA7"
+        }
+      ]
+    }
+  }
+}

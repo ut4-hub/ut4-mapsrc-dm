@@ -1,0 +1,88 @@
+{
+  "name": "M_Plant",
+  "target": "/Game/_Dakylian/M_Plant",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Foliage/Clovers/T_Clover_01_D.T_Clover_01_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Foliage/Clovers/T_Clover_01_N.T_Clover_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Plant",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_LeafPileMASTER'",
+        "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Contrast",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "48FCA496-4199F671-6229EEAF-D0A0D2DB"
+        },
+        {
+          "ParameterName": "Desaturation",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D2B7183C-4D3A3CF1-7D3B0B9C-E6CE948D"
+        },
+        {
+          "ParameterName": "Wind intensity",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "54494F67-4FD42A2B-1393BE96-647869D1"
+        },
+        {
+          "ParameterName": "Wind speed",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "0BEBEC36-4112357D-FD0DF8AF-271D7DB7"
+        },
+        {
+          "ParameterName": "Wind weight",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "AF18E842-43E9E484-520F56AA-0D59F226"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Clover_01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Foliage/Clovers/T_Clover_01_D.0"
+          },
+          "ExpressionGUID": "E7819404-46C44537-DE28C794-01C13B8E"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Clover_01_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Foliage/Clovers/T_Clover_01_N.0"
+          },
+          "ExpressionGUID": "EEFCB14B-47DD0D16-91563A8D-4AF8649E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": false,
+        "overridden": true,
+        "guid": "8D7945C2460763A207207C93F43CF08D"
+      },
+      {
+        "name": "Use Wind",
+        "value": true,
+        "overridden": true,
+        "guid": "6905F9884AB503ACF55CF5890201BB3F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

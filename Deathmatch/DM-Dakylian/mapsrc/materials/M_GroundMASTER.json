@@ -1,0 +1,357 @@
+{
+  "name": "M_GroundMASTER",
+  "target": "/Game/_Dakylian/M_GroundMASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Dakylian/T_Rock_01_D.T_Rock_01_D",
+    "/Game/_Dakylian/T_RockStalactite_M.T_RockStalactite_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GroundMASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_16",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_20",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "NumCustomizedUVs": 3,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_GroundMASTER:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_GroundMASTER:MaterialExpressionFeatureLevelSwitch_1'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_GroundMASTER:MaterialExpressionStaticBoolParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_GroundMASTER:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_30'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GroundMASTER:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GroundMASTER:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_GroundMASTER:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_GroundMASTER.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CE5A77FF-4A087A68-98577BAB-3FBF1F45",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_MudWet'",
+            "ObjectPath": "UnrealTournament/Content/_Dakylian/MF_MudWet.3"
+          }
+        },
+        {
+          "StateId": "3B5241E3-44398A1A-0415D1A3-106DE90D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DirtWet'",
+            "ObjectPath": "UnrealTournament/Content/_Dakylian/MF_DirtWet.3"
+          }
+        },
+        {
+          "StateId": "250A7FFE-421E3A74-59C389A2-49E1E289",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Wetness'",
+            "ObjectPath": "UnrealTournament/Content/_Dakylian/MF_Wetness.2"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "FE7DAC30-47A1D8D3-65F3E78F-0EDD2AB8",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Tint'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Tint"
+          }
+        },
+        {
+          "StateId": "5C91E610-4C3357CC-4B368FA9-23DD7636",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_VertexBlend'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_VertexBlend.1"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "02798C14-422B2383-CBFD52A7-D92DE670",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Moss'",
+            "ObjectPath": "UnrealTournament/Content/_Dakylian/MF_Moss.3"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9EB0BF0D-448FFDC6-0DB545B5-BAF60A2D"
+    }
+  }
+}

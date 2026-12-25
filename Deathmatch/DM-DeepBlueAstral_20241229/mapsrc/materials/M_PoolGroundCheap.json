@@ -1,0 +1,338 @@
+{
+  "name": "M_PoolGroundCheap",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Terrain/GroundPool/T_Ground_Pool_Mask.T_Ground_Pool_Mask",
+    "/Game/Maps/DM-DeepBlue/LC_Terrain/GroundPool/TexturesCom_SoilMud0123_1_seamless_S.TexturesCom_SoilMud0123_1_seamless_S",
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.Noise_NeutralRFEdge",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_AlpinePatch001_N.T_AlpinePatch001_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone03_A.T_Stone03_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone03_N.T_Stone03_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PoolGroundCheap",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLightmassReplace_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_70",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_70",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_70",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "NumCustomizedUVs": 5,
+      "bUsedWithStaticLighting": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": -480,
+      "EditorY": -1216,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PoolGroundCheap:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PoolGroundCheap:MaterialExpressionMaterialFunctionCall_63'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PoolGroundCheap:MaterialExpressionMaterialFunctionCall_64'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PoolGroundCheap:MaterialExpressionMaterialFunctionCall_65'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PoolGroundCheap:MaterialExpressionMaterialFunctionCall_66'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PoolGroundCheap:MaterialExpressionMaterialFunctionCall_67'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_267'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_268'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PoolGroundCheap:MaterialExpressionTextureSampleParameter2D_101'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PoolGroundCheap:MaterialExpressionVectorParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_271'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PoolGroundCheap:MaterialExpressionVectorParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PoolGroundCheap:MaterialExpressionTextureSampleParameter2D_102'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_272'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_273'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_274'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_275'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_276'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_277'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_278'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_279'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_280'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_281'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_282'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_283'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_284'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PoolGroundCheap:MaterialExpressionTextureSampleParameter2D_107'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PoolGroundCheap:MaterialExpressionTextureSampleParameter2D_108'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_286'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PoolGroundCheap:MaterialExpressionMaterialFunctionCall_70'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_PoolGroundCheap:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PoolGroundCheap:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_PoolGroundCheap:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PoolGroundCheap:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Terrain/GroundPool/M_PoolGroundCheap.27"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6EDE2A37-4504F3DC-7F8BA1B7-AE7B0C4F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Layer_ColorMaps'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/Base/MF_Layer_ColorMaps.0"
+          }
+        },
+        {
+          "StateId": "6D826E2A-41330C6E-87C1AF9A-3BD6C2F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Layer_NonColorMaps'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/Base/MF_Layer_NonColorMaps.0"
+          }
+        },
+        {
+          "StateId": "6D826E2A-41330C6E-87C1AF9A-3BD6C2F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Layer_NonColorMaps'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/Base/MF_Layer_NonColorMaps.0"
+          }
+        },
+        {
+          "StateId": "CED1AC11-4C98A642-5006AC91-AD59DBD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "CED1AC11-4C98A642-5006AC91-AD59DBD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "B70F9873-4135AB51-E610BB9B-420522EE",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LayerBlender'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/Base/MF_LayerBlender.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "91156140-4DFC7828-B221B6AC-1C570D98"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "name": "MI_ConcreteDTrim_FloorFingers",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteD/FloorFingers/MI_ConcreteDTrim_FloorFingers",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/_CommonCLee/_DefaultTexture/DefaultTexture_Linear.DefaultTexture_Linear",
+    "/Game/Maps/DM-DeepBlue/LC_Building/Main/Floor/T_MB_Floor_Fingers_M.T_MB_Floor_Fingers_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ConcreteDTrim_FloorFingers",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_ConcreteDTrim'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteD/_Parent/MI_ConcreteDTrim.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask_Dirt",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MB_Floor_Fingers_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Main/Floor/T_MB_Floor_Fingers_M.0"
+          },
+          "ExpressionGUID": "EB9D2B6E-425EBCC9-68230B83-EF44EE48"
+        },
+        {
+          "ParameterName": "Mask_Leak",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MB_Floor_Fingers_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Main/Floor/T_MB_Floor_Fingers_M.0"
+          },
+          "ExpressionGUID": "EBE2A700-4E904DCD-CF10D58E-0095DC01"
+        },
+        {
+          "ParameterName": "Mask_Moss",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MB_Floor_Fingers_M'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Main/Floor/T_MB_Floor_Fingers_M.0"
+          },
+          "ExpressionGUID": "1CBDEBD8-40DF3AAF-F4CD78B4-DF765B03"
+        },
+        {
+          "ParameterName": "Mask_WetArea",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DefaultTexture_Linear'",
+            "ObjectPath": "UnrealTournament/Content/Maps/_CommonCLee/_DefaultTexture/DefaultTexture_Linear.0"
+          },
+          "ExpressionGUID": "66A1215F-4093D2F8-53A024BF-2D6F7CEC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "UVSelector_Mask",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "00FF00"
+          },
+          "ExpressionGUID": "D6B2E418-4FA918D4-D0E3EDAA-71D2261C"
+        }
+      ]
+    }
+  }
+}

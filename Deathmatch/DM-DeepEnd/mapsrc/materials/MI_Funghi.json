@@ -1,0 +1,49 @@
+{
+  "name": "MI_Funghi",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Funghi",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Fungi_02_top1_D.T_Fungi_02_top1_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Fungi_02_top1_N.T_Fungi_02_top1_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Funghi",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'base_3p_PhysicalMaterial'",
+        "ObjectPath": "/Game/RestrictedAssets/Character/Base/Mesh/base_3p_PhysicalMaterial"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Foliage_master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Foliage_master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Fungi_02_top1_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Fungi_02_top1_D.0"
+          },
+          "ExpressionGUID": "1D7CA65E-4965DF86-C0C90D8E-F3261178"
+        },
+        {
+          "ParameterName": "Tex Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Fungi_02_top1_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Fungi_02_top1_N.0"
+          },
+          "ExpressionGUID": "448E6E81-44599137-42C88984-5DF8F855"
+        }
+      ]
+    }
+  }
+}

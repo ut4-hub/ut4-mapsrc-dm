@@ -1,0 +1,146 @@
+{
+  "name": "M_Fort_SandMound_Master",
+  "target": "/Game/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_MarsSand_01_N.T_MarsSand_01_N",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Sand_01_D.T_Sand_01_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fort_SandMound_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Snow'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Snow"
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_24",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 16,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMakeMaterialAttributes_4"
+      },
+      "bTangentSpaceNormal": false,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1392,
+      "EditorY": -80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fort_SandMound_Master:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_Fort_SandMound_Master:MaterialExpressionFeatureLevelSwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fort_SandMound_Master:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fort_SandMound_Master:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fort_SandMound_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fort_SandMound_Master:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fort_SandMound_Master:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fort_SandMound_Master:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "D19B9727-40FDF2BE-974A0683-DCBA8DC4"
+    }
+  }
+}

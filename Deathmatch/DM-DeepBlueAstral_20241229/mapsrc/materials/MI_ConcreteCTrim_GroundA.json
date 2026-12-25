@@ -1,0 +1,172 @@
+{
+  "name": "MI_ConcreteCTrim_GroundA",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteC/GroundA/MI_ConcreteCTrim_GroundA",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_ForPaintMask_SP_D_1k.T_MB_Ground_A_ForPaintMask_SP_D_1k",
+    "/Game/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_HLVar_256.T_MB_Ground_A_HLVar_256",
+    "/Game/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_LLM.T_MB_Ground_A_LLM",
+    "/Game/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_WetArea.T_MB_Ground_A_WetArea",
+    "/Game/Maps/DM-DeepBlue/Material/LC_Building/Main/_Parent/TexturesCom_Concrete_Base2_2x2_2K_normal.TexturesCom_Concrete_Base2_2x2_2K_normal",
+    "/Game/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteD/_Parent/T_Noise_A.T_Noise_A",
+    "/Game/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteD/_Parent/TexturesCom_Concrete_Base2_Mixed.TexturesCom_Concrete_Base2_Mixed"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ConcreteCTrim_GroundA",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_ConcreteCTrim'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteC/_Parent/MI_ConcreteCTrim.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail_Mask_Mul",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "382EA128-4A96E828-FC83C5A7-D85D6AC2"
+        },
+        {
+          "ParameterName": "Detail_NM_Intensity",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "F9A8F34B-4D1BFABD-52CC09A1-186E3D3D"
+        },
+        {
+          "ParameterName": "Detail_SW_NormalAltNotDetail",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "035583AF-41DC582F-A39CE89C-B79553EB"
+        },
+        {
+          "ParameterName": "Detail_UV_Scale_BCNrm",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "A41CA5BE-4535FC6F-4ED72EB2-08C2E745"
+        },
+        {
+          "ParameterName": "Detail_UV_Scale_Mask_A",
+          "ParameterValue": 0.12,
+          "ExpressionGUID": "D67A1581-4105AEC5-9E22E6A4-97579536"
+        },
+        {
+          "ParameterName": "Detail_UV_Scale_Mask_B",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "0C75A5D4-40FF9549-6C51DDB1-3C39EC1A"
+        },
+        {
+          "ParameterName": "Detail_UV_Scale_Mask_C",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "74475064-4F467CBA-47F381A5-448021F8"
+        },
+        {
+          "ParameterName": "Moss_HL_Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BD6AED49-495BC8A8-7790D5BF-FAC509CA"
+        },
+        {
+          "ParameterName": "T_BC_Brightness",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "4492AD36-47B1F34A-891FC295-A3E1C998"
+        },
+        {
+          "ParameterName": "T_BC_EdgeBrightness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "ACFE413F-4CD0A78B-5A96BB82-7816CEEB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Detail_BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Concrete_Base2_Mixed'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteD/_Parent/TexturesCom_Concrete_Base2_Mixed.0"
+          },
+          "ExpressionGUID": "B673F80D-4FD9F453-DCD94088-4BA994CD"
+        },
+        {
+          "ParameterName": "Detail_Map_Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Noise_A'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Building/Main/ConcreteD/_Parent/T_Noise_A.0"
+          },
+          "ExpressionGUID": "02F453F3-445BE51D-5B95FEB3-D69984C8"
+        },
+        {
+          "ParameterName": "Normal_Detail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Concrete_Base2_2x2_2K_normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Building/Main/_Parent/TexturesCom_Concrete_Base2_2x2_2K_normal.0"
+          },
+          "ExpressionGUID": "8A59501C-4313C6E3-80843C97-815EDF43"
+        },
+        {
+          "ParameterName": "Mask_Dirt",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MB_Ground_A_ForPaintMask_SP_D_1k'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_ForPaintMask_SP_D_1k.0"
+          },
+          "ExpressionGUID": "EB9D2B6E-425EBCC9-68230B83-EF44EE48"
+        },
+        {
+          "ParameterName": "Mask_Leak",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MB_Ground_A_LLM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_LLM.0"
+          },
+          "ExpressionGUID": "EBE2A700-4E904DCD-CF10D58E-0095DC01"
+        },
+        {
+          "ParameterName": "Mask_Leak_Var",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MB_Ground_A_HLVar_256'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_HLVar_256.0"
+          },
+          "ExpressionGUID": "7F0F081D-4D4A0E15-5164AEAD-23455F98"
+        },
+        {
+          "ParameterName": "Mask_Moss",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MB_Ground_A_LLM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_LLM.0"
+          },
+          "ExpressionGUID": "1CBDEBD8-40DF3AAF-F4CD78B4-DF765B03"
+        },
+        {
+          "ParameterName": "Mask_WetArea",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MB_Ground_A_WetArea'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Main/Ground_A/T_MB_Ground_A_WetArea.0"
+          },
+          "ExpressionGUID": "66A1215F-4093D2F8-53A024BF-2D6F7CEC"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Detail_BC_Tint",
+          "ParameterValue": {
+            "R": 0.4,
+            "G": 0.292,
+            "B": 0.04,
+            "A": 1.0,
+            "Hex": "AA9338"
+          },
+          "ExpressionGUID": "5927179C-463DD26C-53588DB0-A7B21974"
+        },
+        {
+          "ParameterName": "Dirt_BC_Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.85,
+            "B": 0.4,
+            "A": 0.0,
+            "Hex": "FFEEAA"
+          },
+          "ExpressionGUID": "CDC61AD3-43D1D0F2-2B1C019C-ED122FD2"
+        }
+      ]
+    }
+  }
+}

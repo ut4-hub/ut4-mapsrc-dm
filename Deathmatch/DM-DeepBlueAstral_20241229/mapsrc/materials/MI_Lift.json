@@ -1,0 +1,139 @@
+{
+  "name": "MI_Lift",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Device/Lift/MI_Lift",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/_CommonCLee/_DefaultTexture/DefaultTexture_Black_Linear.DefaultTexture_Black_Linear",
+    "/Game/Maps/DM-DeepBlue/LC_Device/Lift/T_Lift_A_2ndMetal_Mask.T_Lift_A_2ndMetal_Mask",
+    "/Game/Maps/DM-DeepBlue/LC_Device/Lift/T_Lift_N.T_Lift_N",
+    "/Game/Maps/DM-DeepBlue/LC_Device/Lift/T_Lift_PHA.T_Lift_PHA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Lift",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_StairsB'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Stairs/MI_StairsB.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MT_BC_Brightness",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "3F602292-43CE1BA1-C61C22B4-382BA4B3"
+        },
+        {
+          "ParameterName": "MT_BC_Power",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "0A62588C-4E4DEB6D-3CF0D08B-F87DEA74"
+        },
+        {
+          "ParameterName": "Paint_BC_Brightness",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "2D9603B1-49E412BD-4AD42A9D-B87D5CB5"
+        },
+        {
+          "ParameterName": "Paint_BC_Power",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "022BE130-489103D6-38FF9895-9EBAD940"
+        },
+        {
+          "ParameterName": "Bump_HeightRatio",
+          "ParameterValue": 0.008,
+          "ExpressionGUID": "5ADA56C2-46D799B0-39A1E8A6-72DBE229"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Lift_PHA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Lift/T_Lift_PHA.0"
+          },
+          "ExpressionGUID": "A84FDBFF-421BC1DA-E3F788AC-932FAFDD"
+        },
+        {
+          "ParameterName": "Map_Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Lift_PHA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Lift/T_Lift_PHA.0"
+          },
+          "ExpressionGUID": "D35140FC-4134BD94-02AC2098-FB7A411A"
+        },
+        {
+          "ParameterName": "Map_Mask_2ndMTB",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Lift_A_2ndMetal_Mask'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Lift/T_Lift_A_2ndMetal_Mask.0"
+          },
+          "ExpressionGUID": "EC2B5641-4ABB41EB-69E510B5-AD76D256"
+        },
+        {
+          "ParameterName": "Map_Mask_Painted",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Lift_PHA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Lift/T_Lift_PHA.0"
+          },
+          "ExpressionGUID": "64375A52-41E42068-6B8BC4B5-008A9947"
+        },
+        {
+          "ParameterName": "Map_Mask_Rust",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DefaultTexture_Black_Linear'",
+            "ObjectPath": "UnrealTournament/Content/Maps/_CommonCLee/_DefaultTexture/DefaultTexture_Black_Linear.0"
+          },
+          "ExpressionGUID": "1DC33D55-4CBEEFDD-DF90B08C-D9A42144"
+        },
+        {
+          "ParameterName": "Map_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Lift_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Lift/T_Lift_N.0"
+          },
+          "ExpressionGUID": "25C617C0-4C91466D-F7DB549B-86C59F6A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MT_BC_Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "3E603196-4BBA2DED-47834093-B3585070"
+        },
+        {
+          "ParameterName": "Paint_BC_Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "B2192587-43DBF9E6-52B2258B-965BF750"
+        },
+        {
+          "ParameterName": "UVSelector_2ndMTMask",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "33EE3A0C-43BA0284-65956D81-99A257F4"
+        }
+      ]
+    }
+  }
+}

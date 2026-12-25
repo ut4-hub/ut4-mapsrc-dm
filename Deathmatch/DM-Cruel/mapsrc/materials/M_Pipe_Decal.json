@@ -1,0 +1,118 @@
+{
+  "name": "M_Pipe_Decal",
+  "target": "/Game/_Cruel/M_Pipe_Decal",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Cruel/T_BaseNorm.T_BaseNorm",
+    "/Game/_Cruel/T_ScratchedMetal_N.T_ScratchedMetal_N",
+    "/Game/_Cruel/T_StainSteeled_D.T_StainSteeled_D",
+    "/Game/_Cruel/T_StainSteeled_R.T_StainSteeled_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Pipe_Decal",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Master_Pipes'",
+        "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Pipes.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "21535592-46070FE7-6AC23199-9375375A"
+        },
+        {
+          "ParameterName": "Normal Detail U",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "DE9F4360-453DAE4F-C3578895-54E5DD85"
+        },
+        {
+          "ParameterName": "Normal Detail V",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "ADBCC613-4A652FA6-05D980A9-7C09FB88"
+        },
+        {
+          "ParameterName": "Roughness Max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "16387F20-424AF19D-98234E9C-6E41F408"
+        },
+        {
+          "ParameterName": "Roughness Min",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "6A3975E5-4313BD7C-2C98AA96-5A210246"
+        },
+        {
+          "ParameterName": "Roughness Overall",
+          "ParameterValue": 0.55,
+          "ExpressionGUID": "D306860F-4390B34A-444E3A8E-98383003"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_StainSteeled_D'",
+            "ObjectPath": "UnrealTournament/Content/_Cruel/T_StainSteeled_D.0"
+          },
+          "ExpressionGUID": "5FFA5F6A-4D1C3050-4D6B8BA3-942A27F2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_BaseNorm'",
+            "ObjectPath": "UnrealTournament/Content/_Cruel/T_BaseNorm.0"
+          },
+          "ExpressionGUID": "195D1AD1-40E345D3-055CA4B0-0C332390"
+        },
+        {
+          "ParameterName": "Normal Detail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ScratchedMetal_N'",
+            "ObjectPath": "UnrealTournament/Content/_Cruel/T_ScratchedMetal_N.0"
+          },
+          "ExpressionGUID": "F91E8CD0-40001BFE-DF85E08A-E5F7FD64"
+        },
+        {
+          "ParameterName": "Roughness Blend Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_StainSteeled_R'",
+            "ObjectPath": "UnrealTournament/Content/_Cruel/T_StainSteeled_R.0"
+          },
+          "ExpressionGUID": "E8264E35-4E8F1A17-2BC3A19B-F3F12E85"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Color",
+          "ParameterValue": {
+            "R": 0.42,
+            "G": 0.02,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "AE2600"
+          },
+          "ExpressionGUID": "14F22FF4-4C1B8626-CB9963B3-A04112C6"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Param",
+        "value": true,
+        "overridden": true,
+        "guid": "9FFEBAAD48F0D532E4CF029A908D43A9"
+      }
+    ],
+    "componentMasks": []
+  }
+}

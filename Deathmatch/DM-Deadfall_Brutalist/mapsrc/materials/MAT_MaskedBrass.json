@@ -1,0 +1,429 @@
+{
+  "name": "MAT_MaskedBrass",
+  "target": "/Game/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/T_IronTowerTallFin_AoDE.T_IronTowerTallFin_AoDE",
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/IronTower/T_IronTowerTallFin_N.T_IronTowerTallFin_N",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/concrete_7676_tiled.concrete_7676_tiled",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/T_Bronze_B.T_Bronze_B",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/T_Bronze_N.T_Bronze_N",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/T_Bronze_RGB.T_Bronze_RGB",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/T_DF_Grunge_Mask.T_DF_Grunge_Mask",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/T_metal002.T_metal002",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/T_Metal003_B.T_Metal003_B",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/T_Metal_3354.T_Metal_3354"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_MaskedBrass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSaturate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSaturate_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSaturate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 4880,
+      "EditorY": -224,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MaskedBrass:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MaskedBrass:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MaskedBrass:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MaskedBrass:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'MAT_MaskedBrass:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'MAT_MaskedBrass:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'MAT_MaskedBrass:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_MaskedBrass:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_MaskedBrass:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MaskedBrass:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'MAT_MaskedBrass:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MaskedBrass:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MaskedBrass:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MaskedBrass:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.42"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MAT_MaskedBrass:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MaskedBrass:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.39"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.23"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_MaskedBrass:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_MaskedBrass:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MaskedBrass:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_MaskedBrass:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.41"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.22"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_MaskedBrass:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.34"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.30"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_MaskedBrass:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_MaskedBrass:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.26"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "6E57AB42-48030D7B-7125FA81-994BE778",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Triplannar_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Functions/MF_Triplannar_N.7"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "43C22DF8-4442D578-F39C5DB1-212AC2BC",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Triplannar'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Functions/MF_Triplannar.3"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "43C22DF8-4442D578-F39C5DB1-212AC2BC",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Triplannar'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Functions/MF_Triplannar.3"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "43C22DF8-4442D578-F39C5DB1-212AC2BC",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Triplannar'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Functions/MF_Triplannar.3"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "062315E9-403D3C02-3D7E0A9A-66770753"
+    }
+  }
+}

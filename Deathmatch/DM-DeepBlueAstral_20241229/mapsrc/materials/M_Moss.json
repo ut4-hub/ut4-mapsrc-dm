@@ -1,0 +1,172 @@
+{
+  "name": "M_Moss",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Foliage/Moss/M_Moss",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Moss",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Moss:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Foliage/Moss/M_Moss.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Moss:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Foliage/Moss/M_Moss.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Foliage/Moss/M_Moss.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Foliage/Moss/M_Moss.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Moss:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Foliage/Moss/M_Moss.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AC1CDDB2-4EC5DF33-A9AF51B7-AA0B7575",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Layer_New_Moss'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/Base/Layer/MF_Layer_New_Moss.38"
+          }
+        },
+        {
+          "StateId": "CED1AC11-4C98A642-5006AC91-AD59DBD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "028E759E-482F0D2B-A790D0B4-43EB50C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_BumpOffset'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_BumpOffset.0"
+          }
+        },
+        {
+          "StateId": "D2A10729-4145ABE9-4B30F7AD-98B3AD72",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_Contrast'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_Contrast.0"
+          }
+        },
+        {
+          "StateId": "1AC8E926-412A1B14-2A444EA3-F3D85F74",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_HeightLerp'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_HeightLerp.1"
+          }
+        },
+        {
+          "StateId": "6AF84B17-433A5775-35BE5785-15BEA1A6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_PDO'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_PDO.10"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "91C83720-48BC5876-9FFE8D83-226B922F"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "name": "M_Master_SolidLight",
+  "target": "/Game/_Cruel/M_Master_SolidLight",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Cruel/T_SolidMask.T_SolidMask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Master_SolidLight",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorY": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Master_SolidLight:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_SolidLight.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_SolidLight:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_SolidLight.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_SolidLight:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_SolidLight.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_SolidLight:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_SolidLight.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_SolidLight:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_SolidLight.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_SolidLight:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_SolidLight.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_SolidLight:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_SolidLight.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_SolidLight:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_SolidLight.4"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D44E7248-497BF1DD-7287D6B5-E655C69D"
+    }
+  }
+}

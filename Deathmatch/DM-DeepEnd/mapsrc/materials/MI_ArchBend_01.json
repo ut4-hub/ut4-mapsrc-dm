@@ -1,0 +1,40 @@
+{
+  "name": "MI_ArchBend_01",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Arch/MI_ArchBend_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Arch/Bend_Clean/T_ArchBend_Clean_N.T_ArchBend_Clean_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ArchBend_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_ArchStraight_01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Arch/MI_ArchStraight_01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_ObjectNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ArchBend_Clean_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Arch/Bend_Clean/T_ArchBend_Clean_N.0"
+          },
+          "ExpressionGUID": "B9264908-4DEC3E6B-EA6DE5A9-FD875E82"
+        }
+      ]
+    }
+  }
+}

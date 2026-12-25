@@ -1,0 +1,231 @@
+{
+  "name": "M_WaterSplashDisc",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Water/WaterSplash/FS_T_SplashDisc_A.FS_T_SplashDisc_A",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Water/T_SplashDisc_N.T_SplashDisc_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WaterSplashDisc",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "bEnableResponsiveAA": true,
+      "NumCustomizedUVs": 2,
+      "TranslucencyDirectionalLightingIntensity": 0.5,
+      "bUsedWithMeshParticles": true,
+      "bUsesDistortion": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "EditorX": 736,
+      "EditorY": 48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterSplashDisc:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_WaterSplashDisc:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterSplashDisc:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterSplashDisc:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WaterSplashDisc:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterSplashDisc:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterSplashDisc:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterSplashDisc:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterSplashDisc:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterSplashDisc:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterSplashDisc:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterSplashDisc:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Water/WaterSplash/M_WaterSplashDisc.9"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7E2047BF-4F287075-27192481-30D04408"
+    }
+  }
+}

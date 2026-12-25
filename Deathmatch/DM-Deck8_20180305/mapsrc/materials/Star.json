@@ -1,0 +1,96 @@
+{
+  "name": "Star",
+  "target": "/Game/Maps/DM-Deck-CLee/Mesh/LC_Sky/Star",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "Star",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Star:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Sky/Star.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Star:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Sky/Star.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Star:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Sky/Star.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Star:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Sky/Star.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Star:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Sky/Star.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Star:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Sky/Star.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "1044CE4E-42046A72-AF141192-1B2C7889",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectPivotPoint'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectPivotPoint"
+          }
+        }
+      ],
+      "StateId": "0A6F8335-44BB1DF7-E0979C88-08DF89C5"
+    }
+  }
+}

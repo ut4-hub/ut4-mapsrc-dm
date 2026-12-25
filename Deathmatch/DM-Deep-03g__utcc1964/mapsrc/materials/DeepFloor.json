@@ -1,0 +1,122 @@
+{
+  "name": "DeepFloor",
+  "target": "/Game/Maps/DM-Deep/Materials/DeepFloor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deep/Materials/DeepStoneWallMat/Textures/old/T_Deep_StoneWallMat_normal.T_Deep_StoneWallMat_normal",
+    "/Game/Maps/DM-Deep/Materials/DeepStoneWallMat/Textures/T_Deep_StoneWallMat_ALB.T_Deep_StoneWallMat_ALB",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor04a_A.T_Castle_Stone_Floor04a_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor04a_N.T_Castle_Stone_Floor04a_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss02_A.T_Ground_Moss02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone09_A.T_Stone09_A"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DeepFloor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 576,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DeepFloor:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/DeepFloor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeepFloor:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/DeepFloor.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeepFloor:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/DeepFloor.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeepFloor:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/DeepFloor.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeepFloor:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/DeepFloor.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeepFloor:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/DeepFloor.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'DeepFloor:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Materials/DeepFloor.7"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "801CC894-4ABB815C-EC17D6A0-5E0299D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'CombineNormal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Substance/SubstancePainter_MaterialLayering_Shader/Function/CombineNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "653C06F6-4FDB4F6E-5BEF52B9-5F7C1789"
+    }
+  }
+}

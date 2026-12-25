@@ -1,0 +1,72 @@
+{
+  "name": "MI_Scifi_Crate",
+  "target": "/Game/SpaceshipInterior/Materials/MI_Scifi_Crate",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SpaceshipInterior/Textures/T_Scifi_Crate_AO.T_Scifi_Crate_AO",
+    "/Game/SpaceshipInterior/Textures/T_Scifi_Crate_BC.T_Scifi_Crate_BC",
+    "/Game/SpaceshipInterior/Textures/T_Scifi_Crate_N.T_Scifi_Crate_N",
+    "/Game/SpaceshipInterior/Textures/T_Scifi_Crate_R.T_Scifi_Crate_R",
+    "/Game/SpaceshipInterior/Textures/T_Scifi_Crate_S.T_Scifi_Crate_S"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Scifi_Crate",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Scifi_Door_01'",
+        "ObjectPath": "UnrealTournament/Content/SpaceshipInterior/Materials/M_Scifi_Door_01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Crate_BC'",
+            "ObjectPath": "UnrealTournament/Content/SpaceshipInterior/Textures/T_Scifi_Crate_BC.0"
+          },
+          "ExpressionGUID": "1ACE6F99-423698F7-98B4C991-8C4F2DAD"
+        },
+        {
+          "ParameterName": "ao",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Crate_AO'",
+            "ObjectPath": "UnrealTournament/Content/SpaceshipInterior/Textures/T_Scifi_Crate_AO.0"
+          },
+          "ExpressionGUID": "15B8E6CF-4DA0049A-992DF8A9-AE295925"
+        },
+        {
+          "ParameterName": "metallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Crate_S'",
+            "ObjectPath": "UnrealTournament/Content/SpaceshipInterior/Textures/T_Scifi_Crate_S.0"
+          },
+          "ExpressionGUID": "11A856E9-426ED8DF-088CFE8B-F3B3DBA7"
+        },
+        {
+          "ParameterName": "normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Crate_N'",
+            "ObjectPath": "UnrealTournament/Content/SpaceshipInterior/Textures/T_Scifi_Crate_N.0"
+          },
+          "ExpressionGUID": "68B8C8E0-4D314E8D-D6564980-296C7531"
+        },
+        {
+          "ParameterName": "roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Scifi_Crate_R'",
+            "ObjectPath": "UnrealTournament/Content/SpaceshipInterior/Textures/T_Scifi_Crate_R.0"
+          },
+          "ExpressionGUID": "648B837B-408F1AAD-AC67CE8A-6F7A11F8"
+        }
+      ]
+    }
+  }
+}

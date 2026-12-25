@@ -1,0 +1,174 @@
+{
+  "name": "AlienDmgMotes",
+  "target": "/Game/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Atmos/Dust/Textures/TankMote.TankMote",
+    "/Game/RestrictedAssets/Effects/Atmos/Dust/Textures/TankMoteNoise.TankMoteNoise",
+    "/Game/RestrictedAssets/Effects/Atmos/Dust/Textures/CubeMask.CubeMask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AlienDmgMotes",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 608,
+      "EditorY": -464,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'AlienDmgMotes:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlienDmgMotes:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AlienDmgMotes:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlienDmgMotes:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'AlienDmgMotes:MaterialExpressionTextureSampleParameterCube_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlienDmgMotes:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AlienDmgMotes:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlienDmgMotes:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlienDmgMotes:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlienDmgMotes:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlienDmgMotes:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AlienDmgMotes:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Effects/Atmos/Dust/Materials/AlienDmgMotes.8"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E8B7B51C-42ABF4C5-7870B49D-29D666EF"
+    }
+  }
+}

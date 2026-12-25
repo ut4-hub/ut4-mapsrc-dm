@@ -1,0 +1,298 @@
+{
+  "name": "M_Kepler38c",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Cosmos/38c/T_Kepler38c_BC_2K.T_Kepler38c_BC_2K",
+    "/Game/Maps/DM-DeepBlue/LC_Cosmos/38c/T_Kepler38c_N.T_Kepler38c_N",
+    "/Game/Maps/DM-DeepBlue/LC_Cosmos/38c/T_Kepler38c_RHA.T_Kepler38c_RHA",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Generic_Concrete_Base03_N.T_Generic_Concrete_Base03_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Kepler38c",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSaturate_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "CustomizedUVs": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPanner_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0
+        }
+      },
+      "NumCustomizedUVs": 1,
+      "bUsedWithStaticLighting": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "D3D11TessellationMode": "MTM_PNTriangles",
+      "EditorX": 3136,
+      "EditorY": 336,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Kepler38c:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Kepler38c:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Kepler38c:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Kepler38c:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.14"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Kepler38c:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Kepler38c:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Kepler38c:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Kepler38c:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Kepler38c:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Kepler38c:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Kepler38c:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38c/M_Kepler38c.22"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8C128C9A-42C9DD9D-55A911A3-DF048C58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_CombineNormal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_CombineNormal.0"
+          }
+        },
+        {
+          "StateId": "CED1AC11-4C98A642-5006AC91-AD59DBD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "028E759E-482F0D2B-A790D0B4-43EB50C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_BumpOffset'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_BumpOffset.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F016500A-45C42B82-636D519A-D3AD0139"
+    }
+  }
+}

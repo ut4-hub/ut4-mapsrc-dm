@@ -1,0 +1,54 @@
+{
+  "name": "MI_AtlasArchitecture1",
+  "target": "/Game/Quantum_Theory/UCP/Materials/MI_AtlasArchitecture1",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Quantum_Theory/UCP/Textures/T_AtlasArchitecture1_BC.T_AtlasArchitecture1_BC",
+    "/Game/Quantum_Theory/UCP/Textures/T_AtlasArchitecture1_Mat.T_AtlasArchitecture1_Mat",
+    "/Game/Quantum_Theory/UCP/Textures/T_AtlasArchitecture1_N.T_AtlasArchitecture1_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_AtlasArchitecture1",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_UCPStandard'",
+        "ObjectPath": "UnrealTournament/Content/Quantum_Theory/UCP/Materials/M_UCPStandard.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_AtlasArchitecture1_BC'",
+            "ObjectPath": "UnrealTournament/Content/Quantum_Theory/UCP/Textures/T_AtlasArchitecture1_BC.0"
+          },
+          "ExpressionGUID": "FAE3EE5F-442E65A7-1266EF9F-1ACEBC0E"
+        },
+        {
+          "ParameterName": "Metal(R)Roughness(G)AO(B)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_AtlasArchitecture1_Mat'",
+            "ObjectPath": "UnrealTournament/Content/Quantum_Theory/UCP/Textures/T_AtlasArchitecture1_Mat.0"
+          },
+          "ExpressionGUID": "22E046B6-46553C9A-1E6B5A95-BEC29FFE"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_AtlasArchitecture1_N'",
+            "ObjectPath": "UnrealTournament/Content/Quantum_Theory/UCP/Textures/T_AtlasArchitecture1_N.0"
+          },
+          "ExpressionGUID": "F49BF60D-4E3605DD-C5441FA0-7364B97F"
+        }
+      ]
+    }
+  }
+}

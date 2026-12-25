@@ -1,0 +1,242 @@
+{
+  "name": "M_StoneWall_MASTER",
+  "target": "/Game/Maps/CroftContent/M_StoneWall_MASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_A.T_Snow_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_N.T_Snow_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_StoneWall_MASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 480,
+      "EditorY": -784,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneWall_MASTER:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneWall_MASTER:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StoneWall_MASTER:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StoneWall_MASTER:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneWall_MASTER:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneWall_MASTER:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneWall_MASTER:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneWall_MASTER:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneWall_MASTER:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneWall_MASTER:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneWall_MASTER:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneWall_MASTER:MaterialExpressionMaterialFunctionCall_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneWall_MASTER:MaterialExpressionMaterialFunctionCall_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StoneWall_MASTER:MaterialExpressionMaterialFunctionCall_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneWall_MASTER:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneWall_MASTER:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StoneWall_MASTER:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/CroftContent/M_StoneWall_MASTER.15"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        },
+        {
+          "StateId": "225F2856-4863A8BC-78133693-0F751A4B",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Chill_StoneWall_02'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/MaterialLayers/ML_Chill_StoneWall_02"
+          }
+        },
+        {
+          "StateId": "FF575E57-4E0BCDAE-79C62281-CFFEB7AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Chill_StoneWall_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/MaterialLayers/ML_Chill_StoneWall_01"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C993C3DA-4B2D7A31-D0112CA3-B00CFEFE",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Chill_StoneWall_03'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/MaterialLayers/ML_Chill_StoneWall_03"
+          }
+        },
+        {
+          "StateId": "CEF135F8-4D8B7E79-E0623387-5B62AD58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_BlendAlpha_Vertex'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_BlendAlpha_Vertex"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C91A3ED8-4B34C028-A9440E92-DC5AF0DE"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": "NuclearRodEmissiveTemp",
+  "target": "/Game/Maps/DM-Deck-CLee/Mesh/LC_Props/NuclearRodEmissiveTemp",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deck-CLee/_PlaceHolder/UT99/PH_Basestel.PH_Basestel"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NuclearRodEmissiveTemp",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'NuclearRodEmissiveTemp:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Props/NuclearRodEmissiveTemp.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'NuclearRodEmissiveTemp:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Props/NuclearRodEmissiveTemp.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'NuclearRodEmissiveTemp:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Props/NuclearRodEmissiveTemp.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'NuclearRodEmissiveTemp:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Props/NuclearRodEmissiveTemp.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'NuclearRodEmissiveTemp:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Props/NuclearRodEmissiveTemp.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'NuclearRodEmissiveTemp:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Props/NuclearRodEmissiveTemp.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "17F92702-4C6FF0BC-4BC9FD89-C42F9B7B"
+    }
+  }
+}

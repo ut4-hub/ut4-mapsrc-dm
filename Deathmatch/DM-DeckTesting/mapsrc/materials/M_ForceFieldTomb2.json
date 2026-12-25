@@ -1,0 +1,178 @@
+{
+  "name": "M_ForceFieldTomb2",
+  "target": "/Game/MantaStuff/Materials/M_ForceFieldTomb2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_HexGrid.T_HexGrid",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask.shell_sci_floor_mask",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/TwinMoons/Scoria_Gradient_small.Scoria_Gradient_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ForceFieldTomb2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_18",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_78",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 352,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ForceFieldTomb2:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_ForceFieldTomb2:MaterialExpressionTextureObject_10'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceFieldTomb2:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ForceFieldTomb2:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceFieldTomb2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceFieldTomb2:MaterialExpressionVectorParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceFieldTomb2:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ForceFieldTomb2:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ForceFieldTomb2:MaterialExpressionVectorParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_ForceFieldTomb2:MaterialExpressionTextureObject_11'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceFieldTomb2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ForceFieldTomb2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/M_ForceFieldTomb2.6"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C0469747-44DB72F0-432CE29C-B4269ABA",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "C0469747-44DB72F0-432CE29C-B4269ABA",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2F4153DB-4D940D79-4217B99E-3E28B580"
+    }
+  }
+}

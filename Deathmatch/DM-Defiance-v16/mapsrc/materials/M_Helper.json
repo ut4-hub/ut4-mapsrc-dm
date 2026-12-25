@@ -1,0 +1,92 @@
+{
+  "name": "M_Helper",
+  "target": "/Game/Effects/HoloVfx2/Materials/M_Helper",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/HoloVfx2/Textures/T_HelpersP_02.T_HelpersP_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Helper",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Unlit",
+      "OpacityMaskClipValue": 0.1,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 304,
+      "EditorY": -400,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Helper:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/HoloVfx2/Materials/M_Helper.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Helper:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/HoloVfx2/Materials/M_Helper.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Helper:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/HoloVfx2/Materials/M_Helper.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Helper:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/HoloVfx2/Materials/M_Helper.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Helper:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/HoloVfx2/Materials/M_Helper.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Helper:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/HoloVfx2/Materials/M_Helper.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EFEA7353-47512A3A-768F4BB1-D428C902",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LightFlick'",
+            "ObjectPath": "UnrealTournament/Content/Effects/HoloVfx2/Materials/MFs/MF_LightFlick.2"
+          }
+        }
+      ],
+      "StateId": "FBC3CBE5-45B36798-59FE778A-8AB034FB"
+    }
+  }
+}

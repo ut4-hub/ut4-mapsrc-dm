@@ -1,0 +1,50 @@
+{
+  "name": "M_Fort_SandMound_01",
+  "target": "/Game/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_MarsSand_01_N.T_MarsSand_01_N",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Sand_01_D.T_Sand_01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fort_SandMound_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Fort_SandMound_Master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Fort/Materials/M_Fort_SandMound_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessMAX",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "FBD115A1-45FB7761-F4EEF98D-534C233C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Snow1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sand_01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/T_Sand_01_D.0"
+          },
+          "ExpressionGUID": "725B5115-4E5512F1-7FBF9383-109E9DE2"
+        },
+        {
+          "ParameterName": "SnowNormal1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MarsSand_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_MarsSand_01_N"
+          },
+          "ExpressionGUID": "E4481E3A-42F5F41E-BCB9D282-5FA38E8C"
+        }
+      ]
+    }
+  }
+}

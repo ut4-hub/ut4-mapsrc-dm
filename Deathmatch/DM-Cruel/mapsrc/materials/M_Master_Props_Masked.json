@@ -1,0 +1,381 @@
+{
+  "name": "M_Master_Props_Masked",
+  "target": "/Game/_Cruel/M_Master_Props_Masked",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Cruel/T_FloorPanel_A_D.T_FloorPanel_A_D",
+    "/Game/_Cruel/T_FloorPanel_A_N.T_FloorPanel_A_N",
+    "/Game/_Cruel/T_FloorPanel_A_OM.T_FloorPanel_A_OM",
+    "/Game/_Cruel/T_FloorPanel_A_R.T_FloorPanel_A_R",
+    "/Game/_Cruel/T_SAN_EM.T_SAN_EM",
+    "/Game/_Cruel/T_SAN_EM_M.T_SAN_EM_M",
+    "/Game/_Cruel/T_SolidMask.T_SolidMask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Master_Props_Masked",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 640,
+      "EditorY": 640,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_Master_Props_Masked:MaterialExpressionQualitySwitch_4'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_Master_Props_Masked:MaterialExpressionQualitySwitch_7'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'M_Master_Props_Masked:MaterialExpressionQualitySwitch_8'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Props_Masked:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Master_Props_Masked:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Props_Masked:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.38"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Props_Masked:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Props_Masked:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Props_Masked:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.46"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Props_Masked:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.43"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_68'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_71'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Master_Props_Masked:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_72'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Props_Masked:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.40"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Props_Masked:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_81'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Props_Masked:MaterialExpressionTextureSampleParameter2D_35'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Props_Masked:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.44"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_77'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Props_Masked:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.45"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Props_Masked:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.37"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_65'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_66'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_69'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_75'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_82'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_83'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.33"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Props_Masked:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Props_Masked.16"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "StateId": "46280F4E-46FFD870-C02FC694-C0F3AE15"
+    }
+  }
+}

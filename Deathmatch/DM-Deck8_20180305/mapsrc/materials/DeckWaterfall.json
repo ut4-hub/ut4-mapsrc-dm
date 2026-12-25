@@ -1,0 +1,274 @@
+{
+  "name": "DeckWaterfall",
+  "target": "/Game/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_LaserDrill_Gradient_01.T_LaserDrill_Gradient_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_2_D.Foam_2_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_N.Foam_N",
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/CloudHeight.CloudHeight",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Beam_mask_01b.T_Beam_mask_01b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DeckWaterfall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": -48,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckWaterfall:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DeckWaterfall:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'DeckWaterfall:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckWaterfall:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckWaterfall:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckWaterfall:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'DeckWaterfall:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckWaterfall:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DeckWaterfall:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'DeckWaterfall:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'DeckWaterfall:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DeckWaterfall:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Mesh/LC_Fluid/DeckWaterfall.13"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "69430C39-492C1C41-28832FBC-8B30F15C"
+    }
+  }
+}

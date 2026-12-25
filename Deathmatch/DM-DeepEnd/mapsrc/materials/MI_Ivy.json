@@ -1,0 +1,109 @@
+{
+  "name": "MI_Ivy",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Ivy",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Ivy_D.T_Ivy_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_IVY_N.T_IVY_N",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Ivy_RHA.T_Ivy_RHA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Ivy",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Foliage_master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Foliage_master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Wind Amount",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C267E996-4C9623F7-2AFC9E95-35F837D7"
+        },
+        {
+          "ParameterName": "Wind Speed",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "E8AFE933-4B0F5C24-F8A97786-8A0B01C3"
+        },
+        {
+          "ParameterName": "Windmask Contrast",
+          "ParameterValue": -19.849192,
+          "ExpressionGUID": "2209A406-4F0EE42A-5BDCB79F-55077EEE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ivy_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Ivy_D.0"
+          },
+          "ExpressionGUID": "1D7CA65E-4965DF86-C0C90D8E-F3261178"
+        },
+        {
+          "ParameterName": "Tex Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_IVY_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_IVY_N.0"
+          },
+          "ExpressionGUID": "448E6E81-44599137-42C88984-5DF8F855"
+        },
+        {
+          "ParameterName": "Tex RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ivy_RHA'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Ivy_RHA.0"
+          },
+          "ExpressionGUID": "48EA75D0-4F3AE8CA-B8EE91A3-2941ADA7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Add Color",
+          "ParameterValue": {
+            "R": 2.5,
+            "G": 1.62531,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "CE4F69B8-43DDFCCC-CF6699A4-F48AEFDB"
+        },
+        {
+          "ParameterName": "Subsurface",
+          "ParameterValue": {
+            "R": 0.044169,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "3BFF00"
+          },
+          "ExpressionGUID": "6179E334-4EFC3705-A0FEC692-B88A1CF5"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Enable Wind",
+        "value": true,
+        "overridden": true,
+        "guid": "8476D9214C327F0631F7B9ABC6F65513"
+      }
+    ],
+    "componentMasks": []
+  }
+}

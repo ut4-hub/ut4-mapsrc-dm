@@ -1,0 +1,107 @@
+{
+  "name": "M_LightRoundGreen",
+  "target": "/Game/_Delta/M_LightRoundGreen",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Lights/T_LightRound1_Emiss.T_LightRound1_Emiss"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightRoundGreen",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TranslucentMultipleScatteringExtinction": {
+        "R": 0.0,
+        "G": 4126.811,
+        "B": 20000.0,
+        "A": 1.0,
+        "Hex": "00FFFF"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "EditorY": 128,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LightRoundGreen:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_LightRoundGreen.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightRoundGreen:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_LightRoundGreen.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightRoundGreen:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_LightRoundGreen.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8FFF4F55-4F0BEC43-94338BA3-B0E18A0D"
+    }
+  }
+}

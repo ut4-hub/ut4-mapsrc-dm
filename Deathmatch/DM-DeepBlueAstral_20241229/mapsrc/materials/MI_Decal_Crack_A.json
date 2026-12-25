@@ -1,0 +1,137 @@
+{
+  "name": "MI_Decal_Crack_A",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LC_Decal/Crack/MI_Decal_Crack_A",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/Material/LC_Building/Main/_Parent/TexturesCom_Concrete_Base2_2x2_2K_normal.TexturesCom_Concrete_Base2_2x2_2K_normal",
+    "/Game/Maps/DM-DeepBlue/Material/LC_Building/Main/_Parent/TexturesCom_Concrete_Base2_2x2_BC_1K.TexturesCom_Concrete_Base2_2x2_BC_1K",
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Decal/Decal_Masks_01.Decal_Masks_01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_Color.Rock_Decal_rk_Color",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_N.Rock_Decal_rk_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_Crack_A",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_Crack'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_Crack.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BCBrightness",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "35781E92-47B79BE8-3B900BA5-2BC887B2"
+        },
+        {
+          "ParameterName": "NormalIntensity_Base",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "048E44D1-4CA169DA-41AE0196-87A0F52C"
+        },
+        {
+          "ParameterName": "NormalIntensity_Detail",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "7DAB8878-45B47FD2-F089D0BA-ABBA661E"
+        },
+        {
+          "ParameterName": "RoughnessMul",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "8F15F37E-4CADE8B0-E7209389-2C258FB0"
+        },
+        {
+          "ParameterName": "OpacityMul",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "F00A9537-4178E54F-3621E6AD-A696C537"
+        },
+        {
+          "ParameterName": "UV_Scale_NormalDetail",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "7BF9E360-47428C93-50ED779C-04C5ED1D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Concrete_Base2_2x2_BC_1K'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Building/Main/_Parent/TexturesCom_Concrete_Base2_2x2_BC_1K.0"
+          },
+          "ExpressionGUID": "A29CD700-47E18374-E9C5C88A-2F4385D6"
+        },
+        {
+          "ParameterName": "Map_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock_Decal_rk_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_N"
+          },
+          "ExpressionGUID": "F9A7BD08-4D7922AB-C7912FAE-C03E4F89"
+        },
+        {
+          "ParameterName": "Map_Normal_Detail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Concrete_Base2_2x2_2K_normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Building/Main/_Parent/TexturesCom_Concrete_Base2_2x2_2K_normal.0"
+          },
+          "ExpressionGUID": "4EC0F2AD-4BE03F3B-6D55C2A0-B7B71F27"
+        },
+        {
+          "ParameterName": "Map_DecalMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Rock_Decal_rk_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/Rock_Decal_rk_Color"
+          },
+          "ExpressionGUID": "7C240D5D-43B5D781-E4DA2E9D-929AFF44"
+        },
+        {
+          "ParameterName": "Map_DecalMaskNoise",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Decal_Masks_01'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Texture/LC_Decal/Decal_Masks_01.0"
+          },
+          "ExpressionGUID": "3C2B3C2F-4ED21BBF-F07A8881-98083A1F"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BCTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.8125,
+            "B": 0.25,
+            "A": 1.0,
+            "Hex": "FFE989"
+          },
+          "ExpressionGUID": "C7EF5E97-4BCCBC8A-9357EF91-9F77F665"
+        },
+        {
+          "ParameterName": "BCTintNoise",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.8375,
+            "B": 0.35,
+            "A": 1.0,
+            "Hex": "FFECA0"
+          },
+          "ExpressionGUID": "488C6945-41C0B068-2F9A6AAD-EEFB8BDE"
+        },
+        {
+          "ParameterName": "UseChannel_Noise",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.3,
+            "Hex": "4CFFFFFF"
+          },
+          "ExpressionGUID": "BB858759-4AD887F6-6E04D9A8-A51864FF"
+        }
+      ]
+    }
+  }
+}

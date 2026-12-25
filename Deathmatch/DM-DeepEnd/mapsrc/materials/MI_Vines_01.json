@@ -1,0 +1,109 @@
+{
+  "name": "MI_Vines_01",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Vines_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/Ivy/plane_vine_BaseColor.plane_vine_BaseColor",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/Ivy/plane_vine_Normal.plane_vine_Normal",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/Ivy/plane_vine_RHA.plane_vine_RHA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Vines_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_BirdNest'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_BirdNest.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Wind Amount",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C267E996-4C9623F7-2AFC9E95-35F837D7"
+        },
+        {
+          "ParameterName": "Wind Speed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "E8AFE933-4B0F5C24-F8A97786-8A0B01C3"
+        },
+        {
+          "ParameterName": "Windmask Add",
+          "ParameterValue": 32.755558,
+          "ExpressionGUID": "08C79C37-435794DB-FC7267AD-1F7E4901"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'plane_vine_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/Ivy/plane_vine_BaseColor.0"
+          },
+          "ExpressionGUID": "1D7CA65E-4965DF86-C0C90D8E-F3261178"
+        },
+        {
+          "ParameterName": "Tex Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'plane_vine_Normal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/Ivy/plane_vine_Normal.0"
+          },
+          "ExpressionGUID": "448E6E81-44599137-42C88984-5DF8F855"
+        },
+        {
+          "ParameterName": "Tex RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'plane_vine_RHA'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/Ivy/plane_vine_RHA.0"
+          },
+          "ExpressionGUID": "48EA75D0-4F3AE8CA-B8EE91A3-2941ADA7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Add Color",
+          "ParameterValue": {
+            "R": 0.595,
+            "G": 0.595,
+            "B": 0.595,
+            "A": 1.0,
+            "Hex": "CBCBCB"
+          },
+          "ExpressionGUID": "CE4F69B8-43DDFCCC-CF6699A4-F48AEFDB"
+        },
+        {
+          "ParameterName": "Subsurface",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "6179E334-4EFC3705-A0FEC692-B88A1CF5"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Wind Mask Debug",
+        "value": false,
+        "overridden": true,
+        "guid": "80ED39A74F04D6A8ED5DD79B09E867F3"
+      }
+    ],
+    "componentMasks": []
+  }
+}

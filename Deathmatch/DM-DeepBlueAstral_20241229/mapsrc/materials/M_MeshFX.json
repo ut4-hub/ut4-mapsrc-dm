@@ -1,0 +1,226 @@
+{
+  "name": "M_MeshFX",
+  "target": "/Game/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MeshFX",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "D3D11TessellationMode": "MTM_PNTriangles",
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 464,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MeshFX:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MeshFX:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MeshFX:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MeshFX:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshFX:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshFX:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MeshFX:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MeshFX:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshFX:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshFX:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshFX:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MeshFX:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/M_MeshFX.10"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8C128C9A-42C9DD9D-55A911A3-DF048C58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_CombineNormal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_CombineNormal.0"
+          }
+        },
+        {
+          "StateId": "E949C697-458A5A84-41015587-57712FB0",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NoisyEMColor'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/MF_NoisyEMColor.8"
+          }
+        },
+        {
+          "StateId": "D43AEFD8-422575CC-CC3D59A5-9F5855C1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_MeshFXOpacity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/MF_MeshFXOpacity.11"
+          }
+        },
+        {
+          "StateId": "997A7821-4DC27F91-3CCD9EB1-5D54AFBC",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NoisyWPO'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Effect/MF_NoisyWPO.23"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DB8DD595-4B818559-892B2BBE-E39EED90"
+    }
+  }
+}

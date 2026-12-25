@@ -1,0 +1,318 @@
+{
+  "name": "M_WindowGlass",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Building/Window/FS_T_ReflectorHexagon_N.FS_T_ReflectorHexagon_N",
+    "/Game/Maps/DM-DeepBlue/LC_Building/Window/T_WindowMask_01.T_WindowMask_01",
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Mask/WallWornMask01.WallWornMask01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone07_A.T_Stone07_A",
+    "/Game/RestrictedAssets/Environments/Space/Textures/Noise_N.Noise_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WindowGlass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None"
+      },
+      "bEnableSeparateTranslucency": false,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "TranslucencyDirectionalLightingIntensity": 0.5,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "bFullyRough": true,
+      "EditorX": 1312,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WindowGlass:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WindowGlass:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WindowGlass:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WindowGlass:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WindowGlass:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WindowGlass:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WindowGlass:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.23"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WindowGlass:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WindowGlass:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WindowGlass:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WindowGlass:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Building/Window/M_WindowGlass.26"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8C128C9A-42C9DD9D-55A911A3-DF048C58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_CombineNormal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_CombineNormal.0"
+          }
+        },
+        {
+          "StateId": "CED1AC11-4C98A642-5006AC91-AD59DBD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_NormalIntensity.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "RefractionMode": "RM_PixelNormalOffset",
+      "StateId": "9338B334-477A7E42-FC98878E-47ECB789"
+    }
+  }
+}

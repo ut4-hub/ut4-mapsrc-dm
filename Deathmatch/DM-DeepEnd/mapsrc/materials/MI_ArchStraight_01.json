@@ -1,0 +1,144 @@
+{
+  "name": "MI_ArchStraight_01",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Arch/MI_ArchStraight_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Arch/Straight_Clean/T_ArchStraight_Clean_N.T_ArchStraight_Clean_N",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.T_ChisledRock_4k_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.T_ChisledRock_4k_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ArchStraight_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Rock_02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Rocks/MI_Rock_02.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "8B61E57D-4B80C373-78AE5CAE-D6516373"
+        },
+        {
+          "ParameterName": "ObjectNormal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0B7260DC-469BAFDD-7F3C2FBA-7C3F26B9"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 0.45,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "ScaleLeak",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "1132BF3B-4132193B-EF65B9B2-200CE3A2"
+        },
+        {
+          "ParameterName": "Final Offset",
+          "ParameterValue": -1.47635,
+          "ExpressionGUID": "711148EF-417234D3-1A78EC83-A666CEC2"
+        },
+        {
+          "ParameterName": "Moss Z Offset",
+          "ParameterValue": 0.144678,
+          "ExpressionGUID": "68CD6898-481A6EC1-F95BAE96-00D8753C"
+        },
+        {
+          "ParameterName": "Moss Z Scale",
+          "ParameterValue": 2.690356,
+          "ExpressionGUID": "019FFB8C-42691CC9-E66BC6A7-02BD17E5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_BaseDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.0"
+          },
+          "ExpressionGUID": "1B7C8046-478C0403-F45AA896-BA8AD738"
+        },
+        {
+          "ParameterName": "Tex_BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.0"
+          },
+          "ExpressionGUID": "9001BAAC-4C75F656-940083B6-F10C5BA9"
+        },
+        {
+          "ParameterName": "Tex_DetailDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.0"
+          },
+          "ExpressionGUID": "6140110B-4D52D7CB-C4A12BA6-4710563C"
+        },
+        {
+          "ParameterName": "Tex_DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.0"
+          },
+          "ExpressionGUID": "B77F8C8C-422B8F10-A3B2B4B2-39C4E40B"
+        },
+        {
+          "ParameterName": "Tex_ObjectNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ArchStraight_Clean_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Arch/Straight_Clean/T_ArchStraight_Clean_N.0"
+          },
+          "ExpressionGUID": "B9264908-4DEC3E6B-EA6DE5A9-FD875E82"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Moss",
+        "value": true,
+        "overridden": true,
+        "guid": "D79D0D6A47F46EF4B4C51EA78F160DCF"
+      },
+      {
+        "name": "Use Dirt Leak",
+        "value": true,
+        "overridden": true,
+        "guid": "D4ED8E6541295AF26EDEF9AB1AAEF2A7"
+      },
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      },
+      {
+        "name": "Use UV VS XYZ World",
+        "value": false,
+        "overridden": true,
+        "guid": "4EE9D00241DAC985664D569AFF81A4E6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

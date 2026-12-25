@@ -1,0 +1,55 @@
+{
+  "name": "M_TechPanel_Grey",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_TechPanel_Grey",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_TechPanel_Grey",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'M_TechPanel_White'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_TechPanel_White"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color2Paint1",
+          "ParameterValue": {
+            "R": 0.033975,
+            "G": 0.036342,
+            "B": 0.045,
+            "A": 1.0,
+            "Hex": "33353C"
+          },
+          "ExpressionGUID": "0CCDD853-4CCBC622-CD1DB4B1-06F7E600"
+        },
+        {
+          "ParameterName": "ColorPaint1",
+          "ParameterValue": {
+            "R": 0.01,
+            "G": 0.01,
+            "B": 0.01,
+            "A": 1.0,
+            "Hex": "191919"
+          },
+          "ExpressionGUID": "96C92E89-4B8ECF6A-DEC47E8F-6B83B726"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  }
+}

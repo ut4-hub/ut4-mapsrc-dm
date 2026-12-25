@@ -1,0 +1,102 @@
+{
+  "name": "M_Rune_Tiles_Curse",
+  "target": "/Game/Maps/DM-Curse/IB/M_Rune_Tiles_Curse",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Curse/IB/T_Rune_Floor_D.T_Rune_Floor_D",
+    "/Game/Maps/DM-Curse/IB/T_Rune_Floor_N.T_Rune_Floor_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Rune_Tiles_Curse",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rune_Tiles_Curse:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/IB/M_Rune_Tiles_Curse.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Rune_Tiles_Curse:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/IB/M_Rune_Tiles_Curse.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Rune_Tiles_Curse:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/IB/M_Rune_Tiles_Curse.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Rune_Tiles_Curse:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/IB/M_Rune_Tiles_Curse.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "88B10AB9-4C3E5756-4BEFDCB0-E47798BD"
+    }
+  }
+}

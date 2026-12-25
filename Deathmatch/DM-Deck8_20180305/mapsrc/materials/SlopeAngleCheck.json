@@ -1,0 +1,161 @@
+{
+  "name": "SlopeAngleCheck",
+  "target": "/Game/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "SlopeAngleCheck",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SlopeAngleCheck:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SlopeAngleCheck:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlopeAngleCheck:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlopeAngleCheck:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlopeAngleCheck:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlopeAngleCheck:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SlopeAngleCheck:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SlopeAngleCheck:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SlopeAngleCheck:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SlopeAngleCheck:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SlopeAngleCheck:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlopeAngleCheck:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SlopeAngleCheck:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/_Default/SlopeAngleCheck.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "08377869-489056E2-57E187A2-A8DBA2E3",
+          "Function": {
+            "ObjectName": "MaterialFunction'SlopeMask'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/SlopeMask.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "08377869-489056E2-57E187A2-A8DBA2E3",
+          "Function": {
+            "ObjectName": "MaterialFunction'SlopeMask'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/SlopeMask.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "08377869-489056E2-57E187A2-A8DBA2E3",
+          "Function": {
+            "ObjectName": "MaterialFunction'SlopeMask'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/SlopeMask.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "ACCF8A52-4D0E5770-50405BA4-19F09120"
+    }
+  }
+}

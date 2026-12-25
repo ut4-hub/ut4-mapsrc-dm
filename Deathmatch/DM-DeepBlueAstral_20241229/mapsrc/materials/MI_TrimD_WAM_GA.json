@@ -1,0 +1,89 @@
+{
+  "name": "MI_TrimD_WAM_GA",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Trim/TrimD/MI_TrimD_WAM_GA",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Trim/T_TrimDAA_RRP.T_TrimDAA_RRP",
+    "/Game/Maps/DM-DeepBlue/LC_Trim/T_TrimDBB_PRP.T_TrimDBB_PRP",
+    "/Game/Maps/DM-DeepBlue/LC_Trim/TrimD/T_TrimD_N_Final_2K.T_TrimD_N_Final_2K",
+    "/Game/Maps/DM-DeepBlue/LC_Trim/TrimD/T_TrimD_PHA.T_TrimD_PHA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_TrimD_WAM_GA",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_MTB_Rusty'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/MetalNew/MI_MTB_Rusty.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Bump_HeightRatio",
+          "ParameterValue": 0.007,
+          "ExpressionGUID": "5ADA56C2-46D799B0-39A1E8A6-72DBE229"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TrimD_PHA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Trim/TrimD/T_TrimD_PHA.0"
+          },
+          "ExpressionGUID": "A84FDBFF-421BC1DA-E3F788AC-932FAFDD"
+        },
+        {
+          "ParameterName": "Map_Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TrimD_PHA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Trim/TrimD/T_TrimD_PHA.0"
+          },
+          "ExpressionGUID": "D35140FC-4134BD94-02AC2098-FB7A411A"
+        },
+        {
+          "ParameterName": "Map_Mask_Polish",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TrimDBB_PRP'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Trim/T_TrimDBB_PRP.0"
+          },
+          "ExpressionGUID": "7F9916CF-4E86E1CD-0096AA8E-8E9E710E"
+        },
+        {
+          "ParameterName": "Map_Mask_Rust",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TrimDAA_RRP'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Trim/T_TrimDAA_RRP.0"
+          },
+          "ExpressionGUID": "1DC33D55-4CBEEFDD-DF90B08C-D9A42144"
+        },
+        {
+          "ParameterName": "Map_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_TrimD_N_Final_2K'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Trim/TrimD/T_TrimD_N_Final_2K.0"
+          },
+          "ExpressionGUID": "25C617C0-4C91466D-F7DB549B-86C59F6A"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WAM_Z_Use_RorGorB",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FF0000"
+          },
+          "ExpressionGUID": "D3BA6992-4AA9BBE0-49B75AB5-61AFFABD"
+        }
+      ]
+    }
+  }
+}

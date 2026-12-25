@@ -1,0 +1,70 @@
+{
+  "name": "MI_Dither_Mud",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/ditter/MI_Dither_Mud",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Dither_Mud",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Mud'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Mud"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_DitherRock'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/ditter/MI_DitherRock.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 6.588336,
+          "ExpressionGUID": "A349EF0A-4E73382B-8850698C-680DAF40"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mud02_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A"
+          },
+          "ExpressionGUID": "27243F9B-476AA8BD-B5A9C089-7001F1D3"
+        },
+        {
+          "ParameterName": "Tex_BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mud02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N"
+          },
+          "ExpressionGUID": "B493A85D-48FA9B91-C1B92D81-E72287F0"
+        },
+        {
+          "ParameterName": "Tex_BaseRoughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mud02_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A"
+          },
+          "ExpressionGUID": "F55D3E03-4FC2C0B4-193824BD-2596B3A4"
+        },
+        {
+          "ParameterName": "Tex_DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mud02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N"
+          },
+          "ExpressionGUID": "5A3AD762-44A33685-168E0EA4-9854FF19"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "name": "AbaddonArchitecture_Walls_wal23go_Mat2",
+  "target": "/Game/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MantaStuff/Textures/01/Plaster003_2K-JPG_Color.Plaster003_2K-JPG_Color",
+    "/Game/MantaStuff/Textures/01/Plaster003_2K-JPG_NormalDX.Plaster003_2K-JPG_NormalDX",
+    "/Game/MantaStuff/Textures/01/Plaster003_2K-JPG_Roughness.Plaster003_2K-JPG_Roughness",
+    "/Game/MantaStuff/Textures/1K/WhiteStuccoWall01_MR_1K/WhiteStuccoWall01_1K_BaseColor.WhiteStuccoWall01_1K_BaseColor"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AbaddonArchitecture_Walls_wal23go_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_36",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'AbaddonArchitecture_Walls_wal23go_Mat2:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/AbaddonArchitecture_Walls_wal23go_Mat2.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C76A84E6-4D22011C-9EA25184-F2C4CFF7"
+    }
+  }
+}

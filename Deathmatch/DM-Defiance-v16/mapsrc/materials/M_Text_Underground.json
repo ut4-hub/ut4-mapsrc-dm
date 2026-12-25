@@ -1,0 +1,118 @@
+{
+  "name": "M_Text_Underground",
+  "target": "/Game/Env/Underground/Infrastructure/Materials/M_Text_Underground",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Env/Infil1_Hub/Walls/Texture/T_Infil1_PaintMask_N.T_Infil1_PaintMask_N",
+    "/Game/Env/Underground/Infrastructure/Textures/Underground_Text_1.Underground_Text_1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Text_Underground",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_43",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bEnableSeparateTranslucency": false,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Text_Underground:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Text_Underground.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Text_Underground:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Text_Underground.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Text_Underground:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Text_Underground.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Text_Underground:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Text_Underground.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "20C36BD1-40CB1E82-13175B92-DE0986D1"
+    }
+  }
+}

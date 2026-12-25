@@ -1,0 +1,58 @@
+{
+  "name": "MI_Flower_leaves_02",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Flower_leaves_02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_leaves_D.T_Flower_leaves_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_leaves_N.T_Flower_leaves_N",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_leaves_RMA.T_Flower_leaves_RMA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Flower_leaves_02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Foliage_master'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Foliage_master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Flower_leaves_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_leaves_D.0"
+          },
+          "ExpressionGUID": "1D7CA65E-4965DF86-C0C90D8E-F3261178"
+        },
+        {
+          "ParameterName": "Tex Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Flower_leaves_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_leaves_N.0"
+          },
+          "ExpressionGUID": "448E6E81-44599137-42C88984-5DF8F855"
+        },
+        {
+          "ParameterName": "Tex RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Flower_leaves_RMA'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/T_Flower_leaves_RMA.0"
+          },
+          "ExpressionGUID": "48EA75D0-4F3AE8CA-B8EE91A3-2941ADA7"
+        }
+      ]
+    }
+  }
+}

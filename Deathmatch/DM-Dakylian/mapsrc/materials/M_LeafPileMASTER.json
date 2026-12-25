@@ -1,0 +1,282 @@
+{
+  "name": "M_LeafPileMASTER",
+  "target": "/Game/_Dakylian/M_LeafPileMASTER",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Dakylian/T_LeavePile_D.T_LeavePile_D",
+    "/Game/_Dakylian/T_LeavePile_N.T_LeavePile_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LeafPileMASTER",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_32",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAppendVector_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LeafPileMASTER:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LeafPileMASTER:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LeafPileMASTER:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LeafPileMASTER:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LeafPileMASTER:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LeafPileMASTER:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LeafPileMASTER:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LeafPileMASTER:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_LeafPileMASTER:MaterialExpressionStaticBoolParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Dakylian/M_LeafPileMASTER.17"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        }
+      ],
+      "StateId": "D231EFB3-4E00CC73-6130518F-88CA0730"
+    }
+  }
+}

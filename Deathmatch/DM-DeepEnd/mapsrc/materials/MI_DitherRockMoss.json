@@ -1,0 +1,186 @@
+{
+  "name": "MI_DitherRockMoss",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/ditter/MI_DitherRockMoss",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/ditter/T_rockdecal_N.T_rockdecal_N",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/ditter/T_rockdecal_R.T_rockdecal_R",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.T_ChisledRock_4k_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.T_ChisledRock_4k_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_DitherRockMoss",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'MM_DitherAA'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_DitherAA.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base Normal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C0F2111C-4C9A44D6-C59C1688-5D0B8A24"
+        },
+        {
+          "ParameterName": "Detail Normal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "65D508B4-488B5C9E-3B70C4AD-F461FB22"
+        },
+        {
+          "ParameterName": "MasterTiling",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "F071F7E5-4A7A1874-EAC4AAAE-D6B34B64"
+        },
+        {
+          "ParameterName": "Roughness Contrast",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "4972CF92-4B6DBF84-E563D780-82F6D75D"
+        },
+        {
+          "ParameterName": "AO Mask Strength",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "9CB18DAB-4258CE19-99ABE6B1-83581E22"
+        },
+        {
+          "ParameterName": "Blend_edge_thickness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "CEDD917B-47FEE0DF-E20AE780-00398852"
+        },
+        {
+          "ParameterName": "Final Offset",
+          "ParameterValue": -1.440335,
+          "ExpressionGUID": "711148EF-417234D3-1A78EC83-A666CEC2"
+        },
+        {
+          "ParameterName": "Moss Z Offset",
+          "ParameterValue": 0.453211,
+          "ExpressionGUID": "68CD6898-481A6EC1-F95BAE96-00D8753C"
+        },
+        {
+          "ParameterName": "Moss Z Scale",
+          "ParameterValue": 0.462385,
+          "ExpressionGUID": "019FFB8C-42691CC9-E66BC6A7-02BD17E5"
+        },
+        {
+          "ParameterName": "Vert Mask Max",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "5C76835C-463B759E-A9EBBAA8-AD71E955"
+        },
+        {
+          "ParameterName": "Vert Mask Min",
+          "ParameterValue": -1.0,
+          "ExpressionGUID": "B874358E-41BEF225-712760A7-E6B084C6"
+        },
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "E26E789B-4EE114C8-68175699-CEA22C7D"
+        },
+        {
+          "ParameterName": "HeightMapScale",
+          "ParameterValue": 7.0,
+          "ExpressionGUID": "62C91173-4A821DD0-ADB7FFA8-9590825C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.0"
+          },
+          "ExpressionGUID": "27243F9B-476AA8BD-B5A9C089-7001F1D3"
+        },
+        {
+          "ParameterName": "Tex_BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_rockdecal_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/ditter/T_rockdecal_N.0"
+          },
+          "ExpressionGUID": "B493A85D-48FA9B91-C1B92D81-E72287F0"
+        },
+        {
+          "ParameterName": "Tex_BaseRoughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_rockdecal_R'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/ditter/T_rockdecal_R.0"
+          },
+          "ExpressionGUID": "F55D3E03-4FC2C0B4-193824BD-2596B3A4"
+        },
+        {
+          "ParameterName": "Tex_DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.0"
+          },
+          "ExpressionGUID": "5A3AD762-44A33685-168E0EA4-9854FF19"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "AddColor",
+          "ParameterValue": {
+            "R": 0.46,
+            "G": 0.46,
+            "B": 0.46,
+            "A": 0.0,
+            "Hex": "B5B5B5"
+          },
+          "ExpressionGUID": "38729722-42914BF7-102C7D92-C88F9FBC"
+        },
+        {
+          "ParameterName": "MossColorTint",
+          "ParameterValue": {
+            "R": 0.250158,
+            "G": 0.254152,
+            "B": 0.009721,
+            "A": 0.0,
+            "Hex": "898A19"
+          },
+          "ExpressionGUID": "99FE7463-49A4068D-F50101AF-F5BAC1BD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Moss",
+        "value": true,
+        "overridden": true,
+        "guid": "D1857FC74ACFFF352D461BB3A3845B1F"
+      },
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      },
+      {
+        "name": "Use ObjectRadius",
+        "value": true,
+        "overridden": true,
+        "guid": "9CD6887B45087D17E4A4E48920F6A660"
+      },
+      {
+        "name": "Use UV VS XYZ World",
+        "value": true,
+        "overridden": true,
+        "guid": "4EE9D00241DAC985664D569AFF81A4E6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

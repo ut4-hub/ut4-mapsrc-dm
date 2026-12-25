@@ -1,0 +1,151 @@
+{
+  "name": "M_StarFlare",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Atmos/Flares/Textures/T_Flare_Round.T_Flare_Round"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_StarFlare",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bEnableResponsiveAA": true,
+      "bDisableDepthTest": true,
+      "bUsedWithParticleSprites": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "EditorX": 2560,
+      "EditorY": -1152,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_StarFlare:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_StarFlare:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_StarFlare:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StarFlare:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_StarFlare:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StarFlare:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StarFlare:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_StarFlare:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StarFlare:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_StarFlare:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_StarFlare:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Cosmos/38AB/Flare/M_StarFlare.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "917EB268-40C7E267-26D08999-CBF02920",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToClipSpace'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/TransformToClipSpace.1"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C23D5C4C-4ED763BE-12EB3DA1-FDEE5DCC"
+    }
+  }
+}

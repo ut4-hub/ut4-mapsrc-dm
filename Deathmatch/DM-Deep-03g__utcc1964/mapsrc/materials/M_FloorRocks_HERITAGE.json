@@ -1,0 +1,140 @@
+{
+  "name": "M_FloorRocks_HERITAGE",
+  "target": "/Game/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/MAT/M_FloorRocks_HERITAGE",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/TEX/T_rocks_AO2K_HERITAGE.T_rocks_AO2K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/TEX/T_rocks_diffuseREadyforUT2K_HERITAGE.T_rocks_diffuseREadyforUT2K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/TEX/T_rocks_normal2K_HERITAGE.T_rocks_normal2K_HERITAGE",
+    "/Game/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/TEX/T_rocks_roughness2K_HERITAGE.T_rocks_roughness2K_HERITAGE",
+    "/Game/Maps/DM-Deep/Textures/Misc_HERITAGE/T_detailMap1_HERITAGE.T_detailMap1_HERITAGE"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FloorRocks_HERITAGE",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 208,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FloorRocks_HERITAGE:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/MAT/M_FloorRocks_HERITAGE.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FloorRocks_HERITAGE:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/MAT/M_FloorRocks_HERITAGE.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FloorRocks_HERITAGE:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/MAT/M_FloorRocks_HERITAGE.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FloorRocks_HERITAGE:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/MAT/M_FloorRocks_HERITAGE.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FloorRocks_HERITAGE:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/MAT/M_FloorRocks_HERITAGE.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FloorRocks_HERITAGE:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/MAT/M_FloorRocks_HERITAGE.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FloorRocks_HERITAGE:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Deep/Meshes/FloorRocks_HERITAGE/MAT/M_FloorRocks_HERITAGE.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B1CBB6E8-40A236B9-AC5D93AA-60510EC7"
+    }
+  }
+}

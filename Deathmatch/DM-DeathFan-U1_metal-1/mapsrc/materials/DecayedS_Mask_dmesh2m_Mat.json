@@ -1,0 +1,70 @@
+{
+  "name": "DecayedS_Mask_dmesh2m_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DmDeathFan-U1/DecayedS_Mask_dmesh2m_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DmDeathFan-U1/DecayedS_Mask_dmesh2m.DecayedS_Mask_dmesh2m"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DecayedS_Mask_dmesh2m_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecayedS_Mask_dmesh2m_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DmDeathFan-U1/DecayedS_Mask_dmesh2m_Mat.1"
+        },
+        null
+      ],
+      "StateId": "9E1B089E-469E2561-92EEE1BD-D6771495"
+    }
+  }
+}

@@ -1,0 +1,428 @@
+{
+  "name": "M_RockMASTERMoss",
+  "target": "/Game/_Elik/M_RockMASTERMoss",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Elik/T_Rock_01_D.T_Rock_01_D",
+    "/Game/_Elik/T_Rock_01_N.T_Rock_01_N",
+    "/Game/_Elik/T_RockStalactite_M.T_RockStalactite_M",
+    "/Game/_Elik/T_RockStalactite_N.T_RockStalactite_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_RockMASTERMoss",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_21",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_RockMASTERMoss:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_RockMASTERMoss:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_RockMASTERMoss:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_RockMASTERMoss:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_RockMASTERMoss:MaterialExpressionFeatureLevelSwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_RockMASTERMoss:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_RockMASTERMoss:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.46"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_RockMASTERMoss:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_RockMASTERMoss:MaterialExpressionFeatureLevelSwitch_1'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_RockMASTERMoss:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_RockMASTERMoss:MaterialExpressionFeatureLevelSwitch_2'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_RockMASTERMoss:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_RockMASTERMoss:MaterialExpressionStaticBoolParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_RockMASTERMoss:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.42"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_RockMASTERMoss:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_RockMASTERMoss:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/_Elik/M_RockMASTERMoss.13"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "250A7FFE-421E3A74-59C389A2-49E1E289",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Wetness'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/MF_Wetness.2"
+          }
+        },
+        {
+          "StateId": "8EC0E730-45CEFC80-E76E02B8-9FDC70EB",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_AO'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_AO"
+          }
+        },
+        {
+          "StateId": "FE8D566E-41E9ADE4-B0E79586-DFE5565F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_FuzzyShading'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/MF_FuzzyShading.0"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "CF433294-48EA6DFC-F350A59D-84796388",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SolidColor'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/MF_SolidColor.0"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "37EBC6C2-4A7DDD5C-8C0ABF90-D9F4C14F",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Rock01'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/MF_Rock01.3"
+          }
+        },
+        {
+          "StateId": "428E45FE-42810B53-34140FB9-2C882E50",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Rock02'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/MF_Rock02.1"
+          }
+        },
+        {
+          "StateId": "0E779B4B-4BCBA4CF-0E3B97A3-9F748701",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "02798C14-422B2383-CBFD52A7-D92DE670",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Moss'",
+            "ObjectPath": "UnrealTournament/Content/_Elik/MF_Moss.3"
+          }
+        },
+        {
+          "StateId": "5C91E610-4C3357CC-4B368FA9-23DD7636",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_VertexBlend'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/MaterialFunctions/MF_VertexBlend.1"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BB353AD5-49635586-DA72C09D-37625AD8"
+    }
+  }
+}

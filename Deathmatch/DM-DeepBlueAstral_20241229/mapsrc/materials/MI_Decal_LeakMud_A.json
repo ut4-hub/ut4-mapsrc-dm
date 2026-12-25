@@ -1,0 +1,118 @@
+{
+  "name": "MI_Decal_LeakMud_A",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LC_Decal/Leak/MI_Decal_LeakMud_A",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Decal/Decal_LeakMasks.Decal_LeakMasks",
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.Noise_NeutralRFEdge",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone03_A.T_Stone03_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_LeakMud_A",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_DB_TCNR'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BCBrightness",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "35781E92-47B79BE8-3B900BA5-2BC887B2"
+        },
+        {
+          "ParameterName": "RoughnessMul",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "8F15F37E-4CADE8B0-E7209389-2C258FB0"
+        },
+        {
+          "ParameterName": "NoiseBrightness",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "9B2E0AAD-4517D0D0-48D1449E-F24F0A19"
+        },
+        {
+          "ParameterName": "OpacityMul",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "CB9E73AD-46A44F03-18C2A488-AE2ABBAE"
+        },
+        {
+          "ParameterName": "UV_Scale_U",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "5F1A7692-4A596B79-6171AD8B-8243937B"
+        },
+        {
+          "ParameterName": "UV_Scale_V",
+          "ParameterValue": 9.0,
+          "ExpressionGUID": "5000E1DC-489DF37F-F336469D-D3987975"
+        },
+        {
+          "ParameterName": "UVScale_DecalMaskNoise_U",
+          "ParameterValue": 15.0,
+          "ExpressionGUID": "E3B03BBD-479C880C-B9143FBB-70ABD7B8"
+        },
+        {
+          "ParameterName": "UVScale_DecalMaskNoise_V",
+          "ParameterValue": 50.0,
+          "ExpressionGUID": "B5992627-434A9332-01D5268B-128623CA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Stone03_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Stone/T_Stone03_A"
+          },
+          "ExpressionGUID": "A29CD700-47E18374-E9C5C88A-2F4385D6"
+        },
+        {
+          "ParameterName": "Map_DecalMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Decal_LeakMasks'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Texture/LC_Decal/Decal_LeakMasks.0"
+          },
+          "ExpressionGUID": "D6910253-4B72CC6C-D888BD8F-E69592E5"
+        },
+        {
+          "ParameterName": "Map_DecalMaskNoise",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Noise_NeutralRFEdge'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.0"
+          },
+          "ExpressionGUID": "8A35BEB6-4ADC0E94-008BDF86-BCD4B55C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BCTint",
+          "ParameterValue": {
+            "R": 0.6,
+            "G": 0.286408,
+            "B": 0.111,
+            "A": 1.0,
+            "Hex": "CC925D"
+          },
+          "ExpressionGUID": "C7EF5E97-4BCCBC8A-9357EF91-9F77F665"
+        },
+        {
+          "ParameterName": "BCTintNoise",
+          "ParameterValue": {
+            "R": 0.6,
+            "G": 0.286408,
+            "B": 0.111,
+            "A": 1.0,
+            "Hex": "CC925D"
+          },
+          "ExpressionGUID": "488C6945-41C0B068-2F9A6AAD-EEFB8BDE"
+        }
+      ]
+    }
+  }
+}

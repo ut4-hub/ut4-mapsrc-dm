@@ -1,0 +1,92 @@
+{
+  "name": "MI_Cornerpiece",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Stone/MI_Cornerpiece",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Stone/T_CornerPiece_N.T_CornerPiece_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Cornerpiece",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_StoneBlock_02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Stone/MI_StoneBlock_02.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "ObjectNormal",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0B7260DC-469BAFDD-7F3C2FBA-7C3F26B9"
+        },
+        {
+          "ParameterName": "Dead Offset",
+          "ParameterValue": -0.908449,
+          "ExpressionGUID": "10330E01-40F67D38-D01C0085-1811D3CE"
+        },
+        {
+          "ParameterName": "Dead Thickness",
+          "ParameterValue": -12.105268,
+          "ExpressionGUID": "8B1C5BE3-4D100F9F-35BFBA9D-9D40F6DC"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_ObjectNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CornerPiece_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Stone/T_CornerPiece_N.0"
+          },
+          "ExpressionGUID": "B9264908-4DEC3E6B-EA6DE5A9-FD875E82"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "AddColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "A12A1965-48B06B89-505D6185-EF0CC7D8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Moss",
+        "value": true,
+        "overridden": true,
+        "guid": "D79D0D6A47F46EF4B4C51EA78F160DCF"
+      },
+      {
+        "name": "Use Dirt Leak",
+        "value": true,
+        "overridden": true,
+        "guid": "D4ED8E6541295AF26EDEF9AB1AAEF2A7"
+      },
+      {
+        "name": "Use ObjectRadius",
+        "value": true,
+        "overridden": true,
+        "guid": "9CD6887B45087D17E4A4E48920F6A660"
+      }
+    ],
+    "componentMasks": []
+  }
+}

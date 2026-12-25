@@ -1,0 +1,169 @@
+{
+  "name": "X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7",
+  "target": "/Game/MantaStuff/Materials/Basic/X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MantaStuff/Textures/01/Paper003_2K-JPG_Color.Paper003_2K-JPG_Color",
+    "/Game/MantaStuff/Textures/01/Paper003_2K-JPG_Displacement.Paper003_2K-JPG_Displacement",
+    "/Game/RestrictedAssets/Environments/Industrial/Ducts/T_Industrial_Ducts_N.T_Industrial_Ducts_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_28",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_15",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -96,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7:MaterialExpressionTextureSample_96'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7:MaterialExpressionTextureObject_22'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/X_cp_Evil3_WallVariations_cp_15nwallg3_Mat7.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "609FD9B4-48FE6BC4-7B003B92-C71C65FA"
+    }
+  }
+}

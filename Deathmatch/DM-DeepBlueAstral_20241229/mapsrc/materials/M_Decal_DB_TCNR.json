@@ -1,0 +1,325 @@
+{
+  "name": "M_Decal_DB_TCNR",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/_CommonCLee/_DefaultTexture/DefaultTexture.DefaultTexture",
+    "/Game/Maps/_CommonCLee/_DefaultTexture/DefaultTexture_Linear.DefaultTexture_Linear",
+    "/Game/Maps/_CommonCLee/_DefaultTexture/DefaultTexture_N.DefaultTexture_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_DB_TCNR",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_16",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "bAutomaticallySetUsageInEditor": false,
+      "EditorX": 1696,
+      "EditorY": -80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_DB_TCNR:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_DB_TCNR:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_DB_TCNR:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_DB_TCNR:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_DB_TCNR:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_DB_TCNR:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_DB_TCNR:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal_DB_TCNR:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_DB_TCNR:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.24"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_DB_TCNR:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_DB_TCNR:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_DB_TCNR:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.19"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "53D89D49-4CACA0F8-77D8C9BB-9FD504E1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_DecalMask'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_DecalMask.16"
+          }
+        },
+        {
+          "StateId": "8BB8C409-4B625DEC-AA96A6BD-7AB7AFEA",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_MapChannelSelector'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_MapChannelSelector.0"
+          }
+        },
+        {
+          "StateId": "CED1AC11-4C98A642-5006AC91-AD59DBD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "AC1CDDB2-4EC5DF33-A9AF51B7-AA0B7575",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Layer_New_Moss'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/Base/Layer/MF_Layer_New_Moss.38"
+          }
+        },
+        {
+          "StateId": "CED1AC11-4C98A642-5006AC91-AD59DBD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_NormalIntensity.0"
+          }
+        },
+        {
+          "StateId": "028E759E-482F0D2B-A790D0B4-43EB50C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_BumpOffset'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_BumpOffset.0"
+          }
+        },
+        {
+          "StateId": "D2A10729-4145ABE9-4B30F7AD-98B3AD72",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_Contrast'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_Contrast.0"
+          }
+        },
+        {
+          "StateId": "1AC8E926-412A1B14-2A444EA3-F3D85F74",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_HeightLerp'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_HeightLerp.1"
+          }
+        },
+        {
+          "StateId": "8C128C9A-42C9DD9D-55A911A3-DF048C58",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_CombineNormal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_CombineNormal.0"
+          }
+        },
+        {
+          "StateId": "CED1AC11-4C98A642-5006AC91-AD59DBD3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_CL_NormalIntensity'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_ComnMF/MF_CL_NormalIntensity.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "38B47C7B-4614ADE6-970923B9-734F277A"
+    }
+  }
+}

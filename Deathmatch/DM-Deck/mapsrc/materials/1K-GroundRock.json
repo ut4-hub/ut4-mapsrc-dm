@@ -1,0 +1,266 @@
+{
+  "name": "1K-GroundRock",
+  "target": "/Game/MantaStuff/Materials/Basic/1K-GroundRock",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MantaStuff/Textures/1K/concrete_0001_1k_4B9fw8/concrete_0001_ao_1k.concrete_0001_ao_1k",
+    "/Game/MantaStuff/Textures/1K/concrete_0001_1k_4B9fw8/concrete_0001_color_1k.concrete_0001_color_1k",
+    "/Game/MantaStuff/Textures/1K/concrete_0001_1k_4B9fw8/concrete_0001_normal_directx_1k.concrete_0001_normal_directx_1k",
+    "/Game/MantaStuff/Textures/1K/concrete_0001_1k_4B9fw8/concrete_0001_roughness_1k.concrete_0001_roughness_1k",
+    "/Game/MantaStuff/Textures/1K/WhiteStuccoWall01_MR_1K/WhiteStuccoWall01_1K_BaseColor.WhiteStuccoWall01_1K_BaseColor"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "1K-GroundRock",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_60",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_59",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_15",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -96,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'1K-GroundRock:MaterialExpressionTextureSample_60'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'1K-GroundRock:MaterialExpressionTextureSample_59'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'1K-GroundRock:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'1K-GroundRock:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'1K-GroundRock:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'1K-GroundRock:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'1K-GroundRock:MaterialExpressionTextureSample_62'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'1K-GroundRock:MaterialExpressionTextureSample_57'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'1K-GroundRock:MaterialExpressionTextureObject_42'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'1K-GroundRock:MaterialExpressionTextureSample_213'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/1K-GroundRock.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0CBDD709-46F7CBDB-C4D209A3-071D22D3"
+    }
+  }
+}

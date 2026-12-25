@@ -1,0 +1,65 @@
+{
+  "name": "M_Fleche",
+  "target": "/Game/_Aly/M_Fleche",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Aly/T_Decal_Arrow.T_Decal_Arrow"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fleche",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fleche:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Fleche.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fleche:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_Fleche.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "98BDC0B3-4A7FFEB7-6D28D8B1-CDAE7F6F"
+    }
+  }
+}

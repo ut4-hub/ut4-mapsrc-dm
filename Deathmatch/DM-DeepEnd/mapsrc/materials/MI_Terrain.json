@@ -1,0 +1,251 @@
+{
+  "name": "MI_Terrain",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/ground/MI_Terrain",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A.T_Mud02_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N.T_Mud02_N",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_Moss4k_D.T_Moss4k_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_Moss4k_R.T_Moss4k_R",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_Rock_H.T_Rock_H",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_Soil4k_D.T_Soil4k_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_Soil4k_N.T_Soil4k_N",
+    "/Game/StarterContent/Textures/T_Ground_Moss_N.T_Ground_Moss_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Terrain",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Mud'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Mud"
+      },
+      "Parent": {
+        "ObjectName": "Material'MM_Terrain_VertBlend'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rock Normal",
+          "ParameterValue": 1.31631,
+          "ExpressionGUID": "99CAFCE5-49B62050-CD2AB090-219AE6CC"
+        },
+        {
+          "ParameterName": "Rock Roughness",
+          "ParameterValue": 13.772742,
+          "ExpressionGUID": "5B98203B-4AFB0693-4289678F-B260289B"
+        },
+        {
+          "ParameterName": "Rock Tiling",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "D4AC3F8F-4A991A4C-0381B9B2-C70EB6B2"
+        },
+        {
+          "ParameterName": "Moss Height",
+          "ParameterValue": 2.827931,
+          "ExpressionGUID": "5A6A57AB-440E68EA-182B2598-B8DC4D09"
+        },
+        {
+          "ParameterName": "Moss Normal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "80F9BEE9-47918F85-CACBF19A-5900A210"
+        },
+        {
+          "ParameterName": "Moss Roughness",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "D3F40492-40822AD7-0FDC0BBB-98B01385"
+        },
+        {
+          "ParameterName": "Moss Roughness 2",
+          "ParameterValue": 22.480564,
+          "ExpressionGUID": "A4A2335B-4917EBC1-F881A187-31993CD6"
+        },
+        {
+          "ParameterName": "Moss Tiling",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "B403ACB5-44BB968F-8DD21B88-006CE2F1"
+        },
+        {
+          "ParameterName": "Ground Height",
+          "ParameterValue": 0.56154,
+          "ExpressionGUID": "94D62417-431BA759-838FF298-A39C4E4B"
+        },
+        {
+          "ParameterName": "Ground Roughness",
+          "ParameterValue": 5.297088,
+          "ExpressionGUID": "84B48B27-485F27A0-AF383CAF-CDBDD4F1"
+        },
+        {
+          "ParameterName": "Ground Tiling",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "15908DA1-46E773C0-2E3578A1-9AF70648"
+        },
+        {
+          "ParameterName": "PuddleSpeed",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "0F0FC121-47B0AE32-B9D4CBB2-36DFE7B4"
+        },
+        {
+          "ParameterName": "PuddleUndulation",
+          "ParameterValue": -10.0,
+          "ExpressionGUID": "242EF5EF-47CC840B-5407FDBC-F3596C78"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Rock Dif",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mud02_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_A"
+          },
+          "ExpressionGUID": "45E7C62C-4319C630-52EA7696-5A2CC846"
+        },
+        {
+          "ParameterName": "Rock Nor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mud02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud02_N"
+          },
+          "ExpressionGUID": "15D1F0C8-426721C9-473A4B88-FDE83ABA"
+        },
+        {
+          "ParameterName": "Rock RHA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_H'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Rock_H.0"
+          },
+          "ExpressionGUID": "85F93E6E-47D30519-0641B89E-06278A4A"
+        },
+        {
+          "ParameterName": "Moss Dif",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Moss4k_D.0"
+          },
+          "ExpressionGUID": "E812CABE-4D51D114-18B4FCB0-C56DBBE1"
+        },
+        {
+          "ParameterName": "Moss Nor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ground_Moss_N'",
+            "ObjectPath": "/Game/StarterContent/Textures/T_Ground_Moss_N"
+          },
+          "ExpressionGUID": "FB5B53A2-43858A53-602E919D-C5AFFF66"
+        },
+        {
+          "ParameterName": "Moss RHA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss4k_R'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Moss4k_R.0"
+          },
+          "ExpressionGUID": "1C40A2F4-44D09166-6077A3B0-DCBF982B"
+        },
+        {
+          "ParameterName": "Ground Dif",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Soil4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Soil4k_D.0"
+          },
+          "ExpressionGUID": "DAF3C135-4F3A61E6-0DE11C92-F58A64F8"
+        },
+        {
+          "ParameterName": "Ground Nor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Soil4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Soil4k_N.0"
+          },
+          "ExpressionGUID": "387F27FE-4D9B37A5-5C05BCA6-74418700"
+        },
+        {
+          "ParameterName": "Ground RHA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_H'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Rock_H.0"
+          },
+          "ExpressionGUID": "D9F19D49-48F0D9CD-8768398D-4ABCD563"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Rock Add Color",
+          "ParameterValue": {
+            "R": 2.5,
+            "G": 2.398722,
+            "B": 2.094887,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "BB048821-4E2440B2-CFDDE4A7-3AD28655"
+        },
+        {
+          "ParameterName": "Moss Add Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.910243,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "FFF500"
+          },
+          "ExpressionGUID": "CD2D90CE-4B9A1279-8A168CBF-CF1AA3B0"
+        },
+        {
+          "ParameterName": "Moss AddColor 2",
+          "ParameterValue": {
+            "R": 0.05448,
+            "G": 0.033105,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "423300"
+          },
+          "ExpressionGUID": "F273CC23-44FE6599-D2D9358A-A021BEFE"
+        },
+        {
+          "ParameterName": "Ground Add Color",
+          "ParameterValue": {
+            "R": 0.895,
+            "G": 0.788097,
+            "B": 0.478825,
+            "A": 1.0,
+            "Hex": "F3E6B8"
+          },
+          "ExpressionGUID": "1845FD9B-46A8B7BF-D3F8189B-E4AC5CFF"
+        },
+        {
+          "ParameterName": "Darkening",
+          "ParameterValue": {
+            "R": 0.495,
+            "G": 0.586372,
+            "B": 0.75,
+            "A": 0.0,
+            "Hex": "BBCAE1"
+          },
+          "ExpressionGUID": "57CA2C94-49475B81-D88546B1-D0995F51"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Moss Alpha Enable",
+        "value": false,
+        "overridden": true,
+        "guid": "F02A72F44C605EB7654D488DCE274972"
+      },
+      {
+        "name": "EnableRipple",
+        "value": false,
+        "overridden": true,
+        "guid": "D705616242AA861AA6AB8E835BFC5C58"
+      }
+    ],
+    "componentMasks": []
+  }
+}

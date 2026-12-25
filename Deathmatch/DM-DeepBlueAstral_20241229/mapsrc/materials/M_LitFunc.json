@@ -1,0 +1,77 @@
+{
+  "name": "M_LitFunc",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LitFunction/M_LitFunc",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Pickups/UDamage/Materials/T_GreyNoise.T_GreyNoise",
+    "/Game/RestrictedAssets/Environments/Liandri/Materials/LightFunctions/T_LF_LightFlicker02.T_LF_LightFlicker02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LitFunc",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "MaterialDomain": "MD_LightFunction",
+      "bAutomaticallySetUsageInEditor": false,
+      "EditorX": 160,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LitFunc:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LitFunction/M_LitFunc.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LitFunc:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LitFunction/M_LitFunc.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LitFunc:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LitFunction/M_LitFunc.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LitFunc:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LitFunction/M_LitFunc.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LitFunc:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LitFunction/M_LitFunc.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LitFunc:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LitFunction/M_LitFunc.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1841AE24-41E98301-344CD29F-2568215E"
+    }
+  }
+}

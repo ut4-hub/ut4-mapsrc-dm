@@ -1,0 +1,70 @@
+{
+  "name": "M_Plain1",
+  "target": "/Game/acmes_Content/CustomMaterialInstances/M_Plain1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Metal_01_D.T_Metal_01_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Plain1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plain1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/acmes_Content/CustomMaterialInstances/M_Plain1.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Plain1:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/acmes_Content/CustomMaterialInstances/M_Plain1.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Plain1:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/acmes_Content/CustomMaterialInstances/M_Plain1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Plain1:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/acmes_Content/CustomMaterialInstances/M_Plain1.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3DBCA16E-4F0D1FA5-69CE0386-C8779833"
+    }
+  }
+}

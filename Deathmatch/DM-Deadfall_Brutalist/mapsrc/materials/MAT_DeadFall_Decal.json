@@ -1,0 +1,149 @@
+{
+  "name": "MAT_DeadFall_Decal",
+  "target": "/Game/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/Decals/T_ConcreteDecal_Mask.T_ConcreteDecal_Mask",
+    "/Game/RestrictedAssets/Environments/DeadFall/Textures/Decals/T_ConcreteDecals_A.T_ConcreteDecals_A"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_DeadFall_Decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSaturate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "EditorX": 544,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_DeadFall_Decal:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_DeadFall_Decal:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_DeadFall_Decal:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_DeadFall_Decal:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_DeadFall_Decal:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_DeadFall_Decal:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_DeadFall_Decal:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_DeadFall_Decal:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'MAT_DeadFall_Decal:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_DeadFall_Decal:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'MAT_DeadFall_Decal:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_DeadFall_Decal:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Textures/Decals/MAT_DeadFall_Decal.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A241480E-4919BCF0-293B6F83-5CFCCC81"
+    }
+  }
+}

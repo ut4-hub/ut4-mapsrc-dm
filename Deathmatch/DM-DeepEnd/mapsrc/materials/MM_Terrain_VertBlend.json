@@ -1,0 +1,920 @@
+{
+  "name": "MM_Terrain_VertBlend",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/Textures/TX_gray_fill_01.TX_gray_fill_01",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/Textures/TX_NRM_fill_01.TX_NRM_fill_01",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/Textures/TX_RMA_fill_01.TX_RMA_fill_01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MM_Terrain_VertBlend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Mud'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Mud"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 5,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 6,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 8,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 9,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 10,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 11,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ClearCoat": {
+        "Expression": null,
+        "OutputIndex": 12,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "ClearCoatRoughness": {
+        "Expression": null,
+        "OutputIndex": 13,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 14,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 15,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_8"
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "bEnableCrackFreeDisplacement": true,
+      "MaxDisplacement": 1.0,
+      "EditorX": 5152,
+      "EditorY": 448,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_121'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Terrain_VertBlend:MaterialExpressionVectorParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.68"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_122'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_123'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_124'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_101'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.66"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_116'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_99'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Terrain_VertBlend:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.67"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_157'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Terrain_VertBlend:MaterialExpressionVectorParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.70"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_158'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_159'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_160'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_110'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_115'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MM_Terrain_VertBlend:MaterialExpressionStaticBoolParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.51"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_165'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_166'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_121'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MM_Terrain_VertBlend:MaterialExpressionStaticBoolParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_171'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_172'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_122'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_123'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MM_Terrain_VertBlend:MaterialExpressionStaticBoolParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_173'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_174'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_124'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_125'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_185'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_126'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'MM_Terrain_VertBlend:MaterialExpressionStaticBoolParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.63"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.64"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'MM_Terrain_VertBlend:MaterialExpressionTextureObjectParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Terrain_VertBlend:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.69"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Terrain_VertBlend:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.71"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MM_Terrain_VertBlend:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MM_Terrain_VertBlend:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.72"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MM_Terrain_VertBlend:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.45"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'MM_Terrain_VertBlend:MaterialExpressionQualitySwitch_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Terrain_VertBlend.21"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EF09C30F-4374C14D-350F35B4-FEF91ED4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LightmassReplace'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_LightmassReplace"
+          }
+        },
+        {
+          "StateId": "A0CD72A7-448CD1A7-85273E83-BD4D43B6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Texture_Tune'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Texture_Tune.3"
+          }
+        },
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5C556AE7-4144EC7F-645A81BA-679604AF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Texture_Sample_Terrain'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Terrain/MF_Texture_Sample_Terrain.3"
+          }
+        },
+        {
+          "StateId": "5C556AE7-4144EC7F-645A81BA-679604AF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Texture_Sample_Terrain'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Terrain/MF_Texture_Sample_Terrain.3"
+          }
+        },
+        {
+          "StateId": "5C556AE7-4144EC7F-645A81BA-679604AF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Texture_Sample_Terrain'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Terrain/MF_Texture_Sample_Terrain.3"
+          }
+        },
+        {
+          "StateId": "A0CD72A7-448CD1A7-85273E83-BD4D43B6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Texture_Tune'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Texture_Tune.3"
+          }
+        },
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A0CD72A7-448CD1A7-85273E83-BD4D43B6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Texture_Tune'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Texture_Tune.3"
+          }
+        },
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "8B2A0FAA-4EB9404C-D91A8BA7-DEF8DB98",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_VertBlend_HeightLerp'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Terrain/MF_VertBlend_HeightLerp.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "DA91DD88-4CD38923-8196F3AB-3ED4B9D7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_StandardWithDisplacement'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_StandardWithDisplacement.0"
+          }
+        },
+        {
+          "StateId": "8B2A0FAA-4EB9404C-D91A8BA7-DEF8DB98",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_VertBlend_HeightLerp'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Terrain/MF_VertBlend_HeightLerp.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "DA91DD88-4CD38923-8196F3AB-3ED4B9D7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_StandardWithDisplacement'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_StandardWithDisplacement.0"
+          }
+        },
+        {
+          "StateId": "8B2A0FAA-4EB9404C-D91A8BA7-DEF8DB98",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_VertBlend_HeightLerp'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Terrain/MF_VertBlend_HeightLerp.1"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "DA91DD88-4CD38923-8196F3AB-3ED4B9D7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_StandardWithDisplacement'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_StandardWithDisplacement.0"
+          }
+        },
+        {
+          "StateId": "8146E39D-4966B4D7-D3212380-A737ECA9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Wetness'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_wetness.1"
+          }
+        },
+        {
+          "StateId": "71866477-47BB306A-9EB585A8-A35082CE",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Debug_Heightmap'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Terrain/MF_Debug_Heightmap.0"
+          }
+        },
+        {
+          "StateId": "F33C1556-41548B8D-6BDF87BF-AD5694A1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B988CE16-4DF62D32-1B492786-54E49C51",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Leaking'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_Leaking"
+          }
+        },
+        {
+          "StateId": "5C556AE7-4144EC7F-645A81BA-679604AF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Texture_Sample_Terrain'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Terrain/MF_Texture_Sample_Terrain.3"
+          }
+        },
+        {
+          "StateId": "A0CD72A7-448CD1A7-85273E83-BD4D43B6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Texture_Tune'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Functions/MF_Texture_Tune.3"
+          }
+        },
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "DA91DD88-4CD38923-8196F3AB-3ED4B9D7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_StandardWithDisplacement'",
+            "ObjectPath": "Engine/Content/Functions/MaterialLayerFunctions/MatLayerBlend_StandardWithDisplacement.0"
+          }
+        },
+        {
+          "StateId": "D3F3EE7F-4A8928A0-4F8A0FA5-8E603BF1",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BreakNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BreakNormal"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "4CBD49A0-470C7E21-8C00C294-A8FCBA9F"
+    }
+  }
+}

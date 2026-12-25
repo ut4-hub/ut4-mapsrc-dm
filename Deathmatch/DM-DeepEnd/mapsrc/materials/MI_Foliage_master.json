@@ -1,0 +1,50 @@
+{
+  "name": "MI_Foliage_master",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Vegetation/MI_Foliage_master",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Foliage_master",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Foliage'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Foliage"
+      },
+      "Parent": {
+        "ObjectName": "Material'MM_Foliage2'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Materials/Master_Materials/MM_Foliage2.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Wind Amount",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C267E996-4C9623F7-2AFC9E95-35F837D7"
+        },
+        {
+          "ParameterName": "Wind Speed",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "E8AFE933-4B0F5C24-F8A97786-8A0B01C3"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Enable Wind",
+        "value": true,
+        "overridden": true,
+        "guid": "8476D9214C327F0631F7B9ABC6F65513"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "name": "MI_Decal_UGStripe",
+  "target": "/Game/Maps/DM-DeepBlue/Material/LC_Decal/Sign/MI_Decal_UGStripe",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Device/Jumppad/T_Mask_Bar_01.T_Mask_Bar_01",
+    "/Game/Maps/DM-DeepBlue/Material/_Parent/Metal/TexturesCom_Metal_Galvanized2_1K_normal.TexturesCom_Metal_Galvanized2_1K_normal",
+    "/Game/Maps/DM-DeepBlue/Material/LC_Decal/Sign/StripeUG_alpha.StripeUG_alpha",
+    "/Game/Maps/DM-DeepBlue/Material/LC_Decal/Sign/StripeUG_bc.StripeUG_bc",
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.Noise_NeutralRFEdge"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Decal_UGStripe",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Decal_DB_TCNR'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/_Parent/M_Decal_DB_TCNR.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NormalIntensity_Detail",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "7DAB8878-45B47FD2-F089D0BA-ABBA661E"
+        },
+        {
+          "ParameterName": "RFMax",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "38292AAB-41E0A513-2DCDA0B0-1AB23B61"
+        },
+        {
+          "ParameterName": "RFMin",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A5EC6632-495B65DF-8B292591-627AC2F3"
+        },
+        {
+          "ParameterName": "NoiseBrightness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "9B2E0AAD-4517D0D0-48D1449E-F24F0A19"
+        },
+        {
+          "ParameterName": "UV_Scale_NormalDetail",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "7BF9E360-47428C93-50ED779C-04C5ED1D"
+        },
+        {
+          "ParameterName": "UV_Scale_U",
+          "ParameterValue": 12.15,
+          "ExpressionGUID": "5F1A7692-4A596B79-6171AD8B-8243937B"
+        },
+        {
+          "ParameterName": "UVPanner2ndMask_V",
+          "ParameterValue": 0.119266,
+          "ExpressionGUID": "28F2D717-420A53C6-4AB359B8-69BF5E25"
+        },
+        {
+          "ParameterName": "UVScale_2ndMask_V",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "66DE2E75-4BA073B3-D89928A8-6429BE8A"
+        },
+        {
+          "ParameterName": "UVScale_DecalMask_U",
+          "ParameterValue": 12.15,
+          "ExpressionGUID": "146D5376-4C40129F-E71904B2-EFA32F98"
+        },
+        {
+          "ParameterName": "UVScale_DecalMaskNoise_U",
+          "ParameterValue": 4.05,
+          "ExpressionGUID": "E3B03BBD-479C880C-B9143FBB-70ABD7B8"
+        },
+        {
+          "ParameterName": "UVScale_DecalMaskNoise_V",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "B5992627-434A9332-01D5268B-128623CA"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'StripeUG_bc'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/Sign/StripeUG_bc.0"
+          },
+          "ExpressionGUID": "A29CD700-47E18374-E9C5C88A-2F4385D6"
+        },
+        {
+          "ParameterName": "Map_Normal_Detail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TexturesCom_Metal_Galvanized2_1K_normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/Metal/TexturesCom_Metal_Galvanized2_1K_normal.0"
+          },
+          "ExpressionGUID": "4EC0F2AD-4BE03F3B-6D55C2A0-B7B71F27"
+        },
+        {
+          "ParameterName": "Map_2ndMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Mask_Bar_01'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Jumppad/T_Mask_Bar_01.0"
+          },
+          "ExpressionGUID": "EE4B8490-495851C0-031326B8-AC59338F"
+        },
+        {
+          "ParameterName": "Map_DecalMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'StripeUG_alpha'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/LC_Decal/Sign/StripeUG_alpha.0"
+          },
+          "ExpressionGUID": "D6910253-4B72CC6C-D888BD8F-E69592E5"
+        },
+        {
+          "ParameterName": "Map_DecalMaskNoise",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Noise_NeutralRFEdge'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.0"
+          },
+          "ExpressionGUID": "8A35BEB6-4ADC0E94-008BDF86-BCD4B55C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "UseChannel_Mask",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 1.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "00FF00"
+          },
+          "ExpressionGUID": "BDAABBE2-495CB03F-0C2AF6AE-4DDEEACE"
+        }
+      ]
+    }
+  }
+}

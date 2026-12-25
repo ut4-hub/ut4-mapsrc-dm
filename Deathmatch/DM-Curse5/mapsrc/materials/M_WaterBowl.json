@@ -1,0 +1,84 @@
+{
+  "name": "M_WaterBowl",
+  "target": "/Game/Maps/DM-Curse/Zen/M_WaterBowl",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Curse/Zen/T_WaterBowl_D.T_WaterBowl_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WaterBowl",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WaterBowl:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/Zen/M_WaterBowl.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterBowl:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/Zen/M_WaterBowl.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterBowl:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/Zen/M_WaterBowl.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterBowl:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Curse/Zen/M_WaterBowl.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9931E664-4B3B6615-CD8A1FB6-FE04A27E"
+    }
+  }
+}

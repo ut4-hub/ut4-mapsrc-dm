@@ -1,0 +1,142 @@
+{
+  "name": "MI_CleanRock",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Stone/MI_CleanRock",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/RockCliff_normal.RockCliff_normal",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.T_ChisledRock_4k_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.T_ChisledRock_4k_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_CleanRock",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_StoneBlock_02'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Stone/MI_StoneBlock_02.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MaxRougness",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "A5AB61E5-4812E5BD-1FFC18A6-114AEE5D"
+        },
+        {
+          "ParameterName": "MinRoughness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "77ADA8C9-49EAC7D4-C96E99A1-F2E98D79"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "8B61E57D-4B80C373-78AE5CAE-D6516373"
+        },
+        {
+          "ParameterName": "ObjectNormal",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "0B7260DC-469BAFDD-7F3C2FBA-7C3F26B9"
+        },
+        {
+          "ParameterName": "DirtPower",
+          "ParameterValue": 1.123151,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "DirtValue",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "BaseScale",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "E26E789B-4EE114C8-68175699-CEA22C7D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_BaseDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.0"
+          },
+          "ExpressionGUID": "1B7C8046-478C0403-F45AA896-BA8AD738"
+        },
+        {
+          "ParameterName": "Tex_BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.0"
+          },
+          "ExpressionGUID": "9001BAAC-4C75F656-940083B6-F10C5BA9"
+        },
+        {
+          "ParameterName": "Tex_DetailDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.0"
+          },
+          "ExpressionGUID": "6140110B-4D52D7CB-C4A12BA6-4710563C"
+        },
+        {
+          "ParameterName": "Tex_DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.0"
+          },
+          "ExpressionGUID": "B77F8C8C-422B8F10-A3B2B4B2-39C4E40B"
+        },
+        {
+          "ParameterName": "Tex_ObjectNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockCliff_normal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/RockCliff_normal.0"
+          },
+          "ExpressionGUID": "B9264908-4DEC3E6B-EA6DE5A9-FD875E82"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "AddColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "A12A1965-48B06B89-505D6185-EF0CC7D8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt Leak",
+        "value": true,
+        "overridden": true,
+        "guid": "D4ED8E6541295AF26EDEF9AB1AAEF2A7"
+      },
+      {
+        "name": "Use ObjectRadius",
+        "value": false,
+        "overridden": true,
+        "guid": "9CD6887B45087D17E4A4E48920F6A660"
+      },
+      {
+        "name": "Use UV VS XYZ World",
+        "value": false,
+        "overridden": true,
+        "guid": "4EE9D00241DAC985664D569AFF81A4E6"
+      }
+    ],
+    "componentMasks": []
+  }
+}

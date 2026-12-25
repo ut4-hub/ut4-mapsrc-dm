@@ -1,0 +1,64 @@
+{
+  "name": "M_Decal_Graffiti_Bansky",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Defiance-UT3/Materials/M_Decal_Graffiti_Bansky",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-Defiance-UT3/Textures/T_Bansky_If_Graffiti.T_Bansky_If_Graffiti"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Graffiti_Bansky",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 160,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Graffiti_Bansky:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Defiance-UT3/Materials/M_Decal_Graffiti_Bansky.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Graffiti_Bansky:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Defiance-UT3/Materials/M_Decal_Graffiti_Bansky.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A60A282B-49605FE8-08DC2889-92DDF93B"
+    }
+  }
+}

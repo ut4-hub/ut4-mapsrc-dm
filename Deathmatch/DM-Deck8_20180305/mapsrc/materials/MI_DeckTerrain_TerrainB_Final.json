@@ -1,0 +1,285 @@
+{
+  "name": "MI_DeckTerrain_TerrainB_Final",
+  "target": "/Game/Maps/DM-Deck-CLee/Material/LC_Terrain/MI_DeckTerrain_TerrainB_Final",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Deck-CLee/Texture/LC_Terrain/DeckTerrain_RoughnessCombine_01.DeckTerrain_RoughnessCombine_01",
+    "/Game/Maps/DM-Deck-CLee/Texture/LC_Terrain/Terrain_B_Masks.Terrain_B_Masks",
+    "/Game/Maps/DM-Deck-CLee/Texture/LC_Terrain/Terrain_B_NormalMap_WM.Terrain_B_NormalMap_WM",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N.T_Cave_Mud_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_D.T_ET_Dirt_Gravel_2_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_N.T_ET_Dirt_Gravel_2_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss01_A.T_Ground_Moss01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_02_D.T_Moss_02_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_MossMesh_Ground_A.T_MossMesh_Ground_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_MossMesh_Ground_N.T_MossMesh_Ground_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D2.T_CliffRock_03_D2",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock02_A.T_Rock02_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_DeckTerrain_TerrainB_Final",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DeckTerrain'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/LC_Terrain/M_DeckTerrain.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BottomPos_Base",
+          "ParameterValue": -8000.0,
+          "ExpressionGUID": "3EEAFF7B-4AB67E6C-843E65B6-1E1FA1F8"
+        },
+        {
+          "ParameterName": "ObjHeight_Base",
+          "ParameterValue": 15000.0,
+          "ExpressionGUID": "DD9C9B99-462B2276-6D52A683-CCF85251"
+        },
+        {
+          "ParameterName": "BottomPos_Flow",
+          "ParameterValue": -11000.0,
+          "ExpressionGUID": "00D3B666-4ABE2A89-6C5F67B8-6E677B41"
+        },
+        {
+          "ParameterName": "ObjHeight_Flow",
+          "ParameterValue": 13000.0,
+          "ExpressionGUID": "CC21026A-4C79A515-F4A84EBD-C7E7AF5B"
+        },
+        {
+          "ParameterName": "BaseColorContrast",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "D50C8574-4B0EB16E-59A8099E-8D847AD6"
+        },
+        {
+          "ParameterName": "BottomPos_Slope",
+          "ParameterValue": -11000.0,
+          "ExpressionGUID": "78BAAA6C-49E73A9C-BD197BAB-47CC13E2"
+        },
+        {
+          "ParameterName": "ObjHeight_Slope",
+          "ParameterValue": 15000.0,
+          "ExpressionGUID": "E4064707-48D5698C-342B208E-9299D631"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MacroNormalTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Terrain_B_NormalMap_WM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Texture/LC_Terrain/Terrain_B_NormalMap_WM.0"
+          },
+          "ExpressionGUID": "D7569342-401B4C41-77940295-D514BFED"
+        },
+        {
+          "ParameterName": "MaskTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Terrain_B_Masks'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Texture/LC_Terrain/Terrain_B_Masks.0"
+          },
+          "ExpressionGUID": "7C125CCA-42783593-7FF98E86-BE74DB23"
+        },
+        {
+          "ParameterName": "RoughnessTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DeckTerrain_RoughnessCombine_01'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Texture/LC_Terrain/DeckTerrain_RoughnessCombine_01.0"
+          },
+          "ExpressionGUID": "9CB08BA7-4D68A9AA-8C9A818A-B5A8093B"
+        },
+        {
+          "ParameterName": "BaseColorTextureA_Base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MossMesh_Ground_A'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Moss/T_MossMesh_Ground_A.0"
+          },
+          "ExpressionGUID": "25432D2C-4EDF73C6-7F27798C-99CA9534"
+        },
+        {
+          "ParameterName": "BaseColorTextureB_Base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Moss_02_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_02_D"
+          },
+          "ExpressionGUID": "13CBF54D-453A81F4-D6FEBDBD-B42026AC"
+        },
+        {
+          "ParameterName": "NormalTexture_Base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MossMesh_Ground_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/Moss/T_MossMesh_Ground_N.0"
+          },
+          "ExpressionGUID": "AB44637F-4CAB3C32-B67E2495-56BE7587"
+        },
+        {
+          "ParameterName": "BaseColorTexture_Flow",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ground_Moss01_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss01_A"
+          },
+          "ExpressionGUID": "B91667EC-4E9E4192-A2D53BBC-5B006582"
+        },
+        {
+          "ParameterName": "BaseColorTextureTop_Flow",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ET_Dirt_Gravel_2_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_D"
+          },
+          "ExpressionGUID": "1E318E63-4063546D-3FF6AA99-41AB5646"
+        },
+        {
+          "ParameterName": "NormalTexture_Flow",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ET_Dirt_Gravel_2_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_N"
+          },
+          "ExpressionGUID": "3C09154B-439EE357-4BED0EAD-5450E6DB"
+        },
+        {
+          "ParameterName": "BaseColorTextureA_Slope",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CliffRock_03_D2'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D2"
+          },
+          "ExpressionGUID": "9E2EA964-4BECD0B2-691B5EB2-BF4E15C5"
+        },
+        {
+          "ParameterName": "BaseColorTextureB_Slope",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock02_A'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_Rock02_A"
+          },
+          "ExpressionGUID": "43BEF068-4347C630-A4EB00A1-118AED3A"
+        },
+        {
+          "ParameterName": "NormalTextureA_Slope",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cave_Mud_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N"
+          },
+          "ExpressionGUID": "01F6160F-4E5501E7-B6AC8DA2-424F71F1"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "MacroNormalIntensity",
+          "ParameterValue": {
+            "R": 1.5,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "C3D2D2A1-4359612F-33249396-686B0338"
+        },
+        {
+          "ParameterName": "BaseColorTint_Base",
+          "ParameterValue": {
+            "R": 0.099,
+            "G": 0.2,
+            "B": 0.155282,
+            "A": 1.0,
+            "Hex": "587C6E"
+          },
+          "ExpressionGUID": "9AC0866D-46047300-C8C52A99-DAB70565"
+        },
+        {
+          "ParameterName": "BaseColorTintTop_Base",
+          "ParameterValue": {
+            "R": 0.42525,
+            "G": 0.448693,
+            "B": 0.63,
+            "A": 1.0,
+            "Hex": "AFB3D0"
+          },
+          "ExpressionGUID": "162DE9C9-474FEA82-E2099B93-6AD954FB"
+        },
+        {
+          "ParameterName": "BaseColorTint_Flow",
+          "ParameterValue": {
+            "R": 0.175,
+            "G": 0.175,
+            "B": 0.175,
+            "A": 1.0,
+            "Hex": "747474"
+          },
+          "ExpressionGUID": "8F130206-42ADD5CA-DD24DC9E-D14DCB1E"
+        },
+        {
+          "ParameterName": "BaseColorTintTop_Flow",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.893287,
+            "B": 0.84,
+            "A": 1.0,
+            "Hex": "FFF3ED"
+          },
+          "ExpressionGUID": "4E4B4EBE-4F5C88D1-79EDD0B5-6EF7DB0F"
+        },
+        {
+          "ParameterName": "BaseColorTintA_Slope",
+          "ParameterValue": {
+            "R": 0.286038,
+            "G": 0.43,
+            "B": 0.417149,
+            "A": 1.0,
+            "Hex": "92AFAD"
+          },
+          "ExpressionGUID": "A5C224B5-4DF93734-B2B924A1-1E9ED86B"
+        },
+        {
+          "ParameterName": "BaseColorTintB_Slope",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.655178,
+            "B": 0.575082,
+            "A": 1.0,
+            "Hex": "FFD4C8"
+          },
+          "ExpressionGUID": "481DE32D-4B35E1B4-FDC97E84-239B5D2D"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Roughness_UseTexG",
+        "value": true,
+        "overridden": true,
+        "guid": "930545AF4D50584CC1AD64942B9DC1CF"
+      },
+      {
+        "name": "Roughness_UseTexR",
+        "value": true,
+        "overridden": true,
+        "guid": "C1399D0B4B78B8A24DE744B1189FEE3E"
+      },
+      {
+        "name": "UseAOTex",
+        "value": true,
+        "overridden": true,
+        "guid": "079E5E7047687B95AC489D8D323965C4"
+      },
+      {
+        "name": "UseRoughnessTex",
+        "value": true,
+        "overridden": true,
+        "guid": "B36A61FD4F531E7D306176982B206239"
+      },
+      {
+        "name": "DebugModBaseColorContrast_Slope",
+        "value": true,
+        "overridden": true,
+        "guid": "BBB824394C2E9ED5B9CE88B6B06AC79F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

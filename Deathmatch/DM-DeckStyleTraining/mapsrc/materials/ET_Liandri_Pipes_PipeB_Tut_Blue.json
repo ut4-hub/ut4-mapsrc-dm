@@ -1,0 +1,62 @@
+{
+  "name": "ET_Liandri_Pipes_PipeB_Tut_Blue",
+  "target": "/Game/RestrictedAssets/mmMeshes/ET_Liandri_Pipes_PipeB_Tut_Blue",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_M_01.T_Liandri_PipeB_M_01",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_N_01.T_Liandri_PipeB_N_01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ET_Liandri_Pipes_PipeB_Tut_Blue",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_Tutorial_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Tutorials/Materials/M_Liandri_Tutorial_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeB_M_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_M_01"
+          },
+          "ExpressionGUID": "A406C294-41439257-0FAD478A-2DD7A291"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_PipeB_N_01'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Pipes/T_Liandri_PipeB_N_01"
+          },
+          "ExpressionGUID": "DE88E3AF-454C1FD9-0C896E90-9B900ED9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.009721,
+            "G": 0.184475,
+            "B": 0.564712,
+            "A": 1.0,
+            "Hex": "1977C6"
+          },
+          "ExpressionGUID": "E682A5DE-4593798E-14B6749E-5AF347D4"
+        }
+      ]
+    }
+  }
+}

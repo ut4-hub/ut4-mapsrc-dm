@@ -1,0 +1,65 @@
+{
+  "name": "MI_CableFixer",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Device/CableFixer/MI_CableFixer",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/LC_Device/CableFixer/T_CableFixer_A_DHA.T_CableFixer_A_DHA",
+    "/Game/Maps/DM-DeepBlue/LC_Device/CableFixer/T_CableFixer_A_N.T_CableFixer_A_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_CableFixer",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MTB'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Material/_Parent/MetalNew/M_MTB.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt_UV_Scale",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "FA567650-440A4C52-79E8E89B-992234E9"
+        },
+        {
+          "ParameterName": "MTB_UV_Scale",
+          "ParameterValue": 0.75,
+          "ExpressionGUID": "E96FE841-49B45E55-42973089-851DF8C7"
+        },
+        {
+          "ParameterName": "MTB_UV_Scale_NM",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "81B9EBE6-41011640-93C91688-46545D30"
+        },
+        {
+          "ParameterName": "Bump_HeightRatio",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "5ADA56C2-46D799B0-39A1E8A6-72DBE229"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CableFixer_A_DHA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/CableFixer/T_CableFixer_A_DHA.0"
+          },
+          "ExpressionGUID": "D35140FC-4134BD94-02AC2098-FB7A411A"
+        },
+        {
+          "ParameterName": "Map_N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CableFixer_A_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/CableFixer/T_CableFixer_A_N.0"
+          },
+          "ExpressionGUID": "25C617C0-4C91466D-F7DB549B-86C59F6A"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "name": "PH_Mat_PillarE",
+  "target": "/Game/Maps/DM-Deck-CLee/Material/PH/PH_Mat_PillarE",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Deck-CLee/_PlaceHolder/UT99/PH_Basestel.PH_Basestel",
+    "/Game/Maps/DM-Deck-CLee/Texture/LC_Pillar/T_PillarE_N.T_PillarE_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_D.T_MetalBare_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "PH_Mat_PillarE",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PH_Mat'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Material/PH_Mat.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "NormalIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "33BF7C74-42FE319C-471F7FB3-1F21D783"
+        },
+        {
+          "ParameterName": "LeakingIntensity",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "F4C01D60-4E999FE8-F366049B-951E6295"
+        },
+        {
+          "ParameterName": "BaseColor_Brightness",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "494D084C-4050BB8E-AA23799B-132D81F5"
+        },
+        {
+          "ParameterName": "Metalic",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "33317B7F-46A31542-19D172B5-2236BB32"
+        },
+        {
+          "ParameterName": "RoughnessMask_Mul",
+          "ParameterValue": 14.0,
+          "ExpressionGUID": "01349F61-40C5A929-76758990-2461C079"
+        },
+        {
+          "ParameterName": "RoughnessMask_Power",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "9698CE2D-4FD64CA8-2337C798-FBA94E47"
+        },
+        {
+          "ParameterName": "UV_Scaler_BaseColorTex",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "5F162A2D-4D59E958-037E609E-A1409BF5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorMaskTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_MetalBare_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_D"
+          },
+          "ExpressionGUID": "82299A1F-4BE72C7F-D3F69294-3D972284"
+        },
+        {
+          "ParameterName": "BaseColorTex",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'PH_Basestel'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/_PlaceHolder/UT99/PH_Basestel.0"
+          },
+          "ExpressionGUID": "C2B2D47A-4DA5BD4A-3DB92EA8-76547811"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_PillarE_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Deck-CLee/Texture/LC_Pillar/T_PillarE_N.0"
+          },
+          "ExpressionGUID": "7E98917A-4C3C631F-EB44E6B5-506906A8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor_Color",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.07,
+            "B": 0.09,
+            "A": 1.0,
+            "Hex": "BC4B54"
+          },
+          "ExpressionGUID": "3C0152BA-46ECBEC6-D2735A80-746627FC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseBaseColor_Color",
+        "value": false,
+        "overridden": true,
+        "guid": "EE7B11F749F9D1EB6C8915954D68C5F0"
+      }
+    ],
+    "componentMasks": []
+  }
+}

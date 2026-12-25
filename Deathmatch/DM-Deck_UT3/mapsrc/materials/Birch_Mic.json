@@ -1,0 +1,45 @@
+{
+  "name": "Birch_Mic",
+  "target": "/Game/Leaves_VFX_Pack/Mics/Birch_Mic",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Leaves_VFX_Pack/Textures/Birch.Birch",
+    "/Game/Leaves_VFX_Pack/Textures/Birch_N.Birch_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Birch_Mic",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Master_Leaves'",
+        "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Birch'",
+            "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Textures/Birch.0"
+          },
+          "ExpressionGUID": "EF8386DA-43C79AF8-6AB8B186-6998564E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Birch_N'",
+            "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Textures/Birch_N.0"
+          },
+          "ExpressionGUID": "9DB803FC-48DFCC52-FD2C8092-A6C49124"
+        }
+      ]
+    }
+  }
+}

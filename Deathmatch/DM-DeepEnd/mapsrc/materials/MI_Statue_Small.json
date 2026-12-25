@@ -1,0 +1,68 @@
+{
+  "name": "MI_Statue_Small",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/Statues/MI_Statue_Small",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_Statue_small_N.T_Statue_small_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Statue_Small",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_StoneBlock_01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/Stone/MI_StoneBlock_01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "8B61E57D-4B80C373-78AE5CAE-D6516373"
+        },
+        {
+          "ParameterName": "Rock Tiling",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "0E3B1D07-42795052-DBC0D899-A613FCFB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_ObjectNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Statue_small_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Statue_small_N.0"
+          },
+          "ExpressionGUID": "B9264908-4DEC3E6B-EA6DE5A9-FD875E82"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Moss",
+        "value": false,
+        "overridden": true,
+        "guid": "D79D0D6A47F46EF4B4C51EA78F160DCF"
+      },
+      {
+        "name": "Use Dirt",
+        "value": false,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

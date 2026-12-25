@@ -1,0 +1,84 @@
+{
+  "name": "MI_Wiring_UW",
+  "target": "/Game/Maps/DM-DeepBlue/LC_Device/Wiring/MI_Wiring_UW",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.Noise_NeutralRFEdge"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Wiring_UW",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_Wiring'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/LC_Device/Wiring/MI_Wiring.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt_BC_Brightness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "88E4CE38-41D345E9-363F01AA-D8BF595E"
+        },
+        {
+          "ParameterName": "Dirt_RF_B",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "02630494-40B5831C-9999F5BA-469FEEE3"
+        },
+        {
+          "ParameterName": "Dirt_UV_Scale",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "FA567650-440A4C52-79E8E89B-992234E9"
+        },
+        {
+          "ParameterName": "Map_Mask_Dirt_RorG",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "2F3DC8A8-4E134313-B838E0A3-F69165AC"
+        },
+        {
+          "ParameterName": "SW_DirtFiltering",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "33FB2F7C-4CD19C85-E081C284-031CFED3"
+        },
+        {
+          "ParameterName": "UVScale_MaskDirt_U",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "A05A5AA2-46F747D1-4D60D291-4C58EF42"
+        },
+        {
+          "ParameterName": "UVScale_MaskDirt_V",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "7C7E5939-473EB93E-E12BBA80-D87FAFEE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Map_Mask_Dirt",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Noise_NeutralRFEdge'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Texture/LC_Mask/Noise_NeutralRFEdge.0"
+          },
+          "ExpressionGUID": "10C13142-40C6A9CD-03B15FA4-DCF70FF2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Dirt_BC_Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "FFFFBC"
+          },
+          "ExpressionGUID": "CDC61AD3-43D1D0F2-2B1C019C-ED122FD2"
+        }
+      ]
+    }
+  }
+}

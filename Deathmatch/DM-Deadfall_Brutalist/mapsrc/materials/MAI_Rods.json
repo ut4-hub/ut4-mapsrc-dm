@@ -1,0 +1,48 @@
+{
+  "name": "MAI_Rods",
+  "target": "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/Rods/MAI_Rods",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/Rods/T_Rods_AoDE.T_Rods_AoDE"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MAI_Rods",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_MaskedBrass'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BakedMasks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rods_AoDE'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/Rods/T_Rods_AoDE.0"
+          },
+          "ExpressionGUID": "FF1649C5-4ADB7E06-2AD5A493-6CE3135B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "BakedNormal",
+        "value": false,
+        "overridden": true,
+        "guid": "B41C0F34455DE331C1D6EE946160BFAA"
+      }
+    ],
+    "componentMasks": []
+  }
+}

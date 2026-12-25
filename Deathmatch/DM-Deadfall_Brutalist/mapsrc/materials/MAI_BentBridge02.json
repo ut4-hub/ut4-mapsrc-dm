@@ -1,0 +1,62 @@
+{
+  "name": "MAI_BentBridge02",
+  "target": "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/BentBridge/MAI_BentBridge02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/BentBridge/T_BentBridge02_AoDE.T_BentBridge02_AoDE",
+    "/Game/RestrictedAssets/Environments/DeadFall/Meshes/Decor/BentBridge/T_BentBridge02_N.T_BentBridge02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MAI_BentBridge02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_MaskedBrass'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Materials/MAT_MaskedBrass.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RoughnessMultiplier",
+          "ParameterValue": 1.1,
+          "ExpressionGUID": "40659A8B-4D42B5B0-43C6DCB8-497EE41D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BakedMasks",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_BentBridge02_AoDE'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/BentBridge/T_BentBridge02_AoDE.0"
+          },
+          "ExpressionGUID": "FF1649C5-4ADB7E06-2AD5A493-6CE3135B"
+        },
+        {
+          "ParameterName": "BakedNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_BentBridge02_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/DeadFall/Meshes/Decor/BentBridge/T_BentBridge02_N.0"
+          },
+          "ExpressionGUID": "D1D808C6-4CCDAE48-850A8590-F844A1B0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "ConcreteDust",
+        "value": false,
+        "overridden": true,
+        "guid": "3B67E85E40D2E542CD994F8DC6AEC2FE"
+      }
+    ],
+    "componentMasks": []
+  }
+}

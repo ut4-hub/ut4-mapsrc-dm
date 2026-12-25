@@ -1,0 +1,215 @@
+{
+  "name": "M_Master_Glass",
+  "target": "/Game/_Cruel/M_Master_Glass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Cruel/T_ScratchedMetal_N.T_ScratchedMetal_N",
+    "/Game/_Cruel/T_ScratchedMetal_R.T_ScratchedMetal_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Master_Glass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.13"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Glass:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Glass:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Glass:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Glass:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Master_Glass:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Master_Glass:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Master_Glass:MaterialExpressionVectorParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Master_Glass:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/_Cruel/M_Master_Glass.12"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "RefractionMode": "RM_PixelNormalOffset",
+      "StateId": "DCE4648A-414B7E51-C8046CBC-2C7387E1"
+    }
+  }
+}

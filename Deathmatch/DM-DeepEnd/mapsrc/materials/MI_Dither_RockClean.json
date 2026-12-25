@@ -1,0 +1,117 @@
+{
+  "name": "MI_Dither_RockClean",
+  "target": "/Game/RestrictedAssets/Maps/DM_Cave/Assets/ditter/MI_Dither_RockClean",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.T_ChisledRock_4k_D",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.T_ChisledRock_4k_N",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_Rock_H.T_Rock_H",
+    "/Game/RestrictedAssets/Maps/DM_Cave/Textures/T_Rock_N.T_Rock_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Dither_RockClean",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MI_DitherRockMoss'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Assets/ditter/MI_DitherRockMoss.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Base Normal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C0F2111C-4C9A44D6-C59C1688-5D0B8A24"
+        },
+        {
+          "ParameterName": "Detail Normal",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "65D508B4-488B5C9E-3B70C4AD-F461FB22"
+        },
+        {
+          "ParameterName": "MasterTiling",
+          "ParameterValue": 1.495424,
+          "ExpressionGUID": "F071F7E5-4A7A1874-EAC4AAAE-D6B34B64"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 4.63609,
+          "ExpressionGUID": "A349EF0A-4E73382B-8850698C-680DAF40"
+        },
+        {
+          "ParameterName": "HeightMapScale",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "62C91173-4A821DD0-ADB7FFA8-9590825C"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tex_BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_D.0"
+          },
+          "ExpressionGUID": "27243F9B-476AA8BD-B5A9C089-7001F1D3"
+        },
+        {
+          "ParameterName": "Tex_BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Rock_N.0"
+          },
+          "ExpressionGUID": "B493A85D-48FA9B91-C1B92D81-E72287F0"
+        },
+        {
+          "ParameterName": "Tex_BaseRoughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Rock_H'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_Rock_H.0"
+          },
+          "ExpressionGUID": "F55D3E03-4FC2C0B4-193824BD-2596B3A4"
+        },
+        {
+          "ParameterName": "Tex_DetailNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ChisledRock_4k_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DM_Cave/Textures/T_ChisledRock_4k_N.0"
+          },
+          "ExpressionGUID": "5A3AD762-44A33685-168E0EA4-9854FF19"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "AddColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "38729722-42914BF7-102C7D92-C88F9FBC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Moss",
+        "value": false,
+        "overridden": true,
+        "guid": "D1857FC74ACFFF352D461BB3A3845B1F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

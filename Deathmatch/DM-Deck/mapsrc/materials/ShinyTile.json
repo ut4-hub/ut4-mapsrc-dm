@@ -1,0 +1,186 @@
+{
+  "name": "ShinyTile",
+  "target": "/Game/MantaStuff/Materials/Basic/ShinyTile",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MantaStuff/Textures/01/Tiles107_2K-JPG_Color.Tiles107_2K-JPG_Color",
+    "/Game/MantaStuff/Textures/01/Tiles107_2K-JPG_Displacement.Tiles107_2K-JPG_Displacement",
+    "/Game/MantaStuff/Textures/01/Tiles107_2K-JPG_NormalDX.Tiles107_2K-JPG_NormalDX",
+    "/Game/MantaStuff/Textures/01/Tiles107_2K-JPG_Roughness.Tiles107_2K-JPG_Roughness",
+    "/Game/MantaStuff/Textures/1K/WhiteStuccoWall01_MR_1K/WhiteStuccoWall01_1K_AO.WhiteStuccoWall01_1K_AO",
+    "/Game/MantaStuff/Textures/1K/WhiteStuccoWall01_MR_1K/WhiteStuccoWall01_1K_Height.WhiteStuccoWall01_1K_Height"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ShinyTile",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_25",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_80",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_79",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_25",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "MaxDisplacement": 50.0,
+      "EditorX": 1488,
+      "EditorY": -256,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ShinyTile:MaterialExpressionTextureSample_80'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/ShinyTile.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ShinyTile:MaterialExpressionTextureSample_79'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/ShinyTile.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ShinyTile:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/ShinyTile.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'ShinyTile:MaterialExpressionTextureObject_16'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/ShinyTile.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ShinyTile:MaterialExpressionTextureSample_48'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/ShinyTile.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ShinyTile:MaterialExpressionTextureSample_77'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/ShinyTile.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'ShinyTile:MaterialExpressionTextureObject_19'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Basic/ShinyTile.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6180AA67-4E70D6BD-3474EAB0-B6156D3D"
+    }
+  }
+}

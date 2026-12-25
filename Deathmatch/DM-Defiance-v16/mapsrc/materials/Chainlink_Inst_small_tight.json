@@ -1,0 +1,70 @@
+{
+  "name": "Chainlink_Inst_small_tight",
+  "target": "/Game/FactoryDistrict/Materials/Chainlink_Inst_small_tight",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/FactoryDistrict/Textures/Chainlink_A_small.Chainlink_A_small",
+    "/Game/FactoryDistrict/Textures/Chainlink_C_small.Chainlink_C_small",
+    "/Game/FactoryDistrict/Textures/Chainlink_N_small.Chainlink_N_small"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Chainlink_Inst_small_tight",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'-StandardShader_small'",
+        "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Materials/-StandardShader_small.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Scale",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "14FB050C-46D79E9E-58CF0CA4-F36BFC20"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Chainlink_A_small'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Chainlink_A_small.0"
+          },
+          "ExpressionGUID": "2435D2DE-43FD3C43-6FD1939D-D31620B5"
+        },
+        {
+          "ParameterName": "Compact",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Chainlink_C_small'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Chainlink_C_small.0"
+          },
+          "ExpressionGUID": "4EF933B5-4D9423FF-809548BB-02D089A2"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Chainlink_N_small'",
+            "ObjectPath": "UnrealTournament/Content/FactoryDistrict/Textures/Chainlink_N_small.0"
+          },
+          "ExpressionGUID": "936B4033-4485CB33-7A383EAA-5AAAB8E9"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_TwoSided": true,
+        "BlendMode": "BLEND_Masked",
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": []
+  }
+}

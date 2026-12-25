@@ -1,0 +1,226 @@
+{
+  "name": "M_VFX_Steam",
+  "target": "/Game/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/FogSheet/Materials/T_DecalMask_Radial01.T_DecalMask_Radial01",
+    "/Game/RestrictedAssets/Effects/Textures/T_Smoke_8x8_02.T_Smoke_8x8_02",
+    "/Game/RestrictedAssets/Effects/Textures/T_Smoke_8x8_Normal_02.T_Smoke_8x8_Normal_02",
+    "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Textures/T_Gradient_Spherical_Normal_02.T_Gradient_Spherical_Normal_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_VFX_Steam",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 1.5,
+      "TranslucentSelfShadowDensityScale": 10.0,
+      "TranslucentSelfShadowSecondOpacity": 10.0,
+      "TranslucentBackscatteringExponent": 50.0,
+      "bUsedWithParticleSprites": true,
+      "bUsesDistortion": true,
+      "bAutomaticallySetUsageInEditor": false,
+      "EditorX": 416,
+      "EditorY": -208,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_VFX_Steam:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VFX_Steam:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_VFX_Steam:MaterialExpressionTextureSampleParameterSubUV_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterSubUV'M_VFX_Steam:MaterialExpressionTextureSampleParameterSubUV_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_VFX_Steam:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_VFX_Steam:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_VFX_Steam:MaterialExpressionDynamicParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_VFX_Steam:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_VFX_Steam:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_VFX_Steam:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-DeepBlue/Particles/Steam/M_VFX_Steam.11"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C7A294D1-432F90F6-2DD7208D-1C034151",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_DistanceFade'",
+            "ObjectPath": "/Game/RestrictedAssets/Effects/Libraries/MaterialFunctions/MF_DistanceFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "88BDFD15-43BF7E52-1E16E69E-53F76533"
+    }
+  }
+}

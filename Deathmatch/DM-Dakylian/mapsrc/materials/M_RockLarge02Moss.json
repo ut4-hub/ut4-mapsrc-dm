@@ -1,0 +1,92 @@
+{
+  "name": "M_RockLarge02Moss",
+  "target": "/Game/_Dakylian/M_RockLarge02Moss",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Dakylian/T_RockLarge02_M.T_RockLarge02_M",
+    "/Game/_Dakylian/T_RockLarge02_N.T_RockLarge02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_RockLarge02Moss",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_RockMASTERMoss'",
+        "ObjectPath": "UnrealTournament/Content/_Dakylian/M_RockMASTERMoss.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Tesselation multiplier",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0273C1E9-40C002F1-FF6265AE-A8CA5AB5"
+        },
+        {
+          "ParameterName": "Tesselation scale",
+          "ParameterValue": 40.0,
+          "ExpressionGUID": "A51F286F-4CFFC768-1B6DEEB1-5C787F01"
+        },
+        {
+          "ParameterName": "Core Darkness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "C46D45E2-49EBA982-BBA67292-380A092B"
+        },
+        {
+          "ParameterName": "Edge Brightness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "41850593-4D65A269-6115F0B6-4AAA72A5"
+        },
+        {
+          "ParameterName": "MainRockRoughness max",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "4A9CD7FE-4915ECD2-645A7998-F6514D5A"
+        },
+        {
+          "ParameterName": "MainRockRoughness min",
+          "ParameterValue": -0.15,
+          "ExpressionGUID": "81FBF53D-49F657FB-CD27AB9A-D2CABD27"
+        },
+        {
+          "ParameterName": "MossRoughness min",
+          "ParameterValue": -0.1,
+          "ExpressionGUID": "69E18570-4D2EB3E5-6DACF0A5-AA498A76"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RockLarge02_M'",
+            "ObjectPath": "UnrealTournament/Content/_Dakylian/T_RockLarge02_M.0"
+          },
+          "ExpressionGUID": "22AA2D62-47070DEE-F19D928F-9A1B8630"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RockLarge02_N'",
+            "ObjectPath": "UnrealTournament/Content/_Dakylian/T_RockLarge02_N.0"
+          },
+          "ExpressionGUID": "612192D9-420A47A3-6CAFB9B4-2E8FBD74"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Tesselation",
+        "value": true,
+        "overridden": true,
+        "guid": "1A6EAAE440B38DBE228DDC9AD8CB248B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "name": "M_Glass_Shattered_01",
+  "target": "/Game/AdvancedGlassPack/Materials/04_Shattered/_Examples/M_Glass_Shattered_01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/AdvancedGlassPack/Textures/ShatteredMask/T_Glass_Shattered_01_M.T_Glass_Shattered_01_M",
+    "/Game/AdvancedGlassPack/Textures/ShatteredMask/T_Glass_Shattered_01_N.T_Glass_Shattered_01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Glass_Shattered_01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass_ShatteredMaster'",
+        "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/04_Shattered/M_Glass_ShatteredMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.58,
+          "ExpressionGUID": "264734FA-4F4388AB-68EA6689-569CC8C3"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.15,
+          "ExpressionGUID": "39267885-49F72BD7-CF32C686-F256778F"
+        },
+        {
+          "ParameterName": "Refraction",
+          "ParameterValue": 1.1,
+          "ExpressionGUID": "B02B7B83-46E55A07-D7AA26B7-350A4C95"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "4D0D99D9-41077D64-8C4C7A85-5778F60A"
+        },
+        {
+          "ParameterName": "OpacityOverride (0-1)",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "6F5A4B25-48465F7E-548A3597-FEA2839D"
+        },
+        {
+          "ParameterName": "RefractionOverwrite (0-1)",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E01DB610-4685B6CC-139D1180-D9F5CAF6"
+        },
+        {
+          "ParameterName": "RoughnessOverride (0-1)",
+          "ParameterValue": -0.2,
+          "ExpressionGUID": "DACFF85F-41FE4D95-47BE7F86-2C7024A6"
+        },
+        {
+          "ParameterName": "VertexPaint_Influence (0-1)",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "FBAAC035-42F547F4-87CA65AB-AEFB2E50"
+        },
+        {
+          "ParameterName": "Cracks_HeightRatio",
+          "ParameterValue": 0.005,
+          "ExpressionGUID": "A8ECA763-49BE3944-A506DE97-5D11701F"
+        },
+        {
+          "ParameterName": "Cracks_Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CD4336E4-479AA5B4-0E9AF695-CA236E78"
+        },
+        {
+          "ParameterName": "Cracks_Normal_Intensity",
+          "ParameterValue": 1.2,
+          "ExpressionGUID": "692965EB-4464B6BD-1AAC10AF-55AEF60C"
+        },
+        {
+          "ParameterName": "Cracks_Tile",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "46008B0E-4785CD84-F3B7E6BF-B1FB1916"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "ObjMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Glass_Shattered_01_M'",
+            "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Textures/ShatteredMask/T_Glass_Shattered_01_M.0"
+          },
+          "ExpressionGUID": "F1EE2D64-4B1857E9-5BAA04B0-882F77F7"
+        },
+        {
+          "ParameterName": "Crack_Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Glass_Shattered_01_M'",
+            "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Textures/ShatteredMask/T_Glass_Shattered_01_M.0"
+          },
+          "ExpressionGUID": "7B6499B9-421F3EB5-933A9D8A-D8DAF243"
+        },
+        {
+          "ParameterName": "Crack_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Glass_Shattered_01_N'",
+            "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Textures/ShatteredMask/T_Glass_Shattered_01_N.0"
+          },
+          "ExpressionGUID": "6127D46C-4D019E8C-B303BF8E-D79F65F7"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color2",
+          "ParameterValue": {
+            "R": 0.087075,
+            "G": 0.215,
+            "B": 0.14317,
+            "A": 1.0,
+            "Hex": "53806A"
+          },
+          "ExpressionGUID": "7433E5D4-437EA59A-99F287B4-93DB1D36"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true
+      }
+    }
+  }
+}

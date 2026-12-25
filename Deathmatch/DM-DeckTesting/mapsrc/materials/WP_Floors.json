@@ -1,0 +1,159 @@
+{
+  "name": "WP_Floors",
+  "target": "/Game/MantaStuff/Materials/DeckTest/WP_Floors",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/MantaStuff/Textures/1K/Plastic010_1K-JPG/Plastic010_1K-JPG_Color.Plastic010_1K-JPG_Color",
+    "/Game/MantaStuff/Textures/1K/Plastic010_1K-JPG/Plastic010_1K-JPG_NormalDX.Plastic010_1K-JPG_NormalDX",
+    "/Game/MantaStuff/Textures/Quixel/Metal/Steel_-_Greasy_Metalness.Steel_-_Greasy_Metalness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "WP_Floors",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'CustomWorldPosition_Master_Deck'",
+        "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/DeckTest/CustomWorldPosition_Master_Deck.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_DirtPower Local Mult",
+          "ParameterValue": 2.139666,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "AO_DirtWeight Loca Mult",
+          "ParameterValue": 0.300459,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "Leak Occlusion Mult",
+          "ParameterValue": 0.266055,
+          "ExpressionGUID": "BB153AB1-47A4EE72-1E1CEDB7-2F7D1578"
+        },
+        {
+          "ParameterName": "Projection Transistion Contrast",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E30ED534-42248DD5-704EBDAB-81640901"
+        },
+        {
+          "ParameterName": "SSSDirtMin",
+          "ParameterValue": -0.349929,
+          "ExpressionGUID": "9FB73AD4-439A9D33-ADB13D9E-47DC0BE6"
+        },
+        {
+          "ParameterName": "Normal Strenght",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BC39A37D-42013483-0FCF61A8-3631A107"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "4AB9E559-4F01C6FA-A750B884-EF064C75"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "EA34EFE0-41212B56-72A0918C-48EEC609"
+        },
+        {
+          "ParameterName": "TextureContrast",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "9873358B-423AACA3-570BE0BF-E475F6B7"
+        },
+        {
+          "ParameterName": "WorldUnitScale",
+          "ParameterValue": 400.0,
+          "ExpressionGUID": "CBF2BC0F-4B5847AC-DC0062B6-F60C98E4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Metalness Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Steel_-_Greasy_Metalness'",
+            "ObjectPath": "UnrealTournament/Content/MantaStuff/Textures/Quixel/Metal/Steel_-_Greasy_Metalness.0"
+          },
+          "ExpressionGUID": "E2E465A0-4B0FAD2A-58D521B6-FC8F3D65"
+        },
+        {
+          "ParameterName": "Normals",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Plastic010_1K-JPG_NormalDX'",
+            "ObjectPath": "UnrealTournament/Content/MantaStuff/Textures/1K/Plastic010_1K-JPG/Plastic010_1K-JPG_NormalDX.0"
+          },
+          "ExpressionGUID": "9B40B576-4A94914D-7657E880-E5BDD603"
+        },
+        {
+          "ParameterName": "Texture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Plastic010_1K-JPG_Color'",
+            "ObjectPath": "UnrealTournament/Content/MantaStuff/Textures/1K/Plastic010_1K-JPG/Plastic010_1K-JPG_Color.0"
+          },
+          "ExpressionGUID": "A78EE0D9-419189F1-F4285AAC-073BAF40"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.82,
+            "G": 0.82,
+            "B": 0.82,
+            "A": 1.0,
+            "Hex": "EAEAEA"
+          },
+          "ExpressionGUID": "2E26266F-46DD97BC-D666B383-11E50A2B"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      },
+      {
+        "name": "UseContrast",
+        "value": true,
+        "overridden": true,
+        "guid": "DC42CFE74A3B58A426D196BB0E3FA817"
+      },
+      {
+        "name": "UseMetalicTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "10D45B3544AB494FF6881B85F86FBB04"
+      },
+      {
+        "name": "UsePlainColor",
+        "value": false,
+        "overridden": true,
+        "guid": "9AD75A9D4510EF84293967AFD72CB8B9"
+      },
+      {
+        "name": "UseSpecularTexture",
+        "value": false,
+        "overridden": true,
+        "guid": "34B7AA2A48D6E5ACFDFCF3AB8063BFB8"
+      },
+      {
+        "name": "UseTextureOpacityMap",
+        "value": false,
+        "overridden": true,
+        "guid": "41B90C0B4BEE48C5B2770599B3E7A8E5"
+      }
+    ],
+    "componentMasks": []
+  }
+}

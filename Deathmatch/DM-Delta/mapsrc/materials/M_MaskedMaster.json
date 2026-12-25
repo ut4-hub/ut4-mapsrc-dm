@@ -1,0 +1,156 @@
+{
+  "name": "M_MaskedMaster",
+  "target": "/Game/_Delta/M_MaskedMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Holes_rk.T_Holes_rk",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Holes_rk_N.T_Holes_rk_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_03_D.T_Metal_03_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MaskedMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1"
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 784,
+      "EditorY": 64,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MaskedMaster:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MaskedMaster:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MaskedMaster:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MaskedMaster:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MaskedMaster:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MaskedMaster:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MaskedMaster:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MaskedMaster:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MaskedMaster:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MaskedMaster:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MaskedMaster:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MaskedMaster:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MaskedMaster:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Delta/M_MaskedMaster.13"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2822836D-4C9224FA-370BDC99-A10A3993",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt_Outpost'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt_Outpost"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "718D9FC4-43C0E852-3A571387-0BB1D2C2"
+    }
+  }
+}
