@@ -1,0 +1,72 @@
+{
+  "name": "MI_Ceiling",
+  "target": "/Game/Subway_Victorian/Materials/MI_Ceiling",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Subway_Victorian/Textures/T_Ceiling_A.T_Ceiling_A",
+    "/Game/Subway_Victorian/Textures/T_Ceiling_AO.T_Ceiling_AO",
+    "/Game/Subway_Victorian/Textures/T_Ceiling_M.T_Ceiling_M",
+    "/Game/Subway_Victorian/Textures/T_Ceiling_N.T_Ceiling_N",
+    "/Game/Subway_Victorian/Textures/T_Ceiling_R.T_Ceiling_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Ceiling",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_FloorBorderSmall'",
+        "ObjectPath": "UnrealTournament/Content/Subway_Victorian/Materials/M_FloorBorderSmall.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ceiling_A'",
+            "ObjectPath": "UnrealTournament/Content/Subway_Victorian/Textures/T_Ceiling_A.0"
+          },
+          "ExpressionGUID": "81C93D28-457E0D8C-A2DE2EBF-AE692B75"
+        },
+        {
+          "ParameterName": "ao",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ceiling_AO'",
+            "ObjectPath": "UnrealTournament/Content/Subway_Victorian/Textures/T_Ceiling_AO.0"
+          },
+          "ExpressionGUID": "26F308E7-498C8DA2-11246992-1C33C3FD"
+        },
+        {
+          "ParameterName": "normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ceiling_N'",
+            "ObjectPath": "UnrealTournament/Content/Subway_Victorian/Textures/T_Ceiling_N.0"
+          },
+          "ExpressionGUID": "58E1E815-46C29FB8-6C7696A9-40368BFE"
+        },
+        {
+          "ParameterName": "roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ceiling_R'",
+            "ObjectPath": "UnrealTournament/Content/Subway_Victorian/Textures/T_Ceiling_R.0"
+          },
+          "ExpressionGUID": "BC15A673-45FC345F-806C068C-9BFBAA0F"
+        },
+        {
+          "ParameterName": "spec",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ceiling_M'",
+            "ObjectPath": "UnrealTournament/Content/Subway_Victorian/Textures/T_Ceiling_M.0"
+          },
+          "ExpressionGUID": "F2F3B9D0-4BB11AA1-FF012998-E35A32A6"
+        }
+      ]
+    }
+  }
+}

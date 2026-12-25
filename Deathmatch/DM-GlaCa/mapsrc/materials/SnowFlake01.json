@@ -1,0 +1,260 @@
+{
+  "name": "SnowFlake01",
+  "target": "/Game/StarterContent/Meshesjk/SnowFlake01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Meshes/Trees/AlaskaCedarBark_SNOW.AlaskaCedarBark_SNOW",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Meshes/Trees/AlaskaCedarBark_SNOW_Normal.AlaskaCedarBark_SNOW_Normal",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_Dirty_N.T_Snow_Dirty_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_DecalMask_Noise05.T_DecalMask_Noise05",
+    "/Game/RestrictedAssets/Weapons/Global/Material/MF/Flat_White.Flat_White",
+    "/Game/StarterContent/Meshesjk/Leafy.Leafy"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SnowFlake01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_TwoSidedFoliage",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUseEmissiveForDynamicAreaLighting": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 160,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SnowFlake01:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SnowFlake01:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SnowFlake01:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'SnowFlake01:MaterialExpressionFeatureLevelSwitch_2'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SnowFlake01:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SnowFlake01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SnowFlake01:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SnowFlake01:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'SnowFlake01:MaterialExpressionTextureObject_10'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'SnowFlake01:MaterialExpressionTextureObject_11'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SnowFlake01:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'SnowFlake01:MaterialExpressionTextureObject_12'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'SnowFlake01:MaterialExpressionTextureObject_13'",
+          "ObjectPath": "UnrealTournament/Content/StarterContent/Meshesjk/SnowFlake01.10"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "7058934F-46DB6582-B35FDDAE-4F588F95",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Darken'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Darken"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "StateId": "AEF93CA3-412953E2-A3640F92-78316CBE"
+    }
+  }
+}

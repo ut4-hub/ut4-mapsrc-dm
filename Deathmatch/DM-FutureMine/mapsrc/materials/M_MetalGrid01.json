@@ -1,0 +1,219 @@
+{
+  "name": "M_MetalGrid01",
+  "target": "/Game/_DenysR/Factory/Materials/M_MetalGrid01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/Factory/Textures/T_MetalGrid01_BC.T_MetalGrid01_BC",
+    "/Game/_DenysR/Factory/Textures/T_MetalGrid01_MSK.T_MetalGrid01_MSK",
+    "/Game/_DenysR/Factory/Textures/T_MetalGrid01_N.T_MetalGrid01_N",
+    "/Game/_DenysR/Factory/Textures/T_MetalGrid01_ORM.T_MetalGrid01_ORM",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MetalGrid01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_92",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_92",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_26",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_93",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_92",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalGrid01:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalGrid01:MaterialExpressionTextureSampleParameter2D_92'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalGrid01:MaterialExpressionTextureSampleParameter2D_93'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalGrid01:MaterialExpressionTextureSampleParameter2D_91'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MetalGrid01:MaterialExpressionTextureSampleParameter2D_135'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalGrid01:MaterialExpressionScalarParameter_268'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MetalGrid01:MaterialExpressionMaterialFunctionCall_70'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MetalGrid01:MaterialExpressionMaterialFunctionCall_71'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalGrid01:MaterialExpressionScalarParameter_269'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalGrid01:MaterialExpressionScalarParameter_270'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalGrid01:MaterialExpressionScalarParameter_271'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalGrid01:MaterialExpressionScalarParameter_272'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalGrid01:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalGrid01:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_MetalGrid01.4"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        }
+      ],
+      "StateId": "95838936-40C39515-3F47EF82-A0B9C625"
+    }
+  }
+}

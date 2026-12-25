@@ -1,0 +1,148 @@
+{
+  "name": "M_Invuln_Skin",
+  "target": "/Game/Maps/DM-Garrison/Assets/M_Invuln_Skin",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_BioRifle/Textures/T_FX_VehicleSpawnPattern2_G.T_FX_VehicleSpawnPattern2_G"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Invuln_Skin",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithClothing": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Invuln_Skin:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Skin.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Invuln_Skin:MaterialExpressionTextureSample_86'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Skin.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Invuln_Skin:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Skin.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "734E6229-4480E048-A933C2BA-C3F70435"
+    }
+  }
+}

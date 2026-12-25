@@ -1,0 +1,143 @@
+{
+  "name": "MAT_Simple_LayerBlend_Master",
+  "target": "/Game/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CustomAssets/DetailTexture2/SampleDensePlane_Metal_Panel_1_BaseColor.SampleDensePlane_Metal_Panel_1_BaseColor",
+    "/Game/CustomAssets/DetailTexture2/SampleDensePlane_Metal_Panel_1_Normal.SampleDensePlane_Metal_Panel_1_Normal",
+    "/Game/CustomAssets/DetailTexture2/SampleDensePlane_Metal_Panel_1_OcclusionRoughnessMetallic.SampleDensePlane_Metal_Panel_1_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Simple_LayerBlend_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Simple_LayerBlend_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Simple_LayerBlend_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Simple_LayerBlend_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Simple_LayerBlend_Master:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Simple_LayerBlend_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Simple_LayerBlend_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Simple_LayerBlend_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Simple_LayerBlend_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "61933E89-4288EF0D-8CA8BDA2-7C328F0C"
+    }
+  }
+}

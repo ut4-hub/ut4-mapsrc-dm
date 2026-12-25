@@ -1,0 +1,398 @@
+{
+  "name": "MAT_Master_Heightblend",
+  "target": "/Game/CustomAssets/PG_Decoration/MAT_Master_Heightblend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_BaseColor.SamplePlane_BirkcWAll_Brick_BaseColor",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_Normal.SamplePlane_BirkcWAll_Brick_Normal",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_OcclusionRoughnessMetallic.SamplePlane_BirkcWAll_Brick_OcclusionRoughnessMetallic",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_BaseColor.SamplePlane_BirkcWAll_Dirt_BaseColor",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_Normal.SamplePlane_BirkcWAll_Dirt_Normal",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_OcclusionRoughnessMetallic.SamplePlane_BirkcWAll_Dirt_OcclusionRoughnessMetallic",
+    "/Game/CustomAssets/PG_Decoration/White_brick_wall_01_2K_Height_2.White_brick_wall_01_2K_Height_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Master_Heightblend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_18",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_19",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 336,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Master_Heightblend:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Master_Heightblend:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Master_Heightblend:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Master_Heightblend:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Master_Heightblend:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Master_Heightblend:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Master_Heightblend:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Master_Heightblend:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.33"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Master_Heightblend:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Master_Heightblend:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Master_Heightblend:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CD156B2B-49F13C8A-4D9E2EA9-31E77153"
+    }
+  }
+}

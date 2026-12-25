@@ -1,0 +1,64 @@
+{
+  "name": "MI_Fence_Panel",
+  "target": "/Game/CustomAssets/DMW_GeoP/MI_Fence_Panel",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/CustomAssets/DMW_GeoP/SM_Fence5_Var1_F5_Panel_BaseColor.SM_Fence5_Var1_F5_Panel_BaseColor",
+    "/Game/CustomAssets/DMW_GeoP/SM_Fence5_Var1_F5_Panel_Normal.SM_Fence5_Var1_F5_Panel_Normal",
+    "/Game/CustomAssets/DMW_GeoP/SM_Fence5_Var1_F5_Panel_OcclusionRoughnessMetallic.SM_Fence5_Var1_F5_Panel_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Fence_Panel",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_Simple_LayerBlend_Master'",
+        "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Lightness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "5ADBC918-4116C532-B5C8DF88-D5BA70B8"
+        },
+        {
+          "ParameterName": "Roughness_Multiplier",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "C7A6B8CC-4676FC49-42681E82-06B75384"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SM_Fence5_Var1_F5_Panel_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/DMW_GeoP/SM_Fence5_Var1_F5_Panel_BaseColor.0"
+          },
+          "ExpressionGUID": "2011A701-4F79A49E-12DB1BB6-BC6908C7"
+        },
+        {
+          "ParameterName": "MRA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SM_Fence5_Var1_F5_Panel_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/DMW_GeoP/SM_Fence5_Var1_F5_Panel_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "4953551A-434D028F-B2ACA5AD-C93F6DCA"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SM_Fence5_Var1_F5_Panel_Normal'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/DMW_GeoP/SM_Fence5_Var1_F5_Panel_Normal.0"
+          },
+          "ExpressionGUID": "BD992A11-4E03CF00-26ECF5A0-5A6663BF"
+        }
+      ]
+    }
+  }
+}

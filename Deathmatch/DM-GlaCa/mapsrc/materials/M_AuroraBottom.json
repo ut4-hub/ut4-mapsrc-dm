@@ -1,0 +1,175 @@
+{
+  "name": "M_AuroraBottom",
+  "target": "/Game/AuroraBorealis/Materials/M_AuroraBottom",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AuroraBorealis/Textures/T_Aurora_Bottom_O.T_Aurora_Bottom_O",
+    "/Game/AuroraBorealis/Textures/T_Aurora_Shimmer_Bottom.T_Aurora_Shimmer_Bottom"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_AuroraBottom",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_23",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_AuroraBottom:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AuroraBottom:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AuroraBottom:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_AuroraBottom:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AuroraBottom:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AuroraBottom:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_AuroraBottom:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AuroraBottom:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_AuroraBottom:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AuroraBottom:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AuroraBottom:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_AuroraBottom:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/M_AuroraBottom.8"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "49637CE3-497F6537-F49E7E96-78C0735F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SimpleGrassWind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/WorldPositionOffset/SimpleGrassWind"
+          }
+        },
+        {
+          "StateId": "C27EB2EE-4F1C7808-C69CB59B-10862361",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Aurora_Shimmer'",
+            "ObjectPath": "UnrealTournament/Content/AuroraBorealis/Materials/MF_Aurora_Shimmer.5"
+          }
+        },
+        {
+          "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiplyAdd'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd"
+          }
+        },
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CCF14529-42EE1C5A-97EBA48F-C5221DF3"
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "name": "-Window_Mat_small",
+  "target": "/Game/MedievalDocks/Materials/-Window_Mat_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MedievalDocks/Textures/Window_A_small.Window_A_small",
+    "/Game/MedievalDocks/Textures/Window_C_small.Window_C_small",
+    "/Game/MedievalDocks/Textures/Window_N_small.Window_N_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "-Window_Mat_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_ClearCoat",
+      "ClearCoat": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "ClearCoatRoughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1168,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'-Window_Mat_small:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'-Window_Mat_small:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'-Window_Mat_small:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'-Window_Mat_small:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'-Window_Mat_small:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'-Window_Mat_small:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'-Window_Mat_small:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'-Window_Mat_small:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'-Window_Mat_small:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'-Window_Mat_small:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'-Window_Mat_small:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/MedievalDocks/Materials/-Window_Mat_small.4"
+        },
+        null
+      ],
+      "StateId": "291CFEC7-4D074ABF-BF1C3D94-E0790C51"
+    }
+  }
+}

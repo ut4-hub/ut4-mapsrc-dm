@@ -1,0 +1,164 @@
+{
+  "name": "MAT_Container_Hue",
+  "target": "/Game/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_BConcreteVar_1_BaseColor.001TestPlane_BConcreteVar_1_BaseColor",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_BConcreteVar_1_Normal.001TestPlane_BConcreteVar_1_Normal",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_BConcreteVar_1_OcclusionRoughnessMetallic.001TestPlane_BConcreteVar_1_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Container_Hue",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Container_Hue:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Container_Hue:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Container_Hue:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Container_Hue:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Container_Hue:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Container_Hue:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Container_Hue:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Container_Hue:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Container_Hue:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Container_Hue:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Turbosquid_Stuff/MAT_Container_Hue.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "98E08265-4C7667A4-F686D9BD-128D9D02"
+    }
+  }
+}

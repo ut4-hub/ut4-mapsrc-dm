@@ -1,0 +1,130 @@
+{
+  "name": "M_PaintedDecal01",
+  "target": "/Game/_DenysR/SciFiKitVol2/Materials/M_PaintedDecal01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_PaintDecals01_MSK.T_PaintDecals01_MSK",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_PaintDecals01_N.T_PaintDecals01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PaintedDecal01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_10",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PaintedDecal01:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PaintedDecal01.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PaintedDecal01:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PaintedDecal01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PaintedDecal01:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PaintedDecal01.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PaintedDecal01:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PaintedDecal01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PaintedDecal01:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PaintedDecal01.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PaintedDecal01:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PaintedDecal01.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A7653197-4CEB70BD-D967D7A8-4AAF630A"
+    }
+  }
+}

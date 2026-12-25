@@ -1,0 +1,69 @@
+{
+  "name": "M_WaterFlowGreen",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_WaterFlowGreen",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_DirtLeaking04_MSK.T_DirtLeaking04_MSK"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WaterFlowGreen",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WaterFlowMaster'",
+        "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FlowSpeed",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "74BA503C-4C6A3AF8-D1817B9C-84A9B951"
+        },
+        {
+          "ParameterName": "MinRoughness",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "E4EFAC77-41A9253B-366F7E9E-722711C0"
+        },
+        {
+          "ParameterName": "NormalInensityEdge",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "251B1460-4F6C3831-BD282FA2-26AB5518"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "214BBAB9-42169A03-55C02B93-3DF3B428"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "MaskG_Edge_MaskB_Depth",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeaking04_MSK'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Textures/T_DirtLeaking04_MSK.0"
+          },
+          "ExpressionGUID": "8934ABF7-41B56B55-AEFB61B9-DA542569"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FluidColor",
+          "ParameterValue": {
+            "R": 0.2,
+            "G": 0.37,
+            "B": 0.18,
+            "A": 1.0,
+            "Hex": "7CA476"
+          },
+          "ExpressionGUID": "E32884C5-4FA8634D-48BA028B-1C955156"
+        }
+      ]
+    }
+  }
+}

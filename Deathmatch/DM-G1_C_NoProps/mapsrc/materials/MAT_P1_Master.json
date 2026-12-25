@@ -1,0 +1,137 @@
+{
+  "name": "MAT_P1_Master",
+  "target": "/Game/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DMW/Industrial_P/P1_Textures/T_DetailNormal_nm.T_DetailNormal_nm",
+    "/Game/RestrictedAssets/Maps/DMW/Industrial_P/P1_Textures/T_Factory_Machine_2_d.T_Factory_Machine_2_d",
+    "/Game/RestrictedAssets/Maps/DMW/Industrial_P/P1_Textures/T_Factory_Machine_2_g.T_Factory_Machine_2_g",
+    "/Game/RestrictedAssets/Maps/DMW/Industrial_P/P1_Textures/T_Factory_Machine_2_m.T_Factory_Machine_2_m",
+    "/Game/RestrictedAssets/Maps/DMW/Industrial_P/P1_Textures/T_Factory_Machine_2_n.T_Factory_Machine_2_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_P1_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_P1_Master:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_P1_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_P1_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_P1_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_P1_Master:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_P1_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_P1_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_P1_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'MAT_P1_Master:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/Industrial_P/P1MAterial/MAT_P1_Master.5"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "19D66FD0-432F2780-7940DAB5-86927B75"
+    }
+  }
+}

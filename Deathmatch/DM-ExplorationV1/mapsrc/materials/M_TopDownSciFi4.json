@@ -1,0 +1,103 @@
+{
+  "name": "M_TopDownSciFi4",
+  "target": "/Game/TopDownSciFi/Shared/Materials/M_TopDownSciFi4",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Textures/Base_M.Base_M",
+    "/Game/SciFi_Textures/Textures/Surface_05_clean_spec.Surface_05_clean_spec",
+    "/Game/SciFi_Textures/Textures/Surface_05_clean_spec_n.Surface_05_clean_spec_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TopDownSciFi4",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "NumCustomizedUVs": 1,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TopDownSciFi4:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Materials/M_TopDownSciFi4.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TopDownSciFi4:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Materials/M_TopDownSciFi4.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TopDownSciFi4:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Materials/M_TopDownSciFi4.1"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F36AE8C4-43EE108C-363E96AC-39BFFB34"
+    }
+  }
+}

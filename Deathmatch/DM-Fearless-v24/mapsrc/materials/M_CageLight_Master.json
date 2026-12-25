@@ -1,0 +1,195 @@
+{
+  "name": "M_CageLight_Master",
+  "target": "/Game/Env/Underground/Infrastructure/Materials/M_CageLight_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Env/Underground/Infrastructure/Textures/Light_Cage_E.Light_Cage_E",
+    "/Game/Env/Underground/Infrastructure/Textures/Light_Cage_M.Light_Cage_M",
+    "/Game/Env/Underground/Infrastructure/Textures/Light_Cage_N.Light_Cage_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CageLight_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 162,
+      "EditorY": -37,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CageLight_Master:MaterialExpressionMaterialFunctionCall_94'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CageLight_Master:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CageLight_Master:MaterialExpressionMaterialFunctionCall_96'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CageLight_Master:MaterialExpressionMaterialFunctionCall_93'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CageLight_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CageLight_Master:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_CageLight_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CageLight_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CageLight_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_CageLight_Master.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0C658F15-424C75AB-798FB7A3-71D032D6",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Simple'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Simple"
+          }
+        },
+        {
+          "StateId": "E60D7200-47003FDE-47A800B1-B9B387D4",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_City_CopperMetal01'",
+            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_City_CopperMetal01.2"
+          }
+        },
+        {
+          "StateId": "2CE63533-418887CC-C074D9A4-A6071812",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_BakedNormal'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_BakedNormal"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "9FDB8027-47B17148-97C4AF9B-8A2443E6",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_City_GreyMetal01'",
+            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_City_GreyMetal01.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "299BD2A3-496B8A8F-27E4F381-006F644C"
+    }
+  }
+}

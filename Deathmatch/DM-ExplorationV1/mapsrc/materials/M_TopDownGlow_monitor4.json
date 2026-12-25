@@ -1,0 +1,55 @@
+{
+  "name": "M_TopDownGlow_monitor4",
+  "target": "/Game/TopDownSciFi/Shared/Materials/M_TopDownGlow_monitor4",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/TopDownSciFi/Shared/Textures/pannelslunarbase_D.pannelslunarbase_D",
+    "/Game/TopDownSciFi/Shared/Textures/ScanLines.ScanLines"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TopDownGlow_monitor4",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TopDownGlow_monitor4:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Materials/M_TopDownGlow_monitor4.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TopDownGlow_monitor4:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/TopDownSciFi/Shared/Materials/M_TopDownGlow_monitor4.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "27AB9C6F-43DBD496-B29B22B2-39380544"
+    }
+  }
+}

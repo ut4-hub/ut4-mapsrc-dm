@@ -1,0 +1,197 @@
+{
+  "name": "M_Landscape_Mesh",
+  "target": "/Game/AL2/Meshes/Background/Materials/M_Landscape_Mesh",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AL2/Meshes/Background/Textures/T_Landscape_01_A.T_Landscape_01_A",
+    "/Game/AL2/Meshes/Background/Textures/T_Landscape_01_N.T_Landscape_01_N",
+    "/Game/AL2/Textures/DetailNormals/T_Detail_03_N.T_Detail_03_N",
+    "/Game/AL2/Textures/Tileables/T_Rock_01_A.T_Rock_01_A"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Landscape_Mesh",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 656,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Landscape_Mesh:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_Mesh:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape_Mesh:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape_Mesh:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape_Mesh:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_Mesh:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape_Mesh:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_Mesh:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_Mesh:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_Mesh:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_Mesh:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape_Mesh:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Landscape_Mesh:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Background/Materials/M_Landscape_Mesh.12"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AA98A2BF-40E83AF0-02B2F2AF-77496878"
+    }
+  }
+}

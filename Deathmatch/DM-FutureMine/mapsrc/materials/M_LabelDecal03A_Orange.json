@@ -1,0 +1,85 @@
+{
+  "name": "M_LabelDecal03A_Orange",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_LabelDecal03A_Orange",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/FutureMine/Textures/T_LabelDecal04_MSK.T_LabelDecal04_MSK",
+    "/Game/_DenysR/FutureMine/Textures/T_LabelDecal04_N.T_LabelDecal04_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LabelDecal03A_Orange",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormal",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LabelDecal03A_Orange:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_LabelDecal03A_Orange.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LabelDecal03A_Orange:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_LabelDecal03A_Orange.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LabelDecal03A_Orange:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_LabelDecal03A_Orange.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3CEAC84C-427E7812-9F2269B5-96C049DA"
+    }
+  }
+}

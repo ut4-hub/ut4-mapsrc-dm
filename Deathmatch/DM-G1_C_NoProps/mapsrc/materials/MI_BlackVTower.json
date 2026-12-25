@@ -1,0 +1,59 @@
+{
+  "name": "MI_BlackVTower",
+  "target": "/Game/CustomAssets/PG_Decoration/MI_BlackVTower",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/CustomAssets/PG_Decoration/Z_VoltTransmit_M_Black_HTV2_BaseColor.Z_VoltTransmit_M_Black_HTV2_BaseColor",
+    "/Game/CustomAssets/PG_Decoration/Z_VoltTransmit_M_Black_HTV2_Normal.Z_VoltTransmit_M_Black_HTV2_Normal",
+    "/Game/CustomAssets/PG_Decoration/Z_VoltTransmit_M_Black_HTV2_OcclusionRoughnessMetallic.Z_VoltTransmit_M_Black_HTV2_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_BlackVTower",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_Simple_LayerBlend_Master'",
+        "ObjectPath": "UnrealTournament/Content/CustomAssets/SmallProp/MAT_Simple_LayerBlend_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Lightness",
+          "ParameterValue": 0.275229,
+          "ExpressionGUID": "5ADBC918-4116C532-B5C8DF88-D5BA70B8"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Z_VoltTransmit_M_Black_HTV2_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/Z_VoltTransmit_M_Black_HTV2_BaseColor.0"
+          },
+          "ExpressionGUID": "2011A701-4F79A49E-12DB1BB6-BC6908C7"
+        },
+        {
+          "ParameterName": "MRA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Z_VoltTransmit_M_Black_HTV2_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/Z_VoltTransmit_M_Black_HTV2_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "4953551A-434D028F-B2ACA5AD-C93F6DCA"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Z_VoltTransmit_M_Black_HTV2_Normal'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/Z_VoltTransmit_M_Black_HTV2_Normal.0"
+          },
+          "ExpressionGUID": "BD992A11-4E03CF00-26ECF5A0-5A6663BF"
+        }
+      ]
+    }
+  }
+}

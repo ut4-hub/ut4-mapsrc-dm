@@ -1,0 +1,98 @@
+{
+  "name": "M_ConcreteMaskPainted01",
+  "target": "/Game/_DenysR/SciFiKitVol2/Materials/M_ConcreteMaskPainted01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Concrete01_BC.T_Concrete01_BC",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Concrete01_MSK.T_Concrete01_MSK",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Concrete01_N.T_Concrete01_N",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Concrete01_R.T_Concrete01_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ConcreteMaskPainted01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ConcreteMaskPainted01:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_ConcreteMaskPainted01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ConcreteMaskPainted01:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_ConcreteMaskPainted01.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ConcreteMaskPainted01:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_ConcreteMaskPainted01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ConcreteMaskPainted01:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_ConcreteMaskPainted01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ConcreteMaskPainted01:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_ConcreteMaskPainted01.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9F2D088F-4ABF229B-2636B5B9-108338B9"
+    }
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "name": "M_PipesBase01",
+  "target": "/Game/_DenysR/SciFiKitVol2/Materials/M_PipesBase01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Pipes01_BC.T_Pipes01_BC",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Pipes01_N.T_Pipes01_N",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Pipes01_ORM.T_Pipes01_ORM",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PipesBase01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_7",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipesBase01:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipesBase01:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipesBase01:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipesBase01:MaterialExpressionTextureSampleParameter2D_42'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PipesBase01:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PipesBase01:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PipesBase01:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PipesBase01:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PipesBase01:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PipesBase01:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PipesBase01:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PipesBase01:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PipesBase01:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PipesBase01:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_PipesBase01.9"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C580823D-4C9F68E9-06C759A1-9E2F2F08"
+    }
+  }
+}

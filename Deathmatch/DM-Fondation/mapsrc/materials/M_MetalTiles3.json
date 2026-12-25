@@ -1,0 +1,77 @@
+{
+  "name": "M_MetalTiles3",
+  "target": "/Game/_DenysR/SciFiKitVol2/Materials/M_MetalTiles3",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Akar/T_Floor_Panel_2_N.T_Floor_Panel_2_N",
+    "/Game/_Cruel/T_ScratchedMetal_R.T_ScratchedMetal_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_MetalTiles3",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_ConcreteTiles'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_ConcreteTiles.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BC Contrast",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "CD99F313-4089B561-F566B7BC-EC853FBC"
+        },
+        {
+          "ParameterName": "Normal Detail Tiling U",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "7D82C05D-4416F1C6-EE6EA89D-DB0AE897"
+        },
+        {
+          "ParameterName": "Normal Detail Tiling V",
+          "ParameterValue": 10.0,
+          "ExpressionGUID": "2F750140-4AEFA9A7-7DE6DC9B-0D9481EB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ScratchedMetal_R'",
+            "ObjectPath": "UnrealTournament/Content/_Cruel/T_ScratchedMetal_R.0"
+          },
+          "ExpressionGUID": "3B98135F-485131D1-E3E934B1-18AE11C4"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor_Panel_2_N'",
+            "ObjectPath": "UnrealTournament/Content/_Akar/T_Floor_Panel_2_N.0"
+          },
+          "ExpressionGUID": "E5EAAF20-40682A39-3291FDA8-2DBBA99D"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.3,
+            "G": 0.31,
+            "B": 0.3,
+            "A": 1.0,
+            "Hex": "959795"
+          },
+          "ExpressionGUID": "81DBDD19-4C57B1AF-2BAC9787-5D82F03D"
+        }
+      ]
+    }
+  }
+}

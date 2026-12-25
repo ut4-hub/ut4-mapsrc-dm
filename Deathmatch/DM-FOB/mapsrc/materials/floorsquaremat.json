@@ -1,0 +1,104 @@
+{
+  "name": "floorsquaremat",
+  "target": "/Game/ZMESHES/ZMATERIALS/floorsquaremat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/floorsquarelow_squarethingy_BaseColor.floorsquarelow_squarethingy_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/floorsquarelow_squarethingy_Height.floorsquarelow_squarethingy_Height",
+    "/Game/ZMESHES/ZMATERIALS/floorsquarelow_squarethingy_Normal.floorsquarelow_squarethingy_Normal",
+    "/Game/ZMESHES/ZMATERIALS/floorsquarelow_squarethingy_Roughness.floorsquarelow_squarethingy_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "floorsquaremat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 224,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'floorsquaremat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/floorsquaremat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'floorsquaremat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/floorsquaremat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'floorsquaremat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/floorsquaremat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'floorsquaremat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/floorsquaremat.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F097E709-4C472990-D40B7F8D-93EDF794"
+    }
+  }
+}

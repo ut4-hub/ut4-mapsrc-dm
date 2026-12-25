@@ -1,0 +1,49 @@
+{
+  "name": "M_WaterLeaks",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_WaterLeaks",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_DirtLeaking04_MSK.T_DirtLeaking04_MSK"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_WaterLeaks",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_DirtLeaking01'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_DirtLeaking01.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeaking04_MSK'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Textures/T_DirtLeaking04_MSK.0"
+          },
+          "ExpressionGUID": "572E439D-44E37AB2-546DF0B5-6C268FBD"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.08531,
+            "G": 0.086112,
+            "B": 0.09,
+            "A": 1.0,
+            "Hex": "525354"
+          },
+          "ExpressionGUID": "F0311752-4AF726E9-C15EBBB0-E6B95320"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "M_Snow_Plain",
+  "target": "/Game/InfinityBladeIceLands/Environments/Ice/Env_Ice_MountainPaths/Materials/M_Snow_Plain",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeIceLands/Environments/Ice/Env_Ice_MountainPaths/Textures/T_Snow_Ice_Generic.T_Snow_Ice_Generic",
+    "/Game/InfinityBladeIceLands/Environments/Ice/Env_Ice_MountainPaths/Textures/T_Snow_Ice_Generic_NRM.T_Snow_Ice_Generic_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Snow_Plain",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_Plain:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeIceLands/Environments/Ice/Env_Ice_MountainPaths/Materials/M_Snow_Plain.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Snow_Plain:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeIceLands/Environments/Ice/Env_Ice_MountainPaths/Materials/M_Snow_Plain.2"
+        },
+        null
+      ],
+      "StateId": "1A1BD4E8-47730E20-332AC4BD-1EAAE117"
+    }
+  }
+}

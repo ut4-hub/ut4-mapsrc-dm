@@ -1,0 +1,295 @@
+{
+  "name": "Scifi_mat5",
+  "target": "/Game/SciFi_Textures/Materials/Scifi_mat5",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Textures/Base_M.Base_M",
+    "/Game/SciFi_Textures/Textures/Floor_08_bump.Floor_08_bump",
+    "/Game/SciFi_Textures/Textures/Floor_08_bump_Normal.Floor_08_bump_Normal",
+    "/Game/ScifiHallway/Textures/Metal_Scratches_M.Metal_Scratches_M",
+    "/Game/ScifiHallway/Textures/Tile_02_E.Tile_02_E"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Scifi_mat5",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Scifi_mat5:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Scifi_mat5:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scifi_mat5:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scifi_mat5:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scifi_mat5:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scifi_mat5:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scifi_mat5:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scifi_mat5:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scifi_mat5:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Scifi_mat5:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Scifi_mat5:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Scifi_mat5:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Scifi_mat5:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Scifi_mat5:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Scifi_mat5:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Scifi_mat5:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Scifi_mat5:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scifi_mat5:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Textures/Materials/Scifi_mat5.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "AF43BE08-49B7B2F7-71B5AE9D-078FA348",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "StateId": "6C4F0C15-45749ADE-FA69AE94-4B64AE06"
+    }
+  }
+}

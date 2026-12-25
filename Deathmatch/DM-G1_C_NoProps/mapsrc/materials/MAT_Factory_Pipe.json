@@ -1,0 +1,123 @@
+{
+  "name": "MAT_Factory_Pipe",
+  "target": "/Game/CustomAssets/DMW_GeoP/MAT_Factory_Pipe",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/CustomAssets/DMW_GeoP/Factory_Pipe_Mask.Factory_Pipe_Mask",
+    "/Game/CustomAssets/DMW_GeoP/SP_Pipe_MAT_Factory_Pipe_BaseColor.SP_Pipe_MAT_Factory_Pipe_BaseColor",
+    "/Game/CustomAssets/DMW_GeoP/SP_Pipe_MAT_Factory_Pipe_Normal.SP_Pipe_MAT_Factory_Pipe_Normal",
+    "/Game/CustomAssets/DMW_GeoP/SP_Pipe_MAT_Factory_Pipe_OcclusionRoughnessMetallic.SP_Pipe_MAT_Factory_Pipe_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Factory_Pipe",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MAT_Factory_Pipe:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/DMW_GeoP/MAT_Factory_Pipe.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Factory_Pipe:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/DMW_GeoP/MAT_Factory_Pipe.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Factory_Pipe:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/DMW_GeoP/MAT_Factory_Pipe.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Factory_Pipe:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/CustomAssets/DMW_GeoP/MAT_Factory_Pipe.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5C4D89D8-44A67C49-D518BA86-05566CB2"
+    }
+  }
+}

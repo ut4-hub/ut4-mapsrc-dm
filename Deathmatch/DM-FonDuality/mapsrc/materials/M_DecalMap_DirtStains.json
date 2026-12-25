@@ -1,0 +1,99 @@
+{
+  "name": "M_DecalMap_DirtStains",
+  "target": "/Game/_DenysR/Factory/Materials/M_DecalMap_DirtStains",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/Factory/Textures/T_Decals_DirtStains_BCO.T_Decals_DirtStains_BCO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DecalMap_DirtStains",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_99",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_23",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalMap_DirtStains:MaterialExpressionTextureSampleParameter2D_30'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_DecalMap_DirtStains.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalMap_DirtStains:MaterialExpressionScalarParameter_99'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_DecalMap_DirtStains.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalMap_DirtStains:MaterialExpressionScalarParameter_100'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_DecalMap_DirtStains.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DecalMap_DirtStains:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_DecalMap_DirtStains.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DecalMap_DirtStains:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/M_DecalMap_DirtStains.5"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C46D27FF-49F56CCE-BD4DA0A0-8037D5F2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Atlas'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/Factory/Materials/MF/MF_Atlas.12"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "43222838-42E6821A-2B7666A0-9DA25A3E"
+    }
+  }
+}

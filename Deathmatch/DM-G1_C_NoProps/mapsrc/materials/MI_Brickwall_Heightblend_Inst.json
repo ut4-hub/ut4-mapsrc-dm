@@ -1,0 +1,118 @@
+{
+  "name": "MI_Brickwall_Heightblend_Inst",
+  "target": "/Game/CustomAssets/PG_Decoration/MI_Brickwall_Heightblend_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_BaseColor.SamplePlane_BirkcWAll_Brick_BaseColor",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_Normal.SamplePlane_BirkcWAll_Brick_Normal",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_OcclusionRoughnessMetallic.SamplePlane_BirkcWAll_Brick_OcclusionRoughnessMetallic",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_BaseColor.SamplePlane_BirkcWAll_Dirt_BaseColor",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_Normal.SamplePlane_BirkcWAll_Dirt_Normal",
+    "/Game/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_OcclusionRoughnessMetallic.SamplePlane_BirkcWAll_Dirt_OcclusionRoughnessMetallic",
+    "/Game/CustomAssets/PG_Decoration/White_brick_wall_01_2K_Height_2.White_brick_wall_01_2K_Height_2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Brickwall_Heightblend_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_Master_Heightblend'",
+        "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/MAT_Master_Heightblend.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness_MP_1",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "04DE6139-4380A9B2-9AF0ACA3-01CC24EA"
+        },
+        {
+          "ParameterName": "Roughness_MP_2",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "224661EF-4159FEF2-3BD53A88-D7D68552"
+        },
+        {
+          "ParameterName": "Lghtness_1",
+          "ParameterValue": 0.779817,
+          "ExpressionGUID": "0C371247-41EDCA3D-532048B9-08938E24"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "HeightMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'White_brick_wall_01_2K_Height_2'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/White_brick_wall_01_2K_Height_2.0"
+          },
+          "ExpressionGUID": "6F81C5D4-4CD1D544-AB15FDB8-D739D42B"
+        },
+        {
+          "ParameterName": "M1_Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_BirkcWAll_Brick_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_BaseColor.0"
+          },
+          "ExpressionGUID": "A7F518D0-42ACEED2-7F291AA1-FEA042D1"
+        },
+        {
+          "ParameterName": "M1_NML",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_BirkcWAll_Brick_Normal'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_Normal.0"
+          },
+          "ExpressionGUID": "A066CA61-447FE151-63C2FDB5-FF8D3118"
+        },
+        {
+          "ParameterName": "M1_SRM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_BirkcWAll_Brick_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Brick_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "90483633-43720BC4-BC9A6AAE-E60DEEC4"
+        },
+        {
+          "ParameterName": "M2_Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_BirkcWAll_Dirt_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_BaseColor.0"
+          },
+          "ExpressionGUID": "B5C66A43-4A45FAF4-BE3DDD9B-5924B440"
+        },
+        {
+          "ParameterName": "M2_NML",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_BirkcWAll_Dirt_Normal'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_Normal.0"
+          },
+          "ExpressionGUID": "1E5A3EFE-419D41C4-C35C4AB8-FE2CD4F6"
+        },
+        {
+          "ParameterName": "M2_SRM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_BirkcWAll_Dirt_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PG_Decoration/SamplePlane_BirkcWAll_Dirt_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "6D94B3A4-4E1D72BC-121BE08B-4A1063DB"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Hue1",
+          "ParameterValue": {
+            "R": 0.465,
+            "G": 0.402677,
+            "B": 0.334578,
+            "A": 1.0,
+            "Hex": "B6AA9D"
+          },
+          "ExpressionGUID": "4F01FE5F-4030E247-05B3F596-53B1A3F2"
+        }
+      ]
+    }
+  }
+}

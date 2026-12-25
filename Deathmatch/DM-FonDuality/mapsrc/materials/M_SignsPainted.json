@@ -1,0 +1,192 @@
+{
+  "name": "M_SignsPainted",
+  "target": "/Game/_DenysR/SciFiKitVol2/Materials/M_SignsPainted",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Signs01_BC.T_Signs01_BC",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Signs01_MSK.T_Signs01_MSK",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Signs01_N.T_Signs01_N",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Signs01_ORM.T_Signs01_ORM",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SignsPainted",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SignsPainted:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SignsPainted:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SignsPainted:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SignsPainted:MaterialExpressionVectorParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SignsPainted:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SignsPainted:MaterialExpressionVectorParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SignsPainted:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SignsPainted:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SignsPainted:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SignsPainted:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SignsPainted:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SignsPainted:MaterialExpressionTextureSampleParameter2D_24'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SignsPainted:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SignsPainted:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_SignsPainted.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "CD5A1DA5-45ABC5B0-074D3C91-723664F3"
+    }
+  }
+}

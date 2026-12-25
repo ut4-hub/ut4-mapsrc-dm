@@ -1,0 +1,179 @@
+{
+  "name": "M_Invuln_Overlay_Effect",
+  "target": "/Game/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise.T_BioNoise",
+    "/Game/RestrictedAssets/Effects/BioRifle/Textures/T_BioNoise_N.T_BioNoise_N",
+    "/Game/RestrictedAssets/Effects/Character/T_PlasmaCoils_01.T_PlasmaCoils_01",
+    "/Game/RestrictedAssets/Environments/Space/Textures/Noise_N.Noise_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Invuln_Overlay_Effect",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Invuln_Overlay_Effect:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Invuln_Overlay_Effect:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Invuln_Overlay_Effect:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Invuln_Overlay_Effect:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Invuln_Overlay_Effect:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Invuln_Overlay_Effect:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Invuln_Overlay_Effect:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Invuln_Overlay_Effect:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Invuln_Overlay_Effect:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Invuln_Overlay_Effect:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Invuln_Overlay_Effect:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Garrison/Assets/M_Invuln_Overlay_Effect.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B13187FB-428FA36D-120EA38E-5CFBC903",
+          "Function": {
+            "ObjectName": "MaterialFunction'RemapLDRtoHDR'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/RemapLDRtoHDR"
+          }
+        },
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "57F7C5C9-4BCC880F-E4A277B4-714DF876"
+    }
+  }
+}

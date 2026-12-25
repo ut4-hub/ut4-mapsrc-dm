@@ -1,0 +1,102 @@
+{
+  "name": "MI_Ceiling_01a",
+  "target": "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Material/MI_Ceiling_01a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_Ceiling_01/T_Ceiling_01a_D.T_Ceiling_01a_D",
+    "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_Ceiling_01/T_Ceiling_01a_N.T_Ceiling_01a_N",
+    "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_Ceiling_01/T_Ceiling_01a_ORM.T_Ceiling_01a_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Ceiling_01a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "MaterialInstanceConstant'MIM_Props'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/MasterMaterials/MM_Props/Material/MIM_Props.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "3_NormalEffectiveness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "747A6972-49BABB6B-C7CD22A1-BE153F11"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main_Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ceiling_01a_D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_Ceiling_01/T_Ceiling_01a_D.0"
+          },
+          "ExpressionGUID": "F43CDE89-4E2606AA-6FC552AA-D2907F93"
+        },
+        {
+          "ParameterName": "Main_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ceiling_01a_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_Ceiling_01/T_Ceiling_01a_N.0"
+          },
+          "ExpressionGUID": "20B46487-4EEBA8CF-0568E697-17987C63"
+        },
+        {
+          "ParameterName": "Main_ORM(E)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Ceiling_01a_ORM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_Ceiling_01/T_Ceiling_01a_ORM.0"
+          },
+          "ExpressionGUID": "BC73E31A-4CDF85E3-2C76719B-0413E610"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "3_EmissiveColor",
+          "ParameterValue": {
+            "R": 0.138432,
+            "G": 0.502886,
+            "B": 0.991102,
+            "A": 2.0,
+            "Hex": "68BCFE"
+          },
+          "ExpressionGUID": "1B8D274B-4E444E4C-B95B7BA6-03C7A7C8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "AOdirt?",
+        "value": true,
+        "overridden": true,
+        "guid": "C6CE2DC646F36B05C69F649B38380B05"
+      },
+      {
+        "name": "Emissive?",
+        "value": true,
+        "overridden": true,
+        "guid": "9492F2DD4DEF6F0B7F04E3B40A42CA08"
+      },
+      {
+        "name": "Layer_3?",
+        "value": false,
+        "overridden": true,
+        "guid": "F757D0F0437EAF11025493B788E7A715"
+      },
+      {
+        "name": "3_TopMask?",
+        "value": true,
+        "overridden": true,
+        "guid": "C21419354128559AF1D007B904B9A03C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

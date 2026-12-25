@@ -1,0 +1,284 @@
+{
+  "name": "M_DryRock",
+  "target": "/Game/AL2/Meshes/Rock/DryRock/Materials/M_DryRock",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AL2/Meshes/Rock/DryRock/Textures/T_DryRock_01_N.T_DryRock_01_N",
+    "/Game/AL2/Textures/Tileables/T_Rock_03_N.T_Rock_03_N",
+    "/Game/AL2/Textures/Tileables/T_Rock_05_A.T_Rock_05_A",
+    "/Game/AL2/Textures/Tileables/T_Rock_06_N.T_Rock_06_N",
+    "/Game/AL2/Textures/Tileables/T_Soil_05_A.T_Soil_05_A"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DryRock",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "bEnableAdaptiveTessellation": false,
+      "EditorX": 704,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DryRock:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DryRock:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DryRock:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DryRock:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DryRock:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DryRock:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DryRock:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DryRock:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DryRock:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DryRock:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DryRock:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DryRock:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DryRock:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DryRock:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DryRock:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DryRock:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DryRock:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DryRock:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DryRock:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DryRock:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/DryRock/Materials/M_DryRock.7"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "DCCD048A-496686BC-12509091-38E748D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Colorizer_01'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_Colorizer_01.36"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D2771337-45B33931-72BB24B8-F0AC1584"
+    }
+  }
+}

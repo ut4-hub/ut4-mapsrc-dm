@@ -1,0 +1,129 @@
+{
+  "name": "MIM_Props_Snow_Displacement",
+  "target": "/Game/Maps/DM-Gothic/GothicMP/IcePalace/MasterMaterials/MM_Props/Material/MIM_Props_Snow_Displacement",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowRough_01a_D.T_SnowRough_01a_D",
+    "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowRough_01a_H.T_SnowRough_01a_H",
+    "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowRough_01a_N.T_SnowRough_01a_N",
+    "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowRough_01a_ORM.T_SnowRough_01a_ORM",
+    "/Game/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowSoft_01a_H.T_SnowSoft_01a_H"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MIM_Props_Snow_Displacement",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_MasterMaterial_Displacement'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/MasterMaterials/MM_Props/Material/MM_MasterMaterial_Displacement.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "3_HeightIntensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "493D8F10-484D25E9-7D4E2A88-A4214722"
+        },
+        {
+          "ParameterName": "3_DisIntensity",
+          "ParameterValue": 30.0,
+          "ExpressionGUID": "F3D09153-4721E20A-D6F757AD-CCF46490"
+        },
+        {
+          "ParameterName": "3_NormalEffectiveness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "747A6972-49BABB6B-C7CD22A1-BE153F11"
+        },
+        {
+          "ParameterName": "Tessellation",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "F6E07484-47AF32B4-F5CCA7B9-112344C3"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "3_Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SnowRough_01a_D'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowRough_01a_D.0"
+          },
+          "ExpressionGUID": "7DF83812-4DD82F97-27B56EB7-16742218"
+        },
+        {
+          "ParameterName": "3_Height",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SnowRough_01a_H'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowRough_01a_H.0"
+          },
+          "ExpressionGUID": "A9B21C73-484BFA21-5236729A-5893A95F"
+        },
+        {
+          "ParameterName": "3_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SnowRough_01a_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowRough_01a_N.0"
+          },
+          "ExpressionGUID": "1B7170C3-4C0196E2-28EA52B6-C3534397"
+        },
+        {
+          "ParameterName": "3_ORM(E)",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SnowRough_01a_ORM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowRough_01a_ORM.0"
+          },
+          "ExpressionGUID": "27A54B66-4A9A457C-BBE3F89A-111DC798"
+        },
+        {
+          "ParameterName": "3.Displacement",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SnowSoft_01a_H'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/GothicMP/IcePalace/Environment/Asset/Texture/T_SnowRough_01/T_SnowSoft_01a_H.0"
+          },
+          "ExpressionGUID": "BB5DFFFB-4722D5BC-0A7637A9-A085969B"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "3_AlbedoTint",
+          "ParameterValue": {
+            "R": 0.138432,
+            "G": 0.502886,
+            "B": 0.991102,
+            "A": 2.0,
+            "Hex": "68BCFE"
+          },
+          "ExpressionGUID": "B2AE5BCE-439C1194-A66A6EBA-550080D6"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Emissive?",
+        "value": true,
+        "overridden": true,
+        "guid": "9492F2DD4DEF6F0B7F04E3B40A42CA08"
+      },
+      {
+        "name": "Layer_3?",
+        "value": false,
+        "overridden": true,
+        "guid": "F757D0F0437EAF11025493B788E7A715"
+      },
+      {
+        "name": "3_TopMask?",
+        "value": true,
+        "overridden": true,
+        "guid": "C21419354128559AF1D007B904B9A03C"
+      }
+    ],
+    "componentMasks": []
+  }
+}

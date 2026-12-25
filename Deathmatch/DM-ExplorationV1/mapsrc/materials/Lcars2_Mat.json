@@ -1,0 +1,52 @@
+{
+  "name": "Lcars2_Mat",
+  "target": "/Game/ScifiLunarBase/Meshes/ConsolePanel/Lcars2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ScifiLunarBase/Meshes/ConsolePanel/Lcars2.Lcars2",
+    "/Game/TopDownSciFi/Shared/Textures/ScanLines.ScanLines"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Lcars2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lcars2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ScifiLunarBase/Meshes/ConsolePanel/Lcars2_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Lcars2_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ScifiLunarBase/Meshes/ConsolePanel/Lcars2_Mat.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9F28AEC4-4704F1E3-B1544ABA-EEFD03E9"
+    }
+  }
+}

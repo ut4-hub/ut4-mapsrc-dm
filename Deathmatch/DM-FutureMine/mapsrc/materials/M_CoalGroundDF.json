@@ -1,0 +1,80 @@
+{
+  "name": "M_CoalGroundDF",
+  "target": "/Game/_DenysR/FutureMine/Materials/M_CoalGroundDF",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_DenysR/FutureMine/Textures/T_CoalGround_BC.T_CoalGround_BC",
+    "/Game/_DenysR/FutureMine/Textures/T_CoalGround_N.T_CoalGround_N",
+    "/Game/_DenysR/FutureMine/Textures/T_CoalGround_ORM.T_CoalGround_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_CoalGroundDF",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_WallSFMaster'",
+        "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Materials/M_WallSFMaster.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Depth Random",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0249F6AA-4E2D8E72-E5DE188E-F25EBF95"
+        },
+        {
+          "ParameterName": "Normal Detail Strength",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "9F06FCB0-4812B08A-661DAA93-B58037D2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CoalGround_BC'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Textures/T_CoalGround_BC.0"
+          },
+          "ExpressionGUID": "8F9F51C8-4076B0C2-B20BFAB8-6A480BE6"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CoalGround_N'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Textures/T_CoalGround_N.0"
+          },
+          "ExpressionGUID": "7AD028B7-47F11E6B-D5FAF09F-D95CD755"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_CoalGround_ORM'",
+            "ObjectPath": "UnrealTournament/Content/_DenysR/FutureMine/Textures/T_CoalGround_ORM.0"
+          },
+          "ExpressionGUID": "F10FC39E-4846075B-C8B79CA9-1922F0FD"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Depth fade",
+        "value": true,
+        "overridden": true,
+        "guid": "BCCA6BBC404F9CF096F6EA942F31FB31"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "name": "MAT_Mask_Ground",
+  "target": "/Game/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_2_BaseColor.001TestPlane_Scifi_2_BaseColor",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_2_Normal.001TestPlane_Scifi_2_Normal",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_2_OcclusionRoughnessMetallic.001TestPlane_Scifi_2_OcclusionRoughnessMetallic",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_3_BaseColor.001TestPlane_Scifi_3_BaseColor",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_3_Normal.001TestPlane_Scifi_3_Normal",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_3_OcclusionRoughnessMetallic.001TestPlane_Scifi_3_OcclusionRoughnessMetallic",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_4_BaseColor.001TestPlane_Scifi_4_BaseColor",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_4_Normal.001TestPlane_Scifi_4_Normal",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/001TestPlane_Scifi_4_OcclusionRoughnessMetallic.001TestPlane_Scifi_4_OcclusionRoughnessMetallic",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/Tile_Mask_16.Tile_Mask_16",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/Tile_Mask_2_var2.Tile_Mask_2_var2",
+    "/Game/RestrictedAssets/Maps/DMW/DetailTexture/Tile_Mask_4_var1.Tile_Mask_4_var1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Mask_Ground",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 288,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Mask_Ground:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Mask_Ground:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Mask_Ground:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Mask_Ground:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Mask_Ground:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Mask_Ground:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Mask_Ground:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Mask_Ground:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Mask_Ground:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MAT_Mask_Ground:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Mask_Ground:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Mask_Ground:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Mask_Ground:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Mask_Ground:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground.20"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "290C100D-4AA80877-FDC5579F-5CEF70A2"
+    }
+  }
+}

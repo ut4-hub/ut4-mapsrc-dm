@@ -1,0 +1,144 @@
+{
+  "name": "M_DecalDirt",
+  "target": "/Game/_Aly/M_DecalDirt",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Aly/T_MossCircularAlpha.T_MossCircularAlpha",
+    "/Game/_Aly/T_Sand01Dirt_D.T_Sand01Dirt_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DecalDirt",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DecalDirt:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_DecalDirt.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DecalDirt:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_DecalDirt.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DecalDirt:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_DecalDirt.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DecalDirt:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_DecalDirt.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DecalDirt:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Aly/M_DecalDirt.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "85AB1EC8-41ABF7F3-D0AA2C94-3AE8F093",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LSand01'",
+            "ObjectPath": "UnrealTournament/Content/_Aly/MF_LSand01.37"
+          }
+        },
+        {
+          "StateId": "F2C6DB25-4E240C04-3ED877B0-D9C7E679",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WHInput'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WHInput"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3874FC37-47C38213-D343568A-FD8B6184"
+    }
+  }
+}

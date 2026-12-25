@@ -1,0 +1,115 @@
+{
+  "name": "MI_ConcreteGround",
+  "target": "/Game/CustomAssets/PGLevel/PGTexture/MI_ConcreteGround",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/CustomAssets/PGLevel/PGTexture/concrete_blury.concrete_blury",
+    "/Game/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V1_BaseColor.SamplePlane_PConcrete_V1_BaseColor",
+    "/Game/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V1_Normal.SamplePlane_PConcrete_V1_Normal",
+    "/Game/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V1_OcclusionRoughnessMetallic.SamplePlane_PConcrete_V1_OcclusionRoughnessMetallic",
+    "/Game/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V2_BaseColor.SamplePlane_PConcrete_V2_BaseColor",
+    "/Game/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V2_Normal.SamplePlane_PConcrete_V2_Normal",
+    "/Game/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V2_OcclusionRoughnessMetallic.SamplePlane_PConcrete_V2_OcclusionRoughnessMetallic"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ConcreteGround",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MAT_Mask_Ground_B'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/DMW/DetailTexture/MAT_Mask_Ground_B.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness_Multiplier",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "BD16DC05-45E0957F-10134D9D-0C3C58DB"
+        },
+        {
+          "ParameterName": "Brightness_Multiplier",
+          "ParameterValue": 0.229358,
+          "ExpressionGUID": "3BC77B8B-4FCFA25C-6DC97081-CC62A43A"
+        },
+        {
+          "ParameterName": "HueShift",
+          "ParameterValue": 0.383897,
+          "ExpressionGUID": "2B104B2E-4CAA3F80-C56FE6A7-8146D438"
+        },
+        {
+          "ParameterName": "UV_X",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "1E65E0DF-48D9EA35-FC0C2883-C5F15665"
+        },
+        {
+          "ParameterName": "UV_Y",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "B81FD4B6-477BC109-FEBCD999-08EC866E"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Texture_Base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_PConcrete_V1_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V1_BaseColor.0"
+          },
+          "ExpressionGUID": "224CB6BB-4F44A621-A717CFB4-7970E88F"
+        },
+        {
+          "ParameterName": "Texture_Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_PConcrete_V1_Normal'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V1_Normal.0"
+          },
+          "ExpressionGUID": "FD5378CC-4047BA5A-A1D21BBF-1BA23917"
+        },
+        {
+          "ParameterName": "Texture_RoughMatAO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_PConcrete_V1_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V1_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "CF632643-4C76FB15-AFAC5DAC-DA733003"
+        },
+        {
+          "ParameterName": "Type2_Base",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_PConcrete_V2_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V2_BaseColor.0"
+          },
+          "ExpressionGUID": "49EE6CE4-4447BF69-0951F086-7EB136CF"
+        },
+        {
+          "ParameterName": "Type2_Nromal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_PConcrete_V2_Normal'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V2_Normal.0"
+          },
+          "ExpressionGUID": "33DF1F37-4A475C9E-C4DF1AB6-0FF699B8"
+        },
+        {
+          "ParameterName": "Type2_ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'SamplePlane_PConcrete_V2_OcclusionRoughnessMetallic'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PGLevel/PGTexture/SamplePlane_PConcrete_V2_OcclusionRoughnessMetallic.0"
+          },
+          "ExpressionGUID": "DDE9991F-4A349670-7FA4DEB6-673864C7"
+        },
+        {
+          "ParameterName": "Texture_Albedo_Distant",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'concrete_blury'",
+            "ObjectPath": "UnrealTournament/Content/CustomAssets/PGLevel/PGTexture/concrete_blury.0"
+          },
+          "ExpressionGUID": "703C35A0-499C7F76-D03F4B82-C6FBB522"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,185 @@
+{
+  "name": "M_WaterFlowMaster",
+  "target": "/Game/_Polar/Decals/M_WaterFlowMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Akar/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/_Aly/T_WallStainMask.T_WallStainMask",
+    "/Game/_Aly/T_WaterStain_N.T_WaterStain_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WaterFlowMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_29",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Stain",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WaterFlowMaster:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFlowMaster:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WaterFlowMaster:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFlowMaster:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFlowMaster:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WaterFlowMaster:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WaterFlowMaster:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFlowMaster:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WaterFlowMaster:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFlowMaster:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WaterFlowMaster:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFlowMaster:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterFlowMaster:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/Decals/M_WaterFlowMaster.7"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "74D5A9A4-4F7E077C-0C3A28BE-C8AB72D4"
+    }
+  }
+}

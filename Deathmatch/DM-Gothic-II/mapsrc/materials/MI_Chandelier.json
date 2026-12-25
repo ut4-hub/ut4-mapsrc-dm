@@ -1,0 +1,102 @@
+{
+  "name": "MI_Chandelier",
+  "target": "/Game/Maps/DM-Gothic/Sicka/MI_Chandelier",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Gothic/Sicka/T_Chandelier_BaseColor.T_Chandelier_BaseColor",
+    "/Game/Maps/DM-Gothic/Sicka/T_Chandelier_Emissive.T_Chandelier_Emissive",
+    "/Game/Maps/DM-Gothic/Sicka/T_Chandelier_Normal.T_Chandelier_Normal",
+    "/Game/Maps/DM-Gothic/Sicka/T_Chandelier_ORM.T_Chandelier_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Chandelier",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Props'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/Sicka/M_Props.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Power",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "163C490E-494A6763-9D344895-9CA89C37"
+        },
+        {
+          "ParameterName": "Roughness MAX",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "4130853B-4B53EBE9-3D4512A5-71D9F7D6"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chandelier_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/Sicka/T_Chandelier_BaseColor.0"
+          },
+          "ExpressionGUID": "830DFE2A-42874A24-582CE79C-8362BA7F"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chandelier_ORM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/Sicka/T_Chandelier_ORM.0"
+          },
+          "ExpressionGUID": "C599BBA6-405A51EC-3F38D68B-96096AF8"
+        },
+        {
+          "ParameterName": "EmissiveMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chandelier_Emissive'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/Sicka/T_Chandelier_Emissive.0"
+          },
+          "ExpressionGUID": "809DCEB6-46C618C7-A1F6D88B-32955B2C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Chandelier_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Gothic/Sicka/T_Chandelier_Normal.0"
+          },
+          "ExpressionGUID": "D1274D71-4542FBF1-8CC66282-03C6DA95"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.255646,
+            "B": 0.104167,
+            "A": 1.0,
+            "Hex": "FF8A5B"
+          },
+          "ExpressionGUID": "46BB970F-4A6586A2-BCC19580-8B67CF19"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true,
+        "TwoSided": true
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Emissive?",
+        "value": true,
+        "overridden": true,
+        "guid": "89CAFDE245F9499A2C885EBA42D8DAF9"
+      }
+    ],
+    "componentMasks": []
+  }
+}

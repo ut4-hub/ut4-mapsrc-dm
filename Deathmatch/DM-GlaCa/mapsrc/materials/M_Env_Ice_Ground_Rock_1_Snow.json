@@ -1,0 +1,78 @@
+{
+  "name": "M_Env_Ice_Ground_Rock_1_Snow",
+  "target": "/Game/InfinityBladeIceLands/Environments/Ice/Env_Ice_Terrain/Materials/M_Env_Ice_Ground_Rock_1_Snow",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeIceLands/Environments/Ice/Env_Ice_Terrain/Textures/T_Env_Ice_Ground_Rock_1_N.T_Env_Ice_Ground_Rock_1_N",
+    "/Game/InfinityBladeIceLands/Environments/Ice/Env_Ice_Terrain/Textures/T_Env_Ice_Ground_Rock_1_Snow_D.T_Env_Ice_Ground_Rock_1_Snow_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Env_Ice_Ground_Rock_1_Snow",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Env_Ice_Ground_Rock_1_Snow:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeIceLands/Environments/Ice/Env_Ice_Terrain/Materials/M_Env_Ice_Ground_Rock_1_Snow.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Env_Ice_Ground_Rock_1_Snow:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeIceLands/Environments/Ice/Env_Ice_Terrain/Materials/M_Env_Ice_Ground_Rock_1_Snow.2"
+        },
+        null
+      ],
+      "StateId": "C492C050-49092EEB-A95069B7-A60F844E"
+    }
+  }
+}

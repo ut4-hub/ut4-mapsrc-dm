@@ -1,0 +1,52 @@
+{
+  "name": "LCARS5_Mat",
+  "target": "/Game/ScifiLunarBase/Meshes/ConsolePanel/LCARS5_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ScifiLunarBase/Meshes/ConsolePanel/LCARS5.LCARS5",
+    "/Game/TopDownSciFi/Shared/Textures/ScanLines.ScanLines"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LCARS5_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LCARS5_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ScifiLunarBase/Meshes/ConsolePanel/LCARS5_Mat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LCARS5_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ScifiLunarBase/Meshes/ConsolePanel/LCARS5_Mat.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1CEBFD13-4D591A1F-C0D1E2A0-36E8C2A5"
+    }
+  }
+}

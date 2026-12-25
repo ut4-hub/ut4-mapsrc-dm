@@ -1,0 +1,86 @@
+{
+  "name": "M_DirtLeaking01",
+  "target": "/Game/_DenysR/SciFiKitVol2/Materials/M_DirtLeaking01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_DirtLeaking01_MSK.T_DirtLeaking01_MSK"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DirtLeaking01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorRoughness",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DirtLeaking01:MaterialExpressionVectorParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_DirtLeaking01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DirtLeaking01:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_DirtLeaking01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_DirtLeaking01:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_DirtLeaking01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DirtLeaking01:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_DirtLeaking01.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B6251849-4E201CD2-5C7D96B9-B55B7698"
+    }
+  }
+}
