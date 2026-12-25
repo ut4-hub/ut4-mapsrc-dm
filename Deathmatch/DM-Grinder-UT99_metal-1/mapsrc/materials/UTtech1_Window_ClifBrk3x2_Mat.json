@@ -1,0 +1,106 @@
+{
+  "name": "UTtech1_Window_ClifBrk3x2_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Grinder-UT99/UTtech1_Window_ClifBrk3x2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-Grinder-UT99/UTtech1_Window_ClifBrk3x2.UTtech1_Window_ClifBrk3x2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UTtech1_Window_ClifBrk3x2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_90",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_90",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTtech1_Window_ClifBrk3x2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Grinder-UT99/UTtech1_Window_ClifBrk3x2_Mat.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'UTtech1_Window_ClifBrk3x2_Mat:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Grinder-UT99/UTtech1_Window_ClifBrk3x2_Mat.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FC48CB5F-427D9520-86D0AB80-0960A162",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVRemap_0-1_ToRange'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9FDB1744-433B6145-1C93248B-E9216143"
+    }
+  }
+}

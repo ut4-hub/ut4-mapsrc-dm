@@ -1,0 +1,140 @@
+{
+  "name": "mat_Nyanexplosion_base",
+  "target": "/Game/MetalCustom/NyanCatDeemer/Material/mat_Nyanexplosion_base",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/fabiom/fms_explosion_base_v1.fms_explosion_base_v1",
+    "/Game/RestrictedAssets/Effects/fabiom/fms_explosion_bb_v1.fms_explosion_bb_v1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "mat_Nyanexplosion_base",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "EditorX": 1200,
+      "EditorY": 160,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'mat_Nyanexplosion_base:MaterialExpressionParticleSubUV_3'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/mat_Nyanexplosion_base.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'mat_Nyanexplosion_base:MaterialExpressionParticleSubUV_2'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/mat_Nyanexplosion_base.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'mat_Nyanexplosion_base:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/mat_Nyanexplosion_base.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'mat_Nyanexplosion_base:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/MetalCustom/NyanCatDeemer/Material/mat_Nyanexplosion_base.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "270316F0-4C44C220-216CEBA0-7939FAF4"
+    }
+  }
+}

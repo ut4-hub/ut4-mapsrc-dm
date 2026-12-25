@@ -1,0 +1,72 @@
+{
+  "name": "jetflame-new",
+  "target": "/Game/the_hack/jetflame-new",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D",
+    "/Game/StarterContent/Textures/T_Smoke_SubUV.T_Smoke_SubUV"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "jetflame-new",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBlackBody_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "EditorX": 576,
+      "EditorY": -32,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'jetflame-new:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/jetflame-new.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'jetflame-new:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/jetflame-new.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8E46FCB0-49EB1DE8-560247B1-47C5E730"
+    }
+  }
+}

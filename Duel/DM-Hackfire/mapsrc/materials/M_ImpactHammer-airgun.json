@@ -1,0 +1,217 @@
+{
+  "name": "M_ImpactHammer-airgun",
+  "target": "/Game/the_hack/M_ImpactHammer-airgun",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ImpactHammer/Textures/T_ImpactHammer_AO.T_ImpactHammer_AO",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ImpactHammer/Textures/T_ImpactHammer_S.T_ImpactHammer_S",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ImpactHammer/Textures/T_WP_ImpactHammer_D.T_WP_ImpactHammer_D",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ImpactHammer/Textures/T_WP_ImpactHammer_M2.T_WP_ImpactHammer_M2",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ImpactHammer/Textures/T_WP_ImpactHammer_Mask.T_WP_ImpactHammer_Mask",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_ImpactHammer/Textures/T_WP_ImpactHammer_N.T_WP_ImpactHammer_N",
+    "/Game/the_hack/T_ImpactHammer_D-airgun.T_ImpactHammer_D-airgun"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ImpactHammer-airgun",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_40",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_41",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ImpactHammer-airgun:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ImpactHammer-airgun:MaterialExpressionTextureSample_40'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ImpactHammer-airgun:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ImpactHammer-airgun:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ImpactHammer-airgun:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ImpactHammer-airgun:MaterialExpressionTextureSample_42'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ImpactHammer-airgun:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ImpactHammer-airgun:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ImpactHammer-airgun:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_ImpactHammer-airgun.4"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7ECE8888-4368F83F-2096EE90-686FBE87",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_1stPersonVertexShader'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_1stPersonVertexShader"
+          }
+        },
+        {
+          "StateId": "74B25DB5-4D51993C-AF2ECAA3-AF230371",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_PaniniProjection'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_PaniniProjection"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "10B5E830-4B29AE3E-6712ECAF-9E927C0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ShrinkWeapon'",
+            "ObjectPath": "/Game/RestrictedAssets/Weapons/Global/Material/MF/MF_ShrinkWeapon"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8395FDE0-4AA4A2EA-3C1C35BA-BDF26A4F"
+    }
+  }
+}

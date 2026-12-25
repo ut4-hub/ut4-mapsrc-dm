@@ -1,0 +1,103 @@
+{
+  "name": "Metal_BrushedSteel",
+  "target": "/Game/GTFreeMaterials/Materials/Metal_BrushedSteel",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/GTFreeMaterials/Textures/Metal_BrushedSteel/Metal_BrushedSteel_2k_g.Metal_BrushedSteel_2k_g",
+    "/Game/GTFreeMaterials/Textures/Metal_BrushedSteel/Metal_BrushedSteel_2k_n.Metal_BrushedSteel_2k_n",
+    "/Game/GTFreeMaterials/Textures/Metal_BrushedSteel/Metal_BrushedSteel_2k_s.Metal_BrushedSteel_2k_s"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Metal_BrushedSteel",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_150",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_33",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_27",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_149",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_BrushedSteel:MaterialExpressionTextureSample_106'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Metal_BrushedSteel.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_BrushedSteel:MaterialExpressionTextureSample_107'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Metal_BrushedSteel.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Metal_BrushedSteel:MaterialExpressionTextureSample_108'",
+          "ObjectPath": "UnrealTournament/Content/GTFreeMaterials/Materials/Metal_BrushedSteel.3"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "AE8B0FD0-44280C9E-B64531A6-E0DE47FD"
+    }
+  }
+}

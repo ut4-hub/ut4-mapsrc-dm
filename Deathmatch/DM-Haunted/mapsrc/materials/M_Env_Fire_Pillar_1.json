@@ -1,0 +1,96 @@
+{
+  "name": "M_Env_Fire_Pillar_1",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Env_Fire_Pillar_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Textures/T_Fire_Pillar_D.T_Fire_Pillar_D",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Textures/T_Fire_Pillar_M.T_Fire_Pillar_M",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Textures/T_Ice_Fort_Pillar_1_N.T_Ice_Fort_Pillar_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Env_Fire_Pillar_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Env_Fire_Pillar_1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Env_Fire_Pillar_1.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Env_Fire_Pillar_1:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Env_Fire_Pillar_1.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Env_Fire_Pillar_1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Env_Fire_Pillar_1.1"
+        }
+      ],
+      "StateId": "A33E5FB3-4DB122C9-886130BD-8A6833E5"
+    }
+  }
+}

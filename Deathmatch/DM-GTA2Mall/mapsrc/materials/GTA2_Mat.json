@@ -1,0 +1,84 @@
+{
+  "name": "GTA2_Mat",
+  "target": "/Game/GTA2MallAssets/Materials/GTA2_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Freebie_01/Textures/BusStopGlass_C.BusStopGlass_C",
+    "/Game/Freebie_01/Textures/BusStopGlass_N.BusStopGlass_N",
+    "/Game/GTA2MallAssets/Materials/GTA2.GTA2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GTA2_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GTA2_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/GTA2MallAssets/Materials/GTA2_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GTA2_Mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/GTA2MallAssets/Materials/GTA2_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GTA2_Mat:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/GTA2MallAssets/Materials/GTA2_Mat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D847C5FF-4EBEC560-70A8DB8A-C4C4D301"
+    }
+  }
+}

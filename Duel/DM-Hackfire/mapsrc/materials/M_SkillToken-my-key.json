@@ -1,0 +1,105 @@
+{
+  "name": "M_SkillToken-my-key",
+  "target": "/Game/the_hack/M_SkillToken-my-key",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SkillToken-my-key",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_35"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 752,
+      "EditorY": -32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SkillToken-my-key:MaterialExpressionMaterialFunctionCall_35'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_SkillToken-my-key.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SkillToken-my-key:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/the_hack/M_SkillToken-my-key.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "6FAD7E45-4AE25A09-8A87E395-D4436BC4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Pickup_Sheen'",
+            "ObjectPath": "/Game/RestrictedAssets/Pickups/Pickup_Proto/Materials/MF_Pickup_Sheen"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "8B011A87-45981DF3-1177DD8F-D6BC66A5"
+    }
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "name": "M_Tree",
+  "target": "/Game/Realistic_Trees_2/Materials/MasterMaterials/M_Tree",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Realistic_Trees_2/Textures/PlaceHolder/BaseColor_PH.BaseColor_PH",
+    "/Game/Realistic_Trees_2/Textures/PlaceHolder/Normal_PH.Normal_PH"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tree",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "EditorX": 208,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tree:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Tree:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Tree:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tree:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tree:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Tree:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tree:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tree:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tree:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.8"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tree:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tree:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tree:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tree:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tree:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tree:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Tree:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tree:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tree:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tree:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tree:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Realistic_Trees_2/Materials/MasterMaterials/M_Tree.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4D53BF2C-4611FCC2-E70915B0-C9DF17B9",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpeedTreeColorVariation'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/SpeedTree/SpeedTreeColorVariation"
+          }
+        },
+        {
+          "StateId": "0B09F489-481C0BB0-69188088-DFB82BEC",
+          "Function": {
+            "ObjectName": "MaterialFunction'Wind'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/Wind"
+          }
+        },
+        {
+          "StateId": "D749B972-40510EFC-31320AA4-9AAF4388",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlipbookWind'",
+            "ObjectPath": "Engine/Content/ArtTools/RenderToTexture/MaterialFunctions/FlipbookWind.0"
+          }
+        }
+      ],
+      "StateId": "236DE434-4A20DBE1-5C2E2D96-79EAC01A"
+    }
+  }
+}

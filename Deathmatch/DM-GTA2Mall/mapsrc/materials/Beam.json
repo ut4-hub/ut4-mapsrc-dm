@@ -1,0 +1,79 @@
+{
+  "name": "Beam",
+  "target": "/Game/IndustryPropsPack2/Materials/Beam",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/IndustryPropsPack2/Textures/Beam_D.Beam_D",
+    "/Game/IndustryPropsPack2/Textures/Beam_N.Beam_N",
+    "/Game/IndustryPropsPack2/Textures/Beam_SRM.Beam_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Beam",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bese_material'",
+        "ObjectPath": "UnrealTournament/Content/IndustryPropsPack2/Materials/BaseMaterial/bese_material.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Beam_D'",
+            "ObjectPath": "UnrealTournament/Content/IndustryPropsPack2/Textures/Beam_D.0"
+          },
+          "ExpressionGUID": "BE5CA8DD-4B6F847C-F2D5F5BC-90F84C7C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Beam_N'",
+            "ObjectPath": "UnrealTournament/Content/IndustryPropsPack2/Textures/Beam_N.0"
+          },
+          "ExpressionGUID": "F045E112-4B8CD7C4-FAAA15A5-71645A52"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Beam_SRM'",
+            "ObjectPath": "UnrealTournament/Content/IndustryPropsPack2/Textures/Beam_SRM.0"
+          },
+          "ExpressionGUID": "ACE2AF0F-406D34A7-510100AA-165EE458"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "dirt color",
+          "ParameterValue": {
+            "R": 0.125,
+            "G": 0.056656,
+            "B": 0.03125,
+            "A": 0.0,
+            "Hex": "634331"
+          },
+          "ExpressionGUID": "3F2C8EC6-4D125431-8A059998-F3F7CEE0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "dirt add",
+        "value": true,
+        "overridden": true,
+        "guid": "25EB61E54365CB46A12B9DAE52808987"
+      }
+    ],
+    "componentMasks": []
+  }
+}

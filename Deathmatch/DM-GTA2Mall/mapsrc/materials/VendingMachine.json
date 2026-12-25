@@ -1,0 +1,127 @@
+{
+  "name": "VendingMachine",
+  "target": "/Game/IndustryPropsPack5/Materials/VendingMachine",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/IndustryPropsPack5/Textures/VendingMachine_D.VendingMachine_D",
+    "/Game/IndustryPropsPack5/Textures/VendingMachine_E.VendingMachine_E",
+    "/Game/IndustryPropsPack5/Textures/VendingMachine_N.VendingMachine_N",
+    "/Game/IndustryPropsPack5/Textures/VendingMachine_SRM.VendingMachine_SRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "VendingMachine",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'bese_material'",
+        "ObjectPath": "UnrealTournament/Content/IndustryPropsPack5/Materials/BaseMaterial/bese_material.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt str",
+          "ParameterValue": 1.153247,
+          "ExpressionGUID": "446B0EB2-46851280-D7747EB9-FA12798A"
+        },
+        {
+          "ParameterName": "Emmisive Str",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "1BFC12FB-4D38E8C4-A51FD692-5F171A9A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'VendingMachine_D'",
+            "ObjectPath": "UnrealTournament/Content/IndustryPropsPack5/Textures/VendingMachine_D.0"
+          },
+          "ExpressionGUID": "BE5CA8DD-4B6F847C-F2D5F5BC-90F84C7C"
+        },
+        {
+          "ParameterName": "emmisive",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'VendingMachine_E'",
+            "ObjectPath": "UnrealTournament/Content/IndustryPropsPack5/Textures/VendingMachine_E.0"
+          },
+          "ExpressionGUID": "8DC5FD0B-4EFCA29D-BA55CBA7-5C84250C"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'VendingMachine_N'",
+            "ObjectPath": "UnrealTournament/Content/IndustryPropsPack5/Textures/VendingMachine_N.0"
+          },
+          "ExpressionGUID": "F045E112-4B8CD7C4-FAAA15A5-71645A52"
+        },
+        {
+          "ParameterName": "SRMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'VendingMachine_SRM'",
+            "ObjectPath": "UnrealTournament/Content/IndustryPropsPack5/Textures/VendingMachine_SRM.0"
+          },
+          "ExpressionGUID": "ACE2AF0F-406D34A7-510100AA-165EE458"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "diffuse color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 0.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "02977779-40801F9B-083BCEB2-10A8EB49"
+        },
+        {
+          "ParameterName": "dirt color",
+          "ParameterValue": {
+            "R": 0.058824,
+            "G": 0.047059,
+            "B": 0.039216,
+            "A": 0.0,
+            "Hex": "443D37"
+          },
+          "ExpressionGUID": "3F2C8EC6-4D125431-8A059998-F3F7CEE0"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "add emmisive",
+        "value": true,
+        "overridden": true,
+        "guid": "7B1D65AB4459EAFDF462E6976BFF90FA"
+      },
+      {
+        "name": "dirt add",
+        "value": false,
+        "overridden": true,
+        "guid": "E8063417479E96A5FA717F932F085571"
+      },
+      {
+        "name": "dirt on emmisive",
+        "value": true,
+        "overridden": true,
+        "guid": "6BB859BA46AFE5E5B7EAB693493ABE8D"
+      },
+      {
+        "name": "emmisive 2 channel",
+        "value": false,
+        "overridden": true,
+        "guid": "AB86948844A1F19B9E63D1B17261E387"
+      }
+    ],
+    "componentMasks": []
+  }
+}

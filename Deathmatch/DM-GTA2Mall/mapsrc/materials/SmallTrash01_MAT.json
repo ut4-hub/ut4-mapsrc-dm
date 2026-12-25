@@ -1,0 +1,109 @@
+{
+  "name": "SmallTrash01_MAT",
+  "target": "/Game/UrbanTrashVolume1/Materials/SmallTrash01_MAT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/UrbanTrashVolume1/Textures/SmallTrash01_albedo.SmallTrash01_albedo",
+    "/Game/UrbanTrashVolume1/Textures/SmallTrash01_masks.SmallTrash01_masks",
+    "/Game/UrbanTrashVolume1/Textures/SmallTrash01_normal.SmallTrash01_normal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SmallTrash01_MAT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SmallTrash01_MAT:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UrbanTrashVolume1/Materials/SmallTrash01_MAT.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SmallTrash01_MAT:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/UrbanTrashVolume1/Materials/SmallTrash01_MAT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SmallTrash01_MAT:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UrbanTrashVolume1/Materials/SmallTrash01_MAT.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B673D73A-427D5609-14BF75BC-2EB19CDA"
+    }
+  }
+}

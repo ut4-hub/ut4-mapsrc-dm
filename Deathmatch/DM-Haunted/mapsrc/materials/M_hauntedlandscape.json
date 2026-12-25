@@ -1,0 +1,268 @@
+{
+  "name": "M_hauntedlandscape",
+  "target": "/Game/HauntedLandscape/M_hauntedlandscape",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_D.T_Moss_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Moss_N.T_Moss_N",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Dirt/T_Base_Dirt_N.T_Base_Dirt_N",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Dirt/T_Base_Gravel.T_Base_Gravel",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Dirt/T_Base_Gravel_N.T_Base_Gravel_N",
+    "/Game/RestrictedAssets/Environments/Textures/Junk/UTdirt1.UTdirt1",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_SmoothGrass.T_SmoothGrass",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_SmoothGrass_N.T_SmoothGrass_N",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Environment/Textures/Rock/T_CaveRock_Detail_N.T_CaveRock_Detail_N",
+    "/Game/StarterContent/Textures/T_MacroVariation.T_MacroVariation",
+    "/Game/StarterContent/Textures/T_Rock_Basalt_D.T_Rock_Basalt_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_hauntedlandscape",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -1168,
+      "EditorY": -400,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_hauntedlandscape:MaterialExpressionLandscapeLayerBlend_4'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_hauntedlandscape:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_hauntedlandscape:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_hauntedlandscape:MaterialExpressionLandscapeLayerBlend_1'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'M_hauntedlandscape:MaterialExpressionLandscapeVisibilityMask_0'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_hauntedlandscape:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_hauntedlandscape:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_hauntedlandscape:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_hauntedlandscape:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_hauntedlandscape:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_hauntedlandscape:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_hauntedlandscape:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_hauntedlandscape:MaterialExpressionLandscapeLayerCoords_6'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_hauntedlandscape:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_hauntedlandscape:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_hauntedlandscape:MaterialExpressionLandscapeLayerCoords_7'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_hauntedlandscape:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/HauntedLandscape/M_hauntedlandscape.12"
+        }
+      ],
+      "StateId": "5B2D455C-412D9767-956E8286-C6E11604"
+    }
+  }
+}

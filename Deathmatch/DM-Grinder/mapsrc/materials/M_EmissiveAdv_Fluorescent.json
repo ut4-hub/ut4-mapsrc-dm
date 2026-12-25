@@ -1,0 +1,104 @@
+{
+  "name": "M_EmissiveAdv_Fluorescent",
+  "target": "/Game/Maps/DM-Grinder/M_EmissiveAdv_Fluorescent",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Grinder/Textures/T_Fluorescent_Mask.T_Fluorescent_Mask",
+    "/Game/Maps/DM-Grinder/Textures/T_Pattern_02_N.T_Pattern_02_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_EmissiveAdv_Fluorescent",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_EmissiveAdv_FL_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/M_EmissiveAdv_FL_Master.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "EmissiveMask_Contrast",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "5D46351A-4CE1C207-92856287-693FB169"
+        },
+        {
+          "ParameterName": "EmissiveMask_Intensity (0-1)",
+          "ParameterValue": 0.96,
+          "ExpressionGUID": "D0A768D0-416B58AA-02C67FAC-DB006AE9"
+        },
+        {
+          "ParameterName": "ILS_Emissive",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "41B332D0-4908F3EA-C6C0CD85-4E2CD470"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.33,
+          "ExpressionGUID": "641A0623-43724529-0C67CBB6-97E22D15"
+        },
+        {
+          "ParameterName": "Normal_Intensity",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "E894BBD1-4F903DC5-D9B1BC80-D3BDB775"
+        },
+        {
+          "ParameterName": "NormalMap_Tile",
+          "ParameterValue": 3.0,
+          "ExpressionGUID": "1DE34F96-47D48188-41E42481-24963912"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "D75EF8F3-456F9AAB-067D269A-4C650072"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "EmissiveMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Fluorescent_Mask'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/Textures/T_Fluorescent_Mask.0"
+          },
+          "ExpressionGUID": "3CB90F9D-4652289B-EC794F9A-54A1DC31"
+        },
+        {
+          "ParameterName": "Normal_Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pattern_02_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/Textures/T_Pattern_02_N.0"
+          },
+          "ExpressionGUID": "26653740-499E2173-7C0CE69D-E20D309C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.685,
+            "G": 0.685,
+            "B": 0.6439,
+            "A": 1.0,
+            "Hex": "D8D8D2"
+          },
+          "ExpressionGUID": "98023B50-47966812-AD9E0E9D-E990AA05"
+        },
+        {
+          "ParameterName": "ILS_Color",
+          "ParameterValue": {
+            "R": 0.88,
+            "G": 0.755744,
+            "B": 0.56936,
+            "A": 1.0,
+            "Hex": "F1E2C7"
+          },
+          "ExpressionGUID": "3FFDBB9C-45FFB071-E39833A0-859823FB"
+        }
+      ]
+    }
+  }
+}

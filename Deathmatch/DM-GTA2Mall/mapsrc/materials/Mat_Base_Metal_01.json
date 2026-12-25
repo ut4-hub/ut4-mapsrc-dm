@@ -1,0 +1,160 @@
+{
+  "name": "Mat_Base_Metal_01",
+  "target": "/Game/ModularFences/Materials/Mat_Base_Metal_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ModularFences/Textures/Tex_Metal_D.Tex_Metal_D",
+    "/Game/ModularFences/Textures/Tex_Metal_N.Tex_Metal_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Mat_Base_Metal_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_12",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 496,
+      "EditorY": -240,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mat_Base_Metal_01:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mat_Base_Metal_01:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mat_Base_Metal_01:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mat_Base_Metal_01:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mat_Base_Metal_01:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Mat_Base_Metal_01:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Mat_Base_Metal_01:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Mat_Base_Metal_01:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Mat_Base_Metal_01:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Mat_Base_Metal_01:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ModularFences/Materials/Mat_Base_Metal_01.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "27042758-4D037C38-6A8326BA-756B6AEF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MultiplyAdd'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/MultiplyAdd"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6908D99C-434BB3C2-DED0908A-839BDF4C"
+    }
+  }
+}

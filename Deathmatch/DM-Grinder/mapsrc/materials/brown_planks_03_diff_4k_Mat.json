@@ -1,0 +1,129 @@
+{
+  "name": "brown_planks_03_diff_4k_Mat",
+  "target": "/Game/Maps/DM-Grinder/brown_planks_03_diff_4k_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Grinder/Textures/brown_planks_03_AO_4k.brown_planks_03_AO_4k",
+    "/Game/Maps/DM-Grinder/Textures/brown_planks_03_diff_4k.brown_planks_03_diff_4k",
+    "/Game/Maps/DM-Grinder/Textures/brown_planks_03_Nor_4k.brown_planks_03_Nor_4k",
+    "/Game/Maps/DM-Grinder/Textures/brown_planks_03_rough_4k.brown_planks_03_rough_4k",
+    "/Game/Maps/DM-Grinder/Textures/brown_planks_03_spec_4k.brown_planks_03_spec_4k"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "brown_planks_03_diff_4k_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'brown_planks_03_diff_4k_Mat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/brown_planks_03_diff_4k_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'brown_planks_03_diff_4k_Mat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/brown_planks_03_diff_4k_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'brown_planks_03_diff_4k_Mat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/brown_planks_03_diff_4k_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'brown_planks_03_diff_4k_Mat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/brown_planks_03_diff_4k_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'brown_planks_03_diff_4k_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/brown_planks_03_diff_4k_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'brown_planks_03_diff_4k_Mat:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/brown_planks_03_diff_4k_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'brown_planks_03_diff_4k_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Grinder/brown_planks_03_diff_4k_Mat.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F308CA17-4ABD340C-65458386-53420BC1"
+    }
+  }
+}
