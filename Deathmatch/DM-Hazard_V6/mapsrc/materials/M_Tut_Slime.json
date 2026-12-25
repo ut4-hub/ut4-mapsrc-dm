@@ -1,0 +1,187 @@
+{
+  "name": "M_Tut_Slime",
+  "target": "/Game/Maps/DM-Hazard/Assets/M_Tut_Slime",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tut_Slime",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Slime'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Slime"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bEnableSeparateTranslucency": false,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 736,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_Slime:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_Slime:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_Slime:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_Slime:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tut_Slime:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_Slime:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_Slime:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Slime:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Tut_Slime:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_Slime:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_Slime.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "82C6BB7C-4D1E2ABD-EE630080-D513A168"
+    }
+  }
+}

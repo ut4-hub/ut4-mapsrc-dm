@@ -1,0 +1,145 @@
+{
+  "name": "M_GrassReeds_Inst2",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Grass/M_GrassReeds_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Grass/arrow_BLACK.arrow_BLACK",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Grass/T_ReedsGrassFiller_D.T_ReedsGrassFiller_D",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Grass/T_ReedsGrassFiller_N.T_ReedsGrassFiller_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GrassReeds_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Reeds_MasterWorldColorVarience'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Grass/M_Reeds_MasterWorldColorVarience.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "WindPower",
+          "ParameterValue": 0.09,
+          "ExpressionGUID": "F4CEC931-46BEB681-4C31D7A2-C50FB50C"
+        },
+        {
+          "ParameterName": "WindSpeed",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "A17B274F-46474903-AD1DADBE-5A5D705B"
+        },
+        {
+          "ParameterName": "SPEC",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "3D8679B0-435E4752-C9E734AC-23417B53"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ReedsGrassFiller_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Grass/T_ReedsGrassFiller_D.0"
+          },
+          "ExpressionGUID": "2320A2B6-4DDCF817-FFF332A1-DD3FA5B2"
+        },
+        {
+          "ParameterName": "FlowerMask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'arrow_BLACK'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Grass/arrow_BLACK.0"
+          },
+          "ExpressionGUID": "F3ECBC40-4A1C4CE8-BEF89AA4-EA69991D"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_ReedsGrassFiller_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Grass/T_ReedsGrassFiller_N.0"
+          },
+          "ExpressionGUID": "22F6749D-42E606B2-AC779280-7D5A08AE"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FlowerColorDark",
+          "ParameterValue": {
+            "R": 0.055,
+            "G": 0.00825,
+            "B": 0.047417,
+            "A": 1.0,
+            "Hex": "42163D"
+          },
+          "ExpressionGUID": "9FE3C7D0-42F33E09-8E7A2EA7-3DBD724E"
+        },
+        {
+          "ParameterName": "FlowerColorLight",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 0.705,
+            "B": 2.426244,
+            "A": 1.0,
+            "Hex": "FFDBFF"
+          },
+          "ExpressionGUID": "6C309F54-462D5ED8-905F7EBC-A0EC2898"
+        },
+        {
+          "ParameterName": "DiffuseTint",
+          "ParameterValue": {
+            "R": 0.475,
+            "G": 0.45125,
+            "B": 0.465844,
+            "A": 1.0,
+            "Hex": "B7B3B6"
+          },
+          "ExpressionGUID": "F5FFFA6B-451EB2B5-E5063CA0-66C2D731"
+        },
+        {
+          "ParameterName": "SubsurfaceColorTint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "606CFC39-41B7CB65-79C507B7-3B8BA4AB"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "ColorFlowers",
+        "value": true,
+        "overridden": true,
+        "guid": "7ADC24084C279F9E16A160AC8B3D621A"
+      },
+      {
+        "name": "MaskOutNonColorFlowers",
+        "value": false,
+        "overridden": true,
+        "guid": "0521E1264A604CCF52B22D83A9C089D3"
+      },
+      {
+        "name": "RemoveFlowersPastZ",
+        "value": false,
+        "overridden": true,
+        "guid": "BAF18873475D69376223F69A1FC65329"
+      },
+      {
+        "name": "UseWind",
+        "value": true,
+        "overridden": true,
+        "guid": "2A55167F4996324DEED3A18D7F78699F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

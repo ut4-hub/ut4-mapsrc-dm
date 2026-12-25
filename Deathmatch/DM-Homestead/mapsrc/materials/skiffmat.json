@@ -1,0 +1,102 @@
+{
+  "name": "skiffmat",
+  "target": "/Game/ZMESHES/ZMATERIALS/skiffmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/SKIFFlow_skiffbase2_BaseColor.SKIFFlow_skiffbase2_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/SKIFFlow_skiffbase2_Height.SKIFFlow_skiffbase2_Height",
+    "/Game/ZMESHES/ZMATERIALS/SKIFFlow_skiffbase2_Normal.SKIFFlow_skiffbase2_Normal",
+    "/Game/ZMESHES/ZMATERIALS/SKIFFlow_skiffbase2_Roughness.SKIFFlow_skiffbase2_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "skiffmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'skiffmat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/skiffmat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'skiffmat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/skiffmat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'skiffmat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/skiffmat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'skiffmat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/skiffmat.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0A230C7C-45F21A1E-24D753A8-28F5634B"
+    }
+  }
+}

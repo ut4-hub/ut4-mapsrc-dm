@@ -1,0 +1,84 @@
+{
+  "name": "M_Tut_WeaponGateField",
+  "target": "/Game/Maps/DM-Hazard/Assets/M_Tut_WeaponGateField",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_holoscanline.tut_holoscanline"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tut_WeaponGateField",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_WeaponGateField:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_WeaponGateField.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Tut_WeaponGateField:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_WeaponGateField.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tut_WeaponGateField:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Hazard/Assets/M_Tut_WeaponGateField.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B849A085-47B0B1D1-314E54BF-1512798A"
+    }
+  }
+}

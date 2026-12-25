@@ -1,0 +1,94 @@
+{
+  "name": "M_light_shaft_particle",
+  "target": "/Game/Effects/Materials/Air/M_light_shaft_particle",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/MaterialTemplates/Textures/T_Noise01.T_Noise01"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_light_shaft_particle",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_light_shaft_particle:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_light_shaft_particle.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_light_shaft_particle:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_light_shaft_particle.1"
+        },
+        null
+      ],
+      "StateId": "CBF578B2-4202AB49-1821B7B5-47CA797B"
+    }
+  }
+}

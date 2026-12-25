@@ -1,0 +1,109 @@
+{
+  "name": "M_vehicle_master_vertexcolor",
+  "target": "/Game/Effects/Materials/Gameplay/M_vehicle_master_vertexcolor",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/MapTemplates/daylight.daylight"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_vehicle_master_vertexcolor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_vehicle_master_vertexcolor:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Gameplay/M_vehicle_master_vertexcolor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_vehicle_master_vertexcolor:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Gameplay/M_vehicle_master_vertexcolor.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_vehicle_master_vertexcolor:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Gameplay/M_vehicle_master_vertexcolor.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_vehicle_master_vertexcolor:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Gameplay/M_vehicle_master_vertexcolor.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_vehicle_master_vertexcolor:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Gameplay/M_vehicle_master_vertexcolor.3"
+        },
+        null,
+        null
+      ],
+      "StateId": "E54816EA-40B13238-60D76DA5-A28D57AA"
+    }
+  }
+}

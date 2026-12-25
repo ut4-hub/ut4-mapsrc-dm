@@ -1,0 +1,134 @@
+{
+  "name": "M_Fern_01_Inst",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Ferns/M_Fern_01_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Ferns/T_Water_Screen_Noise_Soft.T_Water_Screen_Noise_Soft"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fern_01_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Fern_01'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Ferns/M_Fern_01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BasicWindPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "8711B517-491D3AB3-3176E283-3E8E69FE"
+        },
+        {
+          "ParameterName": "BasicWindSpeed",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "CD2D3177-47A6CE60-6CD1E98C-6E675C59"
+        },
+        {
+          "ParameterName": "PivotPainterWindSpeed",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "6733EE29-442CB391-9412DEB6-DF333CFB"
+        },
+        {
+          "ParameterName": "PivotWindMax",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "4FEFBBFA-4DC3BC90-5DD1FEA5-F2C26AD4"
+        },
+        {
+          "ParameterName": "PivotWindMin",
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "02032B8C-46C43218-9608A798-770D9DBE"
+        },
+        {
+          "ParameterName": "PivotWindNoiseScale",
+          "ParameterValue": 200.0,
+          "ExpressionGUID": "AEEE25A7-41B9C567-FED1ABB7-138D736E"
+        },
+        {
+          "ParameterName": "WPOWaveSpeed",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "C7A26846-43B9DE63-514ED0B7-D0B10EC0"
+        },
+        {
+          "ParameterName": "WPOWaveTile",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "9EAA672D-4A521748-014B0CB1-4F4549F0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "WindNoiseTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Water_Screen_Noise_Soft'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Ferns/T_Water_Screen_Noise_Soft.0"
+          },
+          "ExpressionGUID": "C7639AB1-4652C78D-714279BF-9D544958"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WindVector1",
+          "ParameterValue": {
+            "R": 0.75,
+            "G": 0.25,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "E189BC"
+          },
+          "ExpressionGUID": "51A14AFC-405DB4B7-6E527983-A6C9C263"
+        },
+        {
+          "ParameterName": "WindVector2",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.25,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "0089BC"
+          },
+          "ExpressionGUID": "65AE66E2-4645885C-74FF3D8F-7283615F"
+        },
+        {
+          "ParameterName": "WPOWaveAmounttXYZ",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 5.0,
+            "B": -5.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "6110AF8B-4585AD0B-78700285-6A948F3F"
+        },
+        {
+          "ParameterName": "SSS",
+          "ParameterValue": {
+            "R": 0.211089,
+            "G": 0.25,
+            "B": 0.138617,
+            "A": 1.0,
+            "Hex": "7F8968"
+          },
+          "ExpressionGUID": "CF909E3A-4D9C7F84-6058C383-06BFF993"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UsePivotPaintWind",
+        "value": true,
+        "overridden": true,
+        "guid": "2C35FBAA44FD4AB45AD23A9A0637B495"
+      }
+    ],
+    "componentMasks": []
+  }
+}

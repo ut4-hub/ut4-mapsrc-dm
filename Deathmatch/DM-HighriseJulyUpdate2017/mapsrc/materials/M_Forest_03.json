@@ -1,0 +1,83 @@
+{
+  "name": "M_Forest_03",
+  "target": "/Game/Environment/Materials/M_Forest_03",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Environment/Textures/T_Forest_01.T_Forest_01",
+    "/Game/Environment/Textures/T_Forest_2_NM.T_Forest_2_NM",
+    "/Game/Environment/Textures/T_FPS_Vista_Gardens_M.T_FPS_Vista_Gardens_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Forest_03",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forest_03:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Forest_03.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forest_03:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Forest_03.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forest_03:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Forest_03.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7AB881EB-40B98CF9-9D517F85-2C936647"
+    }
+  }
+}

@@ -1,0 +1,331 @@
+{
+  "name": "Landscape",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/AbandonedFactory/Landscape/Textures/t_en_Landscape_01_02_h.t_en_Landscape_01_02_h",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/AbandonedFactory/Landscape/Textures/t_puddle_01_01_m.t_puddle_01_01_m",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/AbandonedFactory/Landscape/Textures/t_puddle_01_01_n.t_puddle_01_01_n",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Textures/ASC_Base_BSP_Materials_T_ASC_Base_BSP_Concrete01_N.ASC_Base_BSP_Materials_T_ASC_Base_BSP_Concrete01_N",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Textures/ASC_Base_BSP_Materials_T_ASC_Base_BSP_Plaster_S.ASC_Base_BSP_Materials_T_ASC_Base_BSP_Plaster_S",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Textures/HU_Walls_BSP_T_HU_Walls_BSP_Block03_D.HU_Walls_BSP_T_HU_Walls_BSP_Block03_D",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Textures/HU_Walls_BSP_T_HU_Walls_BSP_Block03_Height.HU_Walls_BSP_T_HU_Walls_BSP_Block03_Height",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Textures/HU_Walls_BSP_T_HU_Walls_BSP_Block03_NORMAL.HU_Walls_BSP_T_HU_Walls_BSP_Block03_NORMAL",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Textures/UN_DetailTex_Crackle2_N.UN_DetailTex_Crackle2_N",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Textures/UN_Rock2_Blackrock02Dirt_D.UN_Rock2_Blackrock02Dirt_D",
+    "/Game/RestrictedAssets/Maps/WIP/DM-HeatRay/Textures/UN_Rock2_Blackrock02Dirt_N.UN_Rock2_Blackrock02Dirt_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Landscape",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_73",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeVisibilityMask_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeVisibilityMask'Landscape:MaterialExpressionLandscapeVisibilityMask_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Landscape:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'Landscape:MaterialExpressionLandscapeLayerCoords_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_97'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_102'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_43'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_107'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_108'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'Landscape:MaterialExpressionLandscapeLayerBlend_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_114'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_115'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.16"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_116'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_117'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_118'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.31"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_120'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_48'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_49'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_50'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_51'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.36"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.37"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.25"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Landscape:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.22"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Landscape:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Landscape:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-HeatRay/Landscape.38"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "StateId": "3A11775E-4427B25E-D226E0AF-AE85A66A"
+    }
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "name": "Sandcrawlermat",
+  "target": "/Game/ZMESHES/ZMATERIALS/Sandcrawlermat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/sandcrawlerlow_sandcrawler001_BaseColor.sandcrawlerlow_sandcrawler001_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/sandcrawlerlow_sandcrawler001_Height.sandcrawlerlow_sandcrawler001_Height",
+    "/Game/ZMESHES/ZMATERIALS/sandcrawlerlow_sandcrawler001_Metallic.sandcrawlerlow_sandcrawler001_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/sandcrawlerlow_sandcrawler001_Normal.sandcrawlerlow_sandcrawler001_Normal",
+    "/Game/ZMESHES/ZMATERIALS/sandcrawlerlow_sandcrawler001_Roughness.sandcrawlerlow_sandcrawler001_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Sandcrawlermat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 240,
+      "EditorY": 48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sandcrawlermat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Sandcrawlermat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sandcrawlermat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Sandcrawlermat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sandcrawlermat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Sandcrawlermat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sandcrawlermat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Sandcrawlermat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Sandcrawlermat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Sandcrawlermat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4528CE11-421F9E31-C9B33DA9-443F1296"
+    }
+  }
+}

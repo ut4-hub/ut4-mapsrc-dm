@@ -1,0 +1,122 @@
+{
+  "name": "speedermat",
+  "target": "/Game/ZMESHES/ZMATERIALS/speedermat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/speederbase4low_speeder_BaseColor.speederbase4low_speeder_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/speederbase4low_speeder_Height.speederbase4low_speeder_Height",
+    "/Game/ZMESHES/ZMATERIALS/speederbase4low_speeder_Metallic.speederbase4low_speeder_Metallic",
+    "/Game/ZMESHES/ZMATERIALS/speederbase4low_speeder_Normal.speederbase4low_speeder_Normal",
+    "/Game/ZMESHES/ZMATERIALS/speederbase4low_speeder_Roughness.speederbase4low_speeder_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "speedermat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": 48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'speedermat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/speedermat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'speedermat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/speedermat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'speedermat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/speedermat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'speedermat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/speedermat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'speedermat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/speedermat.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9C47C7C9-4EE9265C-9D8D51A7-DF3E9A22"
+    }
+  }
+}

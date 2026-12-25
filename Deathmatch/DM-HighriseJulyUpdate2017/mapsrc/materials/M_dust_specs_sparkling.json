@@ -1,0 +1,66 @@
+{
+  "name": "M_dust_specs_sparkling",
+  "target": "/Game/Effects/Materials/Air/M_dust_specs_sparkling",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Noise/T_sparks_01.T_sparks_01",
+    "/Game/RestrictedAssets/Epic/ParticleEffects/Textures/Water/T_Caustics_2.T_Caustics_2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_dust_specs_sparkling",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_dust_specs_sparkling:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_dust_specs_sparkling.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_dust_specs_sparkling:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_dust_specs_sparkling.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_dust_specs_sparkling:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_dust_specs_sparkling.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "587C5137-47314228-AD2F73A2-9D5CEF40"
+    }
+  }
+}

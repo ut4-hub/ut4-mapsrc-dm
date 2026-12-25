@@ -1,0 +1,79 @@
+{
+  "name": "M_Vista_Grass",
+  "target": "/Game/Environment/Materials/M_Vista_Grass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Environment/Textures/T_Vista_Grass_D.T_Vista_Grass_D",
+    "/Game/Environment/Textures/T_Vista_Grass_N.T_Vista_Grass_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Vista_Grass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Vista_Grass:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Vista_Grass.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Vista_Grass:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Vista_Grass.1"
+        },
+        null
+      ],
+      "StateId": "BFC749C9-4EE68DC3-0A1D2698-A4C58FD7"
+    }
+  }
+}

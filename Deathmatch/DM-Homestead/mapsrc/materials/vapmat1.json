@@ -1,0 +1,104 @@
+{
+  "name": "vapmat1",
+  "target": "/Game/ZMESHES/ZMATERIALS/vapmat1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/Vaporatorlow_v1_BaseColor.Vaporatorlow_v1_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/Vaporatorlow_v1_Height.Vaporatorlow_v1_Height",
+    "/Game/ZMESHES/ZMATERIALS/Vaporatorlow_v1_Normal.Vaporatorlow_v1_Normal",
+    "/Game/ZMESHES/ZMATERIALS/Vaporatorlow_v1_Roughness.Vaporatorlow_v1_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "vapmat1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'vapmat1:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/vapmat1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'vapmat1:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/vapmat1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'vapmat1:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/vapmat1.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'vapmat1:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/vapmat1.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3F4206BF-4DF4779C-17BB6B91-36E2D9F2"
+    }
+  }
+}

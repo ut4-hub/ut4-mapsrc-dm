@@ -1,0 +1,214 @@
+{
+  "name": "Windows_glass_trans_holo",
+  "target": "/Game/Environment/Materials/Windows_glass_trans_holo",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Environment/Textures/glass_1_ao.glass_1_ao",
+    "/Game/Environment/Textures/glass_1_nm.glass_1_nm",
+    "/Game/Environment/Textures/holo_layer_1.holo_layer_1",
+    "/Game/Environment/Textures/holo_layer_1_4.holo_layer_1_4",
+    "/Game/Environment/Textures/holo_layer_1_5.holo_layer_1_5"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Windows_glass_trans_holo",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_36",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Windows_glass_trans_holo:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/Windows_glass_trans_holo.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Windows_glass_trans_holo:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/Windows_glass_trans_holo.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Windows_glass_trans_holo:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/Windows_glass_trans_holo.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Windows_glass_trans_holo:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/Windows_glass_trans_holo.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Windows_glass_trans_holo:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/Windows_glass_trans_holo.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Windows_glass_trans_holo:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/Windows_glass_trans_holo.5"
+        },
+        null
+      ],
+      "StateId": "BFFB7656-4E54555D-D9F3C39B-61B91E14"
+    }
+  }
+}

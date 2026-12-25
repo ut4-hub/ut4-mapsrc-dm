@@ -1,0 +1,86 @@
+{
+  "name": "tabmat",
+  "target": "/Game/ZMESHES/ZMATERIALS/tabmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/tablelow_smalltab_BaseColor.tablelow_smalltab_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/tablelow_smalltab_Normal.tablelow_smalltab_Normal",
+    "/Game/ZMESHES/ZMATERIALS/tablelow_smalltab_Roughness.tablelow_smalltab_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "tabmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 288,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tabmat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tabmat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tabmat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tabmat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tabmat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/tabmat.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6924AFA5-45908E43-19AE729E-CF710B47"
+    }
+  }
+}

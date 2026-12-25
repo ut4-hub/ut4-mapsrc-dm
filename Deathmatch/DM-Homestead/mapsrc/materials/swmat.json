@@ -1,0 +1,120 @@
+{
+  "name": "swmat",
+  "target": "/Game/ZMESHES/ZMATERIALS/swmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/swcratelow_cratedark_Roughness.swcratelow_cratedark_Roughness",
+    "/Game/ZMESHES/ZMATERIALS/swcratelow_cratewhite_BaseColor.swcratelow_cratewhite_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/swcratelow_cratewhite_Height.swcratelow_cratewhite_Height",
+    "/Game/ZMESHES/ZMATERIALS/swcratelow_cratewhite_Normal.swcratelow_cratewhite_Normal",
+    "/Game/ZMESHES/ZMATERIALS/swcratelow_cratewhite_Roughness.swcratelow_cratewhite_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "swmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'swmat:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/swmat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'swmat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/swmat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'swmat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/swmat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'swmat:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/swmat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'swmat:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/swmat.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DF6864BE-4F457DC1-CD87548E-84A00346"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "M_Steam_SubUV",
+  "target": "/Game/Effects/Materials/water/M_Steam_SubUV",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Water/T_Steam_subUV.T_Steam_subUV"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Steam_SubUV",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'M_Steam_SubUV:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/water/M_Steam_SubUV.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "A5C38CB3-49D82148-FBD6B8BC-1404F294"
+    }
+  }
+}

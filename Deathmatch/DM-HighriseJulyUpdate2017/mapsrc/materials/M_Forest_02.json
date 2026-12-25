@@ -1,0 +1,94 @@
+{
+  "name": "M_Forest_02",
+  "target": "/Game/Environment/Materials/M_Forest_02",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Environment/Textures/T_Forest_01.T_Forest_01",
+    "/Game/Environment/Textures/T_Forest_2_NM.T_Forest_2_NM",
+    "/Game/Environment/Textures/T_Forest_NM.T_Forest_NM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Forest_02",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forest_02:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Forest_02.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forest_02:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Forest_02.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forest_02:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Forest_02.3"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "AD85D2FD-479EF7B7-3C31E0B0-823CB0DD"
+    }
+  }
+}

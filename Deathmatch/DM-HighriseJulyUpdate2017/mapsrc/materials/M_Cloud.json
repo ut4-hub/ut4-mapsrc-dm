@@ -1,0 +1,100 @@
+{
+  "name": "M_Cloud",
+  "target": "/Game/Effects/Materials/Air/M_cloud",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Air/T_cloud_1.T_Cloud_1",
+    "/Game/Effects/Textures/Air/T_soft_smoke.T_soft_smoke"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Cloud",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Cloud:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_cloud.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Cloud:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_cloud.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Cloud:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_cloud.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cloud:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_cloud.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Cloud:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_cloud.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cloud:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_cloud.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cloud:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_cloud.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Cloud:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Air/M_cloud.3"
+        }
+      ],
+      "StateId": "25AD111A-4E946D4F-3D18279E-0E3A7DB5"
+    }
+  }
+}
