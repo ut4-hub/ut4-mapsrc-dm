@@ -1,0 +1,85 @@
+{
+  "name": "M_Outside_SeamBlend_MASTER2",
+  "target": "/Game/Maps/ConcreteCanyon_assets/M_Outside_SeamBlend_MASTER2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/ConcreteCanyon_assets/rock_basecolor.rock_basecolor",
+    "/Game/Maps/ConcreteCanyon_assets/rock_normal.rock_normal",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_D.T_ET_Dirt_Gravel_2_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_N.T_ET_Dirt_Gravel_2_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Outside_SeamBlend_MASTER2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Dirt'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Dirt"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Outside_SeamBlend_MASTER2:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/ConcreteCanyon_assets/M_Outside_SeamBlend_MASTER2.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Outside_SeamBlend_MASTER2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/ConcreteCanyon_assets/M_Outside_SeamBlend_MASTER2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Outside_SeamBlend_MASTER2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/ConcreteCanyon_assets/M_Outside_SeamBlend_MASTER2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Outside_SeamBlend_MASTER2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/ConcreteCanyon_assets/M_Outside_SeamBlend_MASTER2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Outside_SeamBlend_MASTER2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/ConcreteCanyon_assets/M_Outside_SeamBlend_MASTER2.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A3D48ADE-4520993C-291DC19B-95191AAA"
+    }
+  }
+}
