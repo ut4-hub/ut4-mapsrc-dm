@@ -1,0 +1,126 @@
+{
+  "name": "MI_Emissive_Tunnel_Light_01a",
+  "target": "/Game/Maps/DM-UnNamed/SubwayTunnels/MI_Emissive_Tunnel_Light_01a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-UnNamed/SubwayTunnels/TX_Glass_01a_ALB.TX_Glass_01a_ALB",
+    "/Game/Maps/DM-UnNamed/SubwayTunnels/TX_Glass_01a_NRM.TX_Glass_01a_NRM",
+    "/Game/Maps/DM-UnNamed/SubwayTunnels/TX_Glass_01a_RMA.TX_Glass_01a_RMA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Emissive_Tunnel_Light_01a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_Emissive_Headlights_01a'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/SubwayTunnels/MM_Emissive_Headlights_01a.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Radius of Inner Glow",
+          "ParameterValue": 0.59263,
+          "ExpressionGUID": "956B4463-42AC1FFC-7E176BA7-5CC5708D"
+        },
+        {
+          "ParameterName": "Transparency",
+          "ParameterValue": 0.889781,
+          "ExpressionGUID": "ADDD21DD-472E7F4F-53B6498C-C2718761"
+        },
+        {
+          "ParameterName": "Transparency Lerp A",
+          "ParameterValue": -0.023967,
+          "ExpressionGUID": "185BC0D8-4BD2BE7C-4B036D99-9C7ADB5B"
+        },
+        {
+          "ParameterName": "Transparency Lerp B",
+          "ParameterValue": 0.0885,
+          "ExpressionGUID": "CEFD6194-419953D5-F3A965A0-071B0707"
+        },
+        {
+          "ParameterName": "Trasnparency Fresnel Power",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "E07316B0-4230FF83-DDFCF2AD-BFF8D316"
+        },
+        {
+          "ParameterName": "Dirt Transparency",
+          "ParameterValue": 1.333845,
+          "ExpressionGUID": "10251E4B-4CDCD660-35D09CB4-B63ACF86"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Glass_01a_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/SubwayTunnels/TX_Glass_01a_ALB.0"
+          },
+          "ExpressionGUID": "923348BC-4B971766-F0C0039A-5C244993"
+        },
+        {
+          "ParameterName": "Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Glass_01a_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/SubwayTunnels/TX_Glass_01a_NRM.0"
+          },
+          "ExpressionGUID": "D42C1704-499D0695-B41EFF97-A2A74A0C"
+        },
+        {
+          "ParameterName": "RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Glass_01a_RMA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/SubwayTunnels/TX_Glass_01a_RMA.0"
+          },
+          "ExpressionGUID": "08FD35CE-4BCA00A6-519B5999-E7CD68D9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color 1",
+          "ParameterValue": {
+            "R": 15.0,
+            "G": 10.424406,
+            "B": 6.164999,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "6E69484B-44FB4EF9-74D82E8A-1516AFAE"
+        },
+        {
+          "ParameterName": "Normal Multi",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 5.0,
+            "B": 2.330238,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "78F8C3C8-454ACF10-16EF5A8C-75FFE672"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Albedo Texture?",
+        "value": true,
+        "overridden": true,
+        "guid": "3A4E75174AAACD73081830A2E226B963"
+      },
+      {
+        "name": "Use RMA Metal as Blocker?",
+        "value": true,
+        "overridden": true,
+        "guid": "6DF5520C4C97BE918FE8A9B201ED74E5"
+      }
+    ],
+    "componentMasks": []
+  }
+}

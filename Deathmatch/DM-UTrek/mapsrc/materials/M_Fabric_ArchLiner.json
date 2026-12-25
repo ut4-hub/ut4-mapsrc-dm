@@ -1,0 +1,316 @@
+{
+  "name": "M_Fabric_ArchLiner",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/Fabric/T_Fabric_ArchLiner_D.T_Fabric_ArchLiner_D",
+    "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Textures/Fabric/T_Fabric_ArchLiner_N.T_Fabric_ArchLiner_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fabric_ArchLiner",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_24",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_143",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Cloth",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ClearCoat": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bTangentSpaceNormal": false,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": -48,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fabric_ArchLiner:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fabric_ArchLiner:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fabric_ArchLiner:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fabric_ArchLiner:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fabric_ArchLiner:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Fabric_ArchLiner:MaterialExpressionStaticBoolParameter_189'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Fabric_ArchLiner:MaterialExpressionStaticBoolParameter_188'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fabric_ArchLiner:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fabric_ArchLiner:MaterialExpressionScalarParameter_57'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fabric_ArchLiner:MaterialExpressionMaterialFunctionCall_101'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Fabric_ArchLiner:MaterialExpressionStaticBoolParameter_219'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_Fabric_ArchLiner:MaterialExpressionStaticBoolParameter_218'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fabric_ArchLiner:MaterialExpressionScalarParameter_87'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Fabric_ArchLiner:MaterialExpressionScalarParameter_86'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Fabric_ArchLiner:MaterialExpressionTextureObjectParameter_37'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fabric_ArchLiner:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Fabric_ArchLiner:MaterialExpressionTextureSampleParameter2D_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Fabric_ArchLiner:MaterialExpressionTextureObjectParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fabric_ArchLiner:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Fabric/M_Fabric_ArchLiner.1"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "1F6C91CF-49B7C4B2-062A7C8C-D6360537",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTextures_Complex'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Texturing/WorldAlignedTextures_Complex.11"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "8433232C-42517FA8-71C049B1-220C05D4",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerpWithTwoHeightMaps'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerpWithTwoHeightMaps"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "41C27537-447DAADC-D2602197-5FAD156B"
+    }
+  }
+}

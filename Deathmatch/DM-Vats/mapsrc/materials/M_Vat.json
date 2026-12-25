@@ -1,0 +1,113 @@
+{
+  "name": "M_Vat",
+  "target": "/Game/N1kl8t/Materials/M_Vat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/ShockRifle/VFX/Textures/T_PlasmaNoise_A_02.T_PlasmaNoise_A_02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Vat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_45",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 432,
+      "EditorY": -256,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Vat:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/N1kl8t/Materials/M_Vat.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Vat:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/N1kl8t/Materials/M_Vat.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Vat:MaterialExpressionMaterialFunctionCall_19'",
+          "ObjectPath": "UnrealTournament/Content/N1kl8t/Materials/M_Vat.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Vat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/N1kl8t/Materials/M_Vat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Vat:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/N1kl8t/Materials/M_Vat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Vat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/N1kl8t/Materials/M_Vat.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B13187FB-428FA36D-120EA38E-5CFBC903",
+          "Function": {
+            "ObjectName": "MaterialFunction'RemapLDRtoHDR'",
+            "ObjectPath": "/Game/RestrictedAssets/Functions/RemapLDRtoHDR"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "741438E6-4A3FBFB0-E7A66AB7-3BC90151"
+    }
+  }
+}

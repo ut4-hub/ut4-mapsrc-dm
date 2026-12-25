@@ -1,0 +1,117 @@
+{
+  "name": "Trekpanel",
+  "target": "/Game/ZMESHES/ZMATERIALS/Trekpanel",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/trekpanellow_trekpanel_BaseColor.trekpanellow_trekpanel_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/trekpanellow_trekpanel_Height.trekpanellow_trekpanel_Height",
+    "/Game/ZMESHES/ZMATERIALS/trekpanellow_trekpanel_Normal.trekpanellow_trekpanel_Normal",
+    "/Game/ZMESHES/ZMATERIALS/trekpanellow_trekpanel_Roughness.trekpanellow_trekpanel_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Trekpanel",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Trekpanel:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Trekpanel.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Trekpanel:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Trekpanel.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Trekpanel:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Trekpanel.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Trekpanel:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Trekpanel.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "48B02BFD-4460783E-66E7AEAA-E536226F"
+    }
+  }
+}

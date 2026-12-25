@@ -1,0 +1,129 @@
+{
+  "name": "trekrock",
+  "target": "/Game/ZMESHES/ZMATERIALS/trekrock",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AL2/Textures/DetailNormals/T_Detail_01_N.T_Detail_01_N",
+    "/Game/AL2/Textures/Tileables/T_Soil_03_N.T_Soil_03_N",
+    "/Game/ZMESHES/ZMATERIALS/trekrocklow_trekrock_BaseColor.trekrocklow_trekrock_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/trekrocklow_trekrock_Height.trekrocklow_trekrock_Height",
+    "/Game/ZMESHES/ZMATERIALS/trekrocklow_trekrock_Normal.trekrocklow_trekrock_Normal",
+    "/Game/ZMESHES/ZMATERIALS/trekrocklow_trekrock_Roughness.trekrocklow_trekrock_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "trekrock",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'trekrock:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trekrock.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'trekrock:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trekrock.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'trekrock:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trekrock.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'trekrock:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trekrock.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'trekrock:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trekrock.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'trekrock:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trekrock.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'trekrock:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trekrock.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "4EB8CF0E-4472F327-1772C48B-FA7F6FF7",
+          "Function": {
+            "ObjectName": "MaterialFunction'DetailTexturing'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/DetailTexturing.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "65F8233E-424AFD5A-595E009C-29445A01"
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "name": "General_Master_Mat",
+  "target": "/Game/Materials/MasterMaterials/General_Master_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Textures/DetailNormalMap1.DetailNormalMap1",
+    "/Game/Textures/WoodDiffuse.WoodDiffuse",
+    "/Game/Textures/WoodNormals.WoodNormals",
+    "/Game/Textures/WoodRoughness.WoodRoughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "General_Master_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'General_Master_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'General_Master_Mat:MaterialExpressionStaticComponentMaskParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'General_Master_Mat:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'General_Master_Mat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'General_Master_Mat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'General_Master_Mat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'General_Master_Mat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'General_Master_Mat:MaterialExpressionVectorParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.19"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'General_Master_Mat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'General_Master_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'General_Master_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'General_Master_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'General_Master_Mat:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.7"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'General_Master_Mat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'General_Master_Mat:MaterialExpressionStaticComponentMaskParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'General_Master_Mat:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'General_Master_Mat:MaterialExpressionStaticComponentMaskParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'General_Master_Mat:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'General_Master_Mat:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.18"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "58C0C758-44272E50-19A55B9A-8BC4521D"
+    }
+  }
+}

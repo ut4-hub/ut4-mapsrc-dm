@@ -1,0 +1,71 @@
+{
+  "name": "M_smoke_subUV1",
+  "target": "/Game/SciFi_Ind_LK/Maps/Sample_Scene/Used_Particles/M_smoke_subUV1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Ind_LK/Maps/Sample_Scene/Used_Particles/T_Smoke_SubUV1.T_Smoke_SubUV1",
+    "/Game/SciFi_Ind_LK/Maps/Sample_Scene/Used_Particles/T_Smoke_Tiled_D1.T_Smoke_Tiled_D1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_smoke_subUV1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 3.0,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_smoke_subUV1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Maps/Sample_Scene/Used_Particles/M_smoke_subUV1.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_smoke_subUV1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Maps/Sample_Scene/Used_Particles/M_smoke_subUV1.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "13BA626D-4FF64107-8629C6AC-EEEBB32C"
+    }
+  }
+}

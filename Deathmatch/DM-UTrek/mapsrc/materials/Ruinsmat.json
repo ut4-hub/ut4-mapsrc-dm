@@ -1,0 +1,102 @@
+{
+  "name": "Ruinsmat",
+  "target": "/Game/ZMESHES/ZMATERIALS/Ruinsmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/ruinzlow_ruinz_BaseColor.ruinzlow_ruinz_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/ruinzlow_ruinz_Height.ruinzlow_ruinz_Height",
+    "/Game/ZMESHES/ZMATERIALS/ruinzlow_ruinz_Normal.ruinzlow_ruinz_Normal",
+    "/Game/ZMESHES/ZMATERIALS/ruinzlow_ruinz_Roughness.ruinzlow_ruinz_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Ruinsmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ruinsmat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Ruinsmat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ruinsmat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Ruinsmat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ruinsmat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Ruinsmat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ruinsmat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/Ruinsmat.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F8C78E0C-4D0A2BA8-28284882-59CDC032"
+    }
+  }
+}

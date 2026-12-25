@@ -1,0 +1,150 @@
+{
+  "name": "ExpandedSteelFencingRusty_basecolor_Mat",
+  "target": "/Game/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Turbine-UT99/Textures/ExpandedSteelFencingRusty_basecolor.ExpandedSteelFencingRusty_basecolor",
+    "/Game/Maps/DM-Turbine-UT99/Textures/ExpandedSteelFencingRusty_mrao.ExpandedSteelFencingRusty_mrao",
+    "/Game/Maps/DM-Turbine-UT99/Textures/ExpandedSteelFencingRusty_normal.ExpandedSteelFencingRusty_normal",
+    "/Game/Maps/DM-Turbine-UT99/Textures/ExpandedSteelFencingRusty_opacity.ExpandedSteelFencingRusty_opacity"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ExpandedSteelFencingRusty_basecolor_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ExpandedSteelFencingRusty_basecolor_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ExpandedSteelFencingRusty_basecolor_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ExpandedSteelFencingRusty_basecolor_Mat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ExpandedSteelFencingRusty_basecolor_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ExpandedSteelFencingRusty_basecolor_Mat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ExpandedSteelFencingRusty_basecolor_Mat:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ExpandedSteelFencingRusty_basecolor_Mat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ExpandedSteelFencingRusty_basecolor_Mat:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ExpandedSteelFencingRusty_basecolor_Mat.2"
+        },
+        null
+      ],
+      "StateId": "64924E35-4AA6FFC8-9358AEB6-D3E173ED"
+    }
+  }
+}

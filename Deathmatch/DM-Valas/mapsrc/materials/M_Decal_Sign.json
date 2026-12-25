@@ -1,0 +1,148 @@
+{
+  "name": "M_Decal_Sign",
+  "target": "/Game/_Polar/M_Decal_Sign",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Polar/T_Decal_SPEC.T_Decal_SPEC",
+    "/Game/_Polar/T_Decal_Warnings_D.T_Decal_Warnings_D",
+    "/Game/_Polar/T_Decal_Warnings_M.T_Decal_Warnings_M",
+    "/Game/_Polar/T_Decal_Wave_N.T_Decal_Wave_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Sign",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 1024,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Sign:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Decal_Sign:MaterialExpressionStaticComponentMaskParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Sign:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal_Sign:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Decal_Sign:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Decal_Sign:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Sign:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Sign:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/M_Decal_Sign.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DC42A1DE-459B707E-40136F8A-4E535F17"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "name": "M_WindowGlass",
+  "target": "/Game/_Kir/M_WindowGlass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Kir/T_Window_N.T_Window_N",
+    "/Game/_Kir/T_Window_RMH.T_Window_RMH",
+    "/Game/_Kir/T_WindowGlass_D.T_WindowGlass_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WindowGlass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_SurfacePerPixelLighting",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WindowGlass:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WindowGlass:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_WindowGlass:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WindowGlass:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowGlass:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C59AC4A6-497CA2AE-04591FB5-14C22F37"
+    }
+  }
+}

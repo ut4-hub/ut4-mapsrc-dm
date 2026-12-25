@@ -1,0 +1,125 @@
+{
+  "name": "MI_Tunnel_Light_01a",
+  "target": "/Game/Maps/DM-UnNamed/SubwayTunnels/MI_Tunnel_Light_01a",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-UnNamed/SubwayTunnels/TX_Light_04a_ALB.TX_Light_04a_ALB",
+    "/Game/Maps/DM-UnNamed/SubwayTunnels/TX_Light_04a_NRM.TX_Light_04a_NRM",
+    "/Game/Maps/DM-UnNamed/SubwayTunnels/TX_Light_04a_RMA.TX_Light_04a_RMA"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Tunnel_Light_01a",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'MM_Material_01a'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/SubwayTunnels/MM_Material_01a.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness Power",
+          "ParameterValue": 0.745778,
+          "ExpressionGUID": "4931104F-412599A2-3B9660B7-9E7101B4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Light_04a_ALB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/SubwayTunnels/TX_Light_04a_ALB.0"
+          },
+          "ExpressionGUID": "8DB446DF-4A267BB3-F3ECE399-1295D484"
+        },
+        {
+          "ParameterName": "RMA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Light_04a_RMA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/SubwayTunnels/TX_Light_04a_RMA.0"
+          },
+          "ExpressionGUID": "EF93E320-4596CC6C-3CDB09A6-438B5F4B"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'TX_Light_04a_NRM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/SubwayTunnels/TX_Light_04a_NRM.0"
+          },
+          "ExpressionGUID": "25E33CE3-416ABE5A-07E5F3AF-F4DDB31C"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Emissive Color Multi",
+          "ParameterValue": {
+            "R": 3.0,
+            "G": 2.389773,
+            "B": 1.664999,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "2DBC7374-4F840961-C3532ABD-345C4CFC"
+        },
+        {
+          "ParameterName": "Lighmass Replace Tint",
+          "ParameterValue": {
+            "R": 15.0,
+            "G": 12.645069,
+            "B": 8.96867,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "F3D2AB5D-41D7D78B-492EC6A6-79144450"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Albedo Map?",
+        "value": true,
+        "overridden": true,
+        "guid": "04FE2202429CDFBBB4E74FBD8193E3CA"
+      },
+      {
+        "name": "Ambient Occlusion?",
+        "value": true,
+        "overridden": true,
+        "guid": "F9181B734454825B6563FDA22E407EAA"
+      },
+      {
+        "name": "Contribute AO to Specular?",
+        "value": true,
+        "overridden": true,
+        "guid": "689BBCEC47CB16025A3DE99D06758D3C"
+      },
+      {
+        "name": "Emissive?",
+        "value": true,
+        "overridden": true,
+        "guid": "F593AC2145B55FC6F880D3833ADE5328"
+      },
+      {
+        "name": "Metalness Map?",
+        "value": true,
+        "overridden": true,
+        "guid": "5EE14B8F4C3614E44373DE8DF5F649E2"
+      },
+      {
+        "name": "Roughness Map?",
+        "value": true,
+        "overridden": true,
+        "guid": "4AC52F5D45EFB19E4BD496A570FA9246"
+      }
+    ],
+    "componentMasks": []
+  }
+}

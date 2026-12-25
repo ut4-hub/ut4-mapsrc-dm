@@ -1,0 +1,328 @@
+{
+  "name": "M_SnowRock",
+  "target": "/Game/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AL2/Meshes/Rock/DryRock/Textures/T_DryRock_01_N.T_DryRock_01_N",
+    "/Game/AL2/Textures/Tileables/T_Rock_04_A.T_Rock_04_A",
+    "/Game/AL2/Textures/Tileables/T_Rock_04_N.T_Rock_04_N",
+    "/Game/AL2/Textures/Tileables/T_Snow_01_A.T_Snow_01_A",
+    "/Game/AL2/Textures/Tileables/T_Snow_01_N.T_Snow_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SnowRock",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_19",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "bEnableAdaptiveTessellation": false,
+      "EditorX": 704,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SnowRock:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.17"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SnowRock:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SnowRock:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SnowRock:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SnowRock:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SnowRock:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SnowRock:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SnowRock:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SnowRock:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SnowRock:MaterialExpressionTextureSampleParameter2D_25'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_SnowRock:MaterialExpressionTextureSampleParameter2D_24'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.16"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_SnowRock:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SnowRock:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SnowRock:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowRock:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Meshes/Rock/SnowRock/Materials/M_SnowRock.9"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "25CE17C7-44EEF735-3716C88E-F0C02E73"
+    }
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "name": "M_Column",
+  "target": "/Game/_Valas/M_Column",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Valas/T_column_AO.T_Column_AO",
+    "/Game/_Valas/T_column_BC.T_Column_BC",
+    "/Game/_Valas/T_column_N.T_Column_N",
+    "/Game/_Valas/T_column_RO.T_Column_RO"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Column",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Barrel'",
+        "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "BF05F6AE-4494F65B-E23FBFBA-14A920AB"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.9,
+          "ExpressionGUID": "39796C28-40193B2E-DD44E886-B059D1D4"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Column_BC'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_column_BC.0"
+          },
+          "ExpressionGUID": "266FFE84-495A5873-229B2CBB-77912052"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Column_BC'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_column_BC.0"
+          },
+          "ExpressionGUID": "2F7A0714-404D4435-A1E9A389-81A80DB7"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Column_N'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_column_N.0"
+          },
+          "ExpressionGUID": "4F19D455-491008E3-021620A7-8B1408C4"
+        },
+        {
+          "ParameterName": "Occlusion",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Column_AO'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_column_AO.0"
+          },
+          "ExpressionGUID": "75D2B292-438E62F2-B1796AA6-3D18AF13"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Column_RO'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_column_RO.0"
+          },
+          "ExpressionGUID": "0EF23146-41C84C67-769553B5-765A8853"
+        }
+      ]
+    }
+  }
+}

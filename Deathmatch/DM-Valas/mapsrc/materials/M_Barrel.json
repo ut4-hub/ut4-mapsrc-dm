@@ -1,0 +1,381 @@
+{
+  "name": "M_Barrel",
+  "target": "/Game/_Valas/M_Barrel",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Akar/T_Patina_Metal_D.T_Patina_Metal_D",
+    "/Game/_Akar/T_Patina_Metal_N.T_Patina_Metal_N",
+    "/Game/_Kir/T_MetalRust_ALB.T_MetalRust_ALB",
+    "/Game/_Kir/T_MetalRust_N.T_MetalRust_N",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail",
+    "/Game/_Valas/T_barrel_AO.T_Barrel_AO",
+    "/Game/_Valas/T_barrel_BC.T_Barrel_BC",
+    "/Game/_Valas/T_barrel_M.T_Barrel_M",
+    "/Game/_Valas/T_barrel_N.T_Barrel_N",
+    "/Game/_Valas/T_barrel_RO.T_Barrel_RO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Barrel",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1280,
+      "EditorY": 256,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.33"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Barrel:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Barrel:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Barrel:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Barrel:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Barrel:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Barrel:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.24"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Barrel:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Barrel:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Barrel:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.10"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2CF125FC-49392DD4-351A27B8-03D0AA70"
+    }
+  }
+}

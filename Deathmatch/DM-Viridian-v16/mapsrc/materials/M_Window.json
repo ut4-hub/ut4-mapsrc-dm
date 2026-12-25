@@ -1,0 +1,104 @@
+{
+  "name": "M_Window",
+  "target": "/Game/Assets/Materials/M_Window",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Assets/Textures/T_Window_D.T_Window_D",
+    "/Game/Assets/Textures/T_Window_N.T_Window_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Window",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Window:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Window.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Window:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Window.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Window:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Window.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Window:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Window.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Window:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Assets/Materials/M_Window.5"
+        },
+        null
+      ],
+      "StateId": "9C112B62-4CC9605E-FA230C97-B35F8F01"
+    }
+  }
+}

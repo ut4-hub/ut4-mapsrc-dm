@@ -1,0 +1,110 @@
+{
+  "name": "M_wall_cancrete",
+  "target": "/Game/Bunker/Materials/M_wall_cancrete",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Bunker/Textures/T_wall_concrete_AO.T_wall_concrete_AO",
+    "/Game/Bunker/Textures/T_wall_concrete_BC.T_wall_concrete_BC",
+    "/Game/Bunker/Textures/T_wall_concrete_N.T_wall_concrete_N",
+    "/Game/Bunker/Textures/T_wall_concrete_RO.T_wall_concrete_RO"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_wall_cancrete",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_126",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_125",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_wall_cancrete:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_wall_cancrete.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_wall_cancrete:MaterialExpressionTextureSample_126'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_wall_cancrete.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_wall_cancrete:MaterialExpressionTextureSample_125'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_wall_cancrete.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_wall_cancrete:MaterialExpressionTextureSample_127'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_wall_cancrete.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wall_cancrete:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_wall_cancrete.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_wall_cancrete:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Bunker/Materials/M_wall_cancrete.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6019A733-459FA7E3-C21E149D-FD0E56B4"
+    }
+  }
+}

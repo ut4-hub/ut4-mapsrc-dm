@@ -1,0 +1,117 @@
+{
+  "name": "M_PhayderCorp",
+  "target": "/Game/_Valas/M_PhayderCorp",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Akar/T_Metal_Black_D.T_Metal_Black_D",
+    "/Game/_Akar/T_Patina_Metal_D.T_Patina_Metal_D",
+    "/Game/_Valas/T_Microdetail_M.T_Microdetail_M",
+    "/Game/_Valas/T_PhayderCorp.T_PhayderCorp"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PhayderCorp",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 384,
+      "EditorY": 256,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PhayderCorp:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_PhayderCorp.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PhayderCorp:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_PhayderCorp.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PhayderCorp:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_PhayderCorp.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PhayderCorp:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_PhayderCorp.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_PhayderCorp:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_PhayderCorp.4"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "77F558AE-4F19BA41-C1EAEDAB-CFCEED09"
+    }
+  }
+}

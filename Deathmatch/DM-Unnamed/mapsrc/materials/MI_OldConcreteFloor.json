@@ -1,0 +1,86 @@
+{
+  "name": "MI_OldConcreteFloor",
+  "target": "/Game/Maps/DM-UnNamed/MI_OldConcreteFloor",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-UnNamed/Textures/T_OldConcreteFloor_BC.T_OldConcreteFloor_BC",
+    "/Game/Maps/DM-UnNamed/Textures/T_OldConcreteFloor_N.T_OldConcreteFloor_N",
+    "/Game/Maps/DM-UnNamed/Textures/T_OldConcreteFloor_ORM.T_OldConcreteFloor_ORM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_OldConcreteFloor",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_DefaultMaterial_ORM'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/M_DefaultMaterial_ORM.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "C028B17E-4EAE0E0C-7A6763A8-A7F1FEB7"
+        },
+        {
+          "ParameterName": "Albedo Tint Intensity",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "0B261F19-4C4E62F6-55297C89-DDE79E6D"
+        },
+        {
+          "ParameterName": "baseColor_brightness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "4C4FB701-454CA1DB-347FB9B7-7069BF8A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_OldConcreteFloor_BC'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/Textures/T_OldConcreteFloor_BC.0"
+          },
+          "ExpressionGUID": "027704A8-4A65686A-3085A3B2-B43406BA"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_OldConcreteFloor_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/Textures/T_OldConcreteFloor_N.0"
+          },
+          "ExpressionGUID": "02375DEB-49BDB245-4423428A-D0D4BFBF"
+        },
+        {
+          "ParameterName": "ORM",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_OldConcreteFloor_ORM'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/Textures/T_OldConcreteFloor_ORM.0"
+          },
+          "ExpressionGUID": "F23175A6-4869FDB1-BA83D58B-5BADB394"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Albedo Tint",
+          "ParameterValue": {
+            "R": 0.112612,
+            "G": 0.237094,
+            "B": 0.329167,
+            "A": 1.0,
+            "Hex": "5E869B"
+          },
+          "ExpressionGUID": "1B3A7949-44307806-5311AFBF-9FA81842"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "holodeckmat",
+  "target": "/Game/ZMESHES/ZMATERIALS/holodeckmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/holodeckdoorwaylow_holoentrance_BaseColor.holodeckdoorwaylow_holoentrance_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/holodeckdoorwaylow_holoentrance_Height.holodeckdoorwaylow_holoentrance_Height",
+    "/Game/ZMESHES/ZMATERIALS/holodeckdoorwaylow_holoentrance_Normal.holodeckdoorwaylow_holoentrance_Normal",
+    "/Game/ZMESHES/ZMATERIALS/holodeckdoorwaylow_holoentrance_Roughness.holodeckdoorwaylow_holoentrance_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "holodeckmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'holodeckmat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/holodeckmat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'holodeckmat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/holodeckmat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'holodeckmat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/holodeckmat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'holodeckmat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/holodeckmat.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4F21453E-47E73137-8E97C6B1-BF03BFDE"
+    }
+  }
+}

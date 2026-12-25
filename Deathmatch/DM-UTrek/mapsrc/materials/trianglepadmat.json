@@ -1,0 +1,104 @@
+{
+  "name": "trianglepadmat",
+  "target": "/Game/ZMESHES/ZMATERIALS/trianglepadmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/trianglepadlow_SYMBOLTREK_BaseColor.trianglepadlow_SYMBOLTREK_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/trianglepadlow_SYMBOLTREK_Height.trianglepadlow_SYMBOLTREK_Height",
+    "/Game/ZMESHES/ZMATERIALS/trianglepadlow_SYMBOLTREK_Normal.trianglepadlow_SYMBOLTREK_Normal",
+    "/Game/ZMESHES/ZMATERIALS/trianglepadlow_SYMBOLTREK_Roughness.trianglepadlow_SYMBOLTREK_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "trianglepadmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 240,
+      "EditorY": 32,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'trianglepadmat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trianglepadmat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'trianglepadmat:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trianglepadmat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'trianglepadmat:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trianglepadmat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'trianglepadmat:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/trianglepadmat.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "759F5802-447E83A5-9BF75485-303DA3EE"
+    }
+  }
+}

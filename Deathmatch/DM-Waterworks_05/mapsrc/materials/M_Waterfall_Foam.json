@@ -1,0 +1,97 @@
+{
+  "name": "M_Waterfall_Foam",
+  "target": "/Game/watermaterials/Materials/M_Waterfall_Foam",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/WaterMaterials/Textures/T_Waterfall_Foam.T_Waterfall_Foam"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Waterfall_Foam",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_151",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "EditorX": 160,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Waterfall_Foam:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/watermaterials/Materials/M_Waterfall_Foam.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Waterfall_Foam:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/watermaterials/Materials/M_Waterfall_Foam.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Waterfall_Foam:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/watermaterials/Materials/M_Waterfall_Foam.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Waterfall_Foam:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/watermaterials/Materials/M_Waterfall_Foam.1"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E418F812-48A32B77-3A21EA9F-192E6EFA"
+    }
+  }
+}

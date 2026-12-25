@@ -1,0 +1,111 @@
+{
+  "name": "DoorFrame_MatInst",
+  "target": "/Game/Materials/DoorFrame_MatInst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Textures/DoorFrame_D.DoorFrame_D",
+    "/Game/Textures/DoorFrame_M.DoorFrame_M",
+    "/Game/Textures/DoorFrame_N.DoorFrame_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "DoorFrame_MatInst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'General_Master_Mat'",
+        "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Power",
+          "ParameterValue": 17.469059,
+          "ExpressionGUID": "718F5342-4DAEDA7C-4BA8758A-3F27050A"
+        },
+        {
+          "ParameterName": "Metallic Multiplier",
+          "ParameterValue": 0.44197637,
+          "ExpressionGUID": "5384F900-4FCE29B5-9DF45E9D-828D0C85"
+        },
+        {
+          "ParameterName": "Roughness Lerp 1",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "62874B6A-40ACB1D5-0878018C-D7C82623"
+        },
+        {
+          "ParameterName": "Roughness Lerp 2",
+          "ParameterValue": 1.2,
+          "ExpressionGUID": "90F16AA6-44B45935-1F0EC7A2-8D046D96"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tiling Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DoorFrame_D'",
+            "ObjectPath": "UnrealTournament/Content/Textures/DoorFrame_D.0"
+          },
+          "ExpressionGUID": "93C9E1EB-459C8E9D-270CF3AD-67A56EFF"
+        },
+        {
+          "ParameterName": "Normal_Map_Input",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DoorFrame_N'",
+            "ObjectPath": "UnrealTournament/Content/Textures/DoorFrame_N.0"
+          },
+          "ExpressionGUID": "09324BDA-4E5C26DC-EA25CA80-2C00ABD5"
+        },
+        {
+          "ParameterName": "Roughness Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DoorFrame_M'",
+            "ObjectPath": "UnrealTournament/Content/Textures/DoorFrame_M.0"
+          },
+          "ExpressionGUID": "03A903E2-4B23BE64-2F93F9B2-7C6CD1B5"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "EmissiveColour",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.047432,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "FF3D00"
+          },
+          "ExpressionGUID": "D3FECEB2-4E1548EE-3D004DBF-FDFB7DCF"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Lerp Input Mask",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "31C493B44A58F4843E6216926F4312C0"
+      },
+      {
+        "name": "Merge Map Channel Selection",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "15E474984F036293CF0D3992253F1E24"
+      }
+    ]
+  }
+}

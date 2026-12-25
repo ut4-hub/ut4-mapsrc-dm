@@ -1,0 +1,78 @@
+{
+  "name": "stripes",
+  "target": "/Game/stripes",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Haz_2.T_Haz_2",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Haz_Stripes.T_Haz_Stripes"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "stripes",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "MaterialDecalResponse": "MDR_ColorRoughness",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 368,
+      "EditorY": 144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stripes:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/stripes.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'stripes:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/stripes.2"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DC5C2616-4F26202A-019EECAF-FE08B967"
+    }
+  }
+}

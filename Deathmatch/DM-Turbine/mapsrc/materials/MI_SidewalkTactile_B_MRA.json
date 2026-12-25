@@ -1,0 +1,73 @@
+{
+  "name": "MI_SidewalkTactile_B_MRA",
+  "target": "/Game/Maps/DM-Turbine-UT99/MI_SidewalkTactile_B_MRA",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Turbine-UT99/Textures/sbytdxp_8K_Albedo.sbytdxp_8K_Albedo",
+    "/Game/Maps/DM-Turbine-UT99/Textures/sbytdxp_8K_MRA.sbytdxp_8K_MRA",
+    "/Game/Maps/DM-Turbine-UT99/Textures/sbytdxp_8K_Normal.sbytdxp_8K_Normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_SidewalkTactile_B_MRA",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Rubber'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Rubber"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_DefaultMaterial_MRA'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_DefaultMaterial_MRA.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Albedo Tint Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0B261F19-4C4E62F6-55297C89-DDE79E6D"
+        },
+        {
+          "ParameterName": "Roughness Intensity",
+          "ParameterValue": 6.873502,
+          "ExpressionGUID": "9CF9F776-47DAA8B7-388CF0BA-71E94BA8"
+        },
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0192D369-4EDF880A-74F25699-0F428424"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Albedo",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'sbytdxp_8K_Albedo'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/Textures/sbytdxp_8K_Albedo.0"
+          },
+          "ExpressionGUID": "027704A8-4A65686A-3085A3B2-B43406BA"
+        },
+        {
+          "ParameterName": "MRA",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'sbytdxp_8K_MRA'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/Textures/sbytdxp_8K_MRA.0"
+          },
+          "ExpressionGUID": "F23175A6-4869FDB1-BA83D58B-5BADB394"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'sbytdxp_8K_Normal'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/Textures/sbytdxp_8K_Normal.0"
+          },
+          "ExpressionGUID": "02375DEB-49BDB245-4423428A-D0D4BFBF"
+        }
+      ]
+    }
+  }
+}

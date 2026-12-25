@@ -1,0 +1,105 @@
+{
+  "name": "Floormaterial_orig",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/HDRI/Floormaterial_orig",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_M.T_Floor_Panels_02_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_N.T_Floor_Panels_02_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_02_D.T_Metal_02_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Floormaterial_orig",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'Metal_Floor'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/HDRI/Metal_Floor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Bolts Roughness",
+          "ParameterValue": 0.2,
+          "ExpressionGUID": "A4653D75-4FD17E08-E0B77B85-AA9CA3A1"
+        },
+        {
+          "ParameterName": "DiffuseMultiplier",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "1E1C489C-4B43C085-BC514AAA-E11A9236"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "10E8CC7D-48525B09-1AD8E5A6-43176AE8"
+        },
+        {
+          "ParameterName": "Roughness MAX",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "0452FA19-4333943A-B5AE1C97-B0D471B7"
+        },
+        {
+          "ParameterName": "Roughness MIN",
+          "ParameterValue": 0.02,
+          "ExpressionGUID": "DB36074F-43E8F6CE-1B65439D-871A8577"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_02_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_02_D"
+          },
+          "ExpressionGUID": "EDB9094D-44053C57-F42709B7-E4451524"
+        },
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor_Panels_02_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_N"
+          },
+          "ExpressionGUID": "4647B684-4E586BBE-B83CCB8E-0FB089FD"
+        },
+        {
+          "ParameterName": "Main Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "4C896BD0-46F772DA-82CC4482-BEABBD0D"
+        },
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Floor_Panels_02_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_M"
+          },
+          "ExpressionGUID": "30F948D3-4282BBD1-EEA9A791-E0285939"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Color 2",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "39FE24EB-44829E55-03B35D84-532E9F0B"
+        }
+      ]
+    }
+  }
+}

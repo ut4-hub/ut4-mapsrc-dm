@@ -1,0 +1,69 @@
+{
+  "name": "M_FogPlane02",
+  "target": "/Game/InfinityBladeEffects/Effects/FX/M_FogPlane02",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeEffects/Effects/FX/T_FogPlane01.T_FogPlane01",
+    "/Game/InfinityBladeEffects/Effects/FX/T_FogPlane01_Clouds2.T_FogPlane01_Clouds2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FogPlane02",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithMeshParticles": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FogPlane02:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/FX/M_FogPlane02.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FogPlane02:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeEffects/Effects/FX/M_FogPlane02.1"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "85C8C283-4B45A2D5-420606B1-BBA5118A"
+    }
+  }
+}

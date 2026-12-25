@@ -1,0 +1,58 @@
+{
+  "name": "SCF_DECALS_1",
+  "target": "/Game/SciFi_Ind_LK/Materials/Decals/SCF_DECALS_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Ind_LK/Textures/Decals/SCF_DECALS_1.SCF_DECALS_1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SCF_DECALS_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_Color",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_DECALS_1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/Decals/SCF_DECALS_1.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "34769A8D-4D41D2EC-6D9238B3-A05DA257"
+    }
+  }
+}

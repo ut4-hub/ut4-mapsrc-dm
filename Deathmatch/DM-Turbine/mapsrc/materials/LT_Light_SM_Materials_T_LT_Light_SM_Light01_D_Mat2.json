@@ -1,0 +1,137 @@
+{
+  "name": "LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2",
+  "target": "/Game/Maps/DM-Turbine-UT99/LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Turbine-UT99/Textures/LT_Light_SM_Materials_T_LT_Light_SM_Light01_D.LT_Light_SM_Materials_T_LT_Light_SM_Light01_D",
+    "/Game/Maps/DM-Turbine-UT99/Textures/LT_Light_SM_Materials_T_LT_Light_SM_Light01_E.LT_Light_SM_Materials_T_LT_Light_SM_Light01_E",
+    "/Game/Maps/DM-Turbine-UT99/Textures/LT_Light_SM_Materials_T_LT_Light_SM_Light01_N.LT_Light_SM_Materials_T_LT_Light_SM_Light01_N",
+    "/Game/Maps/DM-Turbine-UT99/Textures/UN_DetailTex_Crackle3_N.UN_DetailTex_Crackle3_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Energy'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Energy"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_35",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/LT_Light_SM_Materials_T_LT_Light_SM_Light01_D_Mat2.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EE35F520-4C4F6C12-E52FEF9A-F60B7D56"
+    }
+  }
+}

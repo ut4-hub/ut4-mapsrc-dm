@@ -1,0 +1,72 @@
+{
+  "name": "M_Pipe",
+  "target": "/Game/_Valas/M_Pipe",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Valas/T_Pipe_AO.T_Pipe_AO",
+    "/Game/_Valas/T_pipe_BC.T_Pipe_BC",
+    "/Game/_Valas/T_Pipe_M.T_Pipe_M",
+    "/Game/_Valas/T_pipe_N.T_Pipe_N",
+    "/Game/_Valas/T_Pipe_RO.T_Pipe_RO"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Pipe",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Barrel'",
+        "ObjectPath": "UnrealTournament/Content/_Valas/M_Barrel.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pipe_BC'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_pipe_BC.0"
+          },
+          "ExpressionGUID": "266FFE84-495A5873-229B2CBB-77912052"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pipe_M'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_Pipe_M.0"
+          },
+          "ExpressionGUID": "2F7A0714-404D4435-A1E9A389-81A80DB7"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pipe_N'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_pipe_N.0"
+          },
+          "ExpressionGUID": "4F19D455-491008E3-021620A7-8B1408C4"
+        },
+        {
+          "ParameterName": "Occlusion",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pipe_AO'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_Pipe_AO.0"
+          },
+          "ExpressionGUID": "75D2B292-438E62F2-B1796AA6-3D18AF13"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Pipe_RO'",
+            "ObjectPath": "UnrealTournament/Content/_Valas/T_Pipe_RO.0"
+          },
+          "ExpressionGUID": "0EF23146-41C84C67-769553B5-765A8853"
+        }
+      ]
+    }
+  }
+}

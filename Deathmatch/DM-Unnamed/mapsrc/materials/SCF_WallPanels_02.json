@@ -1,0 +1,128 @@
+{
+  "name": "SCF_WallPanels_02",
+  "target": "/Game/SciFi_Ind_LK/Materials/SCF_WallPanels_02",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Ind_LK/Textures/SCF_WallPanels_02_AO.SCF_WallPanels_02_AO",
+    "/Game/SciFi_Ind_LK/Textures/SCF_WallPanels_02_COL.SCF_WallPanels_02_COL",
+    "/Game/SciFi_Ind_LK/Textures/SCF_WallPanels_02_MET.SCF_WallPanels_02_MET",
+    "/Game/SciFi_Ind_LK/Textures/SCF_WallPanels_02_NRM.SCF_WallPanels_02_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SCF_WallPanels_02",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_47",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_47",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_9",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_45",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_WallPanels_02:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_WallPanels_02.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_WallPanels_02:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_WallPanels_02.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_WallPanels_02:MaterialExpressionTextureSample_46'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_WallPanels_02.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_WallPanels_02:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_WallPanels_02.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SCF_WallPanels_02:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_WallPanels_02.1"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EE241313-46E9B517-D1553781-755E7565"
+    }
+  }
+}

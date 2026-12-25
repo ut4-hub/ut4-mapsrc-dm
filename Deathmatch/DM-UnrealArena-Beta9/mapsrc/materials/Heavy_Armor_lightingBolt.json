@@ -1,0 +1,55 @@
+{
+  "name": "Heavy_Armor_lightingBolt",
+  "target": "/Game/RestrictedAssets/Pickups/Armor/Assets/Heavy_Armor_lightingBolt",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Character/T_PlasmaCoils_01.T_PlasmaCoils_01",
+    "/Game/RestrictedAssets/Effects/Textures/Noise/T_TilingNoise12.T_TilingNoise12"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Heavy_Armor_lightingBolt",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Heavy_Armor_lightingBolt:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Armor/Assets/Heavy_Armor_lightingBolt.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Heavy_Armor_lightingBolt:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Pickups/Armor/Assets/Heavy_Armor_lightingBolt.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "266560FC-46BE618B-2CEA808B-14C2B556"
+    }
+  }
+}

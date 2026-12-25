@@ -1,0 +1,64 @@
+{
+  "name": "M_Glass",
+  "target": "/Game/_Valas/M_Glass",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Kir/T_Window2_N.T_Window2_N",
+    "/Game/_Kir/T_Window2_RMH.T_Window2_RMH",
+    "/Game/_Kir/T_WindowGlass2_D.T_WindowGlass2_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Glass",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_WindowGlass'",
+        "ObjectPath": "UnrealTournament/Content/_Kir/M_WindowGlass.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Glass Opacity",
+          "ParameterValue": 0.25,
+          "ExpressionGUID": "4BEA42EF-4CD3E7F3-C228A0A9-21A241E1"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D48B1B30-4C2F918B-6AEF7FA2-38D72837"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WindowGlass2_D'",
+            "ObjectPath": "UnrealTournament/Content/_Kir/T_WindowGlass2_D.0"
+          },
+          "ExpressionGUID": "5DDB12C1-42EBF92C-1D493595-5D2896C5"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Window2_N'",
+            "ObjectPath": "UnrealTournament/Content/_Kir/T_Window2_N.0"
+          },
+          "ExpressionGUID": "F2831EFF-4C2960B8-D35526B3-A4EC75AF"
+        },
+        {
+          "ParameterName": "RMH",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Window2_RMH'",
+            "ObjectPath": "UnrealTournament/Content/_Kir/T_Window2_RMH.0"
+          },
+          "ExpressionGUID": "B0C12AAC-46375BA2-5F725E9B-B9631EBC"
+        }
+      ]
+    }
+  }
+}

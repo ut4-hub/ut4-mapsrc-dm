@@ -1,0 +1,103 @@
+{
+  "name": "BENCHMAT",
+  "target": "/Game/ZMESHES/ZMATERIALS/BENCHMAT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/benchlow_bench_BaseColor.benchlow_bench_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/benchlow_bench_Height.benchlow_bench_Height",
+    "/Game/ZMESHES/ZMATERIALS/benchlow_bench_Normal.benchlow_bench_Normal",
+    "/Game/ZMESHES/ZMATERIALS/benchlow_bench_Roughness.benchlow_bench_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BENCHMAT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 144,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BENCHMAT:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/BENCHMAT.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BENCHMAT:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/BENCHMAT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BENCHMAT:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/BENCHMAT.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BENCHMAT:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/BENCHMAT.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2A96CF30-44A7DDF7-3D0D0DB3-4EBFB93E"
+    }
+  }
+}

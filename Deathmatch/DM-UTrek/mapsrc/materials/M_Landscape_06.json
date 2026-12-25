@@ -1,0 +1,622 @@
+{
+  "name": "M_Landscape_06",
+  "target": "/Game/AL2/Materials/Landscape/M_Landscape_06",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AL2/Textures/DetailNormals/T_Detail_01_N.T_Detail_01_N",
+    "/Game/AL2/Textures/DetailNormals/T_Detail_02_N.T_Detail_02_N",
+    "/Game/AL2/Textures/Masks/T_Variation_Masks_02.T_Variation_Masks_02",
+    "/Game/AL2/Textures/Splat/T_Landscape_06_Splat.T_Landscape_06_Splat",
+    "/Game/AL2/Textures/Tileables/T_Sand_01_N.T_Sand_01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Landscape_06",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_33",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_35",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "bEnableAdaptiveTessellation": false,
+      "EditorX": 1776,
+      "EditorY": 2656,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape_06:MaterialExpressionLandscapeLayerBlend_33'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape_06:MaterialExpressionLandscapeLayerBlend_35'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape_06:MaterialExpressionLandscapeLayerBlend_34'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.26"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape_06:MaterialExpressionLandscapeLayerCoords_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.28"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeGrassOutput'M_Landscape_06:MaterialExpressionLandscapeGrassOutput_0'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Landscape_06:MaterialExpressionTextureObject_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_Landscape_06:MaterialExpressionTextureObject_5'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Landscape_06:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.24"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.35"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape_06:MaterialExpressionLandscapeLayerBlend_36'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'M_Landscape_06:MaterialExpressionLandscapeLayerBlend_37'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.27"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.34"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Landscape_06:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_06:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape_06:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.36"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.38"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.40"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'M_Landscape_06:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Landscape_06:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.43"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Landscape_06:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/AL2/Materials/Landscape/M_Landscape_06.30"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "233EAD67-43684EBF-0003D6BA-33502A0B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_FresnelCorrection'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_FresnelCorrection.1"
+          }
+        },
+        {
+          "StateId": "40B9DD56-4781DBC8-2723B8A8-23C6CFD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_DisplacementFade'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_DisplacementFade.3"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "0AA644CC-4AA548D4-534C4F8A-6B8324F0",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_DistanceTessellation'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_DistanceTessellation.5"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "F38B8867-4B970CA7-A840098F-15863B57",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_GlobalNormalVariation'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_GlobalNormalVariation.11"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "3D7781EF-41229E23-496E47BA-5B5F3036",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Mud_02'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Seamless/F_Mud_02.20"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_DistanceFade'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_DistanceFade.2"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "9956A605-41A73CA7-6B0F7DB8-135479F6",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Pebbles_02'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Seamless/F_Pebbles_02.20"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_DistanceFade'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_DistanceFade.2"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "DB6793B0-402D6468-6C997A95-2C35DB11",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Sand_01'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Seamless/F_Sand_01.25"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_DistanceFade'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_DistanceFade.2"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "D9695FC0-4F85BD72-6E4978A7-655EF2DE",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Rock_01'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Seamless/F_Rock_01.19"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_DistanceFade'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_DistanceFade.2"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "977DFF2A-47998611-8E506CB8-F097439E",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_MaskModifier'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_MaskModifier.6"
+          }
+        },
+        {
+          "StateId": "46B9ADE0-4EE96DE2-7EF6D8B5-E45A55FD",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Mixer'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_Mixer.18"
+          }
+        },
+        {
+          "StateId": "B3D22742-433F2318-B2869EA5-0F195463",
+          "Function": {
+            "ObjectName": "MaterialFunction'AlphaOffset'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Opacity/AlphaOffset.0"
+          }
+        },
+        {
+          "StateId": "B3D22742-433F2318-B2869EA5-0F195463",
+          "Function": {
+            "ObjectName": "MaterialFunction'AlphaOffset'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Opacity/AlphaOffset.0"
+          }
+        },
+        {
+          "StateId": "DCCD048A-496686BC-12509091-38E748D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Colorizer_01'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_Colorizer_01.36"
+          }
+        },
+        {
+          "StateId": "DCCD048A-496686BC-12509091-38E748D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Colorizer_01'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_Colorizer_01.36"
+          }
+        },
+        {
+          "StateId": "F22A8C6E-4808A5E5-1EF663B9-63C829BE",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_GlobalLuminanceVariation'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_GlobalLuminanceVariation.8"
+          }
+        },
+        {
+          "StateId": "5C03A046-4D7A1A20-3DE5678E-A708A39A",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_Snow_01'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Seamless/F_Snow_01.23"
+          }
+        },
+        {
+          "StateId": "B9236164-44CA5D6F-C0CE83BA-A435311B",
+          "Function": {
+            "ObjectName": "MaterialFunction'F_DistanceFade'",
+            "ObjectPath": "UnrealTournament/Content/AL2/Materials/Functions/F_DistanceFade.2"
+          }
+        },
+        {
+          "StateId": "E1697860-46122532-CB0D6A84-C3D9C27F",
+          "Function": {
+            "ObjectName": "MaterialFunction'SafeNormalize'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/SafeNormalize.0"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "113CEA3C-4CE0724A-B5B49280-5C9FE8CE"
+    }
+  }
+}

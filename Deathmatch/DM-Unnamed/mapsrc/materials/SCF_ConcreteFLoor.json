@@ -1,0 +1,117 @@
+{
+  "name": "SCF_ConcreteFLoor",
+  "target": "/Game/SciFi_Ind_LK/Materials/SCF_ConcreteFLoor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Ind_LK/Textures/SCF_ConcreteFLoor_COL.SCF_ConcreteFLoor_COL",
+    "/Game/SciFi_Ind_LK/Textures/SCF_ConcreteFloor_MET.SCF_ConcreteFloor_MET",
+    "/Game/SciFi_Ind_LK/Textures/SCF_ConcreteFloor_NRM.SCF_ConcreteFloor_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SCF_ConcreteFLoor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_ConcreteFLoor:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_ConcreteFLoor.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_ConcreteFLoor:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_ConcreteFLoor.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_ConcreteFLoor:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_ConcreteFLoor.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SCF_ConcreteFLoor:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_ConcreteFLoor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SCF_ConcreteFLoor:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_ConcreteFLoor.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0D4F9BF2-47D8AA52-A52CE0B7-6BD70014"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "name": "M_PipeMaster",
+  "target": "/Game/Maps/DM-UnNamed/TrainStation/Materials/M_PipeMaster",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-UnNamed/TrainStation/Textures/T_Pipe_A.T_Pipe_A",
+    "/Game/Maps/DM-UnNamed/TrainStation/Textures/T_Pipe_M.T_Pipe_M",
+    "/Game/Maps/DM-UnNamed/TrainStation/Textures/T_Pipe_N.T_Pipe_N",
+    "/Game/Maps/DM-UnNamed/TrainStation/Textures/T_Pipe_R.T_Pipe_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PipeMaster",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_PipeMaster:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/TrainStation/Materials/M_PipeMaster.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipeMaster:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/TrainStation/Materials/M_PipeMaster.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipeMaster:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/TrainStation/Materials/M_PipeMaster.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipeMaster:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/TrainStation/Materials/M_PipeMaster.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipeMaster:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/TrainStation/Materials/M_PipeMaster.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PipeMaster:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/TrainStation/Materials/M_PipeMaster.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PipeMaster:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/TrainStation/Materials/M_PipeMaster.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "010646C6-4E6BF07D-55B7B984-F071FB8E"
+    }
+  }
+}

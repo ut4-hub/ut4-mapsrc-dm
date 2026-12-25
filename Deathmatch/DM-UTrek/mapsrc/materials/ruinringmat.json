@@ -1,0 +1,102 @@
+{
+  "name": "ruinringmat",
+  "target": "/Game/ZMESHES/ZMATERIALS/ruinringmat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/ringruinlow_ruinring_BaseColor.ringruinlow_ruinring_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/ringruinlow_ruinring_Height.ringruinlow_ruinring_Height",
+    "/Game/ZMESHES/ZMATERIALS/ringruinlow_ruinring_Normal.ringruinlow_ruinring_Normal",
+    "/Game/ZMESHES/ZMATERIALS/ringruinlow_ruinring_Roughness.ringruinlow_ruinring_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ruinringmat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ruinringmat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ruinringmat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ruinringmat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ruinringmat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ruinringmat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ruinringmat.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ruinringmat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/ruinringmat.4"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8261EAB7-44112001-32E4A2B7-B6B23082"
+    }
+  }
+}

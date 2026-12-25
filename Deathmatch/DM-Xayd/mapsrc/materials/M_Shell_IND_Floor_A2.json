@@ -1,0 +1,99 @@
+{
+  "name": "M_Shell_IND_Floor_A2",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Industrial/M_Shell_IND_Floor_A2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask.shell_sci_floor_mask"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_IND_Floor_A2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Metal_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Industrial/M_Shell_Metal_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughess A",
+          "ParameterValue": 1.315128,
+          "ExpressionGUID": "7E093AA7-4ABA3A39-539018A9-F21EA3BE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask A",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'shell_sci_floor_mask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Textures/shell_sci_floor_mask"
+          },
+          "ExpressionGUID": "4CCBA72F-4F9C2D90-6B5DF281-1F5C1535"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "ColorA",
+          "ParameterValue": {
+            "R": 0.035,
+            "G": 0.009996,
+            "B": 0.005451,
+            "A": 1.0,
+            "Hex": "341910"
+          },
+          "ExpressionGUID": "65F8749A-48D913C1-D822B790-0A3CF5DF"
+        },
+        {
+          "ParameterName": "ColorB",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "C966DF58-4AF47716-2E92F6B5-D4DF3136"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Mask Metallic",
+        "value": true,
+        "overridden": true,
+        "guid": "E2F62E09444069CFD5CB02B73B347407"
+      },
+      {
+        "name": "Mask Roughness",
+        "value": true,
+        "overridden": true,
+        "guid": "86524BFD4D2742214AA239ABA0FBAE69"
+      },
+      {
+        "name": "MultiplyMask",
+        "value": true,
+        "overridden": true,
+        "guid": "AFF163DF44DD01DB36AE0A9893606495"
+      },
+      {
+        "name": "UseAdditionalMask",
+        "value": true,
+        "overridden": true,
+        "guid": "720EC270481044AD8F53C7A68B69C640"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Ben_MatInst",
+  "target": "/Game/Materials/Ben_MatInst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Textures/Bed_D.Bed_D",
+    "/Game/Textures/Bed_M.Bed_M",
+    "/Game/Textures/Bed_N.Bed_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Ben_MatInst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'General_Master_Mat'",
+        "ObjectPath": "UnrealTournament/Content/Materials/MasterMaterials/General_Master_Mat.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic Multiplier",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "5384F900-4FCE29B5-9DF45E9D-828D0C85"
+        },
+        {
+          "ParameterName": "Roughness Lerp 1",
+          "ParameterValue": 0.25664717,
+          "ExpressionGUID": "62874B6A-40ACB1D5-0878018C-D7C82623"
+        },
+        {
+          "ParameterName": "Roughness Lerp 2",
+          "ParameterValue": 0.71838844,
+          "ExpressionGUID": "90F16AA6-44B45935-1F0EC7A2-8D046D96"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Tiling Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Bed_D'",
+            "ObjectPath": "UnrealTournament/Content/Textures/Bed_D.0"
+          },
+          "ExpressionGUID": "93C9E1EB-459C8E9D-270CF3AD-67A56EFF"
+        },
+        {
+          "ParameterName": "Normal_Map_Input",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Bed_N'",
+            "ObjectPath": "UnrealTournament/Content/Textures/Bed_N.0"
+          },
+          "ExpressionGUID": "09324BDA-4E5C26DC-EA25CA80-2C00ABD5"
+        },
+        {
+          "ParameterName": "Roughness Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Bed_M'",
+            "ObjectPath": "UnrealTournament/Content/Textures/Bed_M.0"
+          },
+          "ExpressionGUID": "03A903E2-4B23BE64-2F93F9B2-7C6CD1B5"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [],
+    "componentMasks": [
+      {
+        "name": "Merge Map Channel Selection",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "C0D4F960499460E1F4DC3B962A1E501F"
+      },
+      {
+        "name": "Lerp Input Mask",
+        "r": true,
+        "g": false,
+        "b": false,
+        "a": false,
+        "overridden": true,
+        "guid": "31C493B44A58F4843E6216926F4312C0"
+      }
+    ]
+  }
+}

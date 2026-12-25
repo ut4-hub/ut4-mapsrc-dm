@@ -1,0 +1,218 @@
+{
+  "name": "M_FogSheet_Master",
+  "target": "/Game/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Environment/Textures/Noise/TilingNoise03.TilingNoise03"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FogSheet_Master",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bEnableSeparateTranslucency": false,
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FogSheet_Master:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_FogSheet_Master:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FogSheet_Master:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FogSheet_Master:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FogSheet_Master:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_FogSheet_Master:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FogSheet_Master:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FogSheet_Master:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_FogSheet_Master:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FogSheet_Master:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FogSheet_Master:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FogSheet_Master:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_FogSheet_Master:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_FogSheet_Master:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/M_FogSheet_Master.9"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "26C94CB0-453CF9A5-324D80BA-A02562D2",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Raycast'",
+            "ObjectPath": "UnrealTournament/Content/Environment/Blueprints/FogSheet/Assets/MF_Raycast.0"
+          }
+        },
+        {
+          "StateId": "718725B0-48BED3C6-615D2DA6-10CEE01B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NormalMaskedVectors'",
+            "ObjectPath": "UnrealTournament/Content/Environment/MaterialFunctions/MF_NormalMaskedVectors.0"
+          }
+        },
+        {
+          "StateId": "718725B0-48BED3C6-615D2DA6-10CEE01B",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_NormalMaskedVectors'",
+            "ObjectPath": "UnrealTournament/Content/Environment/MaterialFunctions/MF_NormalMaskedVectors.0"
+          }
+        },
+        {
+          "StateId": "21C19F2B-4369E786-82888B9A-825C701A",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradient"
+          }
+        }
+      ],
+      "StateId": "4F0BCB5B-4B0C783B-152086BE-B0B619BF"
+    }
+  }
+}

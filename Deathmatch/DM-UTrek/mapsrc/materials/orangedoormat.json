@@ -1,0 +1,99 @@
+{
+  "name": "orangedoormat",
+  "target": "/Game/ZMESHES/ZMATERIALS/orangedoormat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ZMESHES/ZMATERIALS/doororange_holodoor_BaseColor.doororange_holodoor_BaseColor",
+    "/Game/ZMESHES/ZMATERIALS/doororange_holodoor_Normal.doororange_holodoor_Normal",
+    "/Game/ZMESHES/ZMATERIALS/doororange_holodoor_Roughness.doororange_holodoor_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "orangedoormat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 160,
+      "EditorY": -48,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'orangedoormat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/orangedoormat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'orangedoormat:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/orangedoormat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'orangedoormat:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/ZMESHES/ZMATERIALS/orangedoormat.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0C7B2F6F-4AE090F4-1F3523AC-FAB6F65D"
+    }
+  }
+}

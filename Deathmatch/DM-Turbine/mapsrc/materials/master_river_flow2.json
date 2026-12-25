@@ -1,0 +1,699 @@
+{
+  "name": "master_river_flow2",
+  "target": "/Game/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Turbine-UT99/ProceduralNature/Textures/tree_bark_01_ao.tree_bark_01_ao",
+    "/Game/Maps/DM-Turbine-UT99/ProceduralNature/Textures/water_river_flow_nrm.water_river_flow_nrm",
+    "/Game/Maps/DM-Turbine-UT99/ProceduralNature/Textures/water_river_flow_plx.water_river_flow_plx",
+    "/Game/Maps/DM-Turbine-UT99/ProceduralNature/Textures/water_river_foam_bsm.water_river_foam_bsm",
+    "/Engine/MapTemplates/Sky/DaylightAmbientCubemap.DaylightAmbientCubemap"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "master_river_flow2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_10",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_20",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_17",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_10",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_11",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableResponsiveAA": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "bEnableCrackFreeDisplacement": true,
+      "EditorX": 4464,
+      "EditorY": 32,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.44"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.53"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.17"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.18"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.35"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'master_river_flow2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'master_river_flow2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.66"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.37"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.38"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.58"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.19"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'master_river_flow2:MaterialExpressionTextureSampleParameterCube_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.64"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.31"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.12"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.33"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'master_river_flow2:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.41"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.63"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.54"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.55"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'master_river_flow2:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.57"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.24"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.29"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'master_river_flow2:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.51"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.42"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'master_river_flow2:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'master_river_flow2:MaterialExpressionStaticSwitchParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/ProceduralNature/Materials/master_river_flow2.47"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "FC48CB5F-427D9520-86D0AB80-0960A162",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVRemap_0-1_ToRange'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "FC48CB5F-427D9520-86D0AB80-0960A162",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVRemap_0-1_ToRange'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange.0"
+          }
+        },
+        {
+          "StateId": "FC48CB5F-427D9520-86D0AB80-0960A162",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVRemap_0-1_ToRange'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange.0"
+          }
+        },
+        {
+          "StateId": "FC48CB5F-427D9520-86D0AB80-0960A162",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVRemap_0-1_ToRange'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange.0"
+          }
+        },
+        {
+          "StateId": "FC48CB5F-427D9520-86D0AB80-0960A162",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVRemap_0-1_ToRange'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange.0"
+          }
+        },
+        {
+          "StateId": "FC48CB5F-427D9520-86D0AB80-0960A162",
+          "Function": {
+            "ObjectName": "MaterialFunction'UVRemap_0-1_ToRange'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Coordinates/UVRemap_0-1_ToRange.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        },
+        {
+          "StateId": "9266BF7A-41122BB3-EC5C82B7-A3E751C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat4'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat4.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4A90A6D0-4B502DA9-0F439F9B-9D06230C"
+    }
+  }
+}

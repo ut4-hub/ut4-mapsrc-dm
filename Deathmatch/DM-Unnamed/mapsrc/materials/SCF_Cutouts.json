@@ -1,0 +1,107 @@
+{
+  "name": "SCF_Cutouts",
+  "target": "/Game/SciFi_Ind_LK/Materials/SCF_Cutouts",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFi_Ind_LK/Textures/SCF_Cutouts_COL.SCF_Cutouts_COL",
+    "/Game/SciFi_Ind_LK/Textures/SCF_Cutouts_NRM.SCF_Cutouts_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SCF_Cutouts",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_Cutouts:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_Cutouts.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SCF_Cutouts:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/SciFi_Ind_LK/Materials/SCF_Cutouts.2"
+        }
+      ],
+      "StateId": "530AF258-467D0BC0-E1F8D986-4BD5CCF2"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "name": "M_Concrete_Plain-01_basecolor",
+  "target": "/Game/Maps/DM-UnNamed/M_Concrete_Plain-01_basecolor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-UnNamed/Textures/Concrete_Plain-01_basecolor.Concrete_Plain-01_basecolor",
+    "/Game/Maps/DM-UnNamed/Textures/Concrete_Plain-01_normal.Concrete_Plain-01_normal",
+    "/Game/Maps/DM-UnNamed/Textures/Concrete_Plain-01_roughness.Concrete_Plain-01_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Concrete_Plain-01_basecolor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_53",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_52",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_Plain-01_basecolor:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/M_Concrete_Plain-01_basecolor.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_Plain-01_basecolor:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/M_Concrete_Plain-01_basecolor.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Concrete_Plain-01_basecolor:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/M_Concrete_Plain-01_basecolor.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_Plain-01_basecolor:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/M_Concrete_Plain-01_basecolor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_Plain-01_basecolor:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/M_Concrete_Plain-01_basecolor.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_Plain-01_basecolor:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/M_Concrete_Plain-01_basecolor.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Concrete_Plain-01_basecolor:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-UnNamed/M_Concrete_Plain-01_basecolor.4"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "8F3AB919-44DC98B6-F8B0E896-46300170"
+    }
+  }
+}

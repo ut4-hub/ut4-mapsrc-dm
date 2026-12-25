@@ -1,0 +1,813 @@
+{
+  "name": "M_MasterMaterial",
+  "target": "/Game/Maps/DM-Turbine-UT99/MM/M_MasterMaterial",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Turbine-UT99/Textures/T_Baseline_bc.T_Baseline_bc",
+    "/Game/Maps/DM-Turbine-UT99/Textures/T_Baseline_n.T_Baseline_n",
+    "/Game/Maps/DM-Turbine-UT99/Textures/T_Black_D.T_Black_D",
+    "/Game/Maps/DM-Turbine-UT99/Textures/T_Perlin_Noise_M.T_Perlin_Noise_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MasterMaterial",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_16",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_15",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_20",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.42"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMaterial:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.49"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.50"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.51"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.52"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterMaterial:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.66"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_MasterMaterial:MaterialExpressionTextureObjectParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_MasterMaterial:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMaterial:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.63"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMaterial:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.64"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterMaterial:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.67"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.44"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_MasterMaterial:MaterialExpressionTextureObjectParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.58"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterMaterial:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.65"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.45"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.33"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_MasterMaterial:MaterialExpressionTextureObjectParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.36"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_MasterMaterial:MaterialExpressionTextureObjectParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterMaterial:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.68"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_MasterMaterial:MaterialExpressionTextureObjectParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_49'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.46"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.30"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterMaterial:MaterialExpressionStaticSwitchParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterMaterial:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterMaterial:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Turbine-UT99/MM/M_MasterMaterial.32"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "B6067F67-4AC0092A-9D7DF581-EBEEE180",
+          "Function": {
+            "ObjectName": "MaterialFunction'HueShift'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/HueShift"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "06324C33-443D8C0E-89EEF0B2-DE4E142C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LocalAlignedTexture'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_LocalAlignedTexture.7"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "32D57923-494FD17A-2979DF8F-C60EE962",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RandomOffset'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_RandomOffset.3"
+          }
+        },
+        {
+          "StateId": "75162653-4B74CA76-A78F0995-D1185965",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LocalAlignedTexture_Simple'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_LocalAlignedTexture_Simple.4"
+          }
+        },
+        {
+          "StateId": "C85E7591-4D0E6665-B4BA84BE-E3564ED7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ReduceTiling2d'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_ReduceTiling2d.6"
+          }
+        },
+        {
+          "StateId": "06324C33-443D8C0E-89EEF0B2-DE4E142C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LocalAlignedTexture'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_LocalAlignedTexture.7"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "32D57923-494FD17A-2979DF8F-C60EE962",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RandomOffset'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_RandomOffset.3"
+          }
+        },
+        {
+          "StateId": "75162653-4B74CA76-A78F0995-D1185965",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LocalAlignedTexture_Simple'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_LocalAlignedTexture_Simple.4"
+          }
+        },
+        {
+          "StateId": "C85E7591-4D0E6665-B4BA84BE-E3564ED7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ReduceTiling2d'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_ReduceTiling2d.6"
+          }
+        },
+        {
+          "StateId": "06324C33-443D8C0E-89EEF0B2-DE4E142C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LocalAlignedTexture'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_LocalAlignedTexture.7"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "32D57923-494FD17A-2979DF8F-C60EE962",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RandomOffset'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_RandomOffset.3"
+          }
+        },
+        {
+          "StateId": "75162653-4B74CA76-A78F0995-D1185965",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LocalAlignedTexture_Simple'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_LocalAlignedTexture_Simple.4"
+          }
+        },
+        {
+          "StateId": "C85E7591-4D0E6665-B4BA84BE-E3564ED7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ReduceTiling2d'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_ReduceTiling2d.6"
+          }
+        },
+        {
+          "StateId": "32D57923-494FD17A-2979DF8F-C60EE962",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RandomOffset'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_RandomOffset.3"
+          }
+        },
+        {
+          "StateId": "8929C2BD-4385C9B7-FBADCC81-9C27C46C",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ParallaxOcclusionMapping'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_ParallaxOcclusionMapping.8"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "6F028BE5-41A1F2F0-7ABA3CA5-3C31EDE9",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LocalAlignedTexture_Normals'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_LocalAlignedTexture_Normals.7"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "32D57923-494FD17A-2979DF8F-C60EE962",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RandomOffset'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_RandomOffset.3"
+          }
+        },
+        {
+          "StateId": "75162653-4B74CA76-A78F0995-D1185965",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LocalAlignedTexture_Simple'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_LocalAlignedTexture_Simple.4"
+          }
+        },
+        {
+          "StateId": "C85E7591-4D0E6665-B4BA84BE-E3564ED7",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_ReduceTiling2d'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_ReduceTiling2d.6"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "DBDC1329-494FB2A2-5EBC0898-75D01716",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WorldAlignedTexture'",
+            "ObjectPath": "UnrealTournament/Content/Brushify/DesignPacks/MasterMaterial/Functions/MF_WorldAlignedTexture.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A0880C1B-4758F1B7-F481C380-2C85B845"
+    }
+  }
+}
