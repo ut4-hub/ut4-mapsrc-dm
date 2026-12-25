@@ -1,0 +1,91 @@
+{
+  "name": "Barrel_C_Mat",
+  "target": "/Game/RadioActive/Barrel_C_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RadioActive/Barrel_C_diff.Barrel_C_diff",
+    "/Game/RadioActive/Barrel_C_norm.Barrel_C_norm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Barrel_C_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Barrel_C_Mat:MaterialExpressionTextureSample_13'",
+          "ObjectPath": "UnrealTournament/Content/RadioActive/Barrel_C_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Barrel_C_Mat:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RadioActive/Barrel_C_Mat.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A71EC820-4E1EF38E-36D06CA3-F3E93265"
+    }
+  }
+}

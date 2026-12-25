@@ -1,0 +1,107 @@
+{
+  "name": "M_Bio_Decal2_COPY",
+  "target": "/Game/RadioActive/Effects/RestrictedAssets/Weapons/BioRifle/Material/M_Bio_Decal2_COPY",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_BioRifle/Textures/T_EFX_Dirt_Cloud.T_EFX_Dirt_Cloud",
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_BioRifle/Textures/T_WP_Bio_Splat_Splash_test.T_WP_Bio_Splat_Splash_test"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Bio_Decal2_COPY",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Emissive",
+      "MaterialDecalResponse": "MDR_Color",
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bio_Decal2_COPY:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RadioActive/Effects/RestrictedAssets/Weapons/BioRifle/Material/M_Bio_Decal2_COPY.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Bio_Decal2_COPY:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RadioActive/Effects/RestrictedAssets/Weapons/BioRifle/Material/M_Bio_Decal2_COPY.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Bio_Decal2_COPY:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RadioActive/Effects/RestrictedAssets/Weapons/BioRifle/Material/M_Bio_Decal2_COPY.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Bio_Decal2_COPY:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RadioActive/Effects/RestrictedAssets/Weapons/BioRifle/Material/M_Bio_Decal2_COPY.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "43F731B6-4942D737-4B5EA0AA-885F0A37"
+    }
+  }
+}

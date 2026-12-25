@@ -1,0 +1,448 @@
+{
+  "name": "M_Default_DisplacementGroundBlend",
+  "target": "/Game/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Polar/ICVFX/Textures/T_BlankWhite.T_BlankWhite",
+    "/Game/_Polar/ICVFX/Textures/T_D.T_D",
+    "/Game/_Polar/ICVFX/Textures/T_N.T_N",
+    "/Game/_Polar/ICVFX/Textures/T_R.T_R"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Default_DisplacementGroundBlend",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_25",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_22",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_209",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_16",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_18",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldDisplacement": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_21",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TessellationMultiplier": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_20",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_17",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "D3D11TessellationMode": "MTM_FlatTessellation",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Default_DisplacementGroundBlend:MaterialExpressionStaticSwitchParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_209'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.20"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_60'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Default_DisplacementGroundBlend:MaterialExpressionMaterialFunctionCall_44'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Default_DisplacementGroundBlend:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.49"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_177'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_61'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.39"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Default_DisplacementGroundBlend:MaterialExpressionMaterialFunctionCall_45'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Default_DisplacementGroundBlend:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.50"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_178'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_64'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_183'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_184'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_189'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_69'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.41"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_190'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_70'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.42"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_193'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_194'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_84'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_211'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_76'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_200'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Default_DisplacementGroundBlend:MaterialExpressionMaterialFunctionCall_50'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_81'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_205'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Default_DisplacementGroundBlend:MaterialExpressionMaterialFunctionCall_51'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_82'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_206'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_87'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_234'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_235'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_236'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_223'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_226'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.23"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_229'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_230'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Default_DisplacementGroundBlend:MaterialExpressionMaterialFunctionCall_53'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Default_DisplacementGroundBlend:MaterialExpressionTextureSampleParameter2D_88'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_237'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_238'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_239'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.31"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_246'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_247'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Default_DisplacementGroundBlend:MaterialExpressionScalarParameter_248'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Default_DisplacementGroundBlend:MaterialExpressionStaticSwitchParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.36"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Default_DisplacementGroundBlend:MaterialExpressionStaticSwitchParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'M_Default_DisplacementGroundBlend:MaterialExpressionCollectionParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'M_Default_DisplacementGroundBlend:MaterialExpressionCollectionParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionCollectionParameter'M_Default_DisplacementGroundBlend:MaterialExpressionCollectionParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_DisplacementGroundBlend.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "ADBD6E6C-42671A49-3DE939B1-48F6E568",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'MPC_GlobalMods'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/MPC_GlobalMods.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "77DF5932-4BBA6B7A-F67DB1A3-B4B92006"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "decal_wet",
+  "target": "/Game/raster/nine/decal_wet",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Puddle_M.Puddle_M",
+    "/Game/RestrictedAssets/Environments/Textures/T_Ice_Noise.T_Ice_Noise"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "decal_wet",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_wet:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/decal_wet.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_wet:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/decal_wet.1"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D1BB396E-4C4B315C-F79D1AA4-F24BAF7F"
+    }
+  }
+}

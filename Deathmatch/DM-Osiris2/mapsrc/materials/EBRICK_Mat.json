@@ -1,0 +1,198 @@
+{
+  "name": "EBRICK_Mat",
+  "target": "/Game/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor03_A.T_Castle_Stone_Floor03_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor03_N.T_Castle_Stone_Floor03_N",
+    "/Game/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/barrentechpulsegreen.barrentechpulsegreen",
+    "/Game/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/techmask2.techmask2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "EBRICK_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 576,
+      "EditorY": -16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'EBRICK_Mat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'EBRICK_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'EBRICK_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'EBRICK_Mat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'EBRICK_Mat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'EBRICK_Mat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/DM-Signify-UT20041x/EBRICK_Mat.14"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3C7734F2-4C985A8B-331C1591-97A5132A"
+    }
+  }
+}

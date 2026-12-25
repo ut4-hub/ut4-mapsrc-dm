@@ -1,0 +1,115 @@
+{
+  "name": "NVfloorMAT",
+  "target": "/Game/MyContent/Materials/NVfloorMAT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_H.T_ET_Dirt_Gravel_2_H",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_ET_Dirt_Gravel_2_N.T_ET_Dirt_Gravel_2_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud01_A.T_Mud01_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Mud01_N.T_Mud01_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_MungeRock01.T_MungeRock01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_MungeRock01_N.T_MungeRock01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NVfloorMAT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLandscapeLayerBlend_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'NVfloorMAT:MaterialExpressionLandscapeLayerBlend_4'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerBlend'NVfloorMAT:MaterialExpressionLandscapeLayerBlend_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'NVfloorMAT:MaterialExpressionLandscapeLayerCoords_2'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NVfloorMAT:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NVfloorMAT:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NVfloorMAT:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NVfloorMAT:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NVfloorMAT:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NVfloorMAT:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionLandscapeLayerCoords'NVfloorMAT:MaterialExpressionLandscapeLayerCoords_3'",
+          "ObjectPath": "UnrealTournament/Content/MyContent/Materials/NVfloorMAT.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6088277C-4FB290D0-5A8E969F-5228B72A"
+    }
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "name": "M_Decal",
+  "target": "/Game/_Valas/M_Decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Valas/T_CloudScapeMask.T_CloudScapeMask",
+    "/Game/_Valas/T_Microdetail_M.T_Microdetail_M",
+    "/Game/_Valas/T_Mud_D.T_Mud_D",
+    "/Game/_Valas/T_Mud_N.T_Mud_N",
+    "/Game/_Valas/T_WetFloor.T_WetFloor"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": -384,
+      "EditorY": 256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Decal:MaterialExpressionTextureObjectParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Decal:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Decal:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Valas/M_Decal.7"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "09467BB6-46E643ED-AED0D8A5-646A4F1A"
+    }
+  }
+}

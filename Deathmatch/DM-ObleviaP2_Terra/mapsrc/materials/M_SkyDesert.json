@@ -1,0 +1,112 @@
+{
+  "name": "M_SkyDesert",
+  "target": "/Game/_Oblivia/Materials/M_SkyDesert",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Polar/EliteLandscapes/Textures/T_SkyDesert.T_SkyDesert",
+    "/Game/_Polar/EliteLandscapes/Textures/T_SkyRockyHills.T_SkyRockyHills"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SkyDesert",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_SkyAlien01'",
+        "ObjectPath": "UnrealTournament/Content/_Polar/EliteLandscapes/Materials/M_SkyAlien01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Diffuse 2 Brightness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "F502DA79-4CAB6DA7-06DD1C87-C7DEA643"
+        },
+        {
+          "ParameterName": "Diffuse 2 Contrast",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "A09002AA-4010ACAC-7596F5B0-B1E598B6"
+        },
+        {
+          "ParameterName": "Diffuse Brightness",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "253A656B-4A3AC944-D03D2A89-3361C8F0"
+        },
+        {
+          "ParameterName": "Sun Brightness",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "BBC2BA6E-489C215F-0E67B18C-A8649B27"
+        },
+        {
+          "ParameterName": "Sun Radius",
+          "ParameterValue": 5E-05,
+          "ExpressionGUID": "88E6EAEC-4BAB7FB0-FBF48BB7-90FFEA95"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SkyDesert'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/EliteLandscapes/Textures/T_SkyDesert.0"
+          },
+          "ExpressionGUID": "7D91F0DD-4539CD8E-AFC1908A-3D40C944"
+        },
+        {
+          "ParameterName": "Diffuse 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SkyRockyHills'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/EliteLandscapes/Textures/T_SkyRockyHills.0"
+          },
+          "ExpressionGUID": "53E15E36-48E81B33-0FEE1097-FFD766A9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Light Direction",
+          "ParameterValue": {
+            "R": -0.63,
+            "G": 1.0,
+            "B": -1.0,
+            "A": 1.0,
+            "Hex": "00FF00"
+          },
+          "ExpressionGUID": "0130C567-4454FA5E-0C28ED93-44206232"
+        },
+        {
+          "ParameterName": "Sun Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.8,
+            "B": 0.4,
+            "A": 1.0,
+            "Hex": "FFE8AA"
+          },
+          "ExpressionGUID": "2022E514-48791560-8153E5BC-CD5806DF"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Diffuse2?",
+        "value": true,
+        "overridden": true,
+        "guid": "AC7AE06D427F4CE7262C92AE3DB081C7"
+      },
+      {
+        "name": "Sun?",
+        "value": true,
+        "overridden": true,
+        "guid": "925D329548F895659EC3AFA761D2B76F"
+      }
+    ],
+    "componentMasks": []
+  }
+}

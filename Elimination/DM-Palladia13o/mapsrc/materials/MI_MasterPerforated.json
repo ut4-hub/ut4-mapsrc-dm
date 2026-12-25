@@ -1,0 +1,76 @@
+{
+  "name": "MI_MasterPerforated",
+  "target": "/Game/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Leather/Perforated/MI_MasterPerforated",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_MasterPerforated",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Leather'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/AutomotiveMaterials/Materials/Leather/M_Leather.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Leather Scale",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "DA6FC4CF-4533F0AD-0F03168E-922A044C"
+        },
+        {
+          "ParameterName": "Perforation Scale",
+          "ParameterValue": 15.0,
+          "ExpressionGUID": "78E9A28A-4349739A-7B7D08A4-04A5613B"
+        },
+        {
+          "ParameterName": "Depth",
+          "ParameterValue": -0.55,
+          "ExpressionGUID": "7762392B-4E86E3BC-3E1C7CBD-E838B7BE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Perforation Color",
+          "ParameterValue": {
+            "R": 0.575,
+            "G": 0.157067,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "C86E00"
+          },
+          "ExpressionGUID": "E337FDB9-4B90F4D7-E51786AD-A483C1AF"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Perforation",
+        "value": true,
+        "overridden": true,
+        "guid": "3EE699F344E0B02A8B467B8E2EC301F5"
+      },
+      {
+        "name": "Scale-Aware Tiling",
+        "value": false,
+        "overridden": true,
+        "guid": "4534317947EBDF259A91B3834E975BFA"
+      },
+      {
+        "name": "World Aligned",
+        "value": false,
+        "overridden": true,
+        "guid": "5E37E4F041564AA58BB9C7BDA102FEE8"
+      }
+    ],
+    "componentMasks": []
+  }
+}

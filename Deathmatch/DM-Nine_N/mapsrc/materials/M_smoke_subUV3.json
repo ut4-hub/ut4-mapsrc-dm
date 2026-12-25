@@ -1,0 +1,90 @@
+{
+  "name": "M_smoke_subUV3",
+  "target": "/Game/raster/nine/Particles/M_smoke_subUV3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Smoke_SubUV.T_Smoke_SubUV",
+    "/Game/StarterContent/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_smoke_subUV3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucencyDirectionalLightingIntensity": 5.0,
+      "TranslucentShadowDensityScale": 3.0,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 96,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'M_smoke_subUV3:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Particles/M_smoke_subUV3.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_smoke_subUV3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Particles/M_smoke_subUV3.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_smoke_subUV3:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Particles/M_smoke_subUV3.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_smoke_subUV3:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Particles/M_smoke_subUV3.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "EB7AA2C9-4B839056-F7F6CAB3-05322C8D"
+    }
+  }
+}

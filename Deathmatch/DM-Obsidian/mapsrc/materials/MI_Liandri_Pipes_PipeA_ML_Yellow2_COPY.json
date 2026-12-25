@@ -1,0 +1,91 @@
+{
+  "name": "MI_Liandri_Pipes_PipeA_ML_Yellow2_COPY",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Pipes/MI_Liandri_Pipes_PipeA_ML_Yellow2_COPY",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Metal_03_N.T_Metal_03_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Metal_Gray_D.T_Metal_Gray_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_AlpinePatch001_D_R.T_AlpinePatch001_D_R",
+    "/Game/RestrictedAssets/Textures/T_Metal_Tiling_01_D.T_Metal_Tiling_01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_Pipes_PipeA_ML_Yellow2_COPY",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Tiling_01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Metal_Tiling_01_D.0"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_Gray_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Metal_Gray_D"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        },
+        {
+          "ParameterName": "Paint01Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_AlpinePatch001_D_R'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_AlpinePatch001_D_R"
+          },
+          "ExpressionGUID": "20BB45B1-45E1FFF2-A86DF2B0-FAFFB2F0"
+        },
+        {
+          "ParameterName": "Paint01Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_03_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Metal_03_N"
+          },
+          "ExpressionGUID": "8875A2AF-41286F5C-CF77FC86-9DCF01C2"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "LeakSize",
+          "ParameterValue": {
+            "R": 500.0,
+            "G": 500.0,
+            "B": 250.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "4E386E62-44578AB6-AC390B9C-1978DA6B"
+        },
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 0.619608,
+            "B": 0.184314,
+            "A": 1.0,
+            "Hex": "FFCF77"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

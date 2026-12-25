@@ -1,0 +1,121 @@
+{
+  "name": "DecalsRock",
+  "target": "/Game/RestrictedAssets/Environments/Charon/DecalsRock",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Boulders_H.Boulders_H",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Boulders_N.Boulders_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_D.Foam_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Foam_N.Foam_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Anton/Puddle_M.Puddle_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DecalsRock",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_36",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_46",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_Normal",
+      "EditorX": 288,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsRock:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/DecalsRock.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsRock:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/DecalsRock.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsRock:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/DecalsRock.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsRock:MaterialExpressionTextureSample_34'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/DecalsRock.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsRock:MaterialExpressionTextureSample_35'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/DecalsRock.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DecalsRock:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Charon/DecalsRock.6"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2AA6637D-487532CC-81E889BA-198A08B5"
+    }
+  }
+}

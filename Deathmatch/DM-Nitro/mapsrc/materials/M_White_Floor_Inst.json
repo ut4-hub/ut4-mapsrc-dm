@@ -1,0 +1,63 @@
+{
+  "name": "M_White_Floor_Inst",
+  "target": "/Game/Maps/DM-Nitro/M_White_Floor_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/Untitled2_rk.Untitled2_rk",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D.T_Cream_Paint_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_01_N.T_Metal_01_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D.T_Metal_colorfloor01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_White_Floor_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_White_Floor'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/M_White_Floor.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "2nd Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_colorfloor01_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_colorfloor01_D"
+          },
+          "ExpressionGUID": "11E109AC-41CC87B7-53900989-DBE7A6D3"
+        },
+        {
+          "ParameterName": "Detail Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_01_N"
+          },
+          "ExpressionGUID": "DF3F4D8F-4763CE2D-B078D195-E6A37C95"
+        },
+        {
+          "ParameterName": "Diffue Main",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Untitled2_rk'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/Untitled2_rk"
+          },
+          "ExpressionGUID": "C3D52D91-4A977933-AE4DF485-4B57AD9B"
+        },
+        {
+          "ParameterName": "Main Rough Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Cream_Paint_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Cream_Paint_D"
+          },
+          "ExpressionGUID": "327E4CDA-41AADA56-597DDDB0-46D582A3"
+        }
+      ]
+    }
+  }
+}

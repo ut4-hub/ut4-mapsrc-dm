@@ -1,0 +1,320 @@
+{
+  "name": "M_MasterSciFiPopulate",
+  "target": "/Game/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_JunglePack/T_Default_D.T_Default_D",
+    "/Game/_Oblivia/SciFiPopulate/Textures/T_MetalScratches_1024_NRM.T_MetalScratches_1024_NRM",
+    "/Game/_Oblivia/SciFiPopulate/Textures/T_MetRoughAtlas.T_MetRoughAtlas",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MasterSciFiPopulate",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_78",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_27",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_79",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "EditorX": 128,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MasterSciFiPopulate:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.23"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterSciFiPopulate:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_62'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterSciFiPopulate:MaterialExpressionVectorParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.28"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_66'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterSciFiPopulate:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.26"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterSciFiPopulate:MaterialExpressionVectorParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_67'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_68'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterSciFiPopulate:MaterialExpressionVectorParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.30"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterSciFiPopulate:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_70'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_71'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterSciFiPopulate:MaterialExpressionVectorParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_72'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MasterSciFiPopulate:MaterialExpressionVectorParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.32"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_73'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterSciFiPopulate:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.21"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MasterSciFiPopulate:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_74'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_75'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MasterSciFiPopulate:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterSciFiPopulate:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MasterSciFiPopulate:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MasterSciFiPopulate:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/SciFiPopulate/Materials/M_MasterSciFiPopulate.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "StateId": "6DB21280-4E994169-D5947888-81518E27"
+    }
+  }
+}

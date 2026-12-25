@@ -1,0 +1,94 @@
+{
+  "name": "DustMotes_LIT",
+  "target": "/Game/raster/nine/Particles/DustMotes_LIT",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/StarterContent/Textures/T_Dust_Particle_D.T_Dust_Particle_D",
+    "/Game/StarterContent/Textures/T_Smoke_Tiled_D.T_Smoke_Tiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "DustMotes_LIT",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucencyDirectionalLightingIntensity": 10.0,
+      "TranslucentShadowDensityScale": 3.0,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 192,
+      "EditorY": -96,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionParticleSubUV'DustMotes_LIT:MaterialExpressionParticleSubUV_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Particles/DustMotes_LIT.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'DustMotes_LIT:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Particles/DustMotes_LIT.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'DustMotes_LIT:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Particles/DustMotes_LIT.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6BF99170-4E4539C9-6527F6B0-0368CF9B"
+    }
+  }
+}

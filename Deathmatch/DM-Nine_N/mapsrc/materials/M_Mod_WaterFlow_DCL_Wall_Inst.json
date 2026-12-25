@@ -1,0 +1,102 @@
+{
+  "name": "M_Mod_WaterFlow_DCL_Wall_Inst",
+  "target": "/Game/RestrictedAssets/Environments/Outside/FX/Materials/Water/M_Mod_WaterFlow_DCL_Wall_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Noise/T_HeatTile3_N.T_HeatTile3_N",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Water/T_WallStainMask.T_WallStainMask",
+    "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Water/T_WaterStain_Wall_N.T_WaterStain_Wall_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Mod_WaterFlow_DCL_Wall_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Mod_WaterFlow_DCL_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/FX/Materials/Water/M_Mod_WaterFlow_DCL_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "FlowDepth",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "68512720-4071FEEC-1F6D3796-6AE0DE33"
+        },
+        {
+          "ParameterName": "FlowSpeed",
+          "ParameterValue": 2.530465,
+          "ExpressionGUID": "74BA503C-4C6A3AF8-D1817B9C-84A9B951"
+        },
+        {
+          "ParameterName": "MaxRoughness",
+          "ParameterValue": 0.05,
+          "ExpressionGUID": "FA62A0F3-47E78ED5-E46D4189-5190DB8A"
+        },
+        {
+          "ParameterName": "MinRoughness",
+          "ParameterValue": 0.01,
+          "ExpressionGUID": "E4EFAC77-41A9253B-366F7E9E-722711C0"
+        },
+        {
+          "ParameterName": "NormalInensityEdge",
+          "ParameterValue": 1.25,
+          "ExpressionGUID": "251B1460-4F6C3831-BD282FA2-26AB5518"
+        },
+        {
+          "ParameterName": "PuddleDepth",
+          "ParameterValue": 0.6215,
+          "ExpressionGUID": "7F2016F3-461082DA-7699D98E-FCD802F2"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 4.717798,
+          "ExpressionGUID": "214BBAB9-42169A03-55C02B93-3DF3B428"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "CoreNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_HeatTile3_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Noise/T_HeatTile3_N"
+          },
+          "ExpressionGUID": "16980549-47200B9F-3F9FD2A5-F6C0184E"
+        },
+        {
+          "ParameterName": "EdgeNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WaterStain_Wall_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Water/T_WaterStain_Wall_N"
+          },
+          "ExpressionGUID": "424BC04E-49D047B8-4346178C-1DAC5110"
+        },
+        {
+          "ParameterName": "MaskG_Edge_MaskB_Depth",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_WallStainMask'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/FX/Textures/Water/T_WallStainMask"
+          },
+          "ExpressionGUID": "8934ABF7-41B56B55-AEFB61B9-DA542569"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "FluidColor",
+          "ParameterValue": {
+            "R": 0.00702,
+            "G": 0.01,
+            "B": 0.000194,
+            "A": 1.0,
+            "Hex": "141900"
+          },
+          "ExpressionGUID": "E32884C5-4FA8634D-48BA028B-1C955156"
+        }
+      ]
+    }
+  }
+}

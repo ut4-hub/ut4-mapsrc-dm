@@ -1,0 +1,319 @@
+{
+  "name": "Pistola_Wall",
+  "target": "/Game/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Concrete032_1K_AmbientOcclusion.Concrete032_1K_AmbientOcclusion",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Concrete032_1K_Displacement.Concrete032_1K_Displacement",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Concrete032_1K_NormalDX.Concrete032_1K_NormalDX",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Concrete032_1K_Roughness.Concrete032_1K_Roughness",
+    "/Game/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Concrete032_2K_Color.Concrete032_2K_Color"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Pistola_Wall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 736,
+      "EditorY": -192,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Pistola_Wall:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Pistola_Wall:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Pistola_Wall:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Pistola_Wall:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Pistola_Wall:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Pistola_Wall:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Pistola_Wall:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Pistola_Wall:MaterialExpressionStaticBoolParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Pistola_Wall:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Pistola_Wall:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Pistola_Wall:MaterialExpressionStaticBoolParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'Pistola_Wall:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Pistola_Wall:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Pistola_Wall:MaterialExpressionStaticBoolParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Pistola_Wall:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Pistola_Wall:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Pistola_Wall:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Maps/WIP/CTF-Pistola-IV/new/Pistola_Wall.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "801CC894-4ABB815C-EC17D6A0-5E0299D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'CombineNormal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Substance/SubstancePainter_MaterialLayering_Shader/Function/CombineNormal"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "09F51986-4D9429E1-8A225685-9CAD05C1"
+    }
+  }
+}

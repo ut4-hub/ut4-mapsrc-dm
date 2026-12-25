@@ -1,0 +1,89 @@
+{
+  "name": "M_Glass2",
+  "target": "/Game/_Oblivia/Materials/M_Glass2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Oblivia/Textures/T_SpecialP.T_SpecialP",
+    "/Game/_Oblivia/Textures/T_transpscreen.T_transpscreen"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_8",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/Materials/M_Glass2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Glass2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/Materials/M_Glass2.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "D69FD740-459577A2-E6EC47AE-E579C114"
+    }
+  }
+}

@@ -1,0 +1,332 @@
+{
+  "name": "M_Flag",
+  "target": "/Game/EgyptCarAssets/Assets/Materials/M_Flag",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/EgyptCarAssets/Assets/Texture/T_Flag_M.T_Flag_M",
+    "/Game/EgyptCarAssets/Assets/Texture/T_Flag_N.T_Flag_N",
+    "/Game/EgyptCarAssets/Assets/Texture/T_Flag_N2.T_Flag_N2",
+    "/Game/EgyptCarAssets/Assets/Texture/T_UnrealEngineDecal.T_UnrealEngineDecal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Flag",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_10",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_24",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "ShadingModel": "MSM_Subsurface",
+      "OpacityMaskClipValue": 0.8,
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_28",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_27",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Flag:MaterialExpressionMaterialFunctionCall_12'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flag:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flag:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.27"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flag:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flag:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.28"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flag:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.25"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.10"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.11"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flag:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flag:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flag:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.9"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Flag:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flag:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Flag:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Flag:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Flag:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/EgyptCarAssets/Assets/Materials/M_Flag.18"
+        },
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "5647B7B4-40A5DF37-4BB6E1AE-605C1609"
+    }
+  }
+}

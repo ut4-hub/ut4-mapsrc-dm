@@ -1,0 +1,45 @@
+{
+  "name": "JumpPadRock_Inst",
+  "target": "/Game/RestrictedAssets/Swirl/Rocks/JumpPadRock/JumpPadRock_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Swirl/Rocks/JumpPadRock/JumpPadRockDiff.JumpPadRockDiff",
+    "/Game/RestrictedAssets/Swirl/Rocks/JumpPadRock/JumpPadRockN.JumpPadRockN"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "JumpPadRock_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RockMaster'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/MasterRockMaterial/RockMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'JumpPadRockDiff'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/JumpPadRock/JumpPadRockDiff.0"
+          },
+          "ExpressionGUID": "4506C702-4BD293B0-0103CBAC-14B00F06"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'JumpPadRockN'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/JumpPadRock/JumpPadRockN.0"
+          },
+          "ExpressionGUID": "FECC6F0E-4D6498DE-7053EA89-993A07B0"
+        }
+      ]
+    }
+  }
+}

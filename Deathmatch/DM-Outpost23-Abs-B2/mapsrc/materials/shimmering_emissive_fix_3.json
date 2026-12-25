@@ -1,0 +1,60 @@
+{
+  "name": "shimmering_emissive_fix_3",
+  "target": "/Game/_Ransom/Maps/DM-Outpost-Abs/Materials/shimmering_emissive_fix_3",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Lights/T_LightRound1_Emiss.T_LightRound1_Emiss"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "shimmering_emissive_fix_3",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDivide_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "TranslucentMultipleScatteringExtinction": {
+        "R": 0.0,
+        "G": 4126.811,
+        "B": 20000.0,
+        "A": 1.0,
+        "Hex": "00FFFF"
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'shimmering_emissive_fix_3:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Ransom/Maps/DM-Outpost-Abs/Materials/shimmering_emissive_fix_3.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AD235D3D-4FD6D7F8-88F525B9-DE13C30B"
+    }
+  }
+}

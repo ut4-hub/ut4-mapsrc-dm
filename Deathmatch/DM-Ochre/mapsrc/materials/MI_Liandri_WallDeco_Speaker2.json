@@ -1,0 +1,117 @@
+{
+  "name": "MI_Liandri_WallDeco_Speaker2",
+  "target": "/Game/ZDECAL/HACK_ASSETS/MI_Liandri_WallDeco_Speaker2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_WallDecoBits01_M.T_Liandri_WallDecoBits01_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_WallDecoBits01_N.T_Liandri_WallDecoBits01_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Liandri_WallDeco_Speaker2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Emissive Brightness",
+          "ParameterValue": 20.0,
+          "ExpressionGUID": "56C76CE4-4BD4545C-AA0FF9A2-2368399E"
+        },
+        {
+          "ParameterName": "Paint01Metallic",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "5D3BD8D8-493E1F1E-97B03D94-D3C93B5F"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_WallDecoBits01_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_WallDecoBits01_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_WallDecoBits01_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/WallDecos/T_Liandri_WallDecoBits01_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.165132,
+            "G": 0.152926,
+            "B": 0.042311,
+            "A": 0.85098,
+            "Hex": "D9716D3A"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        },
+        {
+          "ParameterName": "Emissive Color",
+          "ParameterValue": {
+            "R": 0.133474,
+            "G": 0.495,
+            "B": 0.475294,
+            "A": 0.85098,
+            "Hex": "D966BBB8"
+          },
+          "ExpressionGUID": "13D3BB18-4FCA1090-467DD68A-1ACA6C42"
+        },
+        {
+          "ParameterName": "Grime01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.74,
+            "G": 0.178626,
+            "B": 0.050115,
+            "A": 1.0,
+            "Hex": "E0753F"
+          },
+          "ExpressionGUID": "23418C20-49AAB121-98181EBC-A79D4B3B"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.255,
+            "G": 0.178446,
+            "B": 0.0,
+            "A": 1.0,
+            "Hex": "8A7500"
+          },
+          "ExpressionGUID": "3A47E010-469E9F4D-3F61E280-D7E1776F"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "EmissiveON-OFF",
+        "value": true,
+        "overridden": true,
+        "guid": "F0F7383943C6D09BB9DA74948FF27B78"
+      }
+    ],
+    "componentMasks": []
+  }
+}

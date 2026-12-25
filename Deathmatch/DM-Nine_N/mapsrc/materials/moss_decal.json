@@ -1,0 +1,105 @@
+{
+  "name": "moss_decal",
+  "target": "/Game/raster/nine/Materials/moss_decal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Decals/T_Moss_Decal01.T_Moss_Decal01",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Ground_Moss02_N.T_Ground_Moss02_N",
+    "/Game/StarterContent/Textures/T_ground_Moss_D.T_ground_Moss_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "moss_decal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormal",
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'moss_decal:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/moss_decal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'moss_decal:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/moss_decal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'moss_decal:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/moss_decal.3"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B49A5BA7-4E130BD5-326A5C82-FEE25F6C"
+    }
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "name": "decal_cracks",
+  "target": "/Game/raster/nine/decal_cracks",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Textures/T_CloudScape_01_Mask.T_CloudScape_01_Mask",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_ConcreteSlab_500x250Broken_M.T_ConcreteSlab_500x250Broken_M",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_ConcreteSlab_500x250Broken_N.T_ConcreteSlab_500x250Broken_N",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Underground_Broken_Concrete_02_D.T_Underground_Broken_Concrete_02_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "decal_cracks",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_9",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormal",
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_cracks:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/decal_cracks.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_cracks:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/decal_cracks.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_cracks:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/decal_cracks.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'decal_cracks:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/decal_cracks.4"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F361B0B9-41B6A8BF-E06B1F8C-4CA6CA98"
+    }
+  }
+}

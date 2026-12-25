@@ -1,0 +1,144 @@
+{
+  "name": "NewMaterial_LoRD_2",
+  "target": "/Game/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/MaterialLayers/Textures/Noise/TilingNoise14.TilingNoise14",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor03_N.T_Castle_Stone_Floor03_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_AlpinePatch001_N.T_AlpinePatch001_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Grass01_A.T_Grass01_A",
+    "/Game/UNGEliteMasterV1/Archivos/T_Castle_Stone_Floor04a_A_LORD.T_Castle_Stone_Floor04a_A_LORD"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NewMaterial_LoRD_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1264,
+      "EditorY": -320,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NewMaterial_LoRD_2:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'NewMaterial_LoRD_2:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial_LoRD_2:MaterialExpressionTextureSample_70'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial_LoRD_2:MaterialExpressionTextureSample_71'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'NewMaterial_LoRD_2:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial_LoRD_2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial_LoRD_2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2.5"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NewMaterial_LoRD_2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UNGEliteMasterV1/Archivos/NewMaterial_LoRD_2.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "EA349EF8-4204E4B2-A29CD1B9-25CE2E19",
+          "Function": {
+            "ObjectName": "MaterialFunction'HeightLerp'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/HeightLerp"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6410AEC8-49626C17-23763BAD-73E02BB3"
+    }
+  }
+}

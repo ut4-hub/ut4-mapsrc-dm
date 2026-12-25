@@ -1,0 +1,90 @@
+{
+  "name": "tileBacking",
+  "target": "/Game/raster/nine/Materials/tileBacking",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Wall03.T_Concrete_Wall03",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Wall03_n.T_Concrete_Wall03_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "tileBacking",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionSubtract_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tileBacking:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/tileBacking.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tileBacking:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/tileBacking.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'tileBacking:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/tileBacking.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "B67C4DD4-4B6A8C5E-353AA6BC-8AD8915B"
+    }
+  }
+}

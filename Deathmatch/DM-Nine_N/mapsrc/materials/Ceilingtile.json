@@ -1,0 +1,121 @@
+{
+  "name": "Ceilingtile",
+  "target": "/Game/raster/nine/Materials/Ceilingtile",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Wall04.T_Concrete_Wall04",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Concrete_Wall04_N.T_Concrete_Wall04_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Drill/T_Liandri_Drill_Tube_M.T_Liandri_Drill_Tube_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Ceilingtile",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingtile:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/Ceilingtile.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingtile:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/Ceilingtile.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ceilingtile:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/Ceilingtile.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Ceilingtile:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/Ceilingtile.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Ceilingtile:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/Ceilingtile.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6BAFA4E1-49412AB8-3ACF8495-D20BD646"
+    }
+  }
+}

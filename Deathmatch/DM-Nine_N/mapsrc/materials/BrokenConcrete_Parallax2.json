@@ -1,0 +1,238 @@
+{
+  "name": "BrokenConcrete_Parallax2",
+  "target": "/Game/raster/nine/Materials/BrokenConcrete_Parallax2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Underground_Broken_Concrete_02_D.T_Underground_Broken_Concrete_02_D",
+    "/Game/RestrictedAssets/Environments/Industrial/ConcreteSlabs/T_Underground_Broken_Concrete_02_N.T_Underground_Broken_Concrete_02_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Ground_03_N.T_Ground_03_N",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Moss/T_Tundra_Moss_H.T_Tundra_Moss_H"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "BrokenConcrete_Parallax2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_24",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionQualitySwitch_12",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'BrokenConcrete_Parallax2:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BrokenConcrete_Parallax2:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'BrokenConcrete_Parallax2:MaterialExpressionQualitySwitch_15'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'BrokenConcrete_Parallax2:MaterialExpressionQualitySwitch_12'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BrokenConcrete_Parallax2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BrokenConcrete_Parallax2:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'BrokenConcrete_Parallax2:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.18"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BrokenConcrete_Parallax2:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BrokenConcrete_Parallax2:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BrokenConcrete_Parallax2:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'BrokenConcrete_Parallax2:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BrokenConcrete_Parallax2:MaterialExpressionScalarParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BrokenConcrete_Parallax2:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BrokenConcrete_Parallax2:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'BrokenConcrete_Parallax2:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'BrokenConcrete_Parallax2:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionQualitySwitch'BrokenConcrete_Parallax2:MaterialExpressionQualitySwitch_16'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'BrokenConcrete_Parallax2:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/raster/nine/Materials/BrokenConcrete_Parallax2.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3B8C41BA-42317525-28907591-258C2124"
+    }
+  }
+}

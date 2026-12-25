@@ -1,0 +1,146 @@
+{
+  "name": "M_Reactor2S",
+  "target": "/Game/_Oblivia/Materials/M_Reactor2S",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Thaq/T_MothershipLightEmission.T_MothershipLightEmission"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Reactor2S",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Reactor2S:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/Materials/M_Reactor2S.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Reactor2S:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/Materials/M_Reactor2S.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Reactor2S:MaterialExpressionVectorParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/Materials/M_Reactor2S.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Reactor2S:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/Materials/M_Reactor2S.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Reactor2S:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_Oblivia/Materials/M_Reactor2S.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "21C19F2B-4369E786-82888B9A-825C701A",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DEFC93DE-4B0D5A58-F138F6A7-3102CAB5"
+    }
+  }
+}

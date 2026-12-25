@@ -1,0 +1,198 @@
+{
+  "name": "Master_Pipe",
+  "target": "/Game/Maps/DM-Nitro/Pipe/Master_Pipe",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Nitro/Pipe/2xRGB.2xRGB",
+    "/Game/Maps/DM-Nitro/Pipe/Metal_Tiling_N2.Metal_Tiling_N2",
+    "/Game/Maps/DM-Nitro/Pipe/Pipe_Set_01_normals.Pipe_Set_01_normals",
+    "/Game/Maps/DM-Nitro/Pipe/Pipe_Set_01_occlusion.Pipe_Set_01_occlusion",
+    "/Game/Maps/DM-Nitro/Pipe/Pipes_Set_01_Mask.Pipes_Set_01_Mask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Master_Pipe",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithSkeletalMesh": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Pipe:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Master_Pipe:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Pipe:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Pipe:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Pipe:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Pipe:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Pipe:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Pipe:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Pipe:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Pipe:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.10"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Master_Pipe:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Pipe:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Master_Pipe:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Master_Pipe:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Master_Pipe:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Master_Pipe:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Pipe/Master_Pipe.13"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "CA188157-456D8A47-00C08883-45A5165A",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast_RGB'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Eliminator/CheapContrast_RGB.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D4458BB5-484C2026-5FF58D8A-96B6B70D"
+    }
+  }
+}

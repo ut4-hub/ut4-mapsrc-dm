@@ -1,0 +1,86 @@
+{
+  "name": "M_SandStone02",
+  "target": "/Game/_Polar/ICVFX/Materials/M_SandStone02",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Polar/ICVFX/Textures/T_Sandstone02_D.T_Sandstone02_D",
+    "/Game/_Polar/ICVFX/Textures/T_Sandstone02_N.T_Sandstone02_N",
+    "/Game/_Polar/ICVFX/Textures/T_Sandstone02_R.T_Sandstone02_R"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_SandStone02",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Default_MPC'",
+        "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Default_MPC.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Normal Detail Strength",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "BC69B3B1-4EF750C4-C5CD1995-3FE9291D"
+        },
+        {
+          "ParameterName": "Normal Intensity",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "ADFB08C2-4DED183F-DABD5590-56ECC16D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sandstone02_D'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sandstone02_D.0"
+          },
+          "ExpressionGUID": "7A4CB1FB-4516227B-116F03AF-BFE24F4E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sandstone02_N'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sandstone02_N.0"
+          },
+          "ExpressionGUID": "8EA2BBD5-42FA212F-6689CA9A-CD0F7DC8"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sandstone02_R'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sandstone02_R.0"
+          },
+          "ExpressionGUID": "E8069E5F-4FAE5DA1-FB576697-954F41DC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseGlobalDiffuseMult",
+        "value": true,
+        "overridden": true,
+        "guid": "DF3746464B0C808FCBBB6AA73E3F2F61"
+      },
+      {
+        "name": "MultByVertexColor",
+        "value": true,
+        "overridden": true,
+        "guid": "C2509003471307BBF5E3CD9FCAD95FCD"
+      }
+    ],
+    "componentMasks": []
+  }
+}

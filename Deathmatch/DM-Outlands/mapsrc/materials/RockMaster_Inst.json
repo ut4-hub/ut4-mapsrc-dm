@@ -1,0 +1,45 @@
+{
+  "name": "RockMaster_Inst",
+  "target": "/Game/RestrictedAssets/Swirl/Rocks/ShockRifleRock/RockMaster_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Swirl/Rocks/ShockRifleRock/ShockRifleRockDiff.ShockRifleRockDiff",
+    "/Game/RestrictedAssets/Swirl/Rocks/ShockRifleRock/ShockRifleRockNorm.ShockRifleRockNorm"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "RockMaster_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'RockMaster'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/MasterRockMaterial/RockMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ShockRifleRockDiff'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/ShockRifleRock/ShockRifleRockDiff.0"
+          },
+          "ExpressionGUID": "4506C702-4BD293B0-0103CBAC-14B00F06"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'ShockRifleRockNorm'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Rocks/ShockRifleRock/ShockRifleRockNorm.0"
+          },
+          "ExpressionGUID": "FECC6F0E-4D6498DE-7053EA89-993A07B0"
+        }
+      ]
+    }
+  }
+}

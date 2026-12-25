@@ -1,0 +1,357 @@
+{
+  "name": "Environment_Basic_Layered_MASTER-FIXED",
+  "target": "/Game/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED",
+  "type": "Material",
+  "textureRefs": [
+    "/Engine/EngineMaterials/DefaultDiffuse.DefaultDiffuse",
+    "/Engine/EngineResources/WhiteSquareTexture.WhiteSquareTexture",
+    "/Game/Maps/DM-Nitro/Infiltrator/T_Metal_Tiling01_N.T_Metal_Tiling01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Environment_Basic_Layered_MASTER-FIXED",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_40",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionTextureSampleParameter2D_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.27"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionStaticBoolParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionVectorParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionStaticBoolParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionTextureSampleParameter2D_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.31"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.9"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionVectorParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionStaticBoolParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionTextureSampleParameter2D_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionTextureSampleParameter2D_20'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.33"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionVectorParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionTextureSampleParameter2D_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.34"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionTextureSampleParameter2D_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_51'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_53'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.19"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_54'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionVectorParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.41"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.22"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.36"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.42"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Environment_Basic_Layered_MASTER-FIXED:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Infiltrator/Environment_Basic_Layered_MASTER-FIXED.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2DE4636E-4585C424-39E1DAB3-82068766"
+    }
+  }
+}

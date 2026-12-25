@@ -1,0 +1,75 @@
+{
+  "name": "Decal_RK_Floor_Detail2",
+  "target": "/Game/RestrictedAssets/Environments/Industrial/Decals/Decal_RK_Floor_Detail2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/Decal_Floor_Detail_RK.Decal_Floor_Detail_RK",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Floor_RK_N.Floor_RK_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Decal_RK_Floor_Detail2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Decal_RK_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Materials/Decals/Decal_RK_Master"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Rough Max",
+          "ParameterValue": 0.85,
+          "ExpressionGUID": "4E3373E2-42BDCD3E-5B8FB5A9-B167694F"
+        },
+        {
+          "ParameterName": "Rough Min",
+          "ParameterValue": 0.65,
+          "ExpressionGUID": "101B5946-46D6C834-574973B4-8F6F88EE"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Floor_RK_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Floor/Floor_RK_N"
+          },
+          "ExpressionGUID": "954BD9F4-406E29D3-C73191B6-5CC04285"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Decal_Floor_Detail_RK'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/Decal_Floor_Detail_RK"
+          },
+          "ExpressionGUID": "CB244D0D-4C9BA71C-B09ECAAF-81ABC9A5"
+        },
+        {
+          "ParameterName": "Texture2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Decal_Floor_Detail_RK'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Decals/Decal_Floor_Detail_RK"
+          },
+          "ExpressionGUID": "0A2F092B-46359111-468073A7-DE69245E"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Normal",
+        "value": false,
+        "overridden": true,
+        "guid": "5D647B6E451B8E9CB664ADAEF415AD1D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Plastic_Gloss_Orange_A",
+  "target": "/Game/Maps/DM-Nitro/Plastic_Gloss_Orange_A",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Nitro/Textures/dev_normal_a.dev_normal_a",
+    "/Game/Maps/DM-Nitro/Textures/plastic_01_d.plastic_01_d",
+    "/Game/Maps/DM-Nitro/Textures/plastic_01_masks.plastic_01_masks",
+    "/Game/Maps/DM-Nitro/Textures/plastic_01_n.plastic_01_n"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Plastic_Gloss_Orange_A",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Master_Tiling_A-FIXED'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Master_Tiling_A-FIXED.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "DetailNormalStrength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "10786F25-48F963E8-50A11FA6-7E0CCF0B"
+        },
+        {
+          "ParameterName": "DetailTiling",
+          "ParameterValue": 2.5,
+          "ExpressionGUID": "0EA0B7DA-49F11F96-F2846287-BA0E41F5"
+        },
+        {
+          "ParameterName": "DiffuseMultiply",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "A1CFD46C-4ADB0154-F23B139B-407DA4B8"
+        },
+        {
+          "ParameterName": "RoughnessMultiply",
+          "ParameterValue": 0.65,
+          "ExpressionGUID": "BB9D011C-40649449-6186ACA9-FCFB9485"
+        },
+        {
+          "ParameterName": "RoughnessValue",
+          "ParameterValue": 0.34469,
+          "ExpressionGUID": "C51444A8-46EF33AE-BEB2C3BB-0C666962"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DetailNormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'plastic_01_n'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Textures/plastic_01_n.0"
+          },
+          "ExpressionGUID": "D463D36C-46C7A8BA-F1F06882-381DABCD"
+        },
+        {
+          "ParameterName": "DiffMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'plastic_01_d'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Textures/plastic_01_d.0"
+          },
+          "ExpressionGUID": "8B9BDADD-4A6DF23F-34398181-7A7C756C"
+        },
+        {
+          "ParameterName": "MaskMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'plastic_01_masks'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Textures/plastic_01_masks.0"
+          },
+          "ExpressionGUID": "921101F4-4E753DCD-02E094BC-D6BA4FB4"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'dev_normal_a'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Nitro/Textures/dev_normal_a.0"
+          },
+          "ExpressionGUID": "890DB14B-44C7E189-FE54188D-A71574F0"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "DiffTint",
+          "ParameterValue": {
+            "R": 0.675,
+            "G": 0.285194,
+            "B": 0.1215,
+            "A": 1.0,
+            "Hex": "D79262"
+          },
+          "ExpressionGUID": "30AD5006-4FF1763B-0644B2AF-04D4CBC9"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "OpacityMaskClipValue": 0.3333
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UseDetailNormal?",
+        "value": true,
+        "overridden": true,
+        "guid": "C1BCFDA04261E9DE9423708B2E40E91C"
+      },
+      {
+        "name": "UseDiffuseMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "6E94597F4DBB4519EAECB78935DCD260"
+      },
+      {
+        "name": "UseRoughnessMap?",
+        "value": true,
+        "overridden": true,
+        "guid": "493E2DCE466DC2368E0B6B8DD46E6975"
+      }
+    ],
+    "componentMasks": []
+  }
+}

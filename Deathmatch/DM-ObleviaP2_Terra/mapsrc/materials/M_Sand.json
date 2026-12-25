@@ -1,0 +1,99 @@
+{
+  "name": "M_Sand",
+  "target": "/Game/_Oblivia/Materials/M_Sand",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_Polar/ICVFX/Textures/T_Sand01_AO.T_Sand01_AO",
+    "/Game/_Polar/ICVFX/Textures/T_Sand02_D.T_Sand02_D",
+    "/Game/_Polar/ICVFX/Textures/T_Sand02_N.T_Sand02_N",
+    "/Game/_Polar/ICVFX/Textures/T_Sand02_R.T_Sand02_R",
+    "/Game/_Polar/ICVFX/Textures/T_Sand01_DISP.T_Sand01_DISP"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Sand",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Sand'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Sand"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Gravel'",
+        "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Materials/M_Gravel.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Random",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "3430C259-40CE7516-C6A8E091-5D55B065"
+        },
+        {
+          "ParameterName": "Normal dept",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "CAD8F407-4F324749-34A621A7-0A665A56"
+        },
+        {
+          "ParameterName": "Tiling",
+          "ParameterValue": 200.0,
+          "ExpressionGUID": "5C2F0FC2-4CE41CC9-307B4192-D050B2EB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AO",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sand01_AO'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sand01_AO.0"
+          },
+          "ExpressionGUID": "AD13EE33-463DEE0D-572A2AA4-28E13CD2"
+        },
+        {
+          "ParameterName": "Diffuse 1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sand02_D'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sand02_D.0"
+          },
+          "ExpressionGUID": "BC99F73E-4F7721BB-C8C17790-B6B0A140"
+        },
+        {
+          "ParameterName": "Diffuse 2",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sand02_D'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sand02_D.0"
+          },
+          "ExpressionGUID": "989AD7CA-467B0F0D-8B61279F-DD8957B4"
+        },
+        {
+          "ParameterName": "Displacement",
+          "ParameterValue": {
+            "ObjectName": "TextureCube'T_Sand01_DISP'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sand01_DISP.0"
+          },
+          "ExpressionGUID": "537FDBB7-4D3A7BD7-984931AC-5ABB00B6"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sand02_N'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sand02_N.0"
+          },
+          "ExpressionGUID": "845C53B3-44C55FC2-16E56AB8-706D374D"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Sand02_R'",
+            "ObjectPath": "UnrealTournament/Content/_Polar/ICVFX/Textures/T_Sand02_R.0"
+          },
+          "ExpressionGUID": "EBE7C09F-411BA44B-944DB09C-8A7CE434"
+        }
+      ]
+    }
+  }
+}

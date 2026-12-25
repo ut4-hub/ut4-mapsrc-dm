@@ -1,0 +1,121 @@
+{
+  "name": "M_PlaneGlass",
+  "target": "/Game/_Qu0/M_PlaneGlass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Qu0/T_plane_N.T_plane_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_PlaneGlass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_26",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_26",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Eye",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_27",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithSkeletalMesh": true,
+      "bUsesDistortion": true,
+      "bUseHQForwardReflections": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_PlaneGlass:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_PlaneGlass.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PlaneGlass:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_PlaneGlass.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_PlaneGlass:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_PlaneGlass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_PlaneGlass:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/_Qu0/M_PlaneGlass.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "827ACAC1-4333571A-E7807DA8-018E13B0"
+    }
+  }
+}

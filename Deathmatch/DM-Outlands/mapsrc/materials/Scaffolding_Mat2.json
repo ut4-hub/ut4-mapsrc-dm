@@ -1,0 +1,138 @@
+{
+  "name": "Scaffolding_Mat2",
+  "target": "/Game/RestrictedAssets/Swirl/Scaffolding/Scaffolding_Mat2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Swirl/Scaffolding/alpha.alpha",
+    "/Game/RestrictedAssets/Swirl/Scaffolding/ScaffoldingBaseColor.ScaffoldingBaseColor",
+    "/Game/RestrictedAssets/Swirl/Scaffolding/ScaffoldingMetallic.ScaffoldingMetallic",
+    "/Game/RestrictedAssets/Swirl/Scaffolding/ScaffoldingNorm.ScaffoldingNorm",
+    "/Game/RestrictedAssets/Swirl/Scaffolding/ScaffoldingRoughness.ScaffoldingRoughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Scaffolding_Mat2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_15",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Scaffolding_Mat2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Scaffolding/Scaffolding_Mat2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Scaffolding_Mat2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Scaffolding/Scaffolding_Mat2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Scaffolding_Mat2:MaterialExpressionTextureSampleParameter2D_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Scaffolding/Scaffolding_Mat2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Scaffolding_Mat2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Scaffolding/Scaffolding_Mat2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Scaffolding_Mat2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Swirl/Scaffolding/Scaffolding_Mat2.3"
+        }
+      ],
+      "StateId": "FF7E0AA2-4A38FEA1-4FB91F89-B25C62E1",
+      "LightmassSettings": {
+        "DiffuseBoost": 2.0
+      }
+    }
+  }
+}
