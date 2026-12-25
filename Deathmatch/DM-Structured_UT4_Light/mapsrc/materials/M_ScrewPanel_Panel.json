@@ -1,0 +1,127 @@
+{
+  "name": "M_ScrewPanel_Panel",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Material/M_ScrewPanel_Panel",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Materials/Detail/T_DetailTexture01_N.T_DetailTexture01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ScrewPanel_Panel",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_92"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -96,
+      "EditorY": 480,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ScrewPanel_Panel:MaterialExpressionMaterialFunctionCall_92'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Material/M_ScrewPanel_Panel.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ScrewPanel_Panel:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Material/M_ScrewPanel_Panel.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ScrewPanel_Panel:MaterialExpressionMaterialFunctionCall_110'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/Hero/Material/M_ScrewPanel_Panel.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "8EDB22FA-46340DE8-3359609B-697BC94E",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_NormalBlend'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_NormalBlend"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "E190E9D2-4D6A7BAF-E4E8B889-1CA112E9",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_ScrewPanelMetal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Underground/MaterialLayers/ML_ScrewPanelMetal.2"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "F5800E9D-4A3754E4-93D2C88F-B6D72827"
+    }
+  }
+}

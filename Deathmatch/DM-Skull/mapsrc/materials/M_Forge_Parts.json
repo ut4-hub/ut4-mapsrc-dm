@@ -1,0 +1,97 @@
+{
+  "name": "M_Forge_Parts",
+  "target": "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Parts",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_Forge_Parts_1_D.T_Forge_Parts_1_D",
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_Forge_Parts_1_M.T_Forge_Parts_1_M",
+    "/Game/InfinityBladeFireLands/Environments/Forge/Env_Forge/Textures/T_Forge_Parts_1_N.T_Forge_Parts_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Forge_Parts",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forge_Parts:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Parts.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forge_Parts:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Parts.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Forge_Parts:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Forge/Env_Forge/Materials/M_Forge_Parts.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "72B11F59-44EBC5A0-0C619E9F-29D6E495"
+    }
+  }
+}

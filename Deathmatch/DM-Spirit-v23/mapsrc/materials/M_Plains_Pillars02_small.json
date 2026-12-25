@@ -1,0 +1,89 @@
+{
+  "name": "M_Plains_Pillars02_small",
+  "target": "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Materials/M_Plains_Pillars02_small",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Textures/T_Plains_Ruins_Pillars_02_D_small.T_Plains_Ruins_Pillars_02_D_small",
+    "/Game/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Textures/T_Plains_Ruins_Pillars_02_N_small.T_Plains_Ruins_Pillars_02_N_small"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Plains_Pillars02_small",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_18",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plains_Pillars02_small:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Materials/M_Plains_Pillars02_small.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Plains_Pillars02_small:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Materials/M_Plains_Pillars02_small.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Plains_Pillars02_small:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Materials/M_Plains_Pillars02_small.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Plains_Pillars02_small:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeGrassLands/Environments/Plains/Env_Plains_Ruins/Materials/M_Plains_Pillars02_small.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "0A0D9856-49CD98E0-62D121A2-5EA290EA"
+    }
+  }
+}

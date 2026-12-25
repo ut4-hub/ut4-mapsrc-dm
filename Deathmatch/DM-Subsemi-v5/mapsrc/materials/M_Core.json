@@ -1,0 +1,83 @@
+{
+  "name": "M_Core",
+  "target": "/Game/SciFiFX/Materials/M_Core",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Core",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "EditorX": 1408,
+      "EditorY": -192,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Core:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/SciFiFX/Materials/M_Core.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Core:MaterialExpressionDynamicParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/SciFiFX/Materials/M_Core.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Core:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFiFX/Materials/M_Core.3"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EA3501D3-4915E1AF-5956FBB5-EF8A61C6",
+          "Function": {
+            "ObjectName": "MaterialFunction'Func_Circle'",
+            "ObjectPath": "UnrealTournament/Content/SciFiFX/Materials/Functions/Func_Circle.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1B94D09B-4FC73056-9D17CAB9-6E3BBB33"
+    }
+  }
+}

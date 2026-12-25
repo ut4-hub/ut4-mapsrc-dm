@@ -1,0 +1,145 @@
+{
+  "name": "M_Stinger_impact_01",
+  "target": "/Game/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_Stinger_impact_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Tilling_Distortion_Map_01.T_Tilling_Distortion_Map_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_tilling_plasma_01.T_tilling_plasma_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Weapon_MF_01b.T_Weapon_MF_01b"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Stinger_impact_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_18",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 448,
+      "EditorY": -80,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Stinger_impact_01:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_Stinger_impact_01.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Stinger_impact_01:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_Stinger_impact_01.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_Stinger_impact_01:MaterialExpressionDynamicParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_Stinger_impact_01.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Stinger_impact_01:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_Stinger_impact_01.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Stinger_impact_01:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Weapons/Weapon_Effects/Materials/M_Stinger_impact_01.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "04F0006D-4C96B670-DB281CB2-98BAD750"
+    }
+  }
+}

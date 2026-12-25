@@ -1,0 +1,63 @@
+{
+  "name": "SciFi_WallE",
+  "target": "/Game/RestrictedAssets/Environments/SciFi/Materials/SciFi_WallE",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/SciFi/eU_floorclang2_Height.eU_floorclang2_Height",
+    "/Game/RestrictedAssets/Environments/SciFi/eU_wallpanel5_BaseColor.eU_wallpanel5_BaseColor",
+    "/Game/RestrictedAssets/Environments/SciFi/eU_wallpanel5_Normal.eU_wallpanel5_Normal",
+    "/Game/RestrictedAssets/Environments/SciFi/eU_wallpanel5_Roughness.eU_wallpanel5_Roughness"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "SciFi_WallE",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'SciFi_Master_New'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_Master_New.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "DiffuseMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'eU_wallpanel5_BaseColor'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/eU_wallpanel5_BaseColor.0"
+          },
+          "ExpressionGUID": "D62C88D6-476E2F3A-1BF91BAF-74BEB9F6"
+        },
+        {
+          "ParameterName": "HeightMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'eU_floorclang2_Height'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/eU_floorclang2_Height.0"
+          },
+          "ExpressionGUID": "B8ABF149-403EDE4B-7CFC6496-5F6A7738"
+        },
+        {
+          "ParameterName": "NormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'eU_wallpanel5_Normal'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/eU_wallpanel5_Normal.0"
+          },
+          "ExpressionGUID": "D9209943-44C54245-C9D0E58A-8218C453"
+        },
+        {
+          "ParameterName": "RoughnessMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'eU_wallpanel5_Roughness'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/eU_wallpanel5_Roughness.0"
+          },
+          "ExpressionGUID": "8A568B0A-458AD1F4-ACAB76BA-9D3A9EC1"
+        }
+      ]
+    }
+  }
+}

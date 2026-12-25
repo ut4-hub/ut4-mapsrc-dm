@@ -1,0 +1,139 @@
+{
+  "name": "M_primitive",
+  "target": "/Game/Effects/KYmagicChantFX/Materials/M_primitive",
+  "type": "Material",
+  "textureRefs": [],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_primitive",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 704,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_primitive:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_primitive:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_primitive:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.9"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_primitive:MaterialExpressionStaticBoolParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_primitive:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/KYmagicChantFX/Materials/M_primitive.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "2E1DDD94-904EE7C4-5F5C13A8-97012629"
+    }
+  }
+}

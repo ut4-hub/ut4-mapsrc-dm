@@ -1,0 +1,170 @@
+{
+  "name": "ConcreteMicrocrack2",
+  "target": "/Game/ConcreteMicrocrack/ConcreteMicrocrack2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ConcreteMicrocrack/ConcreteMicrocrack_AmbientOcclusion.ConcreteMicrocrack_AmbientOcclusion",
+    "/Game/ConcreteMicrocrack/ConcreteMicrocrack_BaseColor.ConcreteMicrocrack_BaseColor",
+    "/Game/ConcreteMicrocrack/ConcreteMicrocrack_Emissive.ConcreteMicrocrack_Emissive",
+    "/Game/ConcreteMicrocrack/ConcreteMicrocrack_Height.ConcreteMicrocrack_Height",
+    "/Game/ConcreteMicrocrack/ConcreteMicrocrack_Metallic.ConcreteMicrocrack_Metallic",
+    "/Game/ConcreteMicrocrack/ConcreteMicrocrack_Normal.ConcreteMicrocrack_Normal",
+    "/Game/ConcreteMicrocrack/ConcreteMicrocrack_Roughness.ConcreteMicrocrack_Roughness",
+    "/Game/ConcreteMicrocrack/ConcreteMicrocrack_Specular.ConcreteMicrocrack_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ConcreteMicrocrack2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_20",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_21",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_22",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_24",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_23",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 176,
+      "EditorY": 336,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteMicrocrack2:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteMicrocrack/ConcreteMicrocrack2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteMicrocrack2:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteMicrocrack/ConcreteMicrocrack2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteMicrocrack2:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteMicrocrack/ConcreteMicrocrack2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteMicrocrack2:MaterialExpressionTextureSample_22'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteMicrocrack/ConcreteMicrocrack2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteMicrocrack2:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteMicrocrack/ConcreteMicrocrack2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteMicrocrack2:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteMicrocrack/ConcreteMicrocrack2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteMicrocrack2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteMicrocrack/ConcreteMicrocrack2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ConcreteMicrocrack2:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/ConcreteMicrocrack/ConcreteMicrocrack2.8"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7EFEFD6C-4A8C80EE-6942DC8E-E9C23ADF"
+    }
+  }
+}

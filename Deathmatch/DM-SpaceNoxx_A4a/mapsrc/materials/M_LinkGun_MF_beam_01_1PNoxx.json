@@ -1,0 +1,167 @@
+{
+  "name": "M_LinkGun_MF_beam_01_1PNoxx",
+  "target": "/Game/DM-SpaceNoxx/M_LinkGun_MF_beam_01_1PNoxx",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Beam_mask_01.T_Beam_mask_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Beam_mask_02.T_Beam_mask_02",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_shock_nebula_beam_01.T_shock_nebula_beam_01",
+    "/Game/RestrictedAssets/Weapons/Weapon_Effects/Textures/T_Tilling_Distortion_Map_01_n.T_Tilling_Distortion_Map_01_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LinkGun_MF_beam_01_1PNoxx",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_49",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithParticleSprites": true,
+      "bUsedWithBeamTrails": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 3520,
+      "EditorY": -432,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LinkGun_MF_beam_01_1PNoxx:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/DM-SpaceNoxx/M_LinkGun_MF_beam_01_1PNoxx.7"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LinkGun_MF_beam_01_1PNoxx:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/DM-SpaceNoxx/M_LinkGun_MF_beam_01_1PNoxx.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LinkGun_MF_beam_01_1PNoxx:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/DM-SpaceNoxx/M_LinkGun_MF_beam_01_1PNoxx.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LinkGun_MF_beam_01_1PNoxx:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/DM-SpaceNoxx/M_LinkGun_MF_beam_01_1PNoxx.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LinkGun_MF_beam_01_1PNoxx:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/DM-SpaceNoxx/M_LinkGun_MF_beam_01_1PNoxx.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_LinkGun_MF_beam_01_1PNoxx:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/DM-SpaceNoxx/M_LinkGun_MF_beam_01_1PNoxx.5"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LinkGun_MF_beam_01_1PNoxx:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/DM-SpaceNoxx/M_LinkGun_MF_beam_01_1PNoxx.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "C9EE4BD6-4065C442-7A521F95-79D6C328",
+          "Function": {
+            "ObjectName": "MaterialFunction'Distance_Blend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Particles/Distance_Blend"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "940B4464-430A5E58-92B73089-B111AFB3"
+    }
+  }
+}

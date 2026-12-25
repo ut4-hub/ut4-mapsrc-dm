@@ -1,0 +1,91 @@
+{
+  "name": "M_Sigil_Gradient_01",
+  "target": "/Game/Elemental/Effects/Fx_Magic/Materials/M_Sigil_Gradient_01",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Elemental/Effects/Fx_Magic/Materials/T_Sigil_Noise_Burn_In.T_Sigil_Noise_Burn_In"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Sigil_Gradient_01",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.4238
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionParticleColor_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Sigil_Gradient_01:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Magic/Materials/M_Sigil_Gradient_01.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Sigil_Gradient_01:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Elemental/Effects/Fx_Magic/Materials/M_Sigil_Gradient_01.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "B93763AF-470F052A-D199EA87-AB5BB8CB"
+    }
+  }
+}

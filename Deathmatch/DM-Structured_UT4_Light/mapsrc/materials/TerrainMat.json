@@ -1,0 +1,385 @@
+{
+  "name": "TerrainMat",
+  "target": "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/norm_normals.norm_normals",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_Canyon_Stripes_02.T_Canyon_Stripes_02",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_CanyonNormalTest_01.T_CanyonNormalTest_01",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_Infil_Flats.T_Infil_Flats",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_Infil_Lows.T_Infil_Lows",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Texture/T_LargeStone01_N.T_LargeStone01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "TerrainMat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_29",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionVertexColor_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 320,
+      "EditorY": -240,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_108'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TerrainMat:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_106'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_104'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TerrainMat:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_103'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_105'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TerrainMat:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TerrainMat:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.31"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_28'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.20"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'TerrainMat:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.21"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TerrainMat:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.34"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'TerrainMat:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'TerrainMat:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TerrainMat:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'TerrainMat:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.29"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'TerrainMat:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'TerrainMat:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'TerrainMat:MaterialExpressionMaterialFunctionCall_27'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/TerrainMat.9"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "3CD92314-4DC3BE79-7EAFCDB5-34222D33",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Layer_Mud'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/MF_Layer_Mud.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        },
+        {
+          "StateId": "F090B34C-4E22B027-A111569A-8F877C06",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Layer_Grass_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/MF_Layer_Grass_01.2"
+          }
+        },
+        {
+          "StateId": "3DAD12CC-4E12EA20-D8FC9D87-36276645",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Layer_Rock_01'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Infil1_Background/Material/MF_Layer_Rock_01.4"
+          }
+        },
+        {
+          "StateId": "0D225739-492DF471-E1A52098-B0D9956B",
+          "Function": {
+            "ObjectName": "MaterialFunction'AngleBasedRoughness'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Epic/Infiltrator/Env/Materials/Functions/Shading/AngleBasedRoughness.0"
+          }
+        },
+        {
+          "StateId": "33327DED-481DDF3E-62F167B3-7F696AA8",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedBlend'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/AlphaBlend/WorldAlignedBlend"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "7A7CA8A8-4D2472CF-AA326387-EBA2DE06",
+          "Function": {
+            "ObjectName": "MaterialFunction'Swizzle'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle"
+          }
+        },
+        {
+          "StateId": "7A7CA8A8-4D2472CF-AA326387-EBA2DE06",
+          "Function": {
+            "ObjectName": "MaterialFunction'Swizzle'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/Swizzle"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "StateId": "381F8D4B-4B5516DD-85DA3EBA-768AA55B"
+    }
+  }
+}

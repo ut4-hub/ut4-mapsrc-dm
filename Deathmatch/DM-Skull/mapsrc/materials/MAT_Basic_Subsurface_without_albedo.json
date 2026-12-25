@@ -1,0 +1,205 @@
+{
+  "name": "MAT_Basic_Subsurface_without_albedo",
+  "target": "/Game/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/OldTavern/Textures/T_Candles_001_N.T_Candles_001_N",
+    "/Game/OldTavern/Textures/T_Candles_001_S.T_Candles_001_S"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Basic_Subsurface_without_albedo",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "ShadingModel": "MSM_Subsurface",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Basic_Subsurface_without_albedo:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Basic_Subsurface_without_albedo:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Basic_Subsurface_without_albedo:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Basic_Subsurface_without_albedo:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Basic_Subsurface_without_albedo:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Basic_Subsurface_without_albedo:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Basic_Subsurface_without_albedo:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Basic_Subsurface_without_albedo:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Subsurface_without_albedo.3"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "9F741D62-4CE1FAAD-E5516387-E34EFF27"
+    }
+  }
+}

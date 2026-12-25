@@ -1,0 +1,123 @@
+{
+  "name": "MI_Fog_Spirit",
+  "target": "/Game/RestrictedAssets/Effects/Windblown/Materials/MI_Fog_Spirit",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Stinger/Textures/T_EFX_SPMASmoke.T_EFX_SPMASmoke"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Fog_Spirit",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_FogMeshes'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/FX/Fog/M_FogMeshes"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Edge Max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "CC7EF2EF-42F85A14-CD1FEF83-E7378683"
+        },
+        {
+          "ParameterName": "Edge Min",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "951706DC-4B1F2092-8BC4C18A-2A7C96E1"
+        },
+        {
+          "ParameterName": "Edge Noise Speed",
+          "ParameterValue": 0.568799,
+          "ExpressionGUID": "39E77458-42D3B689-7C7722BE-A868C1D2"
+        },
+        {
+          "ParameterName": "Edge Scale",
+          "ParameterValue": 1.668512,
+          "ExpressionGUID": "8A3A028E-41DD6A57-D5418A9D-F36F368B"
+        },
+        {
+          "ParameterName": "Edge Speed X",
+          "ParameterValue": -2.138965,
+          "ExpressionGUID": "22444A73-4DA046C3-0DA8DBA5-F0DA8903"
+        },
+        {
+          "ParameterName": "Edge Speed Y",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "44768A17-49E39781-EE5A3CB1-FFF761C0"
+        },
+        {
+          "ParameterName": "Master Opacity",
+          "ParameterValue": 0.91,
+          "ExpressionGUID": "F7F6159C-47B01DAE-8FA67AA6-0BE2DFDD"
+        },
+        {
+          "ParameterName": "Primary Speed",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "C0B49CFC-408C4CB9-BC3A11AF-52902DFD"
+        },
+        {
+          "ParameterName": "Smoke Density",
+          "ParameterValue": 1.656,
+          "ExpressionGUID": "2DDB3259-483300AB-66FD2FB8-DF9EAD06"
+        },
+        {
+          "ParameterName": "Smoke X",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "CB7C321A-42A1C767-1391BF8C-F7C79AD1"
+        },
+        {
+          "ParameterName": "Smoke Y",
+          "ParameterValue": 0.653816,
+          "ExpressionGUID": "C1D9BDE8-40708E9B-6C132A83-477BA683"
+        },
+        {
+          "ParameterName": "Wind Speed X",
+          "ParameterValue": -2.0,
+          "ExpressionGUID": "DCCA3311-43A0A874-93527AB5-4E270E58"
+        },
+        {
+          "ParameterName": "Wind Speed Y",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "CEEC07C1-4D74AE18-E1FA8C9E-C66A3BF5"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Smoke1",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_EFX_SPMASmoke'",
+            "ObjectPath": "/Game/RestrictedAssets/Proto/UT3_Weapons/WP_Stinger/Textures/T_EFX_SPMASmoke"
+          },
+          "ExpressionGUID": "144F6F93-46F996A5-44C15EA2-B346E42A"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_ShadingModel": true,
+        "ShadingModel": "MSM_Unlit"
+      }
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Procedural Edging",
+        "value": true,
+        "overridden": true,
+        "guid": "CF484D354414537800615D9249419BAC"
+      },
+      {
+        "name": "Fresnel Fade",
+        "value": true,
+        "overridden": true,
+        "guid": "E7DD77DD4A290D9BA99C608CCC635D25"
+      }
+    ],
+    "componentMasks": []
+  }
+}

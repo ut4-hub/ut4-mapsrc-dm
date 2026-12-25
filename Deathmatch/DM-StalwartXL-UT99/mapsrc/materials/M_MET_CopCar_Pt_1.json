@@ -1,0 +1,761 @@
+{
+  "name": "M_MET_CopCar_Pt_1",
+  "target": "/Game/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/CopCarAO.CopCarAO",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/Damage_D.Damage_D",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/Damage_N.Damage_N",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/Noise.Noise",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_Car_Interior_D.T_Car_Interior_D",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_Car_Interior_M.T_Car_Interior_M",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_Car_Interior_N.T_Car_Interior_N",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_MET_Car_D.T_MET_Car_D",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_MET_CopCar_Pt1_M.T_MET_CopCar_Pt1_M",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_MET_CopCar_Pt1_N.T_MET_CopCar_Pt1_N",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_MET_CopCar_Pt2_D.T_MET_CopCar_Pt2_D",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_MET_CopCar_Pt2_E.T_MET_CopCar_Pt2_E",
+    "/Game/Maps/DM-Stalwart-XL/MetCopCar/Textures/T_MET_CopCar_pt2_EMask.T_MET_CopCar_pt2_EMask"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MET_CopCar_Pt_1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_31",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_10",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_32",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_30",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "ClearCoat": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 2032,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_31'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.45"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.38"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.43"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.46"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.37"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.47"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.44"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.51"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.81"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_72'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_73'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MET_CopCar_Pt_1:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.77"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_74'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.30"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_75'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.31"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MET_CopCar_Pt_1:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_77'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.32"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_78'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.33"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_89'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.35"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MET_CopCar_Pt_1:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_MET_CopCar_Pt_1:MaterialExpressionTextureObject_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.52"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_93'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.36"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MET_CopCar_Pt_1:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_MET_CopCar_Pt_1:MaterialExpressionTextureObject_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.53"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MET_CopCar_Pt_1:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.73"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.65"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_MET_CopCar_Pt_1:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.74"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.34"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.50"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.42"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.48"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.72"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_19'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.41"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.39"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.82"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MET_CopCar_Pt_1:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_MET_CopCar_Pt_1:MaterialExpressionTextureObject_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.54"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MET_CopCar_Pt_1:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.55"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.83"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.58"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.70"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.49"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.62"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.67"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_58'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_59'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_60'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_61'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.18"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.75"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.76"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_26'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.78"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_62'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.64"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_63'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_64'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.21"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_65'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.22"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_66'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.79"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MET_CopCar_Pt_1:MaterialExpressionVectorParameter_28'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.80"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_67'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_68'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.25"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MET_CopCar_Pt_1:MaterialExpressionScalarParameter_69'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.26"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_MET_CopCar_Pt_1:MaterialExpressionStaticSwitchParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.40"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_23'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.60"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.56"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.57"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_21'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.59"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.61"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.63"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.66"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_33'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.68"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.69"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_MET_CopCar_Pt_1:MaterialExpressionTextureSample_41'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Stalwart-XL/MetCopCar/Materials/M_MET_CopCar_Pt_1.71"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6A4619F5-4070EEFF-F610EE9F-2CAFCD9A"
+    }
+  }
+}

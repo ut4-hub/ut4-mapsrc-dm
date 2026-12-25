@@ -1,0 +1,117 @@
+{
+  "name": "M_Arcade_BrickWall",
+  "target": "/Game/RCM_Creations/Materials/M_Arcade_BrickWall",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RCM_Creations/Textures/BrickwallAO.BrickwallAO",
+    "/Game/RCM_Creations/Textures/BrickWallColor.BrickWallColor",
+    "/Game/RCM_Creations/Textures/BrickwallNormal.BrickwallNormal",
+    "/Game/RCM_Creations/Textures/BrickwallSpec.BrickwallSpec"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Arcade_BrickWall",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Arcade_BrickWall:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RCM_Creations/Materials/M_Arcade_BrickWall.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Arcade_BrickWall:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/RCM_Creations/Materials/M_Arcade_BrickWall.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Arcade_BrickWall:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/RCM_Creations/Materials/M_Arcade_BrickWall.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Arcade_BrickWall:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RCM_Creations/Materials/M_Arcade_BrickWall.2"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "44B64533-42D1077F-B8F290B7-4175EB82"
+    }
+  }
+}

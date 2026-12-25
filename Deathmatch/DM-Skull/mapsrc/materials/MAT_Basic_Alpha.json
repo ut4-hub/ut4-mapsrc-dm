@@ -1,0 +1,171 @@
+{
+  "name": "MAT_Basic_Alpha",
+  "target": "/Game/OldTavern/Materials/Master/MAT_Basic_Alpha",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/OldTavern/Textures/T_Stucco_001_C.T_Stucco_001_C",
+    "/Game/OldTavern/Textures/T_Stucco_001_N.T_Stucco_001_N",
+    "/Game/OldTavern/Textures/T_Stucco_001_S.T_Stucco_001_S"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Basic_Alpha",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_16",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_9",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAppendVector_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_11",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_13",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Basic_Alpha:MaterialExpressionTextureSampleParameter2D_9'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Basic_Alpha:MaterialExpressionTextureSampleParameter2D_11'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.8"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Basic_Alpha:MaterialExpressionScalarParameter_38'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Basic_Alpha:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Basic_Alpha:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Basic_Alpha:MaterialExpressionTextureSampleParameter2D_5'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Basic_Alpha:MaterialExpressionTextureSampleParameter2D_14'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Basic_Alpha:MaterialExpressionTextureSampleParameter2D_10'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Basic_Alpha:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Basic_Alpha:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Basic_Alpha:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Basic_Alpha:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Basic_Alpha.4"
+        }
+      ],
+      "StateId": "823105B4-40C2F927-1B96F89E-473FA178"
+    }
+  }
+}

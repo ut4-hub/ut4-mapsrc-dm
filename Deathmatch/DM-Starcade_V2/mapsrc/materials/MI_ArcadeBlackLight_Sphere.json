@@ -1,0 +1,63 @@
+{
+  "name": "MI_ArcadeBlackLight_Sphere",
+  "target": "/Game/RCM_Creations/Materials/MI_ArcadeBlackLight_Sphere",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RCM_Creations/Textures/BlackLightSphere_D.BlackLightSphere_D",
+    "/Game/RCM_Creations/Textures/BlackLightSphere_N.BlackLightSphere_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_ArcadeBlackLight_Sphere",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_ArcadeBlackLight'",
+        "ObjectPath": "UnrealTournament/Content/RCM_Creations/Materials/M_ArcadeBlackLight.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.35,
+          "ExpressionGUID": "6E5E98F1-432274FA-9EED3BA8-D058CFC2"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse/Specular",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlackLightSphere_D'",
+            "ObjectPath": "UnrealTournament/Content/RCM_Creations/Textures/BlackLightSphere_D.0"
+          },
+          "ExpressionGUID": "8EE212B8-4D80781F-0FBED1B5-FA38F646"
+        },
+        {
+          "ParameterName": "Normal/Emissive",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'BlackLightSphere_N'",
+            "ObjectPath": "UnrealTournament/Content/RCM_Creations/Textures/BlackLightSphere_N.0"
+          },
+          "ExpressionGUID": "9718C738-434A37C6-8B98F189-ECF5EC46"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Blacklight Color",
+          "ParameterValue": {
+            "R": 0.25,
+            "G": 0.0,
+            "B": 20.0,
+            "A": 0.0,
+            "Hex": "8900FF"
+          },
+          "ExpressionGUID": "43B58A19-4C92F0F2-24C2B29B-FE096165"
+        }
+      ]
+    }
+  }
+}

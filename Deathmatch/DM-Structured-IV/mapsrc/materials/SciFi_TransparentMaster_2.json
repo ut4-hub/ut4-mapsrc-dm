@@ -1,0 +1,330 @@
+{
+  "name": "SciFi_TransparentMaster_2",
+  "target": "/Game/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/SciFi/eU_floortile5_BaseColor.eU_floortile5_BaseColor",
+    "/Game/RestrictedAssets/Environments/SciFi/eU_floortile5_Height.eU_floortile5_Height",
+    "/Game/RestrictedAssets/Environments/SciFi/eU_floortile5_Mask.eU_floortile5_Mask",
+    "/Game/RestrictedAssets/Environments/SciFi/eU_floortile5_Normal.eU_floortile5_Normal",
+    "/Game/RestrictedAssets/Environments/SciFi/eU_floortile5_Roughness.eU_floortile5_Roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "SciFi_TransparentMaster_2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDesaturation_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitch_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Masked",
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 736,
+      "EditorY": -192,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SciFi_TransparentMaster_2:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'SciFi_TransparentMaster_2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SciFi_TransparentMaster_2:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'SciFi_TransparentMaster_2:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'SciFi_TransparentMaster_2:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'SciFi_TransparentMaster_2:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.28"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.14"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SciFi_TransparentMaster_2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.30"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.15"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'SciFi_TransparentMaster_2:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.21"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'SciFi_TransparentMaster_2:MaterialExpressionStaticBoolParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.22"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.17"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SciFi_TransparentMaster_2:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'SciFi_TransparentMaster_2:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.29"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'SciFi_TransparentMaster_2:MaterialExpressionStaticBoolParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'SciFi_TransparentMaster_2:MaterialExpressionTextureObjectParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SciFi_TransparentMaster_2:MaterialExpressionMaterialFunctionCall_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SciFi_TransparentMaster_2:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'SciFi_TransparentMaster_2:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'SciFi_TransparentMaster_2:MaterialExpressionScalarParameter_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/SciFi/Materials/SciFi_TransparentMaster_2.13"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "801CC894-4ABB815C-EC17D6A0-5E0299D0",
+          "Function": {
+            "ObjectName": "MaterialFunction'CombineNormal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Substance/SubstancePainter_MaterialLayering_Shader/Function/CombineNormal"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "51F97F8C-4F1C3907-BFB8A198-E3AD05A3",
+          "Function": {
+            "ObjectName": "MaterialFunction'DitherTemporalAA'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/DitherTemporalAA"
+          }
+        },
+        {
+          "StateId": "2B56DB80-4F48246A-212DB9A2-2383A57A",
+          "Function": {
+            "ObjectName": "MaterialFunction'ScreenAlignedPixelToPixelUVs'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/ScreenAlignedPixelToPixelUVs"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "4DBA499D-4798490F-6672E7A0-5A808288",
+          "Function": {
+            "ObjectName": "MaterialFunction'NormalFromHeightmap'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Procedurals/NormalFromHeightmap"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        }
+      ],
+      "StateId": "1CCA249B-45C7193E-97330794-EF4998F3"
+    }
+  }
+}

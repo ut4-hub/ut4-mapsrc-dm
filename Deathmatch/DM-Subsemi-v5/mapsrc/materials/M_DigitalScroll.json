@@ -1,0 +1,108 @@
+{
+  "name": "M_DigitalScroll",
+  "target": "/Game/SciFiFX/Materials/M_DigitalScroll",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/SciFiFX/Textures/T_FX_Lightning02.T_FX_Lightning02",
+    "/Game/SciFiFX/Textures/T_FX_Squares.T_FX_Squares"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DigitalScroll",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_12",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Additive",
+      "TwoSided": true,
+      "bUsedWithParticleSprites": true,
+      "bUsedWithMeshParticles": true,
+      "EditorX": 400,
+      "EditorY": 16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DigitalScroll:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFiFX/Materials/M_DigitalScroll.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DigitalScroll:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/SciFiFX/Materials/M_DigitalScroll.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionDynamicParameter'M_DigitalScroll:MaterialExpressionDynamicParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/SciFiFX/Materials/M_DigitalScroll.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F9DB5135-4B102B23-26F026A8-831AF4B5"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "name": "MAT_Bark",
+  "target": "/Game/OldTavern/Materials/Master/MAT_Bark",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/OldTavern/Textures/T_Bark_001_C.T_Bark_001_C",
+    "/Game/OldTavern/Textures/T_Bark_001_N.T_Bark_001_N",
+    "/Game/OldTavern/Textures/T_Bark_001_S.T_Bark_001_S",
+    "/Game/OldTavern/Textures/T_Bark_Detailmap_001_N.T_Bark_Detailmap_001_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MAT_Bark",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAppendVector_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsedWithInstancedStaticMeshes": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Bark:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Bark:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Bark:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Bark:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'MAT_Bark:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Bark:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Bark:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'MAT_Bark:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'MAT_Bark:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/OldTavern/Materials/Master/MAT_Bark.9"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "6BC44C67-4E3451D7-C0AAAEBC-73C975FD"
+    }
+  }
+}

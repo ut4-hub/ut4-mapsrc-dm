@@ -1,0 +1,103 @@
+{
+  "name": "OsirisFloor",
+  "target": "/Game/raster/Osiris/OsirisFloor",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Brick/T_Brick_Herringbone01_A.T_Brick_Herringbone01_A",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Brick/T_Brick_Herringbone01_M.T_Brick_Herringbone01_M",
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/Brick/T_Brick_Herringbone01_N.T_Brick_Herringbone01_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "OsirisFloor",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 336,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OsirisFloor:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/raster/Osiris/OsirisFloor.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OsirisFloor:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/raster/Osiris/OsirisFloor.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OsirisFloor:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/raster/Osiris/OsirisFloor.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DDB444E0-4C876125-85324C8D-B91CE2CE"
+    }
+  }
+}

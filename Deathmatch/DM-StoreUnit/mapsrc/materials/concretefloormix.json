@@ -1,0 +1,175 @@
+{
+  "name": "concretefloormix",
+  "target": "/Game/Maps/industrial_assets/concretefloormix",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/ConcreteCanyon_assets/New_Graph_metallic.New_Graph_metallic",
+    "/Game/Maps/ConcreteCanyon_assets/New_Graph_output.New_Graph_output",
+    "/Game/Maps/ConcreteCanyon_assets/WATERAO.WATERAO",
+    "/Game/Maps/industrial_assets/dryconcrete_basecolor.dryconcrete_basecolor",
+    "/Game/Maps/industrial_assets/dryconcrete_height.dryconcrete_height",
+    "/Game/Maps/industrial_assets/dryconcrete_normal.dryconcrete_normal",
+    "/Game/Maps/industrial_assets/dryconcrete_roughness.dryconcrete_roughness",
+    "/Game/Maps/industrial_assets/wetconcrete_basecolor.wetconcrete_basecolor",
+    "/Game/Maps/industrial_assets/wetconcrete_height.wetconcrete_height",
+    "/Game/Maps/industrial_assets/wetconcrete_normal.wetconcrete_normal",
+    "/Game/Maps/industrial_assets/wetconcrete_roughness.wetconcrete_roughness"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "concretefloormix",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.6"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'concretefloormix:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/industrial_assets/concretefloormix.3"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F575E673-437E2A49-1CE51096-E0012A1C"
+    }
+  }
+}
