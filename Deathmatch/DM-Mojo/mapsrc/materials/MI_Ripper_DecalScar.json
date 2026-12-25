@@ -1,0 +1,144 @@
+{
+  "name": "MI_Ripper_DecalScar",
+  "target": "/Game/Maps/DM-Mojo-UT99/Ripper/Materials/MI_Ripper_DecalScar",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Mojo-UT99/Ripper/Textures/T_Ripper_HorizontalScorch.T_Ripper_HorizontalScorch",
+    "/Game/Maps/DM-Mojo-UT99/Ripper/Textures/T_Ripper_HorizontalScorch_N.T_Ripper_HorizontalScorch_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MI_Ripper_DecalScar",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant3Vector_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_78",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "MaterialDecalResponse": "MDR_Color",
+      "ShadingModel": "MSM_Unlit",
+      "EditorX": 752,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MI_Ripper_DecalScar:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/Ripper/Materials/MI_Ripper_DecalScar.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MI_Ripper_DecalScar:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/Ripper/Materials/MI_Ripper_DecalScar.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'MI_Ripper_DecalScar:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/Ripper/Materials/MI_Ripper_DecalScar.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "235C8133-44D704CA-0297108A-59B9F710",
+          "Function": {
+            "ObjectName": "MaterialFunction'RadialGradientExponential'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/RadialGradientExponential"
+          }
+        },
+        {
+          "StateId": "42FB52C9-4B6E464D-2D6CB2B5-E6A65899",
+          "Function": {
+            "ObjectName": "MaterialFunction'ExponentialDensity'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Density/ExponentialDensity"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A0268390-4DC86616-32321D9B-B8D509AE"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Decal_Arrow_Master2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Arrow_Master2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Arrow_Decal.T_Arrow_Decal"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Decal_Arrow_Master2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "TranslucentMultipleScatteringExtinction": {
+        "R": 0.270588,
+        "G": 0.4,
+        "B": 0.003922,
+        "A": 1.0,
+        "Hex": "8EAA0C"
+      },
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Decal_Arrow_Master2:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Arrow_Master2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'Decal_Arrow_Master2:MaterialExpressionStaticComponentMaskParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Arrow_Master2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Decal_Arrow_Master2:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Arrow_Master2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Decal_Arrow_Master2:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/Decals/Decal_Arrow_Master2.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "878055B4-4578ECD7-9412708A-90C75550"
+    }
+  }
+}

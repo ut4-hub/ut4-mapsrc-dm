@@ -1,0 +1,139 @@
+{
+  "name": "GenEarth_ground_Dirt2f_Mat",
+  "target": "/Game/Maps/DM-Mojo-UT99/GenEarth_ground_Dirt2f_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Mojo-UT99/Textures/GenEarth_ground_Dirt2f.GenEarth_ground_Dirt2f",
+    "/Game/Maps/DM-Mojo-UT99/Textures/GenEarth_ground_Dirt2f_N.GenEarth_ground_Dirt2f_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "GenEarth_ground_Dirt2f_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_91",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_142",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_106",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_259",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'GenEarth_ground_Dirt2f_Mat:MaterialExpressionMaterialFunctionCall_142'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/GenEarth_ground_Dirt2f_Mat.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'GenEarth_ground_Dirt2f_Mat:MaterialExpressionMaterialFunctionCall_259'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/GenEarth_ground_Dirt2f_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_ground_Dirt2f_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/GenEarth_ground_Dirt2f_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'GenEarth_ground_Dirt2f_Mat:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/GenEarth_ground_Dirt2f_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GenEarth_ground_Dirt2f_Mat:MaterialExpressionScalarParameter_91'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/GenEarth_ground_Dirt2f_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'GenEarth_ground_Dirt2f_Mat:MaterialExpressionScalarParameter_294'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/GenEarth_ground_Dirt2f_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3AE8095B-4959A878-468F91BF-2018700C",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FCCC6E8B-4D889BFB-B946E8AC-8FC6276A"
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "name": "HumanoidArchitecture_Bases_bas05bHA_Mat",
+  "target": "/Game/Converted/DM-DE-Ironic-FE-UT2004/HumanoidArchitecture_Bases_bas05bHA_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Converted/DM-DE-Ironic-FE-UT2004/HumanoidArchitecture_Bases_bas05bHA.HumanoidArchitecture_Bases_bas05bHA",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_MetalBare_N.T_MetalBare_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "HumanoidArchitecture_Bases_bas05bHA_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_11",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_11",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_92",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 272,
+      "EditorY": -16,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'HumanoidArchitecture_Bases_bas05bHA_Mat:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-DE-Ironic-FE-UT2004/HumanoidArchitecture_Bases_bas05bHA_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'HumanoidArchitecture_Bases_bas05bHA_Mat:MaterialExpressionTextureSample_63'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-DE-Ironic-FE-UT2004/HumanoidArchitecture_Bases_bas05bHA_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HumanoidArchitecture_Bases_bas05bHA_Mat:MaterialExpressionVectorParameter_124'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-DE-Ironic-FE-UT2004/HumanoidArchitecture_Bases_bas05bHA_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'HumanoidArchitecture_Bases_bas05bHA_Mat:MaterialExpressionVectorParameter_127'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-DE-Ironic-FE-UT2004/HumanoidArchitecture_Bases_bas05bHA_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'HumanoidArchitecture_Bases_bas05bHA_Mat:MaterialExpressionTextureSampleParameter2D_92'",
+          "ObjectPath": "UnrealTournament/Content/Converted/DM-DE-Ironic-FE-UT2004/HumanoidArchitecture_Bases_bas05bHA_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0DEA9D2E-4C5FD450-3695A282-9C1838C3",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_LinearDodge'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions03/Blends/Blend_LinearDodge.2"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AD02191D-48E661EA-4E2B5A8D-97D54DAB"
+    }
+  }
+}

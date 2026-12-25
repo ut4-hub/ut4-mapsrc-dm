@@ -1,0 +1,111 @@
+{
+  "name": "M_Fps_Vista_Walls15",
+  "target": "/Game/Environment/Materials/M_Fps_Vista_Walls15",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Environment/Textures/T_Fps_Vista_Wall_D.T_Fps_Vista_Wall_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fps_Vista_Walls15",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fps_Vista_Walls15:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Fps_Vista_Walls15.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Fps_Vista_Walls15:MaterialExpressionVectorParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Fps_Vista_Walls15.3"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Fps_Vista_Walls15:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/Environment/Materials/M_Fps_Vista_Walls15.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "050DA288-45EDAA0B-92C67DB2-98AB22C2",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Screen'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Screen"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AD7FCC64-473B90B2-3DC6478D-45AF2161"
+    }
+  }
+}

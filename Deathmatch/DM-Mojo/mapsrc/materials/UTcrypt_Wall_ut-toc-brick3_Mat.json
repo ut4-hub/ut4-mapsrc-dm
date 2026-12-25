@@ -1,0 +1,144 @@
+{
+  "name": "UTcrypt_Wall_ut-toc-brick3_Mat",
+  "target": "/Game/Maps/DM-Mojo-UT99/UTcrypt_Wall_ut-toc-brick3_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Mojo-UT99/Textures/UTcrypt_Wall_ut-toc-brick3.UTcrypt_Wall_ut-toc-brick3",
+    "/Game/Maps/DM-Mojo-UT99/Textures/UTcrypt_Wall_ut-toc-brick3_N.UTcrypt_Wall_ut-toc-brick3_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "UTcrypt_Wall_ut-toc-brick3_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_15",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_52",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_346",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_515",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'UTcrypt_Wall_ut-toc-brick3_Mat:MaterialExpressionMaterialFunctionCall_52'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/UTcrypt_Wall_ut-toc-brick3_Mat.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'UTcrypt_Wall_ut-toc-brick3_Mat:MaterialExpressionMaterialFunctionCall_515'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/UTcrypt_Wall_ut-toc-brick3_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTcrypt_Wall_ut-toc-brick3_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/UTcrypt_Wall_ut-toc-brick3_Mat.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'UTcrypt_Wall_ut-toc-brick3_Mat:MaterialExpressionTextureSample_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/UTcrypt_Wall_ut-toc-brick3_Mat.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UTcrypt_Wall_ut-toc-brick3_Mat:MaterialExpressionScalarParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/UTcrypt_Wall_ut-toc-brick3_Mat.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UTcrypt_Wall_ut-toc-brick3_Mat:MaterialExpressionScalarParameter_36'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/UTcrypt_Wall_ut-toc-brick3_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'UTcrypt_Wall_ut-toc-brick3_Mat:MaterialExpressionScalarParameter_550'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/UTcrypt_Wall_ut-toc-brick3_Mat.5"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "3AE8095B-4959A878-468F91BF-2018700C",
+          "Function": {
+            "ObjectName": "MaterialFunction'SpecularFromDiffuse'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Mojo-UT99/SpecularFromDiffuse.2"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "DDAF9487-42CD857B-888BCB97-6505E2CD"
+    }
+  }
+}

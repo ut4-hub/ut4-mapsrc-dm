@@ -1,0 +1,161 @@
+{
+  "name": "M_Lucas_GrayLight",
+  "target": "/Game/Lucas/Materials/M_Lucas_GrayLight",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologlow.tut_hologlow",
+    "/Game/RestrictedAssets/Tutorials/Textures/tut_hologrid.tut_hologrid"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Lucas_GrayLight",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Plastic'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Plastic"
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_2"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1520,
+      "EditorY": -288,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Lucas_GrayLight:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Lucas_GrayLight:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_Lucas_GrayLight:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lucas_GrayLight:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lucas_GrayLight:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lucas_GrayLight:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lucas_GrayLight:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Lucas_GrayLight:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.15"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lucas_GrayLight:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lucas_GrayLight:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Lucas_GrayLight:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Lucas_GrayLight:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.1"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Lucas_GrayLight:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'M_Lucas_GrayLight:MaterialExpressionTextureObjectParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Lucas_GrayLight:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/Lucas/Materials/M_Lucas_GrayLight.8"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "EF09C30F-4374C14D-350F35B4-FEF91ED4",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_LightmassReplace'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_LightmassReplace"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "30C09C98-4E7C90C8-25AE40A0-AAF0AF46"
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "name": "M_Tuba_Ground",
+  "target": "/Game/RestrictedAssets/Environments/Tuba/Materials/M_Tuba_Ground",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_M.T_Cave_Mud_M",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Ground/T_Cave_Mud_N.T_Cave_Mud_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Tuba_Ground",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_17"
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 864,
+      "EditorY": 80,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Tuba_Ground:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_Tuba_Ground.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tuba_Ground:MaterialExpressionTextureSample_24'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_Tuba_Ground.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Tuba_Ground:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Tuba/Materials/M_Tuba_Ground.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "251F769F-4936D45E-5F61EEB2-9FEEEA71",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_WorldHeight'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Tuba/Materials/MF/MF_WorldHeight"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "54741044-4BC37E19-6C1D6885-4FD74BA4"
+    }
+  }
+}
