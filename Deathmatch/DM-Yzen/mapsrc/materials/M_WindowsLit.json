@@ -1,0 +1,72 @@
+{
+  "name": "M_WindowsLit",
+  "target": "/Game/_SciFiIndustrial/Materials/M_WindowsLit",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_WindowsLit_COL.T_WindowsLit_COL"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WindowsLit",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WindowsLit:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_WindowsLit.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowsLit:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_WindowsLit.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WindowsLit:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_WindowsLit.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AA6843EC-4A97F13E-35759CAA-5A7757FC"
+    }
+  }
+}

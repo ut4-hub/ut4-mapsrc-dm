@@ -1,0 +1,230 @@
+{
+  "name": "M_WaterCalm",
+  "target": "/Game/_DenysR/SciFiKitVol2/Materials/M_WaterCalm",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Cloud_M.T_Cloud_M",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Smoke_M.T_Smoke_M",
+    "/Game/_DenysR/SciFiKitVol2/Textures/T_Water_N.T_Water_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_WaterCalm",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bScreenSpaceReflections": true,
+      "TranslucencyLightingMode": "TLM_SurfacePerPixelLighting",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "EditorX": 256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_WaterCalm:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WaterCalm:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterCalm:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.10"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.11"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterCalm:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_WaterCalm:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.16"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_WaterCalm:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_WaterCalm:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_DenysR/SciFiKitVol2/Materials/M_WaterCalm.7"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "3B1300D3-4B5D563F-7F502B85-53801988",
+          "Function": {
+            "ObjectName": "MaterialFunction'ObjectScale'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldPositionOffset/ObjectScale"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "RefractionMode": "RM_PixelNormalOffset",
+      "StateId": "083313EA-42557DEC-2DC31D80-159273C7"
+    }
+  }
+}

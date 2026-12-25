@@ -1,0 +1,81 @@
+{
+  "name": "M_Skybox",
+  "target": "/Game/_SciFiIndustrial/Materials/M_Skybox",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Polar/EliteLandscapes/Textures/T_SkyDesert.T_SkyDesert",
+    "/Game/_Polar/EliteLandscapes/Textures/T_SkyValleys02.T_SkyValleys02"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Skybox",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_27",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "BlendMode": "BLEND_Additive",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Skybox:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Skybox.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Skybox:MaterialExpressionVectorParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Skybox.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Skybox:MaterialExpressionScalarParameter_92'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Skybox.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Skybox:MaterialExpressionScalarParameter_93'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Skybox.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Skybox:MaterialExpressionTextureSampleParameter2D_17'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Skybox.6"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Skybox:MaterialExpressionScalarParameter_94'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Skybox.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Skybox:MaterialExpressionScalarParameter_95'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Skybox.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Skybox:MaterialExpressionVectorParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Skybox.8"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "E9CA27F8-44ED0FE5-75D1F1B2-9890F2AF"
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "TriPlanar_JM_RockTall01",
+  "target": "/Game/RestrictedAssets/Environments/Rocks/JM_Rock_Tall01/TriPlanar_JM_RockTall01",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Base_Color.RockTileTemp_Base_Color",
+    "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Normal.RockTileTemp_Normal"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "TriPlanar_JM_RockTall01",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'PM_ProcRocks'",
+        "ObjectPath": "/Game/RestrictedAssets/Materials/PM_ProcRocks"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Gradient Max",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "85F15625-4860AA93-6CD4D7B4-D4AAA8A9"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_Base_Color'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Base_Color"
+          },
+          "ExpressionGUID": "63E75F5A-455702A2-4B250EB1-4BFA99D8"
+        },
+        {
+          "ParameterName": "N Top",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'RockTileTemp_Normal'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Desert/RockTileTemp_Normal"
+          },
+          "ExpressionGUID": "1F333FED-4240320A-E2EEAFA8-7E95BF63"
+        }
+      ]
+    }
+  }
+}

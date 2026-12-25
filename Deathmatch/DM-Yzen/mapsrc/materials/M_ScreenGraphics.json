@@ -1,0 +1,124 @@
+{
+  "name": "M_ScreenGraphics",
+  "target": "/Game/_SciFiIndustrial/Materials/M_ScreenGraphics",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_ScreenGraphics_COL.T_ScreenGraphics_COL",
+    "/Game/RestrictedAssets/Blueprints/JumpPad/gradientZ2.gradientZ2"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_ScreenGraphics",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "ShadingModel": "MSM_Unlit",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 768,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_ScreenGraphics:MaterialExpressionStaticSwitchParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ScreenGraphics:MaterialExpressionMaterialFunctionCall_1'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ScreenGraphics:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ScreenGraphics:MaterialExpressionScalarParameter_109'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_ScreenGraphics:MaterialExpressionTextureSampleParameter2D_1'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_ScreenGraphics:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ScreenGraphics:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_ScreenGraphics:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ScreenGraphics:MaterialExpressionScalarParameter_11'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ScreenGraphics:MaterialExpressionScalarParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ScreenGraphics:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ScreenGraphics:MaterialExpressionScalarParameter_33'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_ScreenGraphics:MaterialExpressionScalarParameter_34'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_ScreenGraphics:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_ScreenGraphics.14"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "2104FB0F-4E063922-A080A092-8F775CEB",
+          "Function": {
+            "ObjectName": "MaterialFunction'Contrast_Preserve_Color'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/ImageAdjustment/Contrast_Preserve_Color.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "71E5EBD5-41233576-CA1B1CB0-7B1540E4"
+    }
+  }
+}
