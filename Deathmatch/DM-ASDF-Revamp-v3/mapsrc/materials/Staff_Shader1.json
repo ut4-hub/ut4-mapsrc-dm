@@ -1,0 +1,83 @@
+{
+  "name": "Staff_Shader1",
+  "target": "/Game/MNT/Staff_Shader1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MNT/Staff_Diff.Staff_Diff",
+    "/Game/MNT/Staff_Nrm.Staff_Nrm",
+    "/Game/MNT/Staff_Spec.Staff_Spec"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Staff_Shader1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Staff_Shader1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MNT/Staff_Shader1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Staff_Shader1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MNT/Staff_Shader1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Staff_Shader1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MNT/Staff_Shader1.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BBFEE39E-41CDA71E-9FDAA49B-4BFAF8D2"
+    }
+  }
+}

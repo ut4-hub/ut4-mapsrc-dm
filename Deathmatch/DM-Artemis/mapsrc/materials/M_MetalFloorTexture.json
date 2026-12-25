@@ -1,0 +1,278 @@
+{
+  "name": "M_MetalFloorTexture",
+  "target": "/Game/UT4_FallTech/Materials/M_MetalFloorTexture",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Liandri_Floor_Tiling01_D.T_Liandri_Floor_Tiling01_D",
+    "/Game/RestrictedAssets/Epic/Infiltrator/Env/Underground/Keyhole/Texture/T_Keyhole_Decal_M.T_Keyhole_Decal_M",
+    "/Game/UT4_FallTech/Textures/T_MetalFloorHatch_N.T_MetalFloorHatch_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_MetalFloorTexture",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalFloorTexture:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalFloorTexture:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalFloorTexture:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MetalFloorTexture:MaterialExpressionMaterialFunctionCall_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_MetalFloorTexture:MaterialExpressionTextureObject_6'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MetalFloorTexture:MaterialExpressionMaterialFunctionCall_7'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_MetalFloorTexture:MaterialExpressionTextureObject_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalFloorTexture:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalFloorTexture:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MetalFloorTexture:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_MetalFloorTexture:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_MetalFloorTexture:MaterialExpressionTextureObject_8'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_MetalFloorTexture:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_MetalFloorTexture:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_MetalFloorTexture.14"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "326C2A99-423A49BE-64CFF884-2A7CB82F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedNormal"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "C330DE33-4A86FAB2-7255B1AC-3A6AC1B4",
+          "Function": {
+            "ObjectName": "MaterialFunction'Transform3x3Matrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/Transform3x3Matrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "E6A85460-4E707DD6-EBF457B4-A3E80A43",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat3'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/MakeFloat3"
+          }
+        },
+        {
+          "StateId": "2C1DDB6E-406BC9FC-1D4141A1-7C82122A",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat2Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat2Components"
+          }
+        },
+        {
+          "StateId": "999693FF-4D598340-42C0AC8E-2757143F",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedNormals_HighQuality'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/WorldAlignedNormals_HighQuality"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "A51E0969-4B5D54D5-6D9D7CA2-31FADCD9",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5AFE778F-4E8F14CC-57CD8E89-C53D813B"
+    }
+  }
+}

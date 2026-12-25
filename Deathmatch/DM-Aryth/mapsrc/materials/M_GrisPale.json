@@ -1,0 +1,107 @@
+{
+  "name": "M_GrisPale",
+  "target": "/Game/_Aryth/M_GrisPale",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Textures/T_Dark_Metal_D.T_Dark_Metal_D",
+    "/Game/RestrictedAssets/Textures/T_Metal_02_D.T_Metal_02_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GrisPale",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Stone'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Stone"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Metal'",
+        "ObjectPath": "UnrealTournament/Content/_Aryth/M_Metal.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "D scale",
+          "ParameterValue": 512.0,
+          "ExpressionGUID": "2F1ACD38-45AB2260-F1FCA48C-1BEAC960"
+        },
+        {
+          "ParameterName": "Macro High scale",
+          "ParameterValue": 512.0,
+          "ExpressionGUID": "9A771970-46562221-7828BE96-BD3C0374"
+        },
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "2E71A18C-4E31D837-4787DBA6-3B3AD6A0"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Metal_02_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Metal_02_D.0"
+          },
+          "ExpressionGUID": "6902ABCE-467A8E1A-CF2BEC87-D0F6A607"
+        },
+        {
+          "ParameterName": "Macro Low",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Dark_Metal_D'",
+            "ObjectPath": "/Game/RestrictedAssets/Textures/T_Dark_Metal_D"
+          },
+          "ExpressionGUID": "2F70D5DE-4428E756-CA0573A8-A801B148"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Couleur",
+          "ParameterValue": {
+            "R": 0.7,
+            "G": 0.7,
+            "B": 0.72,
+            "A": 1.0,
+            "Hex": "DADADD"
+          },
+          "ExpressionGUID": "91F78D0A-4711D9CF-3A33A48C-B0CDFFFC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Diffuse texture",
+        "value": true,
+        "overridden": true,
+        "guid": "249696664CB3BF126F98FEB66D31A680"
+      },
+      {
+        "name": "Use dirt textures",
+        "value": true,
+        "overridden": true,
+        "guid": "0CB7C405440C02E2FDE37E9A303335C2"
+      },
+      {
+        "name": "Use Normal texture",
+        "value": true,
+        "overridden": true,
+        "guid": "02D9D9054EAFA9D1FEB48A88861A1DF6"
+      },
+      {
+        "name": "Use texture variation",
+        "value": true,
+        "overridden": true,
+        "guid": "0913647148E2445A50EE7CA665A7B86B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

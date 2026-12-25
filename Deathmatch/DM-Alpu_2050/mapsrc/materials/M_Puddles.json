@@ -1,0 +1,149 @@
+{
+  "name": "M_Puddles",
+  "target": "/Game/_SciFiIndustrial/Materials/M_Puddles",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_Puddles_COL.T_Puddles_COL",
+    "/Game/_SciFiIndustrial/Textures/T_Puddles_MET.T_Puddles_MET",
+    "/Game/_SciFiIndustrial/Textures/T_Puddles_NRM.T_Puddles_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Puddles",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_12",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "EditorX": 256,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Puddles:MaterialExpressionTextureSample_12'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Puddles.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Puddles:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Puddles.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Puddles:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Puddles.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Puddles:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Puddles.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Puddles:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Puddles.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Puddles:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Puddles.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Puddles:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Puddles.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Puddles:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Puddles.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "AA176090-4C556398-169369A7-4273A744"
+    }
+  }
+}

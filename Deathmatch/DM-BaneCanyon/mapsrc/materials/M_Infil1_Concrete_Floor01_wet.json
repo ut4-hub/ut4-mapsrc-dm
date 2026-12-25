@@ -1,0 +1,110 @@
+{
+  "name": "M_Infil1_Concrete_Floor01_wet",
+  "target": "/Game/Env/Infrastructure/Concrete/Material/M_Infil1_Concrete_Floor01_wet",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Floor01.T_Infil1_Concrete_Floor01",
+    "/Game/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Floor01_N.T_Infil1_Concrete_Floor01_N",
+    "/Game/Weapons/Materials/Textures/Composites/T_GunComposite01.T_GunComposite01"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Infil1_Concrete_Floor01_wet",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Environment_Basic_Layered_MASTER'",
+        "ObjectPath": "UnrealTournament/Content/Env/Materials/Master/Environment_Basic_Layered_MASTER.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BaseNormalIntensity",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "A1EADFA1-4EE78FA4-944DB38F-9951C864"
+        },
+        {
+          "ParameterName": "BaseRoughnessMAX",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "585C49F6-482A67E9-61D11DAF-A2ECD782"
+        },
+        {
+          "ParameterName": "BaseRoughnessMIN",
+          "ParameterValue": 0.7,
+          "ExpressionGUID": "246D8105-4193A095-868E96A6-74E00D0C"
+        },
+        {
+          "ParameterName": "BaseTiling",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "D8E374C0-44BE7C9A-6F978988-AAA7B15F"
+        },
+        {
+          "ParameterName": "DetailScale",
+          "ParameterValue": 8.0,
+          "ExpressionGUID": "0F2F48AC-42ACA55D-ED7E50AB-80154C77"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BaseColorTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Infil1_Concrete_Floor01'",
+            "ObjectPath": "UnrealTournament/Content/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Floor01.0"
+          },
+          "ExpressionGUID": "87CF0F31-40BD9359-1DD78689-D2526757"
+        },
+        {
+          "ParameterName": "BaseNormal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Infil1_Concrete_Floor01_N'",
+            "ObjectPath": "UnrealTournament/Content/Env/Infrastructure/Concrete/Textures/T_Infil1_Concrete_Floor01_N.0"
+          },
+          "ExpressionGUID": "5E2AEC7B-4C0CEF00-EEDE40AA-4849FF5E"
+        },
+        {
+          "ParameterName": "Layer02ColorTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_GunComposite01'",
+            "ObjectPath": "UnrealTournament/Content/Weapons/Materials/Textures/Composites/T_GunComposite01.0"
+          },
+          "ExpressionGUID": "3B7D4A30-4E663D63-457AAD8C-15D3C9E6"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "BaseColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "0C970249-403B7160-B5C6B5A1-6C9E72DA"
+        },
+        {
+          "ParameterName": "Layer02Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "86E236CC-46942942-10B30B8E-D72FFB8C"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Wet",
+        "value": true,
+        "overridden": true,
+        "guid": "DA482E4D4F28752270CCE285939547AE"
+      }
+    ],
+    "componentMasks": []
+  }
+}

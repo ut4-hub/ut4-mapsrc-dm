@@ -1,0 +1,122 @@
+{
+  "name": "M_Manta",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Manta/Materials/M_Manta",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Manta/Textures/T_VH_Manta_D.T_VH_Manta_D",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Manta/Textures/T_VH_Manta_E.T_VH_Manta_E",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Manta/Textures/T_VH_Manta_N.T_VH_Manta_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Manta",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Vehicle'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/PhysicalMaterials/PhysMat_Vehicle.0"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Manta:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Manta/Materials/M_Manta.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Manta:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Manta/Materials/M_Manta.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Manta:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Manta/Materials/M_Manta.3"
+        }
+      ],
+      "StateId": "E2B30142-4F83B562-249B0B99-8190A3AD"
+    }
+  }
+}

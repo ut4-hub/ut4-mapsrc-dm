@@ -1,0 +1,100 @@
+{
+  "name": "M_Texte",
+  "target": "/Game/_Aryth/M_Texte",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_Aryth/T_Texte_D.T_Texte_D",
+    "/Game/_Aryth/T_Texte_M.T_Texte_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Texte",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "OpacityMask": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_Emissive",
+      "ShadingModel": "MSM_Unlit",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Texte:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/_Aryth/M_Texte.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Texte:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Aryth/M_Texte.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Texte:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Aryth/M_Texte.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Texte:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_Aryth/M_Texte.2"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Texte:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Aryth/M_Texte.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Texte:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/_Aryth/M_Texte.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "64FE740F-42423139-13EC8E9E-2CCA324C"
+    }
+  }
+}

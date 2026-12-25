@@ -1,0 +1,76 @@
+{
+  "name": "M_TorchSparks2",
+  "target": "/Game/UT4_FallTech/VFX/M_TorchSparks2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Effects/Pickups/UDamage/Materials/T_UDamageSpark.T_UDamageSpark"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_TorchSparks2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionParticleColor_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_50",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_TorchSparks2:MaterialExpressionMaterialFunctionCall_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/VFX/M_TorchSparks2.1"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_TorchSparks2:MaterialExpressionTextureSample_25'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/VFX/M_TorchSparks2.2"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "DD44CC9D-4987047F-E7B9B381-E4FC7145",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDepthFade'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Opacity/CameraDepthFade"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "4FA45137-4D80C78D-FFFA9381-7E1A8937"
+    }
+  }
+}

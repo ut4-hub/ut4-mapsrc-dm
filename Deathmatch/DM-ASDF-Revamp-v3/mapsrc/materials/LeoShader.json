@@ -1,0 +1,83 @@
+{
+  "name": "LeoShader",
+  "target": "/Game/MNT/LeoShader",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MNT/Donnie_Spec.Donnie_Spec",
+    "/Game/MNT/Leo_Diff.Leo_Diff",
+    "/Game/MNT/Turtle_Norm.Turtle_Norm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "LeoShader",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LeoShader:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MNT/LeoShader.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LeoShader:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MNT/LeoShader.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'LeoShader:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MNT/LeoShader.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3172AB78-4A15CFDD-9C5D72AE-A03430B2"
+    }
+  }
+}

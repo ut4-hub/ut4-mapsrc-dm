@@ -1,0 +1,58 @@
+{
+  "name": "Beech_Mic",
+  "target": "/Game/Leaves_VFX_Pack/Mics/Beech_Mic",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Leaves_VFX_Pack/Textures/Beech.Beech",
+    "/Game/Leaves_VFX_Pack/Textures/Beech_N.Beech_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Beech_Mic",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Master_Leaves'",
+        "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Materials/Master_Leaves.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Beech'",
+            "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Textures/Beech.0"
+          },
+          "ExpressionGUID": "EF8386DA-43C79AF8-6AB8B186-6998564E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Beech_N'",
+            "ObjectPath": "UnrealTournament/Content/Leaves_VFX_Pack/Textures/Beech_N.0"
+          },
+          "ExpressionGUID": "9DB803FC-48DFCC52-FD2C8092-A6C49124"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "SubSurface_Color",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "4F131B43-4F6A58F0-2B0F5FA7-E86DC0AB"
+        }
+      ]
+    }
+  }
+}

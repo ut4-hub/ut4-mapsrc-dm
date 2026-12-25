@@ -1,0 +1,97 @@
+{
+  "name": "M_Goliath_Tread",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Materials/M_Goliath_Tread",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Textures/T_VH_Goliath02_D.T_VH_Goliath02_D",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Textures/T_VH_Goliath02_N.T_VH_Goliath02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Goliath_Tread",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Vehicle'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/PhysicalMaterials/PhysMat_Vehicle.0"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_28",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_19",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Goliath_Tread:MaterialExpressionTextureSample_19'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Materials/M_Goliath_Tread.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Goliath_Tread:MaterialExpressionTextureSample_18'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Materials/M_Goliath_Tread.1"
+        }
+      ],
+      "StateId": "58AD7FAE-4D9C5BBA-4543C290-A74A1044"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Envy_Decals_vine_tex_Mat_Inst",
+  "target": "/Game/Converted/DM-Arsenal-UT3/Envy_Decals_vine_tex_Mat_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Converted/DM-Arsenal-UT3/Envy_Decals_vine_normal.Envy_Decals_vine_normal",
+    "/Game/Converted/DM-Arsenal-UT3/Envy_Decals_vine_tex.Envy_Decals_vine_tex"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "Envy_Decals_vine_tex_Mat_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'A_Foliage_Master_Mat'",
+        "ObjectPath": "UnrealTournament/Content/Converted/DM-Arsenal-UT3/A_Foliage_Master_Mat.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Brightness Overall",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "4CBB4512-49354127-84150896-CC0C28B1"
+        },
+        {
+          "ParameterName": "Value Roughness",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "AB441A9E-4FD35499-361BC08D-2BA8184B"
+        },
+        {
+          "ParameterName": "Value Specular",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "270535D0-4C1B2553-1EE419A4-0C875679"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "TextureDiffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Envy_Decals_vine_tex'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-Arsenal-UT3/Envy_Decals_vine_tex.0"
+          },
+          "ExpressionGUID": "E4A6E6D7-457110C4-378CE593-3EE64844"
+        },
+        {
+          "ParameterName": "TextureNormalMap",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Envy_Decals_vine_normal'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-Arsenal-UT3/Envy_Decals_vine_normal.0"
+          },
+          "ExpressionGUID": "31F9916E-402CAA80-F587A0B4-E585F4F0"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_BlendMode": true,
+        "bOverride_ShadingModel": true,
+        "BlendMode": "BLEND_Masked",
+        "ShadingModel": "MSM_TwoSidedFoliage"
+      }
+    }
+  }
+}

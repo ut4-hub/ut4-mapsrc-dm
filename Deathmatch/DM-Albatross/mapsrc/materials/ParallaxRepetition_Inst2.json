@@ -1,0 +1,192 @@
+{
+  "name": "ParallaxRepetition_Inst2",
+  "target": "/Game/Converted/DM-1on1-Albatross-UT2004/ParallaxRepetition_Inst2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Converted/DM-1on1-Albatross-UT2004/Wall2.Wall2",
+    "/Game/Converted/DM-1on1-Albatross-UT2004/Wall_AO.Wall_AO",
+    "/Game/Converted/DM-1on1-Albatross-UT2004/Wall_NORM.Wall_NORM",
+    "/Game/Converted/DM-1on1-Albatross-UT2004/Wall_SPEC.Wall_SPEC",
+    "/Game/MantaStuff/Textures/1K/Moss_material_Gumroad/Moss_roughness.Moss_roughness",
+    "/Game/MantaStuff/Textures/F01T/DisplacementMap.DisplacementMap",
+    "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M.T_DirtLeakAO_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "ParallaxRepetition_Inst2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'Repetition'",
+        "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "AO_DirtPower Local Mult",
+          "ParameterValue": 100.0,
+          "ExpressionGUID": "AB5C1F99-4BDFECBE-BDD6AB8B-C2FBB7FB"
+        },
+        {
+          "ParameterName": "AO_DirtWeight Loca Mult",
+          "ParameterValue": -0.12156,
+          "ExpressionGUID": "FD5CF94E-45EDCC85-6BC71385-490A5726"
+        },
+        {
+          "ParameterName": "AODirtScaleUV",
+          "ParameterValue": 13.097445,
+          "ExpressionGUID": "AE0E0C20-41E34492-571B6CBC-BEB0B11D"
+        },
+        {
+          "ParameterName": "Height Ratio",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "0CAC6229-42A9D8A6-57058C83-FA40269B"
+        },
+        {
+          "ParameterName": "Reference Place",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "19EA8DFE-47F9ABD3-BD894BB0-DADAA598"
+        },
+        {
+          "ParameterName": "Texture Scale",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "E86EF707-4CA8058A-734A3FB1-DD1160B9"
+        },
+        {
+          "ParameterName": "Darken",
+          "ParameterValue": -7.659178,
+          "ExpressionGUID": "A8DA41AA-44A8F55F-D96173B4-C9112746"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Dirt_D",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "35D65A2B-48154040-09349AB8-01562BCA"
+        },
+        {
+          "ParameterName": "DirtLeak",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_DirtLeakAO_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/T_DirtLeakAO_M"
+          },
+          "ExpressionGUID": "F10E3109-452F8622-EEADDA9C-61D98B99"
+        },
+        {
+          "ParameterName": "ao",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Wall_AO'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-1on1-Albatross-UT2004/Wall_AO.0"
+          },
+          "ExpressionGUID": "9EA25A08-46DCE623-A63B12B7-2E22F369"
+        },
+        {
+          "ParameterName": "color",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Wall2'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-1on1-Albatross-UT2004/Wall2.0"
+          },
+          "ExpressionGUID": "06805855-49749440-BD81EDB5-564BFD19"
+        },
+        {
+          "ParameterName": "disp",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'DisplacementMap'",
+            "ObjectPath": "UnrealTournament/Content/MantaStuff/Textures/F01T/DisplacementMap.0"
+          },
+          "ExpressionGUID": "81CA4BC5-48971F39-289612B5-B38DA6C9"
+        },
+        {
+          "ParameterName": "normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Wall_NORM'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-1on1-Albatross-UT2004/Wall_NORM.0"
+          },
+          "ExpressionGUID": "950CECA7-48BBBAF9-DD598BB5-34D95DD5"
+        },
+        {
+          "ParameterName": "rough",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Wall_SPEC'",
+            "ObjectPath": "UnrealTournament/Content/Converted/DM-1on1-Albatross-UT2004/Wall_SPEC.0"
+          },
+          "ExpressionGUID": "930E6FFA-46EF93BE-F13A3B8C-CB2D3317"
+        },
+        {
+          "ParameterName": "NoiseTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'Moss_roughness'",
+            "ObjectPath": "UnrealTournament/Content/MantaStuff/Textures/1K/Moss_material_Gumroad/Moss_roughness.0"
+          },
+          "ExpressionGUID": "A65692BB-430CFA37-BCC99DAA-50A86F0E"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Texture offset",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.0,
+            "B": 0.0,
+            "A": 0.0,
+            "Hex": "000000"
+          },
+          "ExpressionGUID": "D02DC46F-4D13ED77-9EBDC29E-2C8F7EB8"
+        },
+        {
+          "ParameterName": "Color",
+          "ParameterValue": {
+            "R": 0.26,
+            "G": 0.26,
+            "B": 0.26,
+            "A": 1.0,
+            "Hex": "8B8B8B"
+          },
+          "ExpressionGUID": "654B161F-4A6673FE-F30C5EA7-E3BDC7B2"
+        },
+        {
+          "ParameterName": "TextureColor",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 1.0,
+            "A": 1.0,
+            "Hex": "FFFFFF"
+          },
+          "ExpressionGUID": "FF6A6103-43955A9C-19065C84-0568A219"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Render Shadows",
+        "value": false,
+        "overridden": true,
+        "guid": "0C53C00A4F3BA91BE7BC3692A06670F0"
+      },
+      {
+        "name": "UseContrast",
+        "value": false,
+        "overridden": true,
+        "guid": "C9DB7C9D48AAF2C940D24D918DD3B391"
+      },
+      {
+        "name": "Use Noise",
+        "value": false,
+        "overridden": true,
+        "guid": "890BE9714EB18C49A959438791F6D245"
+      }
+    ],
+    "componentMasks": []
+  }
+}

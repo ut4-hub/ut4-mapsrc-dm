@@ -1,0 +1,91 @@
+{
+  "name": "M_Inst_SGrilles",
+  "target": "/Game/SciFi_Props/Materials/M_Inst_SGrilles",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/SciFi_Props/Textures/T_SGrilles_albedo.T_SGrilles_albedo",
+    "/Game/SciFi_Props/Textures/T_SGrilles_metalness.T_SGrilles_metalness",
+    "/Game/SciFi_Props/Textures/T_SGrilles_nm.T_SGrilles_nm",
+    "/Game/SciFi_Props/Textures/T_SGrilles_ROUGHNESS.T_SGrilles_ROUGHNESS"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Inst_SGrilles",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_MasterMatSciFiProps'",
+        "ObjectPath": "UnrealTournament/Content/SciFi_Props/Materials/M_MasterMatSciFiProps.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "MetallicMAX",
+          "ParameterValue": 0.900442,
+          "ExpressionGUID": "D9C88BC5-49D3BDAF-49C76982-EC7C6E52"
+        },
+        {
+          "ParameterName": "Mix R and G from NM for CHROME",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "1542AE61-4A7FF929-B9A80787-46EF3F96"
+        },
+        {
+          "ParameterName": "RoughnessMIN",
+          "ParameterValue": 0.253097,
+          "ExpressionGUID": "D8CAD312-40F94226-3CA76DA5-71AAFCCB"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "AlbedoTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SGrilles_albedo'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_SGrilles_albedo.0"
+          },
+          "ExpressionGUID": "F7D5E070-46CD0BC0-18D6268A-31CAF14C"
+        },
+        {
+          "ParameterName": "MetallicTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SGrilles_metalness'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_SGrilles_metalness.0"
+          },
+          "ExpressionGUID": "5D54FE5E-40A25A01-DFB18AB1-DA100AC6"
+        },
+        {
+          "ParameterName": "Normal Map Master",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SGrilles_nm'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_SGrilles_nm.0"
+          },
+          "ExpressionGUID": "6A43B1D5-488C7268-F14394BD-1AB9A43F"
+        },
+        {
+          "ParameterName": "RoughnessTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_SGrilles_ROUGHNESS'",
+            "ObjectPath": "UnrealTournament/Content/SciFi_Props/Textures/T_SGrilles_ROUGHNESS.0"
+          },
+          "ExpressionGUID": "AFB0E6B0-4AD68920-F10366B2-2087BED4"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Normal Map Master Int",
+          "ParameterValue": {
+            "R": 1.0,
+            "G": 1.0,
+            "B": 0.7,
+            "A": 1.0,
+            "Hex": "FFFFDA"
+          },
+          "ExpressionGUID": "F50D40AB-40590732-346977BD-2A66E2C7"
+        }
+      ]
+    }
+  }
+}

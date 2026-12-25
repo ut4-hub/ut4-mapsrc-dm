@@ -1,0 +1,146 @@
+{
+  "name": "MetalWithBars",
+  "target": "/Game/MetalWithBars/MetalWithBars",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MetalWithBars/MetalWithBars_Ambient_Occlusion.MetalWithBars_Ambient_Occlusion",
+    "/Game/MetalWithBars/MetalWithBars_Base_Color.MetalWithBars_Base_Color",
+    "/Game/MetalWithBars/MetalWithBars_Height.MetalWithBars_Height",
+    "/Game/MetalWithBars/MetalWithBars_Metallic.MetalWithBars_Metallic",
+    "/Game/MetalWithBars/MetalWithBars_Normal.MetalWithBars_Normal",
+    "/Game/MetalWithBars/MetalWithBars_Roughness.MetalWithBars_Roughness",
+    "/Game/MetalWithBars/MetalWithBars_Specular.MetalWithBars_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MetalWithBars",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_27",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_28",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_30",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_31",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 112,
+      "EditorY": 256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalWithBars:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MetalWithBars/MetalWithBars.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalWithBars:MaterialExpressionTextureSample_27'",
+          "ObjectPath": "UnrealTournament/Content/MetalWithBars/MetalWithBars.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalWithBars:MaterialExpressionTextureSample_28'",
+          "ObjectPath": "UnrealTournament/Content/MetalWithBars/MetalWithBars.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalWithBars:MaterialExpressionTextureSample_30'",
+          "ObjectPath": "UnrealTournament/Content/MetalWithBars/MetalWithBars.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalWithBars:MaterialExpressionTextureSample_31'",
+          "ObjectPath": "UnrealTournament/Content/MetalWithBars/MetalWithBars.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalWithBars:MaterialExpressionTextureSample_29'",
+          "ObjectPath": "UnrealTournament/Content/MetalWithBars/MetalWithBars.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MetalWithBars:MaterialExpressionTextureSample_32'",
+          "ObjectPath": "UnrealTournament/Content/MetalWithBars/MetalWithBars.7"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3C3CBEB9-4DC7A0B9-B8F1BDAA-385AEBFD"
+    }
+  }
+}

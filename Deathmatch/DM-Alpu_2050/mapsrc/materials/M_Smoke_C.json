@@ -1,0 +1,70 @@
+{
+  "name": "M_Smoke_C",
+  "target": "/Game/_SciFiIndustrial/VFX/M_Smoke_C",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_Smoke_A.T_Smoke_A",
+    "/Game/_SciFiIndustrial/Textures/T_Smoke_B.T_Smoke_B"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Smoke_C",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithParticleSprites": true,
+      "EditorX": -128,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Smoke_C:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/VFX/M_Smoke_C.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Smoke_C:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/VFX/M_Smoke_C.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "26BBFD6F-4260DBE7-3A6CA58E-B03AFE1D"
+    }
+  }
+}

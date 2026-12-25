@@ -1,0 +1,193 @@
+{
+  "name": "M_CratesSet",
+  "target": "/Game/_SciFiIndustrial/Materials/M_CratesSet",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_CratesSet_COL.T_CratesSet_COL",
+    "/Game/_SciFiIndustrial/Textures/T_CratesSet_MET.T_CratesSet_MET",
+    "/Game/_SciFiIndustrial/Textures/T_CratesSet_NRM.T_CratesSet_NRM",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_CratesSet",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_26",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_23",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_8",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 128,
+      "EditorY": -256,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CratesSet:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CratesSet:MaterialExpressionTextureSampleParameter2D_27'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.12"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CratesSet:MaterialExpressionTextureSampleParameter2D_28'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CratesSet:MaterialExpressionMaterialFunctionCall_21'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CratesSet:MaterialExpressionScalarParameter_46'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CratesSet:MaterialExpressionScalarParameter_47'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CratesSet:MaterialExpressionScalarParameter_48'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CratesSet:MaterialExpressionScalarParameter_49'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_CratesSet:MaterialExpressionTextureSampleParameter2D_29'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CratesSet:MaterialExpressionMaterialFunctionCall_22'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CratesSet:MaterialExpressionScalarParameter_50'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_CratesSet:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CratesSet:MaterialExpressionScalarParameter_55'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_CratesSet:MaterialExpressionScalarParameter_56'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_CratesSet.10"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1EAE2896-4E6C8EBB-8287BDA1-E385EA47"
+    }
+  }
+}

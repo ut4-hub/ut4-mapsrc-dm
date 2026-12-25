@@ -1,0 +1,115 @@
+{
+  "name": "ArboreaArchitecture_Floors_flr46ar_Mat",
+  "target": "/Game/Maps/DM-Antalus/ArboreaArchitecture_Floors_flr46ar_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Antalus/ArboreaArchitecture_Floors_flr46ar.ArboreaArchitecture_Floors_flr46ar",
+    "/Game/Maps/DM-Antalus/ArboreaArchitecture_Floors_flr46ar_N.ArboreaArchitecture_Floors_flr46ar_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArboreaArchitecture_Floors_flr46ar_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_135",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_244",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_122",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 144,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaArchitecture_Floors_flr46ar_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaArchitecture_Floors_flr46ar_Mat.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ArboreaArchitecture_Floors_flr46ar_Mat:MaterialExpressionMaterialFunctionCall_122'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaArchitecture_Floors_flr46ar_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaArchitecture_Floors_flr46ar_Mat:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaArchitecture_Floors_flr46ar_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaArchitecture_Floors_flr46ar_Mat:MaterialExpressionScalarParameter_137'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaArchitecture_Floors_flr46ar_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaArchitecture_Floors_flr46ar_Mat:MaterialExpressionScalarParameter_157'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaArchitecture_Floors_flr46ar_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "61871227-4BC6C9BD-9CADF3A9-6467FBF6"
+    }
+  }
+}

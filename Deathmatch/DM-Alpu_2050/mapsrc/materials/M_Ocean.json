@@ -1,0 +1,275 @@
+{
+  "name": "M_Ocean",
+  "target": "/Game/_Coda/M_Ocean",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Space/Textures/Cloudlayer.Cloudlayer",
+    "/Game/RestrictedAssets/Environments/Textures/water_n.water_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Ocean",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Water'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Water"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_9",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionNormalize_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_8",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "bScreenSpaceReflections": true,
+      "TwoSided": true,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsedWithSplineMeshes": true,
+      "bUsesDistortion": true,
+      "EditorX": 2688,
+      "EditorY": 384,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.15"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ocean:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ocean:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ocean:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.21"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.14"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Ocean:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ocean:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Ocean:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Ocean:MaterialExpressionMaterialFunctionCall_3'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_27'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.13"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_20'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.5"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.9"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_23'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_24'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.11"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_25'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.12"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Ocean:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/_Coda/M_Ocean.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1952C349-4025ECC4-AAFE7E98-FD4F6005"
+    }
+  }
+}

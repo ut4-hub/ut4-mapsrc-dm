@@ -1,0 +1,101 @@
+{
+  "name": "M_Decal_Graphics",
+  "target": "/Game/RestrictedAssets/Environments/ASDF/Materials/Decals/M_Decal_Graphics",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Decals/T_Decal_Graphics1.T_Decal_Graphics1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Decal_Graphics",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_2",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "EditorX": 256,
+      "EditorY": -160,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_Decal_Graphics:MaterialExpressionStaticComponentMaskParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/Decals/M_Decal_Graphics.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Decal_Graphics:MaterialExpressionTextureSampleParameter2D_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/Decals/M_Decal_Graphics.6"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Graphics:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/Decals/M_Decal_Graphics.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Graphics:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/Decals/M_Decal_Graphics.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Graphics:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/Decals/M_Decal_Graphics.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Decal_Graphics:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/Decals/M_Decal_Graphics.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Decal_Graphics:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/ASDF/Materials/Decals/M_Decal_Graphics.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7F8445FD-4B5DFF4D-4574EDAF-BCAB779B"
+    }
+  }
+}

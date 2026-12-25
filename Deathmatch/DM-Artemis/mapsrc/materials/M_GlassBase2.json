@@ -1,0 +1,98 @@
+{
+  "name": "M_GlassBase2",
+  "target": "/Game/UT4_FallTech/Materials/M_GlassBase2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_M.T_Floor_Panels_02_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/Floors/T_Floor_Panels_02_N.T_Floor_Panels_02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_GlassBase2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GlassBase2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_GlassBase2.4"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_GlassBase2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_GlassBase2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_GlassBase2:MaterialExpressionVectorParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_GlassBase2.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassBase2:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_GlassBase2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_GlassBase2:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_GlassBase2.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "5507E2C1-4D93847E-163A7B8D-54EDD116"
+    }
+  }
+}

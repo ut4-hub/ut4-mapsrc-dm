@@ -1,0 +1,146 @@
+{
+  "name": "M_BulletMetal",
+  "target": "/Game/UT4_FallTech/Materials/M_BulletMetal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Metal_Gray_D.T_Metal_Gray_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_PaintedMetal_D.T_PaintedMetal_D",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_PaintedMetal_N.T_PaintedMetal_N",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/TilingTextures/T_Metal_Gray_N.T_Metal_Gray_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_BulletMetal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 160,
+      "EditorY": 16,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BulletMetal:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_BulletMetal.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BulletMetal:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_BulletMetal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BulletMetal:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_BulletMetal.4"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_BulletMetal:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_BulletMetal.6"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_BulletMetal:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_BulletMetal.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_BulletMetal:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_BulletMetal.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_BulletMetal:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/UT4_FallTech/Materials/M_BulletMetal.2"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "024D77FD-4EF94D64-F3DB5B8E-E6DEE512"
+    }
+  }
+}

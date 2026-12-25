@@ -1,0 +1,186 @@
+{
+  "name": "M_Glass",
+  "target": "/Game/_SciFiIndustrial/Materials/M_Glass",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_GlassSurface_COL.T_GlassSurface_COL",
+    "/Game/_SciFiIndustrial/Textures/T_GlassSurface_NRM.T_GlassSurface_NRM"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Glass",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_31",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_3",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_4",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_31'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.2"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Glass:MaterialExpressionTextureSampleParameter2D_34'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_90'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_84'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_85'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_86'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_87'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Glass:MaterialExpressionMaterialFunctionCall_30'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_88'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.7"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_91'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Glass:MaterialExpressionTextureSampleParameter2D_33'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Glass:MaterialExpressionVectorParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Glass.12"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        },
+        {
+          "StateId": "72C547B3-457AA083-E55C2994-C3F1418D",
+          "Function": {
+            "ObjectName": "MaterialFunction'Fresnel_Function'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Fresnel_Function"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "990B87D3-493F4B06-014DABB8-1BC01FDF"
+    }
+  }
+}

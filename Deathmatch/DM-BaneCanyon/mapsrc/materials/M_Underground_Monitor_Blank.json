@@ -1,0 +1,179 @@
+{
+  "name": "M_Underground_Monitor_Blank",
+  "target": "/Game/Env/Underground/Infrastructure/Materials/M_Underground_Monitor_Blank",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Env/Infil1_Buildings/Texture/T_Plank_1_by_1.T_Plank_1_by_1",
+    "/Game/Env/Infil1_Courthouse/Texture/T_RB_PlankMask_01.T_RB_PlankMask_01",
+    "/Game/Env/Underground/Infrastructure/Textures/Pipe_Tech_1_M.Pipe_Tech_1_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Underground_Monitor_Blank",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_5",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_42",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "BlendMode": "BLEND_Masked",
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Underground_Monitor_Blank:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Underground_Monitor_Blank.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Underground_Monitor_Blank:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Underground_Monitor_Blank.3"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Underground_Monitor_Blank:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Underground_Monitor_Blank.4"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Underground_Monitor_Blank:MaterialExpressionScalarParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Underground_Monitor_Blank.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Underground_Monitor_Blank:MaterialExpressionMaterialFunctionCall_113'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Underground_Monitor_Blank.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_Underground_Monitor_Blank:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Underground_Monitor_Blank.6"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "C05F2059-428E3700-524E51AD-35697CFD",
+          "Function": {
+            "ObjectName": "MaterialFunction'HOLO_Noise'",
+            "ObjectPath": "UnrealTournament/Content/Effects/HoloHUD/Functions/HOLO_Noise.1"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "756BDB9E-4152BE76-5FB4168B-50CF61D8"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "name": "M_FlameDungeon_Wall02",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_FlameDungeon/Materials/M_FlameDungeon_Wall02",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_FlameDungeon/Textures/T_FlameDungeon_Wall02_D.T_FlameDungeon_Wall02_D",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_FlameDungeon/Textures/T_FlameDungeon_Wall02_N.T_FlameDungeon_Wall02_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_FlameDungeon_Wall02",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlameDungeon_Wall02:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_FlameDungeon/Materials/M_FlameDungeon_Wall02.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_FlameDungeon_Wall02:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_FlameDungeon/Materials/M_FlameDungeon_Wall02.2"
+        }
+      ],
+      "StateId": "3D2626FC-4B1BC300-8F3CF9AE-8D9F3BD9"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "name": "M_LightObjects",
+  "target": "/Game/_SciFiIndustrial/Materials/M_LightObjects",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_LightObjects_COL.T_LightObjects_COL",
+    "/Game/_SciFiIndustrial/Textures/T_LightObjects_EMI.T_LightObjects_EMI",
+    "/Game/_SciFiIndustrial/Textures/T_LightObjects_NRM.T_LightObjects_NRM",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightObjects",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_38",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightObjects:MaterialExpressionMaterialFunctionCall_36'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjects:MaterialExpressionScalarParameter_102'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjects:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjects:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjects:MaterialExpressionScalarParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LightObjects:MaterialExpressionTextureSampleParameter2D_37'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightObjects:MaterialExpressionMaterialFunctionCall_37'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjects:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LightObjects:MaterialExpressionTextureSampleParameter2D_38'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LightObjects:MaterialExpressionTextureSampleParameter2D_39'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LightObjects:MaterialExpressionTextureSampleParameter2D_40'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightObjects:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjects:MaterialExpressionScalarParameter_107'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjects.8"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "3FA16F65-4FBC1A9F-13F930A3-56CABCFD"
+    }
+  }
+}

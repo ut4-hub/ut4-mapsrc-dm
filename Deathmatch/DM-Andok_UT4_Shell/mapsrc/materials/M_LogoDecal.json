@@ -1,0 +1,85 @@
+{
+  "name": "M_LogoDecal",
+  "target": "/Game/PaterAssets/Random/M_LogoDecal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Untitled-1.Untitled-1"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LogoDecal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_19",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_4",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticComponentMaskParameter_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "MaterialDomain": "MD_DeferredDecal",
+      "BlendMode": "BLEND_Translucent",
+      "DecalBlendMode": "DBM_DBuffer_ColorNormalRoughness",
+      "EditorX": 304,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LogoDecal:MaterialExpressionTextureSampleParameter2D_4'",
+          "ObjectPath": "UnrealTournament/Content/PaterAssets/Random/M_LogoDecal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticComponentMaskParameter'M_LogoDecal:MaterialExpressionStaticComponentMaskParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/PaterAssets/Random/M_LogoDecal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LogoDecal:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/PaterAssets/Random/M_LogoDecal.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LogoDecal:MaterialExpressionVectorParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/PaterAssets/Random/M_LogoDecal.4"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "38D0D980-4639952F-BE875BA3-1834B9A6"
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "name": "M_SnowFlake_VelocityLerp",
+  "target": "/Game/Effects/Materials/Snow/M_SnowFlake_VelocityLerp",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Effects/Textures/Noise/T_TilingNoise12.T_TilingNoise12",
+    "/Game/Effects/Textures/Snow/T_Snow01_Packed.T_Snow01_Packed"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_SnowFlake_VelocityLerp",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_17",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionClamp_6",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "bEnableResponsiveAA": true,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_SnowFlake_VelocityLerp:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Snow/M_SnowFlake_VelocityLerp.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SnowFlake_VelocityLerp:MaterialExpressionTextureSample_9'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Snow/M_SnowFlake_VelocityLerp.3"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_SnowFlake_VelocityLerp:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Snow/M_SnowFlake_VelocityLerp.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SnowFlake_VelocityLerp:MaterialExpressionVectorParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Snow/M_SnowFlake_VelocityLerp.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_SnowFlake_VelocityLerp:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/Effects/Materials/Snow/M_SnowFlake_VelocityLerp.5"
+        },
+        null,
+        null,
+        null
+      ],
+      "StateId": "D4F38CA2-433B6166-29263982-57412D3D"
+    }
+  }
+}

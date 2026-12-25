@@ -1,0 +1,41 @@
+{
+  "name": "AncLst_Terrain_Dissolving",
+  "target": "/Game/Maps/DM-3/Material/AncLst_Terrain_Dissolving",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "AncLst_Terrain_Dissolving",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_GroundMeshes'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Outside/Materials/Ground/M_GroundMeshes"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "WetSpec",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "070EE1AB-44696209-117C0E98-48C50A77"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Dirt",
+        "value": true,
+        "overridden": true,
+        "guid": "F4D262044ACDBD80FC1686A9618F899D"
+      }
+    ],
+    "componentMasks": []
+  }
+}

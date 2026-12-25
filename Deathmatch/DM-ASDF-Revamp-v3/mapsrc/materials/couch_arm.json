@@ -1,0 +1,48 @@
+{
+  "name": "couch_arm",
+  "target": "/Game/MNT/couch_arm",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MNT/couch_arm_and_feet_clean.couch_arm_and_feet_clean",
+    "/Game/MNT/couch_arm_dirt.couch_arm_dirt"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "couch_arm",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'couch_arm:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MNT/couch_arm.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'couch_arm:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MNT/couch_arm.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "BBB130C8-4CBE84EA-E257B3B1-CBDD4196"
+    }
+  }
+}

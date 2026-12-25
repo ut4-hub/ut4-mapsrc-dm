@@ -1,0 +1,200 @@
+{
+  "name": "M_Infil1_Underground_Glass_Box",
+  "target": "/Game/Env/Underground/Infrastructure/Materials/M_Infil1_Underground_Glass_Box",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Env/Infrastructure/Metals/Texture/T_Infil1_Metal_Scratches_02_D.T_Infil1_Metal_Scratches_02_D",
+    "/Game/Env/Underground/Infrastructure/Textures/T_Infil1_Underground_Console_Panel_Bits_M.T_Infil1_Underground_Console_Panel_Bits_M",
+    "/Game/Env/Underground/Infrastructure/Textures/T_Infil1_Underground_Console_Panel_Bits_N.T_Infil1_Underground_Console_Panel_Bits_N",
+    "/Game/Env/Materials/Textures/DS360_075_Ref.DS360_075_Ref"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Infil1_Underground_Glass_Box",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_50",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_13",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_7",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_5",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "SubsurfaceColor": {
+        "Expression": null,
+        "OutputIndex": -1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 2.0,
+      "bUsedWithStaticLighting": true,
+      "bUsesDistortion": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_Underground_Glass_Box:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Infil1_Underground_Glass_Box.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_Underground_Glass_Box:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Infil1_Underground_Glass_Box.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_Underground_Glass_Box:MaterialExpressionTextureSample_8'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Infil1_Underground_Glass_Box.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameterCube'M_Infil1_Underground_Glass_Box:MaterialExpressionTextureSampleParameterCube_3'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Infil1_Underground_Glass_Box.4"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C510013E-415ECB4C-7F3D3FA3-EA73DAE3"
+    }
+  }
+}

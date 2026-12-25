@@ -1,0 +1,171 @@
+{
+  "name": "OldRustyGarageWall2",
+  "target": "/Game/OldRustyGarageWall2/OldRustyGarageWall2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/OldRustyGarageWall2/OldRustyGarageWall2_AmbientOcclusion.OldRustyGarageWall2_AmbientOcclusion",
+    "/Game/OldRustyGarageWall2/OldRustyGarageWall2_BaseColor.OldRustyGarageWall2_BaseColor",
+    "/Game/OldRustyGarageWall2/OldRustyGarageWall2_Emissive.OldRustyGarageWall2_Emissive",
+    "/Game/OldRustyGarageWall2/OldRustyGarageWall2_Height.OldRustyGarageWall2_Height",
+    "/Game/OldRustyGarageWall2/OldRustyGarageWall2_Metallic.OldRustyGarageWall2_Metallic",
+    "/Game/OldRustyGarageWall2/OldRustyGarageWall2_Normal.OldRustyGarageWall2_Normal",
+    "/Game/OldRustyGarageWall2/OldRustyGarageWall2_Roughness.OldRustyGarageWall2_Roughness",
+    "/Game/OldRustyGarageWall2/OldRustyGarageWall2_Specular.OldRustyGarageWall2_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "OldRustyGarageWall2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_2",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 336,
+      "EditorY": 480,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OldRustyGarageWall2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/OldRustyGarageWall2/OldRustyGarageWall2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OldRustyGarageWall2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/OldRustyGarageWall2/OldRustyGarageWall2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OldRustyGarageWall2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/OldRustyGarageWall2/OldRustyGarageWall2.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OldRustyGarageWall2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/OldRustyGarageWall2/OldRustyGarageWall2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OldRustyGarageWall2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/OldRustyGarageWall2/OldRustyGarageWall2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OldRustyGarageWall2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/OldRustyGarageWall2/OldRustyGarageWall2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OldRustyGarageWall2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/OldRustyGarageWall2/OldRustyGarageWall2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'OldRustyGarageWall2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/OldRustyGarageWall2/OldRustyGarageWall2.8"
+        },
+        null,
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "12AD3B41-4DF39F03-30931099-75EDAAB2"
+    }
+  }
+}

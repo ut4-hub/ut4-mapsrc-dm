@@ -1,0 +1,83 @@
+{
+  "name": "RaphShader",
+  "target": "/Game/MNT/RaphShader",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MNT/Donnie_Spec.Donnie_Spec",
+    "/Game/MNT/Raph_Diff.Raph_Diff",
+    "/Game/MNT/Turtle_Norm.Turtle_Norm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "RaphShader",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RaphShader:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MNT/RaphShader.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RaphShader:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MNT/RaphShader.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'RaphShader:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MNT/RaphShader.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FEAA46B6-46833218-2877D5A1-AEE6AEE0"
+    }
+  }
+}

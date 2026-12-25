@@ -1,0 +1,137 @@
+{
+  "name": "Glass_Opaque",
+  "target": "/Game/ModularBuildingSet/materials/Glass/Glass_Opaque",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ModularBuildingSet/Textures/window_bump_detal_n.window_bump_detal_n",
+    "/Game/ModularBuildingSet/Textures/window_spec.window_spec"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Glass_Opaque",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionVectorParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_6",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "Refraction": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bEnableSeparateTranslucency": false,
+      "TranslucencyLightingMode": "TLM_Surface",
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Glass_Opaque:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Glass/Glass_Opaque.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Glass_Opaque:MaterialExpressionScalarParameter_3'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Glass/Glass_Opaque.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Glass_Opaque:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Glass/Glass_Opaque.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionFeatureLevelSwitch'Glass_Opaque:MaterialExpressionFeatureLevelSwitch_0'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Glass/Glass_Opaque.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Glass_Opaque:MaterialExpressionScalarParameter_8'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Glass/Glass_Opaque.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'Glass_Opaque:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Glass/Glass_Opaque.7"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Glass_Opaque:MaterialExpressionScalarParameter_9'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Glass/Glass_Opaque.5"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Glass_Opaque:MaterialExpressionScalarParameter_10'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Glass/Glass_Opaque.2"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "79D62EDE-409BD5B1-EFC9A99D-8B77C508"
+    }
+  }
+}

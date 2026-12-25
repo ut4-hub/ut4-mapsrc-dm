@@ -1,0 +1,299 @@
+{
+  "name": "M_DesertPebbles03",
+  "target": "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Chill/ProtoType/Textures/T_Snow_A.T_Snow_A",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_D.T_CliffRock_03_D",
+    "/Game/RestrictedAssets/Environments/Outside/Textures/Rocks/T_CliffRock_03_N.T_CliffRock_03_N",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Desert_Pebbles03_curvature.T_Desert_Pebbles03_curvature",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Desert_Pebbles03_H.T_Desert_Pebbles03_H",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Desert_Pebbles03_m.T_Desert_Pebbles03_m",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Desert_Pebbles03_N.T_Desert_Pebbles03_N",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Desert_Pebbles03_occlusion.T_Desert_Pebbles03_occlusion",
+    "/Game/RestrictedAssets/Environments/Textures/Ground/Sand/T_Sand_01Tile_N.T_Sand_01Tile_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_DesertPebbles03",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_29",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_26",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_45",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_14",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_45'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DesertPebbles03:MaterialExpressionMaterialFunctionCall_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.2"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_53'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DesertPebbles03:MaterialExpressionMaterialFunctionCall_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_52'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.20"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DesertPebbles03:MaterialExpressionVectorParameter_35'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.28"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_71'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_47'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DesertPebbles03:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_46'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.18"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DesertPebbles03:MaterialExpressionVectorParameter_29'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.27"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DesertPebbles03:MaterialExpressionVectorParameter_22'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.26"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DesertPebbles03:MaterialExpressionScalarParameter_45'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DesertPebbles03:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'M_DesertPebbles03:MaterialExpressionStaticBoolParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_DesertPebbles03:MaterialExpressionVectorParameter_21'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DesertPebbles03:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DesertPebbles03:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.8"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DesertPebbles03:MaterialExpressionScalarParameter_41'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DesertPebbles03:MaterialExpressionScalarParameter_40'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_DesertPebbles03:MaterialExpressionScalarParameter_39'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureObject'M_DesertPebbles03:MaterialExpressionTextureObject_8'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.13"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_44'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_DesertPebbles03:MaterialExpressionTextureSample_62'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.23"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_DesertPebbles03:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Ground/Sand/M_DesertPebbles03.1"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "66F45EB5-4557E1DE-AA50C7B3-CAA415AC",
+          "Function": {
+            "ObjectName": "MaterialFunction'BlendAngleCorrectedNormals'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BlendAngleCorrectedNormals"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F485EE43-4D379C85-C5F70695-E4E73A66"
+    }
+  }
+}

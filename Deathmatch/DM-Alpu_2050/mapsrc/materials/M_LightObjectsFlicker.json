@@ -1,0 +1,254 @@
+{
+  "name": "M_LightObjectsFlicker",
+  "target": "/Game/_SciFiIndustrial/Materials/M_LightObjectsFlicker",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_LightObjects_COL.T_LightObjects_COL",
+    "/Game/_SciFiIndustrial/Textures/T_LightObjects_EMI.T_LightObjects_EMI",
+    "/Game/_SciFiIndustrial/Textures/T_LightObjects_NRM.T_LightObjects_NRM",
+    "/Game/_Thaq/T_NormalDetail.T_NormalDetail"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_LightObjectsFlicker",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_38",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionAdd_14",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionStaticSwitchParameter_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LightObjectsFlicker:MaterialExpressionTextureSampleParameter2D_38'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.21"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'M_LightObjectsFlicker:MaterialExpressionStaticSwitchParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.19"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightObjectsFlicker:MaterialExpressionMaterialFunctionCall_36'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_102'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_103'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.8"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_104'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_105'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.10"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LightObjectsFlicker:MaterialExpressionTextureSampleParameter2D_37'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightObjectsFlicker:MaterialExpressionMaterialFunctionCall_37'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_106'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.11"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LightObjectsFlicker:MaterialExpressionTextureSampleParameter2D_39'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_LightObjectsFlicker:MaterialExpressionTextureSampleParameter2D_40'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.23"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'M_LightObjectsFlicker:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.24"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_107'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.12"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_12'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.13"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_13'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.14"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightObjectsFlicker:MaterialExpressionMaterialFunctionCall_8'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightObjectsFlicker:MaterialExpressionMaterialFunctionCall_9'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightObjectsFlicker:MaterialExpressionMaterialFunctionCall_10'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.1"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_14'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.15"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_15'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.16"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_LightObjectsFlicker:MaterialExpressionMaterialFunctionCall_11'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_16'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.17"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_LightObjectsFlicker:MaterialExpressionScalarParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_LightObjectsFlicker.18"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "A4BE3AF3-4A28C761-D63874BD-17F1967D",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_UV'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_UV.1"
+          }
+        },
+        {
+          "StateId": "7560E2DA-4356343C-18E6818A-A015BAC5",
+          "Function": {
+            "ObjectName": "MaterialFunction'MakeFloat2'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions02/Utility/MakeFloat2.0"
+          }
+        },
+        {
+          "StateId": "EEF88B56-45F4CDA7-89EE74B2-649F3B25",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_Normal'",
+            "ObjectPath": "UnrealTournament/Content/_Thaq/MF_Normal.1"
+          }
+        },
+        {
+          "StateId": "5B938C50-440B6892-955AD79F-CD1A8337",
+          "Function": {
+            "ObjectName": "MaterialFunction'BreakOutFloat3Components'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/BreakOutFloat3Components"
+          }
+        },
+        {
+          "StateId": "094A2C53-4870473C-396C3C9C-706ADB94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SimpleRemap'",
+            "ObjectPath": "UnrealTournament/Content/_Megascan/Materials/MF_SimpleRemap.0"
+          }
+        },
+        {
+          "StateId": "094A2C53-4870473C-396C3C9C-706ADB94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SimpleRemap'",
+            "ObjectPath": "UnrealTournament/Content/_Megascan/Materials/MF_SimpleRemap.0"
+          }
+        },
+        {
+          "StateId": "094A2C53-4870473C-396C3C9C-706ADB94",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_SimpleRemap'",
+            "ObjectPath": "UnrealTournament/Content/_Megascan/Materials/MF_SimpleRemap.0"
+          }
+        },
+        {
+          "StateId": "E3344B46-417F7489-C3838D87-8CC89605",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_RandomRange'",
+            "ObjectPath": "UnrealTournament/Content/_Megascan/Materials/MF_RandomRange.0"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "ED25702B-4DC43DA7-9F0830B5-38132224"
+    }
+  }
+}

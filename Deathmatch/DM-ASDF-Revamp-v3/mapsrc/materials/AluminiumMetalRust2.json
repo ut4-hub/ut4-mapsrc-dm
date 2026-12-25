@@ -1,0 +1,171 @@
+{
+  "name": "AluminiumMetalRust2",
+  "target": "/Game/AluminiumMetalRust/AluminiumMetalRust2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/AluminiumMetalRust/AluminiumMetalRust_AmbientOcclusion.AluminiumMetalRust_AmbientOcclusion",
+    "/Game/AluminiumMetalRust/AluminiumMetalRust_BaseColor.AluminiumMetalRust_BaseColor",
+    "/Game/AluminiumMetalRust/AluminiumMetalRust_Emissive.AluminiumMetalRust_Emissive",
+    "/Game/AluminiumMetalRust/AluminiumMetalRust_Height.AluminiumMetalRust_Height",
+    "/Game/AluminiumMetalRust/AluminiumMetalRust_Metallic.AluminiumMetalRust_Metallic",
+    "/Game/AluminiumMetalRust/AluminiumMetalRust_Normal.AluminiumMetalRust_Normal",
+    "/Game/AluminiumMetalRust/AluminiumMetalRust_Roughness.AluminiumMetalRust_Roughness",
+    "/Game/AluminiumMetalRust/AluminiumMetalRust_Specular.AluminiumMetalRust_Specular"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AluminiumMetalRust2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_5",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_6",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 208,
+      "EditorY": 368,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AluminiumMetalRust2:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/AluminiumMetalRust/AluminiumMetalRust2.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AluminiumMetalRust2:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/AluminiumMetalRust/AluminiumMetalRust2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AluminiumMetalRust2:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/AluminiumMetalRust/AluminiumMetalRust2.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AluminiumMetalRust2:MaterialExpressionTextureSample_5'",
+          "ObjectPath": "UnrealTournament/Content/AluminiumMetalRust/AluminiumMetalRust2.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AluminiumMetalRust2:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/AluminiumMetalRust/AluminiumMetalRust2.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AluminiumMetalRust2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/AluminiumMetalRust/AluminiumMetalRust2.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AluminiumMetalRust2:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/AluminiumMetalRust/AluminiumMetalRust2.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AluminiumMetalRust2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/AluminiumMetalRust/AluminiumMetalRust2.8"
+        },
+        null,
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "FCF1506E-4D5C9867-2F9C3EBA-3018AFDF"
+    }
+  }
+}

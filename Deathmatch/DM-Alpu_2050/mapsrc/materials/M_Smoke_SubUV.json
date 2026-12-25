@@ -1,0 +1,83 @@
+{
+  "name": "M_Smoke_SubUV",
+  "target": "/Game/_SciFiIndustrial/VFX/M_Smoke_SubUV",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/_JunglePack/T_SmokeSubUV.T_SmokeSubUV",
+    "/Game/_JunglePack/T_SmokeTiled_D.T_SmokeTiled_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Smoke_SubUV",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Opacity": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionDepthFade_0",
+        "UseConstant": false,
+        "Constant": 1.0
+      },
+      "BlendMode": "BLEND_Translucent",
+      "TranslucencyLightingMode": "TLM_VolumetricDirectional",
+      "TranslucentShadowDensityScale": 3.0,
+      "bUsedWithParticleSprites": true,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke_SubUV:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/VFX/M_Smoke_SubUV.1"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke_SubUV:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/VFX/M_Smoke_SubUV.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Smoke_SubUV:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/VFX/M_Smoke_SubUV.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Smoke_SubUV:MaterialExpressionTextureSampleParameter2D_2'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/VFX/M_Smoke_SubUV.4"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'M_Smoke_SubUV:MaterialExpressionTextureSampleParameter2D_3'",
+          "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/VFX/M_Smoke_SubUV.5"
+        },
+        null
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "1867D9D3-4F6DF71F-A1855495-8B9C8896"
+    }
+  }
+}

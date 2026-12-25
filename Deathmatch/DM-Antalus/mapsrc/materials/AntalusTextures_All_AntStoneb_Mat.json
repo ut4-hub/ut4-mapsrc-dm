@@ -1,0 +1,102 @@
+{
+  "name": "AntalusTextures_All_AntStoneb_Mat",
+  "target": "/Game/Maps/DM-Antalus/AntalusTextures_All_AntStoneb_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Antalus/AntalusTextures_All_AntStoneb.AntalusTextures_All_AntStoneb",
+    "/Game/Maps/DM-Antalus/AntalusTextures_All_AntStoneb_N.AntalusTextures_All_AntStoneb_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "AntalusTextures_All_AntStoneb_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_132",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_215",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_113",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 160,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'AntalusTextures_All_AntStoneb_Mat:MaterialExpressionMaterialFunctionCall_113'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/AntalusTextures_All_AntStoneb_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AntalusTextures_All_AntStoneb_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/AntalusTextures_All_AntStoneb_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'AntalusTextures_All_AntStoneb_Mat:MaterialExpressionTextureSample_10'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/AntalusTextures_All_AntStoneb_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AntalusTextures_All_AntStoneb_Mat:MaterialExpressionScalarParameter_134'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/AntalusTextures_All_AntStoneb_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'AntalusTextures_All_AntStoneb_Mat:MaterialExpressionScalarParameter_148'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/AntalusTextures_All_AntStoneb_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "A1557660-4F29E29D-F1E8D88A-21E70F93"
+    }
+  }
+}

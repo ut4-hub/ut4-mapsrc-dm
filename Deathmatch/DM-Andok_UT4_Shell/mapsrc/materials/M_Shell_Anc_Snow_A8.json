@@ -1,0 +1,75 @@
+{
+  "name": "M_Shell_Anc_Snow_A8",
+  "target": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Snow_A8",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor01_A.T_Castle_Stone_Floor01_A"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Shell_Anc_Snow_A8",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Snow'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Snow"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Shell_Anc_Master'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/ShellResources/Materials/Ancient/M_Shell_Anc_Master"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Castle_Stone_Floor01_A'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Outside/Textures/CastleFloor/T_Castle_Stone_Floor01_A.0"
+          },
+          "ExpressionGUID": "2B5DFFDD-41376949-FACAA093-FB8816A9"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Color A",
+          "ParameterValue": {
+            "R": 0.035,
+            "G": 0.035,
+            "B": 0.035,
+            "A": 1.0,
+            "Hex": "343434"
+          },
+          "ExpressionGUID": "17FD3EE6-42BD3009-C4656581-298AB201"
+        },
+        {
+          "ParameterName": "Color B",
+          "ParameterValue": {
+            "R": 0.193343,
+            "G": 0.195,
+            "B": 0.1365,
+            "A": 1.0,
+            "Hex": "7A7A67"
+          },
+          "ExpressionGUID": "891D1481-4CE7CF46-93B8BF9B-FCFEE6C5"
+        },
+        {
+          "ParameterName": "Detail Color",
+          "ParameterValue": {
+            "R": 0.49,
+            "G": 0.49,
+            "B": 0.49,
+            "A": 1.0,
+            "Hex": "BABABA"
+          },
+          "ExpressionGUID": "F4E1CEBB-464BFD02-C0D7999E-8E50105C"
+        }
+      ]
+    }
+  }
+}

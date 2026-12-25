@@ -1,0 +1,83 @@
+{
+  "name": "MikeShader1",
+  "target": "/Game/MNT/MikeShader1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MNT/Donnie_Spec.Donnie_Spec",
+    "/Game/MNT/Mikey_Diff.Mikey_Diff",
+    "/Game/MNT/Turtle_Norm.Turtle_Norm"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "MikeShader1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MikeShader1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MNT/MikeShader1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MikeShader1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MNT/MikeShader1.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'MikeShader1:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MNT/MikeShader1.3"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "850A0B99-4617668C-C5C99D95-858B286F"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "name": "M_Liandri_Disc2",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/RK/M_Liandri_Disc2",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Disc_M.T_Liandri_Disc_M",
+    "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_Disc_N.T_Liandri_Disc_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Liandri_Disc2",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Metal'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Metal"
+      },
+      "Parent": {
+        "ObjectName": "Material'M_Liandri_MASTER_MATERIAL'",
+        "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Liandri_MASTER_MATERIAL"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metal01 Diffuse Brightness",
+          "ParameterValue": 4.179266,
+          "ExpressionGUID": "4DDB3420-42754F37-A9CB08AC-391F3130"
+        },
+        {
+          "ParameterName": "Metal01 Diffuse Strength",
+          "ParameterValue": 1.0,
+          "ExpressionGUID": "F735F44C-4FCA864D-3C6D5584-9A1D0811"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Main Normal Map",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Disc_N'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/T_Liandri_Disc_N"
+          },
+          "ExpressionGUID": "ECC481DA-49DF0D61-05BA3D85-E289E893"
+        },
+        {
+          "ParameterName": "Paint/Metal Edge Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Liandri_Disc_M'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Liandri/Textures/RK/T_Liandri_Disc_M"
+          },
+          "ExpressionGUID": "F221E29D-4D500853-6F9805B8-FF0F5AF8"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Diffuse Tint",
+          "ParameterValue": {
+            "R": 0.63,
+            "G": 0.61,
+            "B": 0.64,
+            "A": 0.85,
+            "Hex": "D9D0CDD2"
+          },
+          "ExpressionGUID": "B5154A5D-47A11888-BC279893-AB922ADE"
+        }
+      ]
+    }
+  }
+}

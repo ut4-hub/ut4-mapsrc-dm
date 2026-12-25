@@ -1,0 +1,80 @@
+{
+  "name": "couch_fabric",
+  "target": "/Game/MNT/couch_fabric",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MNT/couch_brown_clean.couch_brown_clean",
+    "/Game/MNT/couch_brown_dirt.couch_brown_dirt",
+    "/Game/MNT/couch_red_clean.couch_red_clean",
+    "/Game/MNT/couch_red_dirt.couch_red_dirt",
+    "/Game/MNT/couch_red_dirt_n.couch_red_dirt_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "couch_fabric",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_3",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_4",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'couch_fabric:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MNT/couch_fabric.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'couch_fabric:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MNT/couch_fabric.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'couch_fabric:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/MNT/couch_fabric.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'couch_fabric:MaterialExpressionTextureSample_3'",
+          "ObjectPath": "UnrealTournament/Content/MNT/couch_fabric.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'couch_fabric:MaterialExpressionTextureSample_4'",
+          "ObjectPath": "UnrealTournament/Content/MNT/couch_fabric.5"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "7FEFE211-4954FED9-50598FA4-8C4AF71F"
+    }
+  }
+}

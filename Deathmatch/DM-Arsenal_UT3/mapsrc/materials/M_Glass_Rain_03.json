@@ -1,0 +1,84 @@
+{
+  "name": "M_Glass_Rain_03",
+  "target": "/Game/AdvancedGlassPack/Materials/05_Wet/_Examples/M_Glass_Rain_03",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/AdvancedGlassPack/Textures/RainMask/T_RainDroplets_M.T_RainDroplets_M"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Glass_Rain_03",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Glass_WetMaster'",
+        "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Materials/05_Wet/M_Glass_WetMaster.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Metallic",
+          "ParameterValue": 0.764851,
+          "ExpressionGUID": "264734FA-4F4388AB-68EA6689-569CC8C3"
+        },
+        {
+          "ParameterName": "Opacity",
+          "ParameterValue": 0.08,
+          "ExpressionGUID": "39267885-49F72BD7-CF32C686-F256778F"
+        },
+        {
+          "ParameterName": "Roughness",
+          "ParameterValue": 0.1,
+          "ExpressionGUID": "4D0D99D9-41077D64-8C4C7A85-5778F60A"
+        },
+        {
+          "ParameterName": "RefractionOverwrite (0-1)",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "CAABAF88-4351564A-A84FAA8C-187053F7"
+        },
+        {
+          "ParameterName": "Droplets_Intensity",
+          "ParameterValue": 0.4,
+          "ExpressionGUID": "C24A2C52-46BA7264-C82C1DB0-073B7DFB"
+        },
+        {
+          "ParameterName": "Droplets_Tile",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "EC022171-4EC014D8-9603EB81-6DFE6653"
+        },
+        {
+          "ParameterName": "Rain_Intensity",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "B7CA84AB-4B4C1CEE-575C6CBA-F5C38B94"
+        },
+        {
+          "ParameterName": "Rain_speed",
+          "ParameterValue": 0.6,
+          "ExpressionGUID": "818B3AD8-42C8D91D-6531C4AE-6A2F499C"
+        },
+        {
+          "ParameterName": "Rain_Tile",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "1C2BD4E8-4D3F30E5-8E791490-80B31113"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 5.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Rain_Mask",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_RainDroplets_M'",
+            "ObjectPath": "UnrealTournament/Content/AdvancedGlassPack/Textures/RainMask/T_RainDroplets_M.0"
+          },
+          "ExpressionGUID": "7916B7AD-414C9701-5E2F668E-AD4B7EDD"
+        }
+      ],
+      "BasePropertyOverrides": {
+        "bOverride_TwoSided": true
+      }
+    }
+  }
+}

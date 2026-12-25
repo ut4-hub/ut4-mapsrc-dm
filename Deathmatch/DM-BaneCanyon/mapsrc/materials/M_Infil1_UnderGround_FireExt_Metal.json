@@ -1,0 +1,141 @@
+{
+  "name": "M_Infil1_UnderGround_FireExt_Metal",
+  "target": "/Game/Env/Underground/Infrastructure/Materials/M_Infil1_UnderGround_FireExt_Metal",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Env/Underground/Infrastructure/Model/T_Infil1_Underground_FireExtinguisher_D.T_Infil1_Underground_FireExtinguisher_D"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Infil1_UnderGround_FireExt_Metal",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 7,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionBreakMaterialAttributes_0",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": -96,
+      "EditorY": 64,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_UnderGround_FireExt_Metal:MaterialExpressionMaterialFunctionCall_99'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Infil1_UnderGround_FireExt_Metal.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_UnderGround_FireExt_Metal:MaterialExpressionMaterialFunctionCall_102'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Infil1_UnderGround_FireExt_Metal.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Infil1_UnderGround_FireExt_Metal:MaterialExpressionTextureSample_20'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Infil1_UnderGround_FireExt_Metal.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'M_Infil1_UnderGround_FireExt_Metal:MaterialExpressionMaterialFunctionCall_104'",
+          "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/M_Infil1_UnderGround_FireExt_Metal.2"
+        },
+        null,
+        null,
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "F17C2C29-4DF0C525-D6A279BA-DDE4EDFA",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_FireExt_Metal'",
+            "ObjectPath": "UnrealTournament/Content/Env/Underground/Infrastructure/Materials/ML_FireExt_Metal.4"
+          }
+        },
+        {
+          "StateId": "387F8232-4A2A54E7-1C5AA885-97731EFB",
+          "Function": {
+            "ObjectName": "MaterialFunction'ML_Infil1_City_DarkMetal01'",
+            "ObjectPath": "UnrealTournament/Content/Env/Materials/MaterialLayers/Infil1/Metal/ML_Infil1_City_DarkMetal01.2"
+          }
+        },
+        {
+          "StateId": "C9ACB82C-483C0098-5600688A-EA1646CF",
+          "Function": {
+            "ObjectName": "MaterialFunction'MatLayerBlend_Standard'",
+            "ObjectPath": "/Engine/Functions/MaterialLayerFunctions/MatLayerBlend_Standard"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "F9FBFD72-40325794-5A837986-DBA0BAEF"
+    }
+  }
+}

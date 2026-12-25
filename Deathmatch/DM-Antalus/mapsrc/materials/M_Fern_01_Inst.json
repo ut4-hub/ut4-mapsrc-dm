@@ -1,0 +1,134 @@
+{
+  "name": "M_Fern_01_Inst",
+  "target": "/Game/Maps/DM-Antalus/KiteDemo/Foliage/Ferns/M_Fern_01_Inst",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Antalus/KiteDemo/T_Water_Screen_Noise_Soft2.T_Water_Screen_Noise_Soft2"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Fern_01_Inst",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Fern_01'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/KiteDemo/Foliage/Ferns/M_Fern_01.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "BasicWindPower",
+          "ParameterValue": 2.0,
+          "ExpressionGUID": "28B1AB9D-46BBBBCC-8E675BB9-B328A6E6"
+        },
+        {
+          "ParameterName": "BasicWindSpeed",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "39A88C6F-42C52930-441F7AAB-3F76BA6A"
+        },
+        {
+          "ParameterName": "PivotPainterWindSpeed",
+          "ParameterValue": 6.0,
+          "ExpressionGUID": "7C844D15-43F9DD5C-9954BA9E-47A3A606"
+        },
+        {
+          "ParameterName": "PivotWindMax",
+          "ParameterValue": 1.5,
+          "ExpressionGUID": "94CA549B-409366A9-C9DDE7A9-3192796E"
+        },
+        {
+          "ParameterName": "PivotWindMin",
+          "ParameterValue": -0.5,
+          "ExpressionGUID": "1D7526B6-44A86A4D-D84B3C8F-E11C8F18"
+        },
+        {
+          "ParameterName": "PivotWindNoiseScale",
+          "ParameterValue": 200.0,
+          "ExpressionGUID": "05A6AFE2-4F2BAA33-8F7B6F89-A6120038"
+        },
+        {
+          "ParameterName": "WPOWaveSpeed",
+          "ParameterValue": 0.3,
+          "ExpressionGUID": "DF9D9DD4-4D566288-A7568CAD-7DF34486"
+        },
+        {
+          "ParameterName": "WPOWaveTile",
+          "ParameterValue": 1000.0,
+          "ExpressionGUID": "408F5F39-410C47AF-C0E0FC8F-0448C14B"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "WindNoiseTexture",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Water_Screen_Noise_Soft2'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/KiteDemo/T_Water_Screen_Noise_Soft2.0"
+          },
+          "ExpressionGUID": "58F2AABC-4C4B6886-4C3C509F-BBF54444"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "WindVector1",
+          "ParameterValue": {
+            "R": 0.75,
+            "G": 0.25,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "E189BC"
+          },
+          "ExpressionGUID": "561C6065-4E44FFF3-920E0587-2A895431"
+        },
+        {
+          "ParameterName": "WindVector2",
+          "ParameterValue": {
+            "R": 0.0,
+            "G": 0.25,
+            "B": 0.5,
+            "A": 0.0,
+            "Hex": "0089BC"
+          },
+          "ExpressionGUID": "F7C09B09-4CF4F88E-D647CC83-FDC340AA"
+        },
+        {
+          "ParameterName": "WPOWaveAmounttXYZ",
+          "ParameterValue": {
+            "R": 5.0,
+            "G": 5.0,
+            "B": -5.0,
+            "A": 1.0,
+            "Hex": "FFFF00"
+          },
+          "ExpressionGUID": "71E34AC6-422DDEE1-D1BA73AD-6D1FDE8B"
+        },
+        {
+          "ParameterName": "SSS",
+          "ParameterValue": {
+            "R": 0.211089,
+            "G": 0.25,
+            "B": 0.138617,
+            "A": 1.0,
+            "Hex": "7F8968"
+          },
+          "ExpressionGUID": "72224353-46125B82-5EB1DFAD-AEE61AF4"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "UsePivotPaintWind",
+        "value": true,
+        "overridden": true,
+        "guid": "91649C8C4EB0C466BF67BEBEBE13B9CE"
+      }
+    ],
+    "componentMasks": []
+  }
+}

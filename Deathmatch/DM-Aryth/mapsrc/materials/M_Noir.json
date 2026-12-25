@@ -1,0 +1,95 @@
+{
+  "name": "M_Noir",
+  "target": "/Game/_Aryth/M_Noir",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Black_D.T_Infil1_Metal_Black_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Noir",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Metal'",
+        "ObjectPath": "UnrealTournament/Content/_Aryth/M_Metal.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "D scale",
+          "ParameterValue": 512.0,
+          "ExpressionGUID": "2F1ACD38-45AB2260-F1FCA48C-1BEAC960"
+        },
+        {
+          "ParameterName": "Roughness Overall",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "BA0E735B-410B947E-489E36B3-C8AABC5D"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "D detail",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Infil1_Metal_Black_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Metal/T_Infil1_Metal_Black_D.0"
+          },
+          "ExpressionGUID": "2B5A5459-4DE084BD-9F01FEA8-4DEDE275"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Couleur",
+          "ParameterValue": {
+            "R": 0.9,
+            "G": 0.9,
+            "B": 0.92,
+            "A": 1.0,
+            "Hex": "F4F4F6"
+          },
+          "ExpressionGUID": "91F78D0A-4711D9CF-3A33A48C-B0CDFFFC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use Diffuse detail texture",
+        "value": true,
+        "overridden": true,
+        "guid": "142006844C8607A22DEB0F9CB80C7831"
+      },
+      {
+        "name": "Use Diffuse texture",
+        "value": true,
+        "overridden": true,
+        "guid": "249696664CB3BF126F98FEB66D31A680"
+      },
+      {
+        "name": "Use dirt textures",
+        "value": true,
+        "overridden": true,
+        "guid": "0CB7C405440C02E2FDE37E9A303335C2"
+      },
+      {
+        "name": "Use Normal texture",
+        "value": true,
+        "overridden": true,
+        "guid": "02D9D9054EAFA9D1FEB48A88861A1DF6"
+      },
+      {
+        "name": "Use texture variation",
+        "value": true,
+        "overridden": true,
+        "guid": "0913647148E2445A50EE7CA665A7B86B"
+      }
+    ],
+    "componentMasks": []
+  }
+}

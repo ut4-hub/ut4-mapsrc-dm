@@ -1,0 +1,80 @@
+{
+  "name": "M_Fire_Fort_Wall_White2",
+  "target": "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Fort_Wall_White2",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Textures/T_Fire_Wall_D.T_Fire_Wall_D",
+    "/Game/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Textures/T_Ice_Fort_Wall_1_N.T_Ice_Fort_Wall_1_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Fire_Fort_Wall_White2",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_1",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_5",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_7",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_Fort_Wall_White2:MaterialExpressionTextureSample_7'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Fort_Wall_White2.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Fire_Fort_Wall_White2:MaterialExpressionTextureSample_6'",
+          "ObjectPath": "UnrealTournament/Content/InfinityBladeFireLands/Environments/Fire/Env_Fire_Rocky/Materials/M_Fire_Fort_Wall_White2.1"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "C74AB4A4-463175EC-50949588-B643D456"
+    }
+  }
+}

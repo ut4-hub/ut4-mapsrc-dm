@@ -1,0 +1,131 @@
+{
+  "name": "M_Goliath",
+  "target": "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Materials/M_Goliath",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Textures/T_VH_Goliath01_D.T_VH_Goliath01_D",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Textures/T_VH_Goliath01_E.T_VH_Goliath01_E",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Textures/T_VH_Goliath01_N.T_VH_Goliath01_N",
+    "/Game/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Textures/T_VH_Goliath_M.T_VH_Goliath_M"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "M_Goliath",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Vehicle'",
+        "ObjectPath": "UnrealTournament/Content/RestrictedAssets/PhysicalMaterials/PhysMat_Vehicle.0"
+      },
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_27",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionConstant_0",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_24",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_16",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_14",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "bUsedWithSkeletalMesh": true,
+      "Expressions": [
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Goliath:MaterialExpressionTextureSample_16'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Materials/M_Goliath.3"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Goliath:MaterialExpressionTextureSample_14'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Materials/M_Goliath.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Goliath:MaterialExpressionTextureSample_15'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Materials/M_Goliath.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'M_Goliath:MaterialExpressionTextureSample_17'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Proto/UT3_Vehicles/VH_Goliath/Materials/M_Goliath.4"
+        },
+        null,
+        null,
+        null,
+        null
+      ],
+      "StateId": "4D8E4C7D-4AFE5B0C-88A37F97-F774A3A0"
+    }
+  }
+}

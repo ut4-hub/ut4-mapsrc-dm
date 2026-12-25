@@ -1,0 +1,116 @@
+{
+  "name": "M_GrisClean",
+  "target": "/Game/_Aryth/M_GrisClean",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/RestrictedAssets/Environments/Textures/Metal/T_Steel_Braided_N.T_Steel_Braided_N",
+    "/Game/RestrictedAssets/Textures/T_Gold01_D.T_Gold01_D"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_GrisClean",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Metal'",
+        "ObjectPath": "UnrealTournament/Content/_Aryth/M_Metal.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Dirt scale",
+          "ParameterValue": 128.0,
+          "ExpressionGUID": "776C25A2-4462E317-6C60988D-27015704"
+        },
+        {
+          "ParameterName": "Roughness max",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "2C20AAE3-421BDD6D-686AA8B7-BB4A4A82"
+        },
+        {
+          "ParameterName": "Roughness min",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "8A601861-4383D854-F960E498-38DE7C9A"
+        },
+        {
+          "ParameterName": "Roughness Overall",
+          "ParameterValue": 0.8,
+          "ExpressionGUID": "BA0E735B-410B947E-489E36B3-C8AABC5D"
+        },
+        {
+          "ParameterName": "Specular",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "633A64FD-42396DED-E2FCE8B8-6337C8ED"
+        },
+        {
+          "ParameterName": "D scale",
+          "ParameterValue": 256.0,
+          "ExpressionGUID": "2F1ACD38-45AB2260-F1FCA48C-1BEAC960"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Macro High",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Gold01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Gold01_D.0"
+          },
+          "ExpressionGUID": "54912EB3-4F74EF1C-713028B3-D8E693B0"
+        },
+        {
+          "ParameterName": "Macro Low",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Gold01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Gold01_D.0"
+          },
+          "ExpressionGUID": "2F70D5DE-4428E756-CA0573A8-A801B148"
+        },
+        {
+          "ParameterName": "Macro Mid",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Gold01_D'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Textures/T_Gold01_D.0"
+          },
+          "ExpressionGUID": "68B7FEFC-4D715639-65C75899-EDC58EBC"
+        },
+        {
+          "ParameterName": "N",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Steel_Braided_N'",
+            "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Textures/Metal/T_Steel_Braided_N.0"
+          },
+          "ExpressionGUID": "5F5CC35A-48B8FC2B-C2B5968C-1306CE98"
+        }
+      ],
+      "VectorParameterValues": [
+        {
+          "ParameterName": "Couleur",
+          "ParameterValue": {
+            "R": 0.5,
+            "G": 0.5,
+            "B": 0.5,
+            "A": 1.0,
+            "Hex": "BCBCBC"
+          },
+          "ExpressionGUID": "91F78D0A-4711D9CF-3A33A48C-B0CDFFFC"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "Use dirt textures",
+        "value": true,
+        "overridden": true,
+        "guid": "0CB7C405440C02E2FDE37E9A303335C2"
+      }
+    ],
+    "componentMasks": []
+  }
+}

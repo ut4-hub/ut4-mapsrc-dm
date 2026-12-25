@@ -1,0 +1,133 @@
+{
+  "name": "tile_trim__color_pckr",
+  "target": "/Game/ModularBuildingSet/materials/Bricks_Tiles/tile_trim__color_pckr",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/ModularBuildingSet/Textures/tiles_wall_broken_c.tiles_wall_broken_c",
+    "/Game/ModularBuildingSet/Textures/tiles_wall_broken_g.tiles_wall_broken_g",
+    "/Game/ModularBuildingSet/Textures/tiles_wall_broken_n.tiles_wall_broken_n"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "tile_trim__color_pckr",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionLinearInterpolate_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Metallic": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 2,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 1,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_2",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 1,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "EditorX": 656,
+      "EditorY": 96,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tile_trim__color_pckr:MaterialExpressionTextureSample_2'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Bricks_Tiles/tile_trim__color_pckr.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tile_trim__color_pckr:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Bricks_Tiles/tile_trim__color_pckr.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'tile_trim__color_pckr:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Bricks_Tiles/tile_trim__color_pckr.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'tile_trim__color_pckr:MaterialExpressionVectorParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/ModularBuildingSet/materials/Bricks_Tiles/tile_trim__color_pckr.4"
+        },
+        null
+      ],
+      "StateId": "54042F10-448E7285-76FDEEA4-F3ACAE7B"
+    }
+  }
+}

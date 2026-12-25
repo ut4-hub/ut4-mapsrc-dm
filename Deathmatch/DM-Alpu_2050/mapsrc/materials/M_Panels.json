@@ -1,0 +1,54 @@
+{
+  "name": "M_Panels",
+  "target": "/Game/_SciFiIndustrial/Materials/M_Panels",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/_SciFiIndustrial/Textures/T_Panels_COL.T_Panels_COL",
+    "/Game/_SciFiIndustrial/Textures/T_Panels_MET.T_Panels_MET",
+    "/Game/_SciFiIndustrial/Textures/T_Panels_NRM.T_Panels_NRM"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "M_Panels",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Chair'",
+        "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Materials/M_Chair.0"
+      },
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "BC",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Panels_COL'",
+            "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Textures/T_Panels_COL.0"
+          },
+          "ExpressionGUID": "CB537388-466A7D88-F020198F-79BC6C91"
+        },
+        {
+          "ParameterName": "M_R",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Panels_MET'",
+            "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Textures/T_Panels_MET.0"
+          },
+          "ExpressionGUID": "F5FB21E7-48FD9FE5-650E32BA-40DBE78E"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Panels_NRM'",
+            "ObjectPath": "UnrealTournament/Content/_SciFiIndustrial/Textures/T_Panels_NRM.0"
+          },
+          "ExpressionGUID": "DE96506F-403DDDBD-A90F8997-F017A7FF"
+        }
+      ]
+    }
+  }
+}

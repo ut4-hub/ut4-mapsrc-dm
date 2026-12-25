@@ -1,0 +1,61 @@
+{
+  "name": "KatanaShader",
+  "target": "/Game/MNT/KatanaShader",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MNT/Katana_Diff.Katana_Diff",
+    "/Game/MNT/Katana_Spec.Katana_Spec"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "KatanaShader",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'KatanaShader:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MNT/KatanaShader.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'KatanaShader:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MNT/KatanaShader.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D836DF89-40C2A17E-5F93728F-F549F5CD"
+    }
+  }
+}

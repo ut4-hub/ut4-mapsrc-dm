@@ -1,0 +1,61 @@
+{
+  "name": "NunchuckShader1",
+  "target": "/Game/MNT/NunchuckShader1",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MNT/Nunchuck_Diff.Nunchuck_Diff",
+    "/Game/MNT/Nunchuck_Spec.Nunchuck_Spec"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "NunchuckShader1",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_0",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Specular": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSample_1",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NunchuckShader1:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/MNT/NunchuckShader1.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'NunchuckShader1:MaterialExpressionTextureSample_1'",
+          "ObjectPath": "UnrealTournament/Content/MNT/NunchuckShader1.2"
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "D06E826E-4B4E3831-FD1693A7-121CF808"
+    }
+  }
+}

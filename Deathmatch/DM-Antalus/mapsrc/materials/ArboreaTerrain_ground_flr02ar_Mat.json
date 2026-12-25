@@ -1,0 +1,101 @@
+{
+  "name": "ArboreaTerrain_ground_flr02ar_Mat",
+  "target": "/Game/Maps/DM-Antalus/ArboreaTerrain_ground_flr02ar_Mat",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/Maps/DM-Antalus/ArboreaTerrain_ground_flr02ar.ArboreaTerrain_ground_flr02ar",
+    "/Game/Maps/DM-Antalus/ArboreaTerrain_ground_flr02ar_N.ArboreaTerrain_ground_flr02ar_N"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "ArboreaTerrain_ground_flr02ar_Mat",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionPower_152",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionOneMinus_241",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_130",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "bUsedWithStaticLighting": true,
+      "Expressions": [
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'ArboreaTerrain_ground_flr02ar_Mat:MaterialExpressionMaterialFunctionCall_130'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaTerrain_ground_flr02ar_Mat.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaTerrain_ground_flr02ar_Mat:MaterialExpressionTextureSample_0'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaTerrain_ground_flr02ar_Mat.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSample'ArboreaTerrain_ground_flr02ar_Mat:MaterialExpressionTextureSample_11'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaTerrain_ground_flr02ar_Mat.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaTerrain_ground_flr02ar_Mat:MaterialExpressionScalarParameter_154'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaTerrain_ground_flr02ar_Mat.2"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'ArboreaTerrain_ground_flr02ar_Mat:MaterialExpressionScalarParameter_165'",
+          "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/ArboreaTerrain_ground_flr02ar_Mat.3"
+        }
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "FE67B48A-44296B30-FBF15EBB-0FC10ADF",
+          "Function": {
+            "ObjectName": "MaterialFunction'FlattenNormal'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/FlattenNormal"
+          }
+        }
+      ],
+      "bCanMaskedBeAssumedOpaque": true,
+      "StateId": "114178F4-4F1B4885-BAA9BD87-8B7AC319"
+    }
+  }
+}

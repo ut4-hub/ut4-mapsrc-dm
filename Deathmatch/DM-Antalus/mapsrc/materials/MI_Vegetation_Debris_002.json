@@ -1,0 +1,67 @@
+{
+  "name": "MI_Vegetation_Debris_002",
+  "target": "/Game/Maps/DM-Antalus/KiteDemo/MI_Vegetation_Debris_002",
+  "type": "MaterialInstanceConstant",
+  "textureRefs": [
+    "/Game/Maps/DM-Antalus/KiteDemo/T_Vegetation_Debris_002_D_R.T_Vegetation_Debris_002_D_R",
+    "/Game/Maps/DM-Antalus/KiteDemo/T_Vegetation_Debris_002_N.T_Vegetation_Debris_002_N"
+  ],
+  "properties": {
+    "Type": "MaterialInstanceConstant",
+    "Name": "MI_Vegetation_Debris_002",
+    "Class": "UScriptClass'MaterialInstanceConstant'",
+    "Properties": {
+      "Parent": {
+        "ObjectName": "Material'M_Photoscan_Master'",
+        "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/KiteDemo/M_Photoscan_Master.0"
+      },
+      "bHasStaticPermutationResource": true,
+      "ScalarParameterValues": [
+        {
+          "ParameterName": "Detail Normal Strength",
+          "ParameterValue": 0.5,
+          "ExpressionGUID": "D582810A-4479F4D8-8A59BB81-EA652860"
+        },
+        {
+          "ParameterName": "MaxSpec",
+          "ParameterValue": 4.0,
+          "ExpressionGUID": "72090492-40CA5ECF-1A3D5DAA-AFED773A"
+        },
+        {
+          "ParameterName": "RefractionDepthBias",
+          "ParameterValue": 0.0,
+          "ExpressionGUID": "00000000-00000000-00000000-00000000"
+        }
+      ],
+      "TextureParameterValues": [
+        {
+          "ParameterName": "Diffuse",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Vegetation_Debris_002_D_R'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/KiteDemo/T_Vegetation_Debris_002_D_R.0"
+          },
+          "ExpressionGUID": "342E970B-463F39B5-8D38C89F-928A9C64"
+        },
+        {
+          "ParameterName": "Normal",
+          "ParameterValue": {
+            "ObjectName": "Texture2D'T_Vegetation_Debris_002_N'",
+            "ObjectPath": "UnrealTournament/Content/Maps/DM-Antalus/KiteDemo/T_Vegetation_Debris_002_N.0"
+          },
+          "ExpressionGUID": "E7FC5033-411FAD8E-4D624B8A-47E888A8"
+        }
+      ]
+    }
+  },
+  "staticParameters": {
+    "switches": [
+      {
+        "name": "isNewShadingModel",
+        "value": true,
+        "overridden": true,
+        "guid": "B591798146AAFA0E59CEB2A517853DDB"
+      }
+    ],
+    "componentMasks": []
+  }
+}

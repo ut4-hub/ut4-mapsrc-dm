@@ -1,0 +1,455 @@
+{
+  "name": "Repetition",
+  "target": "/Game/MantaStuff/Materials/Repetition",
+  "type": "Material",
+  "textureRefs": [
+    "/Game/MantaStuff/Textures/1K/BrickWall10_1K/BrickWall10_1K/BrickWall10__AO_1K.BrickWall10__AO_1K",
+    "/Game/MantaStuff/Textures/1K/BrickWall10_1K/BrickWall10_1K/BrickWall10__Color_1K.BrickWall10__Color_1K",
+    "/Game/MantaStuff/Textures/1K/BrickWall10_1K/BrickWall10_1K/BrickWall10__Height_1K.BrickWall10__Height_1K",
+    "/Game/MantaStuff/Textures/1K/BrickWall10_1K/BrickWall10_1K/BrickWall10__NM_1K.BrickWall10__NM_1K",
+    "/Game/MantaStuff/Textures/1K/BrickWall10_1K/BrickWall10_1K/BrickWall10__Roughness_1K.BrickWall10__Roughness_1K",
+    "/Game/MantaStuff/Textures/1K/ground_0020_1k_2TJfMA/ground_0020_color_1k.ground_0020_color_1k"
+  ],
+  "properties": {
+    "Type": "Material",
+    "Name": "Repetition",
+    "Class": "UScriptClass'Material'",
+    "Properties": {
+      "BaseColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMultiply_7",
+        "UseConstant": false,
+        "Constant": {
+          "B": 128,
+          "G": 128,
+          "R": 128,
+          "A": 255,
+          "Hex": "808080"
+        }
+      },
+      "Roughness": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_23",
+        "UseConstant": false,
+        "Constant": 0.5
+      },
+      "Normal": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_24",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "EmissiveColor": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "B": 0,
+          "G": 0,
+          "R": 0,
+          "A": 0,
+          "Hex": "000000"
+        }
+      },
+      "WorldPositionOffset": {
+        "Expression": null,
+        "OutputIndex": 4,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "None",
+        "UseConstant": false,
+        "Constant": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.0
+        }
+      },
+      "AmbientOcclusion": {
+        "Expression": null,
+        "OutputIndex": 0,
+        "InputName": "",
+        "Mask": 1,
+        "MaskR": 1,
+        "MaskG": 1,
+        "MaskB": 1,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionTextureSampleParameter2D_26",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "MaterialAttributes": {
+        "Expression": null,
+        "OutputIndex": 1,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_67"
+      },
+      "PixelDepthOffset": {
+        "Expression": null,
+        "OutputIndex": 3,
+        "InputName": "",
+        "Mask": 0,
+        "MaskR": 0,
+        "MaskG": 0,
+        "MaskB": 0,
+        "MaskA": 0,
+        "ExpressionName": "MaterialExpressionMaterialFunctionCall_23",
+        "UseConstant": false,
+        "Constant": 0.0
+      },
+      "TwoSided": true,
+      "bUsedWithStaticLighting": true,
+      "EditorX": 1152,
+      "EditorY": 240,
+      "Expressions": [
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Repetition:MaterialExpressionTextureSampleParameter2D_23'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.25"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Repetition:MaterialExpressionTextureSampleParameter2D_24'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.26"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Repetition:MaterialExpressionTextureSampleParameter2D_26'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.27"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_67'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.9"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_23'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.5"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_0'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Repetition:MaterialExpressionTextureSampleParameter2D_7'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.28"
+        },
+        null,
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionTextureObjectParameter'Repetition:MaterialExpressionTextureObjectParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.24"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticBoolParameter'Repetition:MaterialExpressionStaticBoolParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.19"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.11"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_42'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.13"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_24'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.6"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_43'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.14"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_44'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.15"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Repetition:MaterialExpressionVectorParameter_17'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.31"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Repetition:MaterialExpressionVectorParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.32"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Repetition:MaterialExpressionStaticSwitchParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.20"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_17'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.3"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_4'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.12"
+        },
+        {
+          "ObjectName": "MaterialExpressionVectorParameter'Repetition:MaterialExpressionVectorParameter_1'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.30"
+        },
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_7'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.18"
+        },
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_0'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.10"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_5'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.8"
+        },
+        null,
+        null,
+        null,
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_15'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.2"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Repetition:MaterialExpressionStaticSwitchParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.21"
+        },
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_18'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.4"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.16"
+        },
+        null,
+        {
+          "ObjectName": "MaterialExpressionMaterialFunctionCall'Repetition:MaterialExpressionMaterialFunctionCall_25'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.7"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'Repetition:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.17"
+        },
+        {
+          "ObjectName": "MaterialExpressionTextureSampleParameter2D'Repetition:MaterialExpressionTextureSampleParameter2D_8'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.29"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Repetition:MaterialExpressionStaticSwitchParameter_5'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.22"
+        },
+        {
+          "ObjectName": "MaterialExpressionStaticSwitchParameter'Repetition:MaterialExpressionStaticSwitchParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/MantaStuff/Materials/Repetition.23"
+        },
+        null
+      ],
+      "MaterialFunctionInfos": [
+        {
+          "StateId": "0B1AD6D0-4703C2D6-3E730389-B7EB8882",
+          "Function": {
+            "ObjectName": "MaterialFunction'MF_AODirt_Outpost'",
+            "ObjectPath": "/Game/RestrictedAssets/Environments/Industrial/Materials/Functions/MF_AODirt_Outpost"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "C0469747-44DB72F0-432CE29C-B4269ABA",
+          "Function": {
+            "ObjectName": "MaterialFunction'WorldAlignedTexture'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/WorldAlignedTexture"
+          }
+        },
+        {
+          "StateId": "7674DFB3-40363421-12BECDA1-749B2A76",
+          "Function": {
+            "ObjectName": "MaterialFunction'ParallaxOcclusionMapping'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Texturing/ParallaxOcclusionMapping"
+          }
+        },
+        {
+          "StateId": "162D6D2B-48CD8C45-6AA56F8E-93FB317B",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorLength'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/VectorLength"
+          }
+        },
+        {
+          "StateId": "50EBF8C6-4FF5F3EF-E9520A92-C416A78F",
+          "Function": {
+            "ObjectName": "MaterialFunction'CameraDirectionVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Utility/CameraDirectionVector"
+          }
+        },
+        {
+          "StateId": "057104BE-419EB8A2-40A62A8C-3874BCD2",
+          "Function": {
+            "ObjectName": "MaterialFunction'InverseTransformMatrix'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/InverseTransformMatrix"
+          }
+        },
+        {
+          "StateId": "24C4DE77-4897BB7D-851060AA-7625A218",
+          "Function": {
+            "ObjectName": "MaterialFunction'CreateThirdOrthogonalVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/CreateThirdOrthogonalVector"
+          }
+        },
+        {
+          "StateId": "4A0C0323-41EFBE0F-65260B88-B780A3F3",
+          "Function": {
+            "ObjectName": "MaterialFunction'TransformToZVector'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Math/TransformToZVector"
+          }
+        },
+        {
+          "StateId": "3C64C538-4F60B607-6C432596-8B03746A",
+          "Function": {
+            "ObjectName": "MaterialFunction'VectorDisplacement'",
+            "ObjectPath": "Engine/Content/Functions/Engine_MaterialFunctions01/Texturing/VectorDisplacement.0"
+          }
+        },
+        {
+          "StateId": "E572D701-496E6D38-CC53A5BD-C450B0ED",
+          "Function": {
+            "ObjectName": "MaterialFunction'CustomRotator'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions02/Texturing/CustomRotator"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "E75566A1-46452D2A-FFAF8D9C-AA3C37A8",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_ColorBurn'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_ColorBurn"
+          }
+        },
+        {
+          "StateId": "3FA44BF2-462D624C-FA222987-6FE1F968",
+          "Function": {
+            "ObjectName": "MaterialFunction'CheapContrast'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/ImageAdjustment/CheapContrast"
+          }
+        },
+        {
+          "StateId": "B7C71B91-4E2BB667-772D6CBE-2AB55665",
+          "Function": {
+            "ObjectName": "MaterialFunction'LinearGradient'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions01/Gradient/LinearGradient"
+          }
+        },
+        {
+          "StateId": "CAA34A9F-4DF141F6-D75401AA-74CE51A5",
+          "Function": {
+            "ObjectName": "MaterialFunction'Blend_Overlay'",
+            "ObjectPath": "/Engine/Functions/Engine_MaterialFunctions03/Blends/Blend_Overlay"
+          }
+        }
+      ],
+      "MaterialParameterCollectionInfos": [
+        {
+          "StateId": "64D13019-4650CB6E-60F04589-53B851C4",
+          "ParameterCollection": {
+            "ObjectName": "MaterialParameterCollection'UT_MPC_LevelSetup'",
+            "ObjectPath": "/Game/RestrictedAssets/Materials/UT_MPC_LevelSetup"
+          }
+        }
+      ],
+      "bUseMaterialAttributes": true,
+      "StateId": "DDA085CC-45542CB3-BE7F9188-48249D1F"
+    }
+  }
+}
