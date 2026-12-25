@@ -1,6 +1,6 @@
 {
   "name": "M_Glass",
-  "target": "/Game/StarterContent/Materials/M_Glass",
+  "target": "/Game/RestrictedAssets/Environments/Liandri/Materials/M_Glass",
   "type": "Material",
   "textureRefs": [],
   "properties": {
@@ -8,6 +8,10 @@
     "Name": "M_Glass",
     "Class": "UScriptClass'Material'",
     "Properties": {
+      "PhysMaterial": {
+        "ObjectName": "PhysicalMaterial'PhysMat_Glass'",
+        "ObjectPath": "/Game/RestrictedAssets/PhysicalMaterials/PhysMat_Glass"
+      },
       "BaseColor": {
         "Expression": null,
         "OutputIndex": 0,
@@ -36,7 +40,7 @@
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionScalarParameter_3",
+        "ExpressionName": "MaterialExpressionScalarParameter_2",
         "UseConstant": false,
         "Constant": 0.5
       },
@@ -49,7 +53,7 @@
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionScalarParameter_5",
+        "ExpressionName": "MaterialExpressionScalarParameter_6",
         "UseConstant": false,
         "Constant": 0.5
       },
@@ -62,63 +66,32 @@
         "MaskG": 0,
         "MaskB": 0,
         "MaskA": 0,
-        "ExpressionName": "MaterialExpressionScalarParameter_8",
+        "ExpressionName": "MaterialExpressionScalarParameter_5",
         "UseConstant": false,
         "Constant": 1.0
       },
       "BlendMode": "BLEND_Translucent",
-      "Refraction": {
-        "Expression": null,
-        "OutputIndex": 0,
-        "InputName": "",
-        "Mask": 0,
-        "MaskR": 0,
-        "MaskG": 0,
-        "MaskB": 0,
-        "MaskA": 0,
-        "ExpressionName": "MaterialExpressionFeatureLevelSwitch_0",
-        "UseConstant": false,
-        "Constant": 0.0
-      },
-      "bEnableSeparateTranslucency": false,
       "TranslucencyLightingMode": "TLM_Surface",
       "bUsedWithStaticLighting": true,
-      "bUsesDistortion": true,
       "Expressions": [
         {
           "ObjectName": "MaterialExpressionVectorParameter'M_Glass:MaterialExpressionVectorParameter_0'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Glass.7"
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass.4"
         },
         {
-          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_3'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Glass.3"
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_2'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass.1"
+        },
+        {
+          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_6'",
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass.3"
         },
         {
           "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_5'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Glass.4"
-        },
-        {
-          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_8'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Glass.5"
-        },
-        {
-          "ObjectName": "MaterialExpressionFeatureLevelSwitch'M_Glass:MaterialExpressionFeatureLevelSwitch_0'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Glass.1"
-        },
-        null,
-        null,
-        {
-          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_9'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Glass.6"
-        },
-        null,
-        {
-          "ObjectName": "MaterialExpressionScalarParameter'M_Glass:MaterialExpressionScalarParameter_10'",
-          "ObjectPath": "UnrealTournament/Content/StarterContent/Materials/M_Glass.2"
-        },
-        null
+          "ObjectPath": "UnrealTournament/Content/RestrictedAssets/Environments/Liandri/Materials/M_Glass.2"
+        }
       ],
-      "StateId": "851038FE-497E828E-A424E199-6304579A"
+      "StateId": "8C92FC72-434A26AA-3237DABF-521B4655"
     }
   }
 }
